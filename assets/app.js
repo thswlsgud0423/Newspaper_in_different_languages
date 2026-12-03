@@ -135,7 +135,7 @@ function rubyHTML(w, r) {
 function tokensHTML(tokens, b, lang) {
   return tokens.map((t, i) => {
     if (typeof t === 'string') return esc(t);
-    const inner = lang === 'ja' && t.r && KANJI.test(t.w) ? rubyHTML(t.w, t.r) : esc(t.w);
+    const inner = lang === 'ja' && t.r && KANJI.test(t.w) && !/[0-9０-９]/.test(t.w) ? rubyHTML(t.w, t.r) : esc(t.w);
     return `<span class="w${S.isSaved(lang, t.l) ? ' saved' : ''}" data-b="${b}" data-i="${i}" data-l="${esc(t.l)}" tabindex="0">${inner}</span>`;
   }).join('');
 }
