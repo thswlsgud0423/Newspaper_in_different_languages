@@ -1,0 +1,3622 @@
+{
+  "id": "de-digital-omnibus-letter",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Coalition warns against weakening data protection in the EU Digital Omnibus",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Digitaler-Omnibus-Buendnis-warnt-vor-massiven-Einschnitten-in-Privatsphaere-11541286.html"
+    },
+    {
+      "name": "netzpolitik.org",
+      "url": "https://netzpolitik.org/2026/eu-laender-einig-beim-daten-omnibus-mehr-ki-training-weniger-datenschutz/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Streit",
+            "l": "der Streit",
+            "g": "dispute"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "over"
+          },
+          " ",
+          {
+            "w": "Datenschutz",
+            "l": "der Datenschutz",
+            "g": "data protection"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Europa",
+            "l": "Europa",
+            "g": "Europe"
+          }
+        ],
+        "en": "Dispute over data protection and AI in Europe"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einfacher",
+              "l": "einfach",
+              "g": "more easily"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "says"
+            },
+            " ",
+            "„",
+            {
+              "w": "Digitaler",
+              "l": "digital",
+              "g": "Digital"
+            },
+            " ",
+            {
+              "w": "Omnibus",
+              "l": "der Omnibus",
+              "g": "omnibus"
+            },
+            "“",
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datenschutz",
+              "l": "der Datenschutz",
+              "g": "data protection"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            "(",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ")",
+            "."
+          ],
+          "en": "The EU wants to make some rules simpler. The package is called the \"Digital Omnibus\". It is also about data protection and artificial intelligence (AI)."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Länder",
+              "l": "das EU-Land",
+              "g": "EU countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Position",
+              "l": "die Position",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "after that"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "persönliche",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "leichter",
+              "l": "leicht",
+              "g": "more easily"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "are allowed to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "widersprechen",
+              "l": "widersprechen",
+              "g": "object"
+            },
+            "."
+          ],
+          "en": "The EU countries decided on their position in October. According to it, companies are to be allowed to use personal data more easily for training AI. But one can object."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "warnen",
+              "l": "warnen",
+              "g": "warn"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "Organisationen",
+              "l": "die Organisation",
+              "g": "organisations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "offenen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Brief",
+              "l": "der Brief",
+              "g": "letter"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dazu",
+              "l": "dazu",
+              "g": "(dazu gehören = include)"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "include"
+            },
+            " ",
+            {
+              "w": "Verbraucherschützer",
+              "l": "der Verbraucherschützer",
+              "g": "consumer advocates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Datenschützer",
+              "l": "der Datenschützer",
+              "g": "data protection advocates",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verlieren",
+              "l": "verlieren",
+              "g": "lose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kontrolle",
+              "l": "die Kontrolle",
+              "g": "control"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Now about 100 organisations are warning in an open letter. They include consumer advocates and data protection groups. They say: people lose control over their data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "entschieden",
+              "l": "entscheiden",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Parlament",
+              "l": "das EU-Parlament",
+              "g": "EU Parliament"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Meinung",
+              "l": "die Meinung",
+              "g": "opinion"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "festgelegt",
+              "l": "festlegen",
+              "g": "fixed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Februar",
+              "l": "der Februar",
+              "g": "February"
+            },
+            " ",
+            {
+              "w": "passieren",
+              "l": "passieren",
+              "g": "happen"
+            },
+            "."
+          ],
+          "en": "Nothing has been decided yet. The EU Parliament has not yet fixed its position. That is to happen in February."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das EU-Paket?",
+          "q_en": "What is the EU package called?",
+          "options": [
+            "Digitaler Omnibus",
+            "Datenschutzbus",
+            "KI-Paket"
+          ],
+          "options_en": [
+            "Digital Omnibus",
+            "Data protection bus",
+            "AI package"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer warnt in einem offenen Brief?",
+          "q_en": "Who is warning in an open letter?",
+          "options": [
+            "Die EU-Länder",
+            "Etwa 100 Organisationen",
+            "Das EU-Parlament"
+          ],
+          "options_en": [
+            "The EU countries",
+            "About 100 organisations",
+            "The EU Parliament"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann soll das Parlament seine Position festlegen?",
+          "q_en": "When is Parliament to fix its position?",
+          "options": [
+            "Im Oktober",
+            "Im Dezember",
+            "Im Februar"
+          ],
+          "options_en": [
+            "In October",
+            "In December",
+            "In February"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bündnis",
+            "l": "das Bündnis",
+            "g": "coalition"
+          },
+          " ",
+          {
+            "w": "warnt",
+            "l": "warnen",
+            "g": "warns"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vor",
+            "g": "(warnen vor = warn against)"
+          },
+          " ",
+          {
+            "w": "Abbau",
+            "l": "der Abbau",
+            "g": "dismantling"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Datenschutz",
+            "l": "der Datenschutz",
+            "g": "data protection"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "Digitalen",
+            "l": "digital",
+            "g": "Digital"
+          },
+          " ",
+          {
+            "w": "Omnibus",
+            "l": "der Omnibus",
+            "g": "omnibus"
+          }
+        ],
+        "en": "Coalition warns against dismantling data protection in the Digital Omnibus"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "Organisationen",
+              "l": "die Organisation",
+              "g": "organisations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Einzelpersonen",
+              "l": "die Einzelperson",
+              "g": "individuals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Staaten",
+              "l": "der EU-Staat",
+              "g": "EU states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "offenen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Brief",
+              "l": "der Brief",
+              "g": "letter"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(warnen vor = warn against)"
+            },
+            " ",
+            {
+              "w": "Einschnitten",
+              "l": "der Einschnitt",
+              "g": "cuts",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Datenschutz",
+              "l": "der Datenschutz",
+              "g": "data protection"
+            },
+            " ",
+            {
+              "w": "gewarnt",
+              "l": "warnen",
+              "g": "warned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dazu",
+              "l": "dazu",
+              "g": "(dazu gehören = include)"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "include"
+            },
+            " ",
+            {
+              "w": "Datenschutzgruppen",
+              "l": "die Datenschutzgruppe",
+              "g": "data protection groups",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "noyb",
+              "l": "noyb",
+              "g": "noyb"
+            },
+            ",",
+            " ",
+            {
+              "w": "Verbraucherschützer",
+              "l": "der Verbraucherschützer",
+              "g": "consumer advocates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gewerkschaften",
+              "l": "die Gewerkschaft",
+              "g": "trade unions",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Brief",
+              "l": "der Brief",
+              "g": "letter"
+            },
+            " ",
+            {
+              "w": "erschien",
+              "l": "erscheinen",
+              "g": "appeared"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "19",
+              "l": "19",
+              "g": "19"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            ",",
+            " ",
+            {
+              "w": "genau",
+              "l": "genau",
+              "g": "exactly"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "nachdem",
+              "l": "nachdem",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "Digitalen",
+              "l": "digital",
+              "g": "Digital"
+            },
+            " ",
+            {
+              "w": "Omnibus",
+              "l": "der Omnibus",
+              "g": "omnibus"
+            },
+            "“",
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            "."
+          ],
+          "en": "Around 100 organisations and individuals warned the EU states and the European Parliament in an open letter against cuts to data protection. They include data protection groups such as noyb, consumer advocates and trade unions. The letter appeared on 19 November, exactly one year after the EU Commission presented the \"Digital Omnibus\"."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Omnibus",
+              "l": "der Omnibus",
+              "g": "omnibus"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "Vorschriften",
+              "l": "die Vorschrift",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vereinfachen",
+              "l": "vereinfachen",
+              "g": "simplify"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterzeichner",
+              "l": "der Unterzeichner",
+              "g": "signatories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kritisieren",
+              "l": "kritisieren",
+              "g": "criticise"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "persönliche",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "leichter",
+              "l": "leicht",
+              "g": "more easily"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwicklung",
+              "l": "die Entwicklung",
+              "g": "development"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "KI-Systemen",
+              "l": "das KI-System",
+              "g": "AI systems",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "verwenden",
+              "l": "verwenden",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "berechtigte",
+              "l": "berechtigt",
+              "g": "legitimate"
+            },
+            " ",
+            {
+              "w": "Interesse",
+              "l": "das Interesse",
+              "g": "interest"
+            },
+            "“",
+            " ",
+            {
+              "w": "möglich",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "fürchten",
+              "l": "fürchten",
+              "g": "fear"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Datenfirmen",
+              "l": "die Datenfirma",
+              "g": "data companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "kleinen",
+              "l": "klein",
+              "g": "small"
+            },
+            ",",
+            " ",
+            {
+              "w": "datenschutzfreundlichen",
+              "l": "datenschutzfreundlich",
+              "g": "privacy-friendly"
+            },
+            " ",
+            {
+              "w": "Anbietern",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorteil",
+              "l": "der Vorteil",
+              "g": "advantage"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            "."
+          ],
+          "en": "The omnibus is meant to simplify rules for companies. The signatories criticise, however, that companies could use personal data more easily to develop AI systems. This is meant to be possible via \"legitimate interest\". They also fear that large data companies have an advantage over small, privacy-friendly providers."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jonas",
+              "l": "Jonas",
+              "g": "Jonas"
+            },
+            " ",
+            {
+              "w": "Grill",
+              "l": "Grill",
+              "g": "Grill"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Digitalcourage",
+              "l": "Digitalcourage",
+              "g": "Digitalcourage"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            ":",
+            " ",
+            {
+              "w": "Plattformen",
+              "l": "die Plattform",
+              "g": "platforms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzungsverhalten",
+              "l": "das Nutzungsverhalten",
+              "g": "usage behaviour"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "schließen",
+              "g": "(schließen auf = infer)"
+            },
+            " ",
+            {
+              "w": "Krankheiten",
+              "l": "die Krankheit",
+              "g": "illnesses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "infer"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Versicherungen",
+              "l": "die Versicherung",
+              "g": "insurance"
+            },
+            " ",
+            {
+              "w": "verwenden",
+              "l": "verwenden",
+              "g": "use"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sensible",
+              "l": "sensibel",
+              "g": "sensitive"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "(erst einmal = once)"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "(erst einmal = once)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-System",
+              "l": "das KI-System",
+              "g": "AI system"
+            },
+            ",",
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "praktisch",
+              "l": "praktisch",
+              "g": "practically"
+            },
+            " ",
+            {
+              "w": "dauerhaft",
+              "l": "dauerhaft",
+              "g": "permanently"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            "."
+          ],
+          "en": "Jonas Grill of Digitalcourage gives an example: platforms could infer illnesses from usage behaviour and use that for advertising or insurance. Once sensitive data is in an AI system, it is practically permanently available."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Länder",
+              "l": "das EU-Land",
+              "g": "EU countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Position",
+              "l": "die Position",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Estland",
+              "l": "Estland",
+              "g": "Estonia"
+            },
+            " ",
+            {
+              "w": "stimmten",
+              "l": "stimmen",
+              "g": "voted"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "against"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Haltung",
+              "l": "die Haltung",
+              "g": "stance"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Februar",
+              "l": "der Februar",
+              "g": "February"
+            },
+            " ",
+            {
+              "w": "festlegen",
+              "l": "festlegen",
+              "g": "fix"
+            },
+            ".",
+            " ",
+            {
+              "w": "Erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "danach",
+              "l": "danach",
+              "g": "after that"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verhandlungen",
+              "l": "die Verhandlung",
+              "g": "negotiations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "endgültige",
+              "l": "endgültig",
+              "g": "final"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            ".",
+            " ",
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "endgültig",
+              "l": "endgültig",
+              "g": "finally"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            "."
+          ],
+          "en": "The EU countries decided on their position in October. Germany, Austria and Estonia voted against. Parliament wants to fix its stance in February. Only after that do the negotiations on the final law begin. So nothing has been finally decided yet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat den offenen Brief unterschrieben?",
+          "q_en": "Who signed the open letter?",
+          "options": [
+            "Nur die EU-Kommission",
+            "Rund 100 Organisationen und Einzelpersonen",
+            "Die deutsche Regierung"
+          ],
+          "options_en": [
+            "Only the EU Commission",
+            "Around 100 organisations and individuals",
+            "The German government"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was kritisieren die Unterzeichner?",
+          "q_en": "What do the signatories criticise?",
+          "options": [
+            "Dass KI verboten werden soll",
+            "Dass Cookies abgeschafft werden",
+            "Dass persönliche Daten leichter für KI genutzt werden könnten"
+          ],
+          "options_en": [
+            "That AI is to be banned",
+            "That cookies are to be abolished",
+            "That personal data could be used more easily for AI"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Welche Länder stimmten im Rat gegen die Position?",
+          "q_en": "Which countries voted against the position in the Council?",
+          "options": [
+            "Deutschland, Österreich und Estland",
+            "Frankreich und Spanien",
+            "Nur Irland"
+          ],
+          "options_en": [
+            "Germany, Austria and Estonia",
+            "France and Spain",
+            "Only Ireland"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann will das Parlament seine Haltung festlegen?",
+          "q_en": "When does Parliament want to fix its stance?",
+          "options": [
+            "Im November",
+            "Im Februar",
+            "Schon im Oktober"
+          ],
+          "options_en": [
+            "In November",
+            "In February",
+            "Already in October"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Digitaler",
+            "l": "digital",
+            "g": "Digital"
+          },
+          " ",
+          {
+            "w": "Omnibus",
+            "l": "der Omnibus",
+            "g": "omnibus"
+          },
+          ":",
+          " ",
+          {
+            "w": "Breites",
+            "l": "breit",
+            "g": "broad"
+          },
+          " ",
+          {
+            "w": "Bündnis",
+            "l": "das Bündnis",
+            "g": "coalition"
+          },
+          " ",
+          {
+            "w": "warnt",
+            "l": "warnen",
+            "g": "warns"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vor",
+            "g": "(warnen vor = warn against)"
+          },
+          " ",
+          {
+            "w": "Aufweichung",
+            "l": "die Aufweichung",
+            "g": "watering down"
+          },
+          " ",
+          {
+            "w": "des",
+            "l": "der",
+            "g": "of the"
+          },
+          " ",
+          {
+            "w": "Datenschutzes",
+            "l": "der Datenschutz",
+            "g": "data protection",
+            "n": "genitive"
+          }
+        ],
+        "en": "Digital Omnibus: Broad coalition warns against watering down data protection"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bündnis",
+              "l": "das Bündnis",
+              "g": "coalition"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "Organisationen",
+              "l": "die Organisation",
+              "g": "organisations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Einzelpersonen",
+              "l": "die Einzelperson",
+              "g": "individuals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "offenen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Brief",
+              "l": "der Brief",
+              "g": "letter"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mitgliedstaaten",
+              "l": "der Mitgliedstaat",
+              "g": "member states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(warnen vor = warn against)"
+            },
+            " ",
+            {
+              "w": "massiven",
+              "l": "massiv",
+              "g": "massive"
+            },
+            " ",
+            {
+              "w": "Einschnitten",
+              "l": "der Einschnitt",
+              "g": "cuts",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Privatsphäre",
+              "l": "die Privatsphäre",
+              "g": "privacy"
+            },
+            " ",
+            {
+              "w": "gewarnt",
+              "l": "warnen",
+              "g": "warned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterzeichnern",
+              "l": "der Unterzeichner",
+              "g": "signatories",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zählen",
+              "l": "zählen",
+              "g": "include"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "anderer",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "EDRi",
+              "l": "EDRi",
+              "g": "EDRi"
+            },
+            ",",
+            " ",
+            {
+              "w": "Access",
+              "l": "Access",
+              "g": "Access"
+            },
+            " ",
+            {
+              "w": "Now",
+              "l": "Now",
+              "g": "Now"
+            },
+            ",",
+            " ",
+            {
+              "w": "noyb",
+              "l": "noyb",
+              "g": "noyb"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherverband",
+              "l": "der Verbraucherverband",
+              "g": "consumer association"
+            },
+            " ",
+            {
+              "w": "BEUC",
+              "l": "BEUC",
+              "g": "BEUC"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "AlgorithmWatch",
+              "l": "AlgorithmWatch",
+              "g": "AlgorithmWatch"
+            },
+            ".",
+            " ",
+            {
+              "w": "Veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Brief",
+              "l": "der Brief",
+              "g": "letter"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "19",
+              "l": "19",
+              "g": "19"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            ",",
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Jahrestag",
+              "l": "der Jahrestag",
+              "g": "anniversary"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Digitalen",
+              "l": "digital",
+              "g": "Digital"
+            },
+            " ",
+            {
+              "w": "Omnibusses",
+              "l": "der Omnibus",
+              "g": "omnibus",
+              "n": "genitive"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "vorgelegt",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            "."
+          ],
+          "en": "A coalition of around 100 organisations and individuals has warned in an open letter to the European Parliament and the member states against massive cuts to privacy. The signatories include EDRi, Access Now, noyb, the consumer association BEUC and AlgorithmWatch, among others. The letter was published on 19 November, the first anniversary of the Digital Omnibus, which the EU Commission had presented in 2025."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Mittelpunkt",
+              "l": "der Mittelpunkt",
+              "g": "centre"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Absicht",
+              "l": "die Absicht",
+              "g": "intention"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verarbeitung",
+              "l": "die Verarbeitung",
+              "g": "processing"
+            },
+            " ",
+            {
+              "w": "personenbezogener",
+              "l": "personenbezogen",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Entwicklung",
+              "l": "die Entwicklung",
+              "g": "development"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Betrieb",
+              "l": "der Betrieb",
+              "g": "operation"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "KI-Systemen",
+              "l": "das KI-System",
+              "g": "AI systems",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "erleichtern",
+              "l": "erleichtern",
+              "g": "make easier"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zwar",
+              "l": "zwar",
+              "g": "admittedly"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Grundlage",
+              "l": "die Grundlage",
+              "g": "basis"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            "„",
+            {
+              "w": "berechtigten",
+              "l": "berechtigt",
+              "g": "legitimate"
+            },
+            " ",
+            {
+              "w": "Interesses",
+              "l": "das Interesse",
+              "g": "interest",
+              "n": "genitive"
+            },
+            "“",
+            ".",
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zweck",
+              "l": "der Zweck",
+              "g": "purpose"
+            },
+            " ",
+            {
+              "w": "erhoben",
+              "l": "erheben",
+              "g": "collected"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dürften",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "allein",
+              "l": "allein",
+              "g": "alone"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "anderer",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Zweck",
+              "l": "der Zweck",
+              "g": "purpose"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "with it"
+            },
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-System",
+              "l": "das KI-System",
+              "g": "AI system"
+            },
+            " ",
+            {
+              "w": "bauen",
+              "l": "bauen",
+              "g": "build"
+            },
+            " ",
+            {
+              "w": "lässt",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            ",",
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "(heißt es = it says)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(heißt es = it says)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schreiben",
+              "l": "das Schreiben",
+              "g": "letter"
+            },
+            "."
+          ],
+          "en": "At the centre of the criticism is the intention to make it easier to process personal data for developing and operating AI systems, namely on the basis of \"legitimate interest\". Data collected for one purpose must not become available for another purpose merely because an AI system can now be built with it, the letter says."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterzeichner",
+              "l": "der Unterzeichner",
+              "g": "signatories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "befürchten",
+              "l": "befürchten",
+              "g": "fear"
+            },
+            " ",
+            {
+              "w": "zudem",
+              "l": "zudem",
+              "g": "also"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Datenhalter",
+              "l": "der Datenhalter",
+              "g": "data holders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "kleinen",
+              "l": "klein",
+              "g": "small"
+            },
+            ",",
+            " ",
+            {
+              "w": "datenschutzfreundlichen",
+              "l": "datenschutzfreundlich",
+              "g": "privacy-friendly"
+            },
+            " ",
+            {
+              "w": "Anbietern",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorteil",
+              "l": "der Vorteil",
+              "g": "advantage"
+            },
+            " ",
+            {
+              "w": "wären",
+              "l": "sein",
+              "g": "would be"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "sensibler",
+              "l": "sensibel",
+              "g": "sensitive"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "pseudonymisierter",
+              "l": "pseudonymisiert",
+              "g": "pseudonymised"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachvollziehbarkeit",
+              "l": "die Nachvollziehbarkeit",
+              "g": "traceability"
+            },
+            " ",
+            {
+              "w": "automatisierter",
+              "l": "automatisiert",
+              "g": "automated"
+            },
+            " ",
+            {
+              "w": "Entscheidungen",
+              "l": "die Entscheidung",
+              "g": "decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schwächer",
+              "l": "schwach",
+              "g": "weaker"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would"
+            },
+            ".",
+            " ",
+            {
+              "w": "Jonas",
+              "l": "Jonas",
+              "g": "Jonas"
+            },
+            " ",
+            {
+              "w": "Grill",
+              "l": "Grill",
+              "g": "Grill"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Digitalcourage",
+              "l": "Digitalcourage",
+              "g": "Digitalcourage"
+            },
+            " ",
+            {
+              "w": "warnte",
+              "l": "warnen",
+              "g": "warned"
+            },
+            ",",
+            " ",
+            {
+              "w": "Plattformen",
+              "l": "die Plattform",
+              "g": "platforms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Nutzungsmustern",
+              "l": "das Nutzungsmuster",
+              "g": "usage patterns",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "Krankheiten",
+              "l": "die Krankheit",
+              "g": "illnesses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ableiten",
+              "l": "ableiten",
+              "g": "derive"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Informationen",
+              "l": "die Information",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Versicherungen",
+              "l": "die Versicherung",
+              "g": "insurance"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ";",
+            " ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "once"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-System",
+              "l": "das KI-System",
+              "g": "AI system"
+            },
+            " ",
+            {
+              "w": "stecke",
+              "l": "stecken",
+              "g": "is (reported speech)"
+            },
+            ",",
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "faktisch",
+              "l": "faktisch",
+              "g": "effectively"
+            },
+            " ",
+            {
+              "w": "dauerhaft",
+              "l": "dauerhaft",
+              "g": "permanently"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            "."
+          ],
+          "en": "The signatories also fear that large data holders would have an advantage over small, privacy-friendly providers and that the protection of sensitive and pseudonymised data as well as the traceability of automated decisions would become weaker. Jonas Grill of Digitalcourage warned that platforms could derive illnesses from usage patterns and use this information for advertising or insurance; whatever is once in an AI system is effectively permanently available."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rat",
+              "l": "der Rat",
+              "g": "Council"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Position",
+              "l": "die Position",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "21",
+              "l": "21",
+              "g": "21"
+            },
+            ".",
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "lässt",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Definition",
+              "l": "die Definition",
+              "g": "definition"
+            },
+            " ",
+            {
+              "w": "personenbezogener",
+              "l": "personenbezogen",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "unverändert",
+              "l": "unverändert",
+              "g": "unchanged"
+            },
+            ",",
+            " ",
+            {
+              "w": "erleichtert",
+              "l": "erleichtern",
+              "g": "relieved"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Training",
+              "l": "das KI-Training",
+              "g": "AI training"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solcher",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "vorsehen",
+              "g": "provides"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "anderer",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorsehen",
+              "g": "(part of vorsehen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auskunftsrecht",
+              "l": "das Auskunftsrecht",
+              "g": "right of access"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in the case of"
+            },
+            " ",
+            {
+              "w": "unbegründeten",
+              "l": "unbegründet",
+              "g": "unfounded"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "exzessiven",
+              "l": "exzessiv",
+              "g": "excessive"
+            },
+            " ",
+            {
+              "w": "Anfragen",
+              "l": "die Anfrage",
+              "g": "requests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einzuschränken",
+              "l": "einschränken",
+              "g": "to restrict"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Estland",
+              "l": "Estland",
+              "g": "Estonia"
+            },
+            " ",
+            {
+              "w": "stimmten",
+              "l": "stimmen",
+              "g": "voted"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "against"
+            },
+            "."
+          ],
+          "en": "The Council of the EU had already decided its position on 21 October. It leaves the definition of personal data unchanged, but makes AI training with such data easier and provides, among other things, for restricting the right of access in the case of unfounded or excessive requests. Germany, Austria and Estonia voted against."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "festgelegt",
+              "l": "festlegen",
+              "g": "fixed"
+            },
+            ";",
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Position",
+              "l": "die Position",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Februar",
+              "l": "der Februar",
+              "g": "February"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ",",
+            " ",
+            {
+              "w": "danach",
+              "l": "danach",
+              "g": "after that"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verhandlungen",
+              "l": "die Verhandlung",
+              "g": "negotiations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rat",
+              "l": "der Rat",
+              "g": "Council"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kritiker",
+              "l": "der Kritiker",
+              "g": "critics",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fordern",
+              "l": "fordern",
+              "g": "demand"
+            },
+            ",",
+            " ",
+            {
+              "w": "echte",
+              "l": "echt",
+              "g": "genuine"
+            },
+            " ",
+            {
+              "w": "Vereinfachung",
+              "l": "die Vereinfachung",
+              "g": "simplification"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Abstrichen",
+              "l": "der Abstrich",
+              "g": "compromises",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Datenschutz",
+              "l": "der Datenschutz",
+              "g": "data protection"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "trennen",
+              "l": "trennen",
+              "g": "separate"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "umstrittenen",
+              "l": "umstritten",
+              "g": "disputed"
+            },
+            " ",
+            {
+              "w": "Änderungen",
+              "l": "die Änderung",
+              "g": "changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "geltendes",
+              "l": "geltend",
+              "g": "applicable"
+            },
+            " ",
+            {
+              "w": "Recht",
+              "l": "das Recht",
+              "g": "law"
+            },
+            "."
+          ],
+          "en": "The European Parliament has not yet taken a position; its position is expected in February, followed by negotiations with the Council. The critics demand that genuine simplification be separated from compromises on data protection. The disputed changes are not yet applicable law."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann wurde der offene Brief veröffentlicht?",
+          "q_en": "When was the open letter published?",
+          "options": [
+            "Am 19. November",
+            "Am 21. Oktober",
+            "Am 30. Dezember"
+          ],
+          "options_en": [
+            "On 19 November",
+            "On 21 October",
+            "On 30 December"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was steht im Mittelpunkt der Kritik?",
+          "q_en": "What is at the centre of the criticism?",
+          "options": [
+            "Ein Verbot von Cookies",
+            "Die Erleichterung der Datenverarbeitung für KI-Systeme",
+            "Höhere Steuern für Plattformen"
+          ],
+          "options_en": [
+            "A ban on cookies",
+            "Making data processing easier for AI systems",
+            "Higher taxes for platforms"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sieht die Position des Rates unter anderem vor?",
+          "q_en": "What does the Council's position provide for, among other things?",
+          "options": [
+            "Eine neue Definition personenbezogener Daten",
+            "Ein Verbot von KI-Training",
+            "Eine Einschränkung des Auskunftsrechts bei unbegründeten Anfragen"
+          ],
+          "options_en": [
+            "A new definition of personal data",
+            "A ban on AI training",
+            "A restriction of the right of access for unfounded requests"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie ist der Stand im Parlament?",
+          "q_en": "What is the state of play in Parliament?",
+          "options": [
+            "Es hat die Position schon beschlossen.",
+            "Es hat seine Position noch nicht festgelegt.",
+            "Es hat den Omnibus abgelehnt."
+          ],
+          "options_en": [
+            "It has already decided its position.",
+            "It has not yet fixed its position.",
+            "It has rejected the omnibus."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

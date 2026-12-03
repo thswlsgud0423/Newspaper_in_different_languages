@@ -1,0 +1,3432 @@
+{
+  "id": "de-grid-fee-subsidy",
+  "lang": "de",
+  "date": "2026-11-12",
+  "topic": "economy",
+  "title_en": "Bundestag cuts federal subsidy for power grid fees for 2027 to 2029",
+  "sources": [
+    {
+      "name": "NWB Experten-Blog",
+      "url": "https://www.nwb-experten-blog.de/update-uebertragungsnetzentgelte-warum-die-strompreise-ab-2027-steigen-werden/"
+    },
+    {
+      "name": "netz-trends.de",
+      "url": "https://www.netz-trends.de/netzentgelte-2027-bundestag-netzzuschuss-5-525-milliarden-uebertragungsentgelt-3-54-cent-8-oktober-2026/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Weniger",
+            "l": "wenig",
+            "g": "less"
+          },
+          " ",
+          {
+            "w": "Staatsgeld",
+            "l": "das Staatsgeld",
+            "g": "state money"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Stromleitungen",
+            "l": "die Stromleitung",
+            "g": "power lines",
+            "n": "plural"
+          }
+        ],
+        "en": "Less government money for the power lines"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Leitungen",
+              "l": "die Leitung",
+              "g": "lines",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Leitungen",
+              "l": "die Leitung",
+              "g": "lines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kosten",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ", ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "teuer",
+              "l": "teuer",
+              "g": "expensive"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "will get"
+            },
+            "."
+          ],
+          "en": "Electricity needs big power lines. The lines cost a lot of money. The state helps with money so that electricity does not become too expensive."
+        },
+        {
+          "tokens": [
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "6,5",
+              "l": "6,5",
+              "g": "6.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            ". ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(nur noch = only)"
+            },
+            " ",
+            {
+              "w": "5,525",
+              "l": "5,525",
+              "g": "5.525"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (lower house)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            "."
+          ],
+          "en": "In 2026 the help was 6.5 billion euros. From 2027 it is only 5.525 billion euros per year. The Bundestag decided this on 12 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebühr",
+              "l": "die Gebühr",
+              "g": "fee"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Stromleitungen",
+              "l": "die Stromleitung",
+              "g": "power lines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "steigt",
+              "l": "steigen",
+              "g": "rises"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            ". ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "kostet",
+              "l": "kosten",
+              "g": "costs"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "(im Schnitt = on average)"
+            },
+            " ",
+            {
+              "w": "Schnitt",
+              "l": "der Schnitt",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "3,54",
+              "l": "3,54",
+              "g": "3.54"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "2,86",
+              "l": "2,86",
+              "g": "2.86"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fachautor",
+              "l": "der Fachautor",
+              "g": "expert author"
+            },
+            " ",
+            {
+              "w": "glaubt",
+              "l": "glauben",
+              "g": "believes"
+            },
+            ": ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "will get"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            "."
+          ],
+          "en": "The fee for the big power lines therefore rises. In 2027 it costs 3.54 cents per kilowatt hour on average. In 2026 it was 2.86 cents. An expert author believes: from 2027 electricity will become more expensive."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist die Hilfe ab 2027 pro Jahr?",
+          "q_en": "How high is the help per year from 2027?",
+          "options": [
+            "6,5 Milliarden Euro",
+            "5,525 Milliarden Euro",
+            "3,54 Milliarden Euro"
+          ],
+          "options_en": [
+            "6.5 billion euros",
+            "5.525 billion euros",
+            "3.54 billion euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hat das Gesetz beschlossen?",
+          "q_en": "Who passed the law?",
+          "options": [
+            "Der Bundestag",
+            "Die Netzbetreiber",
+            "Die EU"
+          ],
+          "options_en": [
+            "The Bundestag",
+            "The grid operators",
+            "The EU"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert mit der Gebühr für die großen Leitungen?",
+          "q_en": "What happens to the fee for the big lines?",
+          "options": [
+            "Sie bleibt gleich.",
+            "Sie sinkt auf null.",
+            "Sie steigt."
+          ],
+          "options_en": [
+            "It stays the same.",
+            "It drops to zero.",
+            "It rises."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Weniger",
+            "l": "wenig",
+            "g": "less"
+          },
+          " ",
+          {
+            "w": "Staatsgeld",
+            "l": "das Staatsgeld",
+            "g": "state money"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Stromnetze",
+            "l": "das Stromnetz",
+            "g": "power grids",
+            "n": "plural"
+          },
+          ": ",
+          {
+            "w": "Netzentgelte",
+            "l": "das Netzentgelt",
+            "g": "grid fees",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "2027",
+            "l": "2027",
+            "g": "2027"
+          }
+        ],
+        "en": "Less state money for the power grids: grid fees rise in 2027"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "zahlt",
+              "l": "zahlen",
+              "g": "pays"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Stromnetze",
+              "l": "das Stromnetz",
+              "g": "power grids",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (lower house)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übertragungsnetze",
+              "l": "das Übertragungsnetz",
+              "g": "transmission grids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "2029",
+              "l": "2029",
+              "g": "2029"
+            },
+            " ",
+            {
+              "w": "festlegt",
+              "l": "festlegen",
+              "g": "sets"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "beträgt",
+              "l": "betragen",
+              "g": "amounts to"
+            },
+            " ",
+            {
+              "w": "jährlich",
+              "l": "jährlich",
+              "g": "per year"
+            },
+            " ",
+            {
+              "w": "5,525",
+              "l": "5,525",
+              "g": "5.525"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "; ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "6,5",
+              "l": "6,5",
+              "g": "6.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            "."
+          ],
+          "en": "From 2027 the federal government pays less for the large power grids. On 12 November the Bundestag passed a law that sets the subsidy for the transmission grids for the years 2027 to 2029. It amounts to 5.525 billion euros per year; in 2026 it was still 6.5 billion."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "goes"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Übertragungsnetzbetreiber",
+              "l": "der Übertragungsnetzbetreiber",
+              "g": "transmission system operators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "stammt",
+              "l": "stammen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klima-",
+              "l": "das Klima",
+              "g": "climate"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Transformationsfonds",
+              "l": "der Transformationsfonds",
+              "g": "Transformation Fund"
+            },
+            ". ",
+            {
+              "w": "Damit",
+              "l": "damit",
+              "g": "with this"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are meant to"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Gebühren",
+              "l": "die Gebühr",
+              "g": "fees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "niedrig",
+              "l": "niedrig",
+              "g": "low"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "stay"
+            },
+            ". ",
+            {
+              "w": "Trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "steigt",
+              "l": "steigen",
+              "g": "rises"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "durchschnittliche",
+              "l": "durchschnittlich",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "Netzentgelt",
+              "l": "das Netzentgelt",
+              "g": "grid fee"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Leitungen",
+              "l": "die Leitung",
+              "g": "lines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2,86",
+              "l": "2,86",
+              "g": "2.86"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "3,54",
+              "l": "3,54",
+              "g": "3.54"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "Ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "wären",
+              "l": "sein",
+              "g": "would be"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "6,52",
+              "l": "6,52",
+              "g": "6.52"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            "."
+          ],
+          "en": "The money goes to the four transmission system operators and comes from the Climate and Transformation Fund. It is meant to keep their fees low. Despite the help, the average grid fee for the large lines rises from 2.86 to 3.54 cents per kilowatt hour. Without the subsidy it would be 6.52 cents."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesrat",
+              "l": "der Bundesrat",
+              "g": "Bundesrat (upper house)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "gefordert",
+              "l": "fordern",
+              "g": "demanded"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "6,5",
+              "l": "6,5",
+              "g": "6.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu + infinitive)"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "leave"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "stoppen",
+              "l": "stoppen",
+              "g": "stop"
+            },
+            ", ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "(abhängen von = depend on)"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Zustimmung",
+              "l": "die Zustimmung",
+              "g": "consent"
+            },
+            " ",
+            {
+              "w": "abhängt",
+              "l": "abhängen",
+              "g": "depends"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regierung",
+              "l": "die Regierung",
+              "g": "government"
+            },
+            " ",
+            {
+              "w": "begründet",
+              "l": "begründen",
+              "g": "justifies"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "hohen",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Energiepreisen",
+              "l": "der Energiepreis",
+              "g": "energy prices",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbsfähigkeit",
+              "l": "die Wettbewerbsfähigkeit",
+              "g": "competitiveness"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            "."
+          ],
+          "en": "In October the Bundesrat had demanded keeping the help at 6.5 billion euros. But it cannot stop the law because it does not depend on its consent. The government justifies the subsidy with high energy prices and the competitiveness of the economy."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Was",
+              "l": "was",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haushalten",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ankommt",
+              "l": "ankommen",
+              "g": "arrives"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "Bundesverband",
+              "l": "der Bundesverband",
+              "g": "federal association"
+            },
+            " ",
+            {
+              "w": "bezweifelt",
+              "l": "bezweifeln",
+              "g": "doubts"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "spürbar",
+              "l": "spürbar",
+              "g": "noticeable"
+            },
+            " ",
+            {
+              "w": "entlastet",
+              "l": "entlasten",
+              "g": "relieves"
+            },
+            "; ",
+            {
+              "w": "Netzentgelte",
+              "l": "das Netzentgelt",
+              "g": "grid fees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "ausmachen",
+              "g": "make up"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Strompreises",
+              "l": "der Strompreis",
+              "g": "electricity price",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausmachen",
+              "g": "(part of ausmachen)"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schätzung",
+              "l": "die Schätzung",
+              "g": "estimate"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Verivox",
+              "l": "Verivox",
+              "g": "Verivox (comparison portal)"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "älter",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "increase"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "0,25",
+              "l": "0,25",
+              "g": "0.25"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Autor",
+              "l": "der Autor",
+              "g": "author"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Fachbeitrags",
+              "l": "der Fachbeitrag",
+              "g": "expert article",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "höhere",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "Strompreise",
+              "l": "der Strompreis",
+              "g": "electricity prices",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "What reaches households is unclear. The Federation of German Consumer Organisations doubts that the subsidy will bring noticeable relief; grid fees make up about a quarter of the electricity price. An estimate by Verivox, which is older than the new figures, expects an increase of 0.25 cents per kilowatt hour. The author of an expert article expects higher electricity prices from 2027."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist der Zuschuss ab 2027 pro Jahr?",
+          "q_en": "How high is the subsidy per year from 2027?",
+          "options": [
+            "6,5 Milliarden Euro",
+            "5,525 Milliarden Euro",
+            "6,52 Milliarden Euro"
+          ],
+          "options_en": [
+            "6.5 billion euros",
+            "5.525 billion euros",
+            "6.52 billion euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum kann der Bundesrat das Gesetz nicht stoppen?",
+          "q_en": "Why can the Bundesrat not stop the law?",
+          "options": [
+            "Das Gesetz braucht seine Zustimmung nicht.",
+            "Das Gesetz ist schon in Kraft.",
+            "Er hat dem Gesetz zugestimmt."
+          ],
+          "options_en": [
+            "The law does not need its consent.",
+            "The law is already in force.",
+            "It has agreed to the law."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hoch wäre das Netzentgelt für die großen Leitungen ohne Zuschuss?",
+          "q_en": "How high would the grid fee for the large lines be without the subsidy?",
+          "options": [
+            "3,54 Cent",
+            "2,86 Cent",
+            "6,52 Cent"
+          ],
+          "options_en": [
+            "3.54 cents",
+            "2.86 cents",
+            "6.52 cents"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt der Verbraucherzentrale Bundesverband?",
+          "q_en": "What does the Federation of German Consumer Organisations say?",
+          "options": [
+            "Er bezweifelt, dass der Zuschuss spürbar entlastet.",
+            "Haushalte werden stark entlastet.",
+            "Netzentgelte machen die Hälfte des Strompreises aus."
+          ],
+          "options_en": [
+            "It doubts that the subsidy brings noticeable relief.",
+            "Households will be greatly relieved.",
+            "Grid fees make up half of the electricity price."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Netzzuschuss",
+            "l": "der Netzzuschuss",
+            "g": "grid subsidy"
+          },
+          " ",
+          {
+            "w": "sinkt",
+            "l": "sinken",
+            "g": "falls"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "by"
+          },
+          " ",
+          {
+            "w": "15",
+            "l": "15",
+            "g": "15"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          },
+          ": ",
+          {
+            "w": "Übertragungsentgelte",
+            "l": "das Übertragungsentgelt",
+            "g": "transmission fees",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "2027",
+            "l": "2027",
+            "g": "2027"
+          },
+          " ",
+          {
+            "w": "trotz",
+            "l": "trotz",
+            "g": "despite"
+          },
+          " ",
+          {
+            "w": "Bundeshilfe",
+            "l": "die Bundeshilfe",
+            "g": "federal aid"
+          }
+        ],
+        "en": "Grid subsidy falls by 15 percent: transmission fees rise in 2027 despite federal aid"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "kürzt",
+              "l": "kürzen",
+              "g": "cuts"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stromübertragungsnetze",
+              "l": "das Stromübertragungsnetz",
+              "g": "electricity transmission grids",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Autor",
+              "l": "der Autor",
+              "g": "author"
+            },
+            " ",
+            {
+              "w": "Ralf",
+              "l": "Ralf",
+              "g": "Ralf"
+            },
+            " ",
+            {
+              "w": "Jahn",
+              "l": "Jahn",
+              "g": "Jahn"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fachbeitrag",
+              "l": "der Fachbeitrag",
+              "g": "expert article"
+            },
+            " ",
+            {
+              "w": "schreibt",
+              "l": "schreiben",
+              "g": "writes"
+            },
+            ", ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (lower house)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extension"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Zuschusses",
+              "l": "der Zuschuss",
+              "g": "subsidy",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "2029",
+              "l": "2029",
+              "g": "2029"
+            },
+            " ",
+            {
+              "w": "verabschiedet",
+              "l": "verabschieden",
+              "g": "passed"
+            },
+            ". ",
+            {
+              "w": "Statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "6,5",
+              "l": "6,5",
+              "g": "6.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "fließen",
+              "l": "fließen",
+              "g": "flow"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "jährlich",
+              "l": "jährlich",
+              "g": "per year"
+            },
+            " ",
+            {
+              "w": "5,525",
+              "l": "5,525",
+              "g": "5.525"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klima-",
+              "l": "das Klima",
+              "g": "climate"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Transformationsfonds",
+              "l": "der Transformationsfonds",
+              "g": "Transformation Fund"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Übertragungsnetzbetreiber",
+              "l": "der Übertragungsnetzbetreiber",
+              "g": "transmission system operators",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "rechnerisch",
+              "l": "rechnerisch",
+              "g": "arithmetically"
+            },
+            " ",
+            {
+              "w": "975",
+              "l": "975",
+              "g": "975"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            "."
+          ],
+          "en": "The federal government is cutting its aid for the electricity transmission grids. As the author Ralf Jahn writes in an expert article, the Bundestag passed the law extending the subsidy for the years 2027 to 2029 on 12 November. Instead of 6.5 billion euros in 2026, 5.525 billion euros will flow annually from the Climate and Transformation Fund to the four transmission system operators, arithmetically 975 million euros or 15 percent less."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Netzbetreiber",
+              "l": "der Netzbetreiber",
+              "g": "grid operators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "vorläufige",
+              "l": "vorläufig",
+              "g": "preliminary"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorgelegt",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            ": ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "durchschnittliche",
+              "l": "durchschnittlich",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "Übertragungsentgelt",
+              "l": "das Übertragungsentgelt",
+              "g": "transmission fee"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Höchst-",
+              "l": "höchst",
+              "g": "extra-high"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Umspannungsebene",
+              "l": "die Umspannungsebene",
+              "g": "transformer voltage level"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "3,54",
+              "l": "3,54",
+              "g": "3.54"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            " ",
+            {
+              "w": "liegen",
+              "l": "liegen",
+              "g": "lie"
+            },
+            ", ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "2,86",
+              "l": "2,86",
+              "g": "2.86"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ". ",
+            {
+              "w": "Ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "würde",
+              "l": "werden",
+              "g": "would"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "6,52",
+              "l": "6,52",
+              "g": "6.52"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            ". ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "warnten",
+              "l": "warnen",
+              "g": "warned"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Betreiber",
+              "l": "der Betreiber",
+              "g": "operators",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "endgültigen",
+              "l": "endgültig",
+              "g": "final"
+            },
+            " ",
+            {
+              "w": "Entgelte",
+              "l": "das Entgelt",
+              "g": "fees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "ausfallen",
+              "l": "ausfallen",
+              "g": "turn out"
+            },
+            ", ",
+            {
+              "w": "falls",
+              "l": "falls",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "by the"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7th"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Rechtssicherheit",
+              "l": "die Rechtssicherheit",
+              "g": "legal certainty"
+            },
+            " ",
+            {
+              "w": "besteht",
+              "l": "bestehen",
+              "g": "there is"
+            },
+            "."
+          ],
+          "en": "At the beginning of October the grid operators had presented preliminary figures: the average transmission fee at the extra-high and transformer voltage levels is to be 3.54 cents per kilowatt hour in 2027, after 2.86 cents this year. Without the subsidy it would rise to 6.52 cents. In addition, the operators warned that the final fees could turn out higher if there is no legal certainty by 7 December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesrat",
+              "l": "der Bundesrat",
+              "g": "Bundesrat (upper house)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16th"
+            },
+            ". ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "gefordert",
+              "l": "fordern",
+              "g": "demanded"
+            },
+            ", ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Niveau",
+              "l": "das Niveau",
+              "g": "level"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "6,5",
+              "l": "6,5",
+              "g": "6.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu + infinitive)"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "halten",
+              "g": "keep"
+            },
+            ". ",
+            {
+              "w": "Da",
+              "l": "da",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "zustimmungspflichtig",
+              "l": "zustimmungspflichtig",
+              "g": "requiring consent"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "blockieren",
+              "l": "blockieren",
+              "g": "block"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "begründet",
+              "l": "begründen",
+              "g": "justifies"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "hohen",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Energiekosten",
+              "l": "die Energiekosten",
+              "g": "energy costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbsfähigkeit",
+              "l": "die Wettbewerbsfähigkeit",
+              "g": "competitiveness"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Standorts",
+              "l": "der Standort",
+              "g": "location",
+              "n": "genitive"
+            },
+            "."
+          ],
+          "en": "On 16 October the Bundesrat had demanded keeping the subsidy at the level of 6.5 billion euros. However, because the law does not require its consent, it cannot block it. The federal government justifies the aid with high energy costs and the competitiveness of the location."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Haushalten",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ankommt",
+              "l": "ankommen",
+              "g": "arrives"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "umstritten",
+              "l": "umstritten",
+              "g": "disputed"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "Bundesverband",
+              "l": "der Bundesverband",
+              "g": "federal association"
+            },
+            " ",
+            {
+              "w": "zweifelt",
+              "l": "zweifeln",
+              "g": "doubts"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "(zweifeln an = doubt)"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "spürbaren",
+              "l": "spürbar",
+              "g": "noticeable"
+            },
+            " ",
+            {
+              "w": "Entlastung",
+              "l": "die Entlastung",
+              "g": "relief"
+            },
+            ": ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verbrauch",
+              "l": "der Verbrauch",
+              "g": "consumption"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "3.500",
+              "l": "3.500",
+              "g": "3,500"
+            },
+            " ",
+            {
+              "w": "Kilowattstunden",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zahlten",
+              "l": "zahlen",
+              "g": "paid"
+            },
+            " ",
+            {
+              "w": "Haushalte",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "(im Schnitt = on average)"
+            },
+            " ",
+            {
+              "w": "Schnitt",
+              "l": "der Schnitt",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "37",
+              "l": "37",
+              "g": "37"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "je",
+              "l": "je",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ", ",
+            {
+              "w": "wovon",
+              "l": "wovon",
+              "g": "of which"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(entfallen auf = be accounted for by)"
+            },
+            " ",
+            {
+              "w": "Netzentgelte",
+              "l": "das Netzentgelt",
+              "g": "grid fees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entfällt",
+              "l": "entfallen",
+              "g": "is accounted for"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verivox-Schätzung",
+              "l": "die Verivox-Schätzung",
+              "g": "Verivox estimate"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "älter",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorläufigen",
+              "l": "vorläufig",
+              "g": "preliminary"
+            },
+            " ",
+            {
+              "w": "Entgelte",
+              "l": "das Entgelt",
+              "g": "fees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "rechnete",
+              "l": "rechnen",
+              "g": "expected"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Nettoanstieg",
+              "l": "der Nettoanstieg",
+              "g": "net rise"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "0,25",
+              "l": "0,25",
+              "g": "0.25"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Autor",
+              "l": "der Autor",
+              "g": "author"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Fachbeitrags",
+              "l": "der Fachbeitrag",
+              "g": "expert article",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "ausgehen",
+              "g": "assumes"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "(davon ausgehen = assume)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgehen",
+              "g": "(part of ausgehen)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Strompreise",
+              "l": "der Strompreis",
+              "g": "electricity prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "insgesamt",
+              "l": "insgesamt",
+              "g": "overall"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "ausfallen",
+              "l": "ausfallen",
+              "g": "turn out"
+            },
+            "."
+          ],
+          "en": "How much of this reaches households is disputed. The Federation of German Consumer Organisations doubts there will be noticeable relief: at a consumption of 3,500 kilowatt hours, households paid on average around 37 cents per kilowatt hour in August, of which about a quarter is accounted for by grid fees. A Verivox estimate, which is older than the preliminary fees, expected a net rise of 0.25 cents from 2027. The author of the expert article assumes that electricity prices will be higher overall from 2027."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viel sinkt der Zuschuss rechnerisch?",
+          "q_en": "By how much does the subsidy fall arithmetically?",
+          "options": [
+            "Um 975 Millionen Euro",
+            "Um 6,5 Milliarden Euro",
+            "Um 3,54 Milliarden Euro"
+          ],
+          "options_en": [
+            "By 975 million euros",
+            "By 6.5 billion euros",
+            "By 3.54 billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kann der Bundesrat das Gesetz nicht blockieren?",
+          "q_en": "Why can the Bundesrat not block the law?",
+          "options": [
+            "Weil der Bundestag es einstimmig beschloss",
+            "Weil es nicht zustimmungspflichtig ist",
+            "Weil der Zuschuss schon gezahlt wurde"
+          ],
+          "options_en": [
+            "Because the Bundestag passed it unanimously",
+            "Because it does not require its consent",
+            "Because the subsidy has already been paid"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Worauf bezieht sich die Zahl von 37 Cent?",
+          "q_en": "What does the figure of 37 cents refer to?",
+          "options": [
+            "Auf das Übertragungsentgelt",
+            "Auf den durchschnittlichen Strompreis für Haushalte",
+            "Auf den Zuschuss pro Haushalt"
+          ],
+          "options_en": [
+            "The transmission fee",
+            "The average electricity price for households",
+            "The subsidy per household"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann könnten die endgültigen Entgelte höher ausfallen?",
+          "q_en": "When could the final fees turn out higher?",
+          "options": [
+            "Wenn der Bundesrat zustimmt",
+            "Wenn der Strompreis sinkt",
+            "Wenn bis zum 7. Dezember keine Rechtssicherheit besteht"
+          ],
+          "options_en": [
+            "If the Bundesrat agrees",
+            "If the electricity price falls",
+            "If there is no legal certainty by 7 December"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

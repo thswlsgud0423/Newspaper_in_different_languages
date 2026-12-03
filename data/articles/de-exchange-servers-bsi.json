@@ -1,0 +1,3390 @@
+{
+  "id": "de-exchange-servers-bsi",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "BSI: about 60 percent of self-hosted Exchange servers in Germany are insecure",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html"
+    },
+    {
+      "name": "BornCity",
+      "url": "https://borncity.com/news/exchange-notfall-85-der-server-in-deutschland-verwundbar/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Viele",
+            "l": "viel",
+            "g": "many"
+          },
+          " ",
+          {
+            "w": "Mail-Server",
+            "l": "der Mail-Server",
+            "g": "mail servers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "sind",
+            "l": "sein",
+            "g": "are"
+          },
+          " ",
+          {
+            "w": "unsicher",
+            "l": "unsicher",
+            "g": "insecure"
+          }
+        ],
+        "en": "Many mail servers are insecure"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "alte",
+              "l": "alt",
+              "g": "old"
+            },
+            " ",
+            {
+              "w": "E-Mail-Server",
+              "l": "der E-Mail-Server",
+              "g": "email servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heißen",
+              "l": "heißen",
+              "g": "are called"
+            },
+            " ",
+            {
+              "w": "Exchange",
+              "l": "Exchange",
+              "g": "Exchange"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genannt",
+              "l": "nennen",
+              "g": "given"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "IT-Sicherheit",
+              "l": "die IT-Sicherheit",
+              "g": "IT security"
+            },
+            "."
+          ],
+          "en": "Many companies in Germany use old email servers from Microsoft. The servers are called Exchange. The BSI has now given new figures. The BSI is the authority for IT security."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "21.500",
+              "l": "21.500",
+              "g": "21,500"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "erreichbar",
+              "l": "erreichbar",
+              "g": "reachable"
+            },
+            ".",
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of them"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "unsicher",
+              "l": "unsicher",
+              "g": "insecure"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "alt",
+              "l": "alt",
+              "g": "old"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "lange",
+              "l": "lange",
+              "g": "for a long time"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Update",
+              "l": "das Update",
+              "g": "update"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "About 21,500 such servers can be reached from the internet. 60 percent of them are insecure. They are old and have not had an update for a long time."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "ihr",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "server"
+            },
+            " ",
+            {
+              "w": "ganz",
+              "l": "ganz",
+              "g": "completely"
+            },
+            " ",
+            {
+              "w": "übernehmen",
+              "l": "übernehmen",
+              "g": "take over"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "alten",
+              "l": "alt",
+              "g": "old"
+            },
+            " ",
+            {
+              "w": "Versionen",
+              "l": "die Version",
+              "g": "versions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "normale",
+              "l": "normal",
+              "g": "normal"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "(kein ... mehr = no longer)"
+            },
+            "."
+          ],
+          "en": "In August there was a gap in the software. With it, attackers can take over a server completely. For the old versions there is no normal support from Microsoft any more."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schnell",
+              "l": "schnell",
+              "g": "quickly"
+            },
+            " ",
+            {
+              "w": "schützen",
+              "l": "schützen",
+              "g": "protect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "möglichst",
+              "l": "möglichst",
+              "g": "as ... as possible"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "The BSI says: companies should protect their servers quickly. Access from the internet should be as small as possible."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was ist das BSI?",
+          "q_en": "What is the BSI?",
+          "options": [
+            "Eine Firma für E-Mails",
+            "Die Behörde für IT-Sicherheit",
+            "Ein Computerspiel"
+          ],
+          "options_en": [
+            "A company for emails",
+            "The authority for IT security",
+            "A computer game"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele der Server sind unsicher?",
+          "q_en": "How many of the servers are insecure?",
+          "options": [
+            "10 Prozent",
+            "36 Prozent",
+            "60 Prozent"
+          ],
+          "options_en": [
+            "10 percent",
+            "36 percent",
+            "60 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was können Angreifer mit der Lücke machen?",
+          "q_en": "What can attackers do with the gap?",
+          "options": [
+            "Einen Server ganz übernehmen",
+            "Nur E-Mails löschen",
+            "Nichts"
+          ],
+          "options_en": [
+            "Take over a server completely",
+            "Only delete emails",
+            "Nothing"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "BSI",
+            "l": "das BSI",
+            "g": "BSI (Federal Office for Information Security)"
+          },
+          ":",
+          " ",
+          {
+            "w": "Viele",
+            "l": "viel",
+            "g": "many"
+          },
+          " ",
+          {
+            "w": "Exchange-Server",
+            "l": "der Exchange-Server",
+            "g": "Exchange servers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          " ",
+          {
+            "w": "sind",
+            "l": "sein",
+            "g": "are"
+          },
+          " ",
+          {
+            "w": "unsicher",
+            "l": "unsicher",
+            "g": "insecure"
+          }
+        ],
+        "en": "BSI: Many Exchange servers in Germany are insecure"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "federal office"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnik",
+              "l": "die Informationstechnik",
+              "g": "information technology"
+            },
+            " ",
+            "(",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            ")",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "E-Mail-Servern",
+              "l": "der E-Mail-Server",
+              "g": "email servers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "genannt",
+              "l": "nennen",
+              "g": "given"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements (nach Angaben = according to)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "self-"
+            },
+            " ",
+            {
+              "w": "betriebenen",
+              "l": "betreiben",
+              "g": "operated"
+            },
+            " ",
+            {
+              "w": "Exchange-Server",
+              "l": "der Exchange-Server",
+              "g": "Exchange servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "sicher",
+              "l": "sicher",
+              "g": "secure"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fachportal",
+              "l": "das Fachportal",
+              "g": "trade portal"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            "."
+          ],
+          "en": "The Federal Office for Information Security (BSI) has given new figures on email servers from Microsoft. According to the authority, around 60 percent of the self-operated Exchange servers in Germany are not secure. The trade portal heise reports this."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "kennt",
+              "l": "kennen",
+              "g": "knows of"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "21.500",
+              "l": "21.500",
+              "g": "21,500"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "erreichbar",
+              "l": "erreichbar",
+              "g": "reachable"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "23.000",
+              "l": "23.000",
+              "g": "23,000"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Umstiege",
+              "l": "der Umstieg",
+              "g": "switches",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "365",
+              "l": "365",
+              "g": "365"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The BSI knows of about 21,500 such servers that can be reached via the internet. In August there were still around 23,000. One reason for the decline is switches to Microsoft 365 or to other providers."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "36",
+              "l": "36",
+              "g": "36"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "aktuellen",
+              "l": "aktuell",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Version",
+              "l": "die Version",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "Exchange",
+              "l": "Exchange",
+              "g": "Exchange"
+            },
+            " ",
+            {
+              "w": "SE",
+              "l": "SE",
+              "g": "SE"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "aktualisiert",
+              "l": "aktualisieren",
+              "g": "updated"
+            },
+            ".",
+            " ",
+            {
+              "w": "Weitere",
+              "l": "weiter",
+              "g": "another"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Version",
+              "l": "die Version",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "älteren",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "Stand",
+              "l": "der Stand",
+              "g": "update level"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übrigen",
+              "l": "übrig",
+              "g": "remaining"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "verwenden",
+              "l": "verwenden",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "Exchange",
+              "l": "Exchange",
+              "g": "Exchange"
+            },
+            " ",
+            {
+              "w": "2019",
+              "l": "2019",
+              "g": "2019"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "älter",
+              "l": "alt",
+              "g": "older"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "normalen",
+              "l": "normal",
+              "g": "normal"
+            },
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "beendet",
+              "l": "beenden",
+              "g": "ended"
+            },
+            "."
+          ],
+          "en": "Only 36 percent of the servers run the current version Exchange SE and were updated in October or November. Another four percent use this version with an older update level. The remaining 60 percent use Exchange 2019 or older. Microsoft ended normal support for these in October 2025."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Beispielcode",
+              "l": "der Beispielcode",
+              "g": "sample code"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schwachstelle",
+              "l": "die Schwachstelle",
+              "g": "vulnerability"
+            },
+            " ",
+            {
+              "w": "CVE-2026-62911",
+              "l": "CVE-2026-62911",
+              "g": "CVE-2026-62911 (vulnerability ID)"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "been",
+              "n": "passive perfect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "ihr",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "server"
+            },
+            " ",
+            {
+              "w": "komplett",
+              "l": "komplett",
+              "g": "completely"
+            },
+            " ",
+            {
+              "w": "übernehmen",
+              "l": "übernehmen",
+              "g": "take over"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "rät",
+              "l": "raten",
+              "g": "advises"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Mail-Systeme",
+              "l": "das Mail-System",
+              "g": "mail systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schnell",
+              "l": "schnell",
+              "g": "quickly"
+            },
+            " ",
+            {
+              "w": "abzusichern",
+              "l": "absichern",
+              "g": "to secure"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "länger",
+              "l": "länger",
+              "g": "any longer"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "warten",
+              "l": "warten",
+              "g": "wait"
+            },
+            "."
+          ],
+          "en": "In August, sample code for the vulnerability CVE-2026-62911 had been published. With it attackers can take over a server completely. The BSI advises companies to secure their mail systems quickly and not to wait any longer."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Exchange-Server kennt das BSI, die aus dem Internet erreichbar sind?",
+          "q_en": "How many Exchange servers reachable from the internet does the BSI know of?",
+          "options": [
+            "Etwa 21.500",
+            "Etwa 36",
+            "Etwa 60.000"
+          ],
+          "options_en": [
+            "About 21,500",
+            "About 36",
+            "About 60,000"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist die Zahl seit August gesunken?",
+          "q_en": "Why has the number fallen since August?",
+          "options": [
+            "Weil Microsoft die Server verboten hat",
+            "Weil Firmen zu Microsoft 365 oder anderen Anbietern gewechselt sind",
+            "Weil das BSI weniger zählt"
+          ],
+          "options_en": [
+            "Because Microsoft banned the servers",
+            "Because companies switched to Microsoft 365 or other providers",
+            "Because the BSI counts less"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welcher Anteil der Server nutzt Exchange 2019 oder älter?",
+          "q_en": "What share of the servers uses Exchange 2019 or older?",
+          "options": [
+            "36 Prozent",
+            "4 Prozent",
+            "60 Prozent"
+          ],
+          "options_en": [
+            "36 percent",
+            "4 percent",
+            "60 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was passierte im August?",
+          "q_en": "What happened in August?",
+          "options": [
+            "Ein Beispielcode für eine Schwachstelle wurde veröffentlicht.",
+            "Microsoft beendete den Support für alle Server.",
+            "Das BSI schloss alle Server."
+          ],
+          "options_en": [
+            "Sample code for a vulnerability was published.",
+            "Microsoft ended support for all servers.",
+            "The BSI shut down all servers."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "BSI",
+            "l": "das BSI",
+            "g": "BSI (Federal Office for Information Security)"
+          },
+          ":",
+          " ",
+          {
+            "w": "Rund",
+            "l": "rund",
+            "g": "around"
+          },
+          " ",
+          {
+            "w": "60",
+            "l": "60",
+            "g": "60"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "selbst",
+            "l": "selbst",
+            "g": "self-"
+          },
+          " ",
+          {
+            "w": "betriebenen",
+            "l": "betreiben",
+            "g": "operated"
+          },
+          " ",
+          {
+            "w": "Exchange-Server",
+            "l": "der Exchange-Server",
+            "g": "Exchange servers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "gelten",
+            "l": "gelten",
+            "g": "are considered"
+          },
+          " ",
+          {
+            "w": "als",
+            "l": "als",
+            "g": "(gelten als = be considered)"
+          },
+          " ",
+          {
+            "w": "unsicher",
+            "l": "unsicher",
+            "g": "insecure"
+          }
+        ],
+        "en": "BSI: Around 60 percent of self-hosted Exchange servers are considered insecure"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IT-Sicherheit",
+              "l": "die IT-Sicherheit",
+              "g": "IT security"
+            },
+            " ",
+            {
+              "w": "vieler",
+              "l": "viel",
+              "g": "many",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "deutscher",
+              "l": "deutsch",
+              "g": "German",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "hängt",
+              "l": "hängen",
+              "g": "depends"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "(hängen an = depend on)"
+            },
+            " ",
+            {
+              "w": "veralteten",
+              "l": "veraltet",
+              "g": "outdated"
+            },
+            " ",
+            {
+              "w": "Mailservern",
+              "l": "der Mailserver",
+              "g": "mail servers",
+              "n": "dative plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "federal office"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnik",
+              "l": "die Informationstechnik",
+              "g": "information technology"
+            },
+            " ",
+            "(",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            ")",
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Anfrage",
+              "l": "die Anfrage",
+              "g": "request"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "mitteilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "are considered"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "betriebenen",
+              "l": "betreiben",
+              "g": "operated"
+            },
+            " ",
+            {
+              "w": "On-Premises-Exchange-Server",
+              "l": "der On-Premises-Exchange-Server",
+              "g": "on-premises Exchange servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(gelten als = be considered)"
+            },
+            " ",
+            {
+              "w": "unsicher",
+              "l": "unsicher",
+              "g": "insecure"
+            },
+            "."
+          ],
+          "en": "The IT security of many German companies still depends on outdated mail servers. As the Federal Office for Information Security (BSI) told heise on request, around 60 percent of the on-premises Exchange servers operated in Germany are considered insecure."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "CERT-Bund",
+              "l": "CERT-Bund",
+              "g": "CERT-Bund (federal computer emergency team)"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "zählt",
+              "l": "zählen",
+              "g": "counts"
+            },
+            " ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "21.500",
+              "l": "21.500",
+              "g": "21,500"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "deren",
+              "l": "deren",
+              "g": "whose"
+            },
+            " ",
+            {
+              "w": "Outlook",
+              "l": "Outlook",
+              "g": "Outlook"
+            },
+            " ",
+            {
+              "w": "Web",
+              "l": "Web",
+              "g": "Web"
+            },
+            " ",
+            {
+              "w": "Access",
+              "l": "Access",
+              "g": "Access"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "erreichbar",
+              "l": "erreichbar",
+              "g": "reachable"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ";",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "23.000",
+              "l": "23.000",
+              "g": "23,000"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "zurückführen",
+              "g": "attributes"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "teilweise",
+              "l": "teilweise",
+              "g": "partly"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(zurückführen auf = attribute to)"
+            },
+            " ",
+            {
+              "w": "Migrationen",
+              "l": "die Migration",
+              "g": "migrations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "365",
+              "l": "365",
+              "g": "365"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Alternativen",
+              "l": "die Alternative",
+              "g": "alternatives",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurück",
+              "g": "(part of zurückführen)"
+            },
+            "."
+          ],
+          "en": "The BSI's CERT-Bund currently counts about 21,500 servers whose Outlook Web Access is reachable from the internet; in August there were still around 23,000. The authority attributes the decline partly to migrations to Microsoft 365 or to alternatives."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "36",
+              "l": "36",
+              "g": "36"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Exchange",
+              "l": "Exchange",
+              "g": "Exchange"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "server (product name)"
+            },
+            " ",
+            {
+              "w": "Subscription",
+              "l": "Subscription",
+              "g": "Subscription"
+            },
+            " ",
+            {
+              "w": "Edition",
+              "l": "Edition",
+              "g": "Edition"
+            },
+            " ",
+            "(",
+            {
+              "w": "SE",
+              "l": "SE",
+              "g": "SE"
+            },
+            "),",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "aktualisiert",
+              "l": "aktualisieren",
+              "g": "updated"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was",
+              "n": "passive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Weitere",
+              "l": "weiter",
+              "g": "another"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Version",
+              "l": "die Version",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "älteren",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "Stand",
+              "l": "der Stand",
+              "g": "update level"
+            },
+            ",",
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "sicheren",
+              "l": "sicher",
+              "g": "secure"
+            },
+            " ",
+            {
+              "w": "Stand",
+              "l": "der Stand",
+              "g": "update level"
+            },
+            " ",
+            {
+              "w": "bringen",
+              "l": "bringen",
+              "g": "bring"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übrigen",
+              "l": "übrig",
+              "g": "remaining"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "entfallen",
+              "l": "entfallen",
+              "g": "(entfallen auf = be accounted for by)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(entfallen auf = be accounted for by)"
+            },
+            " ",
+            {
+              "w": "Exchange",
+              "l": "Exchange",
+              "g": "Exchange"
+            },
+            " ",
+            {
+              "w": "2019",
+              "l": "2019",
+              "g": "2019"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ältere",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "Versionen",
+              "l": "die Version",
+              "g": "versions",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "Microsoft",
+              "l": "Microsoft",
+              "g": "Microsoft"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "eingestellt",
+              "l": "einstellen",
+              "g": "ended"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "sichtbaren",
+              "l": "sichtbar",
+              "g": "visible"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Typ",
+              "l": "der Typ",
+              "g": "type"
+            },
+            " ",
+            {
+              "w": "2016",
+              "l": "2016",
+              "g": "2016"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "2019",
+              "l": "2019",
+              "g": "2019"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Patchstand",
+              "l": "der Patchstand",
+              "g": "patch level"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zurückliegt",
+              "l": "zurückliegen",
+              "g": "dates back"
+            },
+            "."
+          ],
+          "en": "Only 36 percent of the systems run the Exchange Server Subscription Edition (SE), which was updated in October or November. Another four percent use this version with an older update level but can be brought to a secure state. The remaining 60 percent are accounted for by Exchange 2019 and older versions, for which Microsoft ended support in October 2025. All visible servers of type 2016 and 2019 have a patch level that is more than a year old."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Brisant",
+              "l": "brisant",
+              "g": "explosive"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Proof-of-Concept",
+              "l": "das Proof-of-Concept",
+              "g": "proof of concept"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schwachstelle",
+              "l": "die Schwachstelle",
+              "g": "vulnerability"
+            },
+            " ",
+            {
+              "w": "CVE-2026-62911",
+              "l": "CVE-2026-62911",
+              "g": "CVE-2026-62911 (vulnerability ID)"
+            },
+            " ",
+            {
+              "w": "öffentlich",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was",
+              "n": "passive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is considered"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bewertung",
+              "l": "die Bewertung",
+              "g": "rating"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "8,0",
+              "l": "8,0",
+              "g": "8.0"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(gelten als = be considered)"
+            },
+            " ",
+            {
+              "w": "hohes",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Risiko",
+              "l": "das Risiko",
+              "g": "risk"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vollständige",
+              "l": "vollständig",
+              "g": "complete"
+            },
+            " ",
+            {
+              "w": "Übernahme",
+              "l": "die Übernahme",
+              "g": "takeover"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "Servers",
+              "l": "der Server",
+              "g": "server",
+              "n": "genitive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Damals",
+              "l": "damals",
+              "g": "at that time"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "großer",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Installationen",
+              "l": "die Installation",
+              "g": "installations",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "verwundbar",
+              "l": "verwundbar",
+              "g": "vulnerable"
+            },
+            ";",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "anderes",
+              "l": "ander",
+              "g": "another"
+            },
+            " ",
+            {
+              "w": "Fachportal",
+              "l": "das Fachportal",
+              "g": "trade portal"
+            },
+            " ",
+            {
+              "w": "bezifferte",
+              "l": "beziffern",
+              "g": "put at"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anteil",
+              "l": "der Anteil",
+              "g": "share"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "85",
+              "l": "85",
+              "g": "85"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "This is explosive because in August a proof of concept for the vulnerability CVE-2026-62911 became public. With a rating of 8.0 it is considered a high risk and allows the complete takeover of a server. At that time a large part of the German installations was vulnerable; another trade portal put the share at about 85 percent at the end of August."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "empfiehlt",
+              "l": "empfehlen",
+              "g": "recommends"
+            },
+            ",",
+            " ",
+            {
+              "w": "verfügbare",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            " ",
+            {
+              "w": "Patches",
+              "l": "der Patch",
+              "g": "patches",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "umgehend",
+              "l": "umgehend",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "einzuspielen",
+              "l": "einspielen",
+              "g": "to apply"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Exchange-Webdienste",
+              "l": "der Exchange-Webdienst",
+              "g": "Exchange web services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "einzuschränken",
+              "l": "einschränken",
+              "g": "to restrict"
+            },
+            ".",
+            " ",
+            {
+              "w": "IT-Verantwortliche",
+              "l": "der IT-Verantwortliche",
+              "g": "IT managers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollten",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Mailinfrastruktur",
+              "l": "die Mailinfrastruktur",
+              "g": "mail infrastructure"
+            },
+            " ",
+            {
+              "w": "zügig",
+              "l": "zügig",
+              "g": "promptly"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sauber",
+              "l": "sauber",
+              "g": "properly"
+            },
+            " ",
+            {
+              "w": "absichern",
+              "l": "absichern",
+              "g": "secure"
+            },
+            ",",
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Thema",
+              "l": "das Thema",
+              "g": "issue"
+            },
+            " ",
+            {
+              "w": "aufzuschieben",
+              "l": "aufschieben",
+              "g": "to postpone"
+            },
+            "."
+          ],
+          "en": "The BSI recommends applying available patches immediately and severely restricting access from the internet to the Exchange web services. Those responsible for IT should secure their mail infrastructure promptly and properly instead of postponing the issue."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Server zählt das CERT-Bund derzeit, deren Outlook Web Access erreichbar ist?",
+          "q_en": "How many servers whose Outlook Web Access is reachable does CERT-Bund currently count?",
+          "options": [
+            "Etwa 23.000",
+            "Etwa 21.500",
+            "Etwa 85.000"
+          ],
+          "options_en": [
+            "About 23,000",
+            "About 21,500",
+            "About 85,000"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was gilt für die Server mit Exchange 2019 und älter?",
+          "q_en": "What applies to the servers with Exchange 2019 and older?",
+          "options": [
+            "Sie wurden im November aktualisiert.",
+            "Sie laufen nur noch in Österreich.",
+            "Microsoft hat den Support im Oktober 2025 eingestellt."
+          ],
+          "options_en": [
+            "They were updated in November.",
+            "They only run in Austria now.",
+            "Microsoft ended support in October 2025."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was erlaubt die Schwachstelle CVE-2026-62911?",
+          "q_en": "What does the vulnerability CVE-2026-62911 allow?",
+          "options": [
+            "Die vollständige Übernahme eines Servers",
+            "Das Ausspähen von Passwörtern am Telefon",
+            "Das Abschalten des Internets"
+          ],
+          "options_en": [
+            "The complete takeover of a server",
+            "Spying on passwords by phone",
+            "Shutting down the internet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was empfiehlt das BSI?",
+          "q_en": "What does the BSI recommend?",
+          "options": [
+            "Patches aufschieben",
+            "Den Zugriff aus dem Internet auf die Webdienste stark einschränken",
+            "Alle Mailserver abschalten"
+          ],
+          "options_en": [
+            "Postponing patches",
+            "Severely restricting internet access to the web services",
+            "Switching off all mail servers"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

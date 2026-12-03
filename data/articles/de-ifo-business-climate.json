@@ -1,0 +1,3519 @@
+{
+  "id": "de-ifo-business-climate",
+  "lang": "de",
+  "date": "2026-11-24",
+  "topic": "economy",
+  "title_en": "Ifo business climate rises to highest level since spring 2023",
+  "sources": [
+    {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/konjunktur-ifo-geschaeftsklima-steigt-auf-hoechststand-seit-fruehjahr-2023/100272331.html"
+    },
+    {
+      "name": "t-online",
+      "url": "https://www.t-online.de/finanzen/aktuelles/id_101543684/ifo-geschaeftsklima-steigt-auf-hoechststand-seit-fruehjahr-2023.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Stimmung",
+            "l": "die Stimmung",
+            "g": "mood"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "den",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Firmen",
+            "l": "die Firma",
+            "g": "companies",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "wird",
+            "l": "werden",
+            "g": "is (passive)"
+          },
+          " ",
+          {
+            "w": "besser",
+            "l": "gut",
+            "g": "better"
+          }
+        ],
+        "en": "The mood in companies is getting better"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ifo-Institut",
+              "l": "das Ifo-Institut",
+              "g": "Ifo Institute"
+            },
+            " ",
+            {
+              "w": "fragt",
+              "l": "fragen",
+              "g": "asks"
+            },
+            " ",
+            {
+              "w": "jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "9.000",
+              "l": "9.000",
+              "g": "9,000"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "wissen",
+              "l": "wissen",
+              "g": "know"
+            },
+            ":",
+            " ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "(wie läuft = how is going)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geschäft",
+              "l": "das Geschäft",
+              "g": "business"
+            },
+            "?",
+            " ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Dienstag",
+              "l": "der Dienstag",
+              "g": "Tuesday"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The Ifo Institute asks about 9,000 companies every month. It wants to know: how is business going? On Tuesday there were new figures."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "90,6",
+              "l": "90,6",
+              "g": "90.6"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            ".",
+            " ",
+            {
+              "w": "So",
+              "l": "so",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "hoch",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frühjahr",
+              "l": "das Frühjahr",
+              "g": "spring"
+            },
+            " ",
+            {
+              "w": "2023",
+              "l": "2023",
+              "g": "2023"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "siebte",
+              "l": "siebte",
+              "g": "seventh"
+            },
+            " ",
+            {
+              "w": "Anstieg",
+              "l": "der Anstieg",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "(in Folge = in a row)"
+            },
+            "."
+          ],
+          "en": "In November the value rose to 90.6 points. It has not been this high since spring 2023. It is already the seventh rise in a row."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dienstleister",
+              "l": "der Dienstleister",
+              "g": "service providers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Händler",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "zufriedener",
+              "l": "zufrieden",
+              "g": "more satisfied"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Industrie",
+              "l": "die Industrie",
+              "g": "industry"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmung",
+              "l": "die Stimmung",
+              "g": "mood"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "schlechter",
+              "l": "schlecht",
+              "g": "worse"
+            },
+            " ",
+            {
+              "w": "geworden",
+              "l": "werden",
+              "g": "got"
+            },
+            "."
+          ],
+          "en": "Service providers and retailers are more satisfied. In industry and construction, however, the mood has got worse."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ifo-Präsident",
+              "l": "der Ifo-Präsident",
+              "g": "Ifo president"
+            },
+            " ",
+            {
+              "w": "Clemens",
+              "l": "Clemens",
+              "g": "Clemens"
+            },
+            " ",
+            {
+              "w": "Fuest",
+              "l": "Fuest",
+              "g": "Fuest"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "erholt",
+              "l": "erholen",
+              "g": "(sich erholen = recover)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Branchen",
+              "l": "die Branche",
+              "g": "sectors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "profitieren",
+              "l": "profitieren",
+              "g": "benefit"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "from it"
+            },
+            "."
+          ],
+          "en": "Ifo president Clemens Fuest says: the economy is recovering. But not all sectors are benefiting from it yet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Firmen fragt das Ifo-Institut?",
+          "q_en": "How many companies does the Ifo Institute ask?",
+          "options": [
+            "Etwa 90",
+            "Etwa 9.000",
+            "Etwa 90.000"
+          ],
+          "options_en": [
+            "About 90",
+            "About 9,000",
+            "About 90,000"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch ist der Wert im November?",
+          "q_en": "How high is the value in November?",
+          "options": [
+            "90,6 Punkte",
+            "6,9 Punkte",
+            "9,06 Punkte"
+          ],
+          "options_en": [
+            "90.6 points",
+            "6.9 points",
+            "9.06 points"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo ist die Stimmung schlechter geworden?",
+          "q_en": "Where has the mood got worse?",
+          "options": [
+            "Bei den Dienstleistern",
+            "Im Handel",
+            "In der Industrie und am Bau"
+          ],
+          "options_en": [
+            "Among service providers",
+            "In retail",
+            "In industry and construction"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Ifo-Geschäftsklima",
+            "l": "das Ifo-Geschäftsklima",
+            "g": "Ifo business climate"
+          },
+          " ",
+          {
+            "w": "steigt",
+            "l": "steigen",
+            "g": "rises"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "höchsten",
+            "l": "hoch",
+            "g": "highest"
+          },
+          " ",
+          {
+            "w": "Stand",
+            "l": "der Stand",
+            "g": "level"
+          },
+          " ",
+          {
+            "w": "seit",
+            "l": "seit",
+            "g": "since"
+          },
+          " ",
+          {
+            "w": "2023",
+            "l": "2023",
+            "g": "2023"
+          }
+        ],
+        "en": "Ifo business climate rises to highest level since 2023"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmung",
+              "l": "die Stimmung",
+              "g": "mood"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "verbessert",
+              "l": "verbessern",
+              "g": "improved"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ifo-Geschäftsklimaindex",
+              "l": "der Ifo-Geschäftsklimaindex",
+              "g": "Ifo business climate index"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,5",
+              "l": "0,5",
+              "g": "0.5"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "90,6",
+              "l": "90,6",
+              "g": "90.6"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "höchste",
+              "l": "hoch",
+              "g": "highest"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frühjahr",
+              "l": "das Frühjahr",
+              "g": "spring"
+            },
+            " ",
+            {
+              "w": "2023",
+              "l": "2023",
+              "g": "2023"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "siebte",
+              "l": "siebte",
+              "g": "seventh"
+            },
+            " ",
+            {
+              "w": "Anstieg",
+              "l": "der Anstieg",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "(in Folge = in a row)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Analysten",
+              "l": "der Analyst",
+              "g": "analysts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "90,5",
+              "l": "90,5",
+              "g": "90.5"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "gerechnet",
+              "l": "rechnen",
+              "g": "(mit ... gerechnet = expected)"
+            },
+            "."
+          ],
+          "en": "The mood in the German economy improved further in November. The Ifo business climate index rose by 0.5 points to 90.6 points. This is the highest value since spring 2023 and the seventh rise in a row. Analysts had expected 90.5 points."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Institut",
+              "l": "das Institut",
+              "g": "institute"
+            },
+            " ",
+            {
+              "w": "befragt",
+              "l": "befragen",
+              "g": "surveys"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "9.000",
+              "l": "9.000",
+              "g": "9,000"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "bewerteten",
+              "l": "bewerten",
+              "g": "rated"
+            },
+            " ",
+            {
+              "w": "sowohl",
+              "l": "sowohl",
+              "g": "(sowohl ... als auch = both ... and)"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "aktuelle",
+              "l": "aktuell",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(sowohl … als auch = both … and)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Erwartungen",
+              "l": "die Erwartung",
+              "g": "expectations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "Dienstleistern",
+              "l": "der Dienstleister",
+              "g": "service providers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Handel",
+              "l": "der Handel",
+              "g": "retail"
+            },
+            " ",
+            {
+              "w": "hellte",
+              "l": "aufhellen",
+              "g": "brightened"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmung",
+              "l": "die Stimmung",
+              "g": "mood"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "aufhellen",
+              "g": "(part of aufhellen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Industrie",
+              "l": "die Industrie",
+              "g": "industry"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "verschlechterte",
+              "l": "verschlechtern",
+              "g": "got worse"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            "."
+          ],
+          "en": "For this the institute surveys around 9,000 companies every month. They rated both their current situation and their expectations better. Among service providers and in retail the mood brightened, in industry and construction it got worse."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ifo-Präsident",
+              "l": "der Ifo-Präsident",
+              "g": "Ifo president"
+            },
+            " ",
+            {
+              "w": "Clemens",
+              "l": "Clemens",
+              "g": "Clemens"
+            },
+            " ",
+            {
+              "w": "Fuest",
+              "l": "Fuest",
+              "g": "Fuest"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erholung",
+              "l": "die Erholung",
+              "g": "recovery"
+            },
+            " ",
+            {
+              "w": "vorankommt",
+              "l": "vorankommen",
+              "g": "is making progress"
+            },
+            ",",
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Breite",
+              "l": "die Breite",
+              "g": "breadth"
+            },
+            " ",
+            {
+              "w": "ankommt",
+              "l": "ankommen",
+              "g": "arrives"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ulrich",
+              "l": "Ulrich",
+              "g": "Ulrich"
+            },
+            " ",
+            {
+              "w": "Kater",
+              "l": "Kater",
+              "g": "Kater"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dekabank",
+              "l": "die Dekabank",
+              "g": "Dekabank"
+            },
+            " ",
+            {
+              "w": "erklärt",
+              "l": "erklären",
+              "g": "explains"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Industrie",
+              "l": "die Industrie",
+              "g": "industry"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "profitiert",
+              "l": "profitieren",
+              "g": "benefits"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "somewhat"
+            },
+            " ",
+            {
+              "w": "niedrigere",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "Ölpreise",
+              "l": "der Ölpreis",
+              "g": "oil prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erleichtert",
+              "l": "erleichtern",
+              "g": "relieved"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            "."
+          ],
+          "en": "Ifo president Clemens Fuest said that the recovery is making progress but is not yet reaching broadly. Ulrich Kater of Dekabank explains that industry benefits from investment in artificial intelligence and that companies are relieved about somewhat lower oil prices."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Skeptischer",
+              "l": "skeptisch",
+              "g": "more sceptical"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Jörg",
+              "l": "Jörg",
+              "g": "Jörg"
+            },
+            " ",
+            {
+              "w": "Krämer",
+              "l": "Krämer",
+              "g": "Krämer"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Commerzbank",
+              "l": "die Commerzbank",
+              "g": "Commerzbank"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wachstum",
+              "l": "das Wachstum",
+              "g": "growth"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "höherer",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "Staatsausgaben",
+              "l": "die Staatsausgaben",
+              "g": "government spending",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mäßig",
+              "l": "mäßig",
+              "g": "moderate"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "Reformen",
+              "l": "die Reform",
+              "g": "reforms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are lacking"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "US-Präsident",
+              "l": "der US-Präsident",
+              "g": "US President"
+            },
+            " ",
+            {
+              "w": "Trump",
+              "l": "Trump",
+              "g": "Trump"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konkurrenz",
+              "l": "die Konkurrenz",
+              "g": "competition"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "belasten",
+              "l": "belasten",
+              "g": "weigh on"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartalen",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "Wachstum",
+              "l": "das Wachstum",
+              "g": "growth"
+            },
+            "."
+          ],
+          "en": "Jörg Krämer of Commerzbank is more sceptical. He expects growth to stay moderate in 2027 despite higher government spending, because reforms are lacking and the tariffs of US President Trump as well as competition from China weigh on it. This year there has so far been growth in three quarters."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie weit ist der Ifo-Index im November gestiegen?",
+          "q_en": "By how much did the Ifo index rise in November?",
+          "options": [
+            "Um 0,5 Punkte",
+            "Um 5 Punkte",
+            "Um 9 Punkte"
+          ],
+          "options_en": [
+            "By 0.5 points",
+            "By 5 points",
+            "By 9 points"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "In welchen Bereichen wurde die Stimmung schlechter?",
+          "q_en": "In which areas did the mood get worse?",
+          "options": [
+            "Bei Dienstleistern und im Handel",
+            "In der Industrie und am Bau",
+            "Nur bei den Banken"
+          ],
+          "options_en": [
+            "Among service providers and in retail",
+            "In industry and construction",
+            "Only at banks"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt Ulrich Kater über die Industrie?",
+          "q_en": "What does Ulrich Kater say about industry?",
+          "options": [
+            "Sie leidet unter höheren Ölpreisen.",
+            "Sie baut viele Stellen ab.",
+            "Sie profitiert von Investitionen in KI."
+          ],
+          "options_en": [
+            "It suffers from higher oil prices.",
+            "It is cutting many jobs.",
+            "It benefits from investment in AI."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum ist Jörg Krämer skeptisch?",
+          "q_en": "Why is Jörg Krämer sceptical?",
+          "options": [
+            "Reformen fehlen und es gibt Zölle und Konkurrenz aus China.",
+            "Die Ölpreise steigen stark.",
+            "Es gab 2026 kein Wachstum."
+          ],
+          "options_en": [
+            "Reforms are lacking and there are tariffs and competition from China.",
+            "Oil prices are rising sharply.",
+            "There was no growth in 2026."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Ifo-Index",
+            "l": "der Ifo-Index",
+            "g": "Ifo index"
+          },
+          " ",
+          {
+            "w": "erreicht",
+            "l": "erreichen",
+            "g": "reached"
+          },
+          " ",
+          {
+            "w": "Höchststand",
+            "l": "der Höchststand",
+            "g": "highest level"
+          },
+          " ",
+          {
+            "w": "seit",
+            "l": "seit",
+            "g": "since"
+          },
+          " ",
+          {
+            "w": "Frühjahr",
+            "l": "das Frühjahr",
+            "g": "spring"
+          },
+          " ",
+          {
+            "w": "2023",
+            "l": "2023",
+            "g": "2023"
+          },
+          ",",
+          " ",
+          {
+            "w": "Industrie",
+            "l": "die Industrie",
+            "g": "industry"
+          },
+          " ",
+          {
+            "w": "bremst",
+            "l": "bremsen",
+            "g": "holds back"
+          }
+        ],
+        "en": "Ifo index reaches highest level since spring 2023, industry holds back"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ifo-Geschäftsklima",
+              "l": "das Ifo-Geschäftsklima",
+              "g": "Ifo business climate"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "siebten",
+              "l": "siebte",
+              "g": "seventh"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "(in Folge = in a row)"
+            },
+            " ",
+            {
+              "w": "verbessert",
+              "l": "verbessern",
+              "g": "improved"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "höchsten",
+              "l": "hoch",
+              "g": "highest"
+            },
+            " ",
+            {
+              "w": "Stand",
+              "l": "der Stand",
+              "g": "level"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frühjahr",
+              "l": "das Frühjahr",
+              "g": "spring"
+            },
+            " ",
+            {
+              "w": "2023",
+              "l": "2023",
+              "g": "2023"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Index",
+              "l": "der Index",
+              "g": "index"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,5",
+              "l": "0,5",
+              "g": "0.5"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "90,6",
+              "l": "90,6",
+              "g": "90.6"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "übertraf",
+              "l": "übertreffen",
+              "g": "exceeded"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thereby"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erwartungen",
+              "l": "die Erwartung",
+              "g": "expectations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Analysten",
+              "l": "der Analyst",
+              "g": "analysts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "90,5",
+              "l": "90,5",
+              "g": "90.5"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "prognostiziert",
+              "l": "prognostizieren",
+              "g": "forecast"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            ".",
+            " ",
+            {
+              "w": "Befragt",
+              "l": "befragen",
+              "g": "surveyed"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "9.000",
+              "l": "9.000",
+              "g": "9,000"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "sowohl",
+              "l": "sowohl",
+              "g": "(sowohl ... als auch = both ... and)"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "aktuelle",
+              "l": "aktuell",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(sowohl … als auch = both … and)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Aussichten",
+              "l": "die Aussicht",
+              "g": "prospects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "positiver",
+              "l": "positiv",
+              "g": "more positively"
+            },
+            " ",
+            {
+              "w": "bewerteten",
+              "l": "bewerten",
+              "g": "rated"
+            },
+            "."
+          ],
+          "en": "The Ifo business climate improved for the seventh time in a row in November and reached its highest level since spring 2023. The index rose by 0.5 to 90.6 points and thus exceeded the expectations of analysts, who had forecast 90.5 points. Around 9,000 companies were surveyed, which rated both their current situation and their prospects more positively."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwicklung",
+              "l": "die Entwicklung",
+              "g": "development"
+            },
+            " ",
+            {
+              "w": "verlief",
+              "l": "verlaufen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "allen",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Branchen",
+              "l": "die Branche",
+              "g": "sectors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gleich",
+              "l": "gleich",
+              "g": "the same"
+            },
+            ".",
+            " ",
+            {
+              "w": "Während",
+              "l": "während",
+              "g": "while"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmung",
+              "l": "die Stimmung",
+              "g": "mood"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "Dienstleistern",
+              "l": "der Dienstleister",
+              "g": "service providers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Handel",
+              "l": "der Handel",
+              "g": "retail"
+            },
+            " ",
+            {
+              "w": "aufhellte",
+              "l": "aufhellen",
+              "g": "brightened"
+            },
+            ",",
+            " ",
+            {
+              "w": "trübte",
+              "l": "eintrüben",
+              "g": "clouded over"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Verarbeitenden",
+              "l": "verarbeitend",
+              "g": "manufacturing"
+            },
+            " ",
+            {
+              "w": "Gewerbe",
+              "l": "das Gewerbe",
+              "g": "(Verarbeitendes Gewerbe = manufacturing sector)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Anstiegen",
+              "l": "der Anstieg",
+              "g": "rises",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "(in Folge = in a row)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "eintrüben",
+              "g": "(part of eintrüben)"
+            },
+            ";",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "zurückgehen",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Index",
+              "l": "der Index",
+              "g": "index"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückgehen",
+              "g": "(part of zurückgehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ifo-Präsident",
+              "l": "der Ifo-Präsident",
+              "g": "Ifo president"
+            },
+            " ",
+            {
+              "w": "Clemens",
+              "l": "Clemens",
+              "g": "Clemens"
+            },
+            " ",
+            {
+              "w": "Fuest",
+              "l": "Fuest",
+              "g": "Fuest"
+            },
+            " ",
+            {
+              "w": "betonte",
+              "l": "betonen",
+              "g": "stressed"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erholung",
+              "l": "die Erholung",
+              "g": "recovery"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "komme",
+              "l": "vorankommen",
+              "g": "is making progress (reported speech)"
+            },
+            " ",
+            {
+              "w": "voran",
+              "l": "vorankommen",
+              "g": "(part of vorankommen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "fehle",
+              "l": "fehlen",
+              "g": "lacks (reported speech)"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "sie",
+              "g": "(to) it"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "fehlen",
+              "g": "(fehlen an = lack)"
+            },
+            " ",
+            {
+              "w": "Breite",
+              "l": "die Breite",
+              "g": "breadth"
+            },
+            "."
+          ],
+          "en": "The development was not the same in all sectors, however. While the mood brightened among service providers and in retail, it clouded over in manufacturing after six rises in a row; the index also fell in construction. Ifo president Clemens Fuest stressed that the recovery of the German economy is making progress but still lacks breadth."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ökonomen",
+              "l": "der Ökonom",
+              "g": "economists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "call"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Gründe",
+              "l": "der Grund",
+              "g": "reasons",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ulrich",
+              "l": "Ulrich",
+              "g": "Ulrich"
+            },
+            " ",
+            {
+              "w": "Kater",
+              "l": "Kater",
+              "g": "Kater"
+            },
+            ",",
+            " ",
+            {
+              "w": "Chefvolkswirt",
+              "l": "der Chefvolkswirt",
+              "g": "chief economist"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dekabank",
+              "l": "die Dekabank",
+              "g": "Dekabank"
+            },
+            ",",
+            " ",
+            {
+              "w": "verwies",
+              "l": "verweisen",
+              "g": "pointed"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "verweisen",
+              "g": "(verweisen auf = point to)"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ",",
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Industrie",
+              "l": "die Industrie",
+              "g": "industry"
+            },
+            " ",
+            {
+              "w": "profitiere",
+              "l": "profitieren",
+              "g": "benefits (reported speech)"
+            },
+            ",",
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "verweisen",
+              "g": "(verweisen auf = point to)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erleichterung",
+              "l": "die Erleichterung",
+              "g": "relief"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "somewhat"
+            },
+            " ",
+            {
+              "w": "niedrigere",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "Ölpreise",
+              "l": "der Ölpreis",
+              "g": "oil prices",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Thomas",
+              "l": "Thomas",
+              "g": "Thomas"
+            },
+            " ",
+            {
+              "w": "Gitzel",
+              "l": "Gitzel",
+              "g": "Gitzel"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "VP",
+              "l": "die VP",
+              "g": "VP"
+            },
+            " ",
+            {
+              "w": "Bank",
+              "l": "die Bank",
+              "g": "bank"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongest"
+            },
+            " ",
+            {
+              "w": "Wachstum",
+              "l": "das Wachstum",
+              "g": "growth"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Aufschwung",
+              "l": "der Aufschwung",
+              "g": "upswing"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "fortsetzt",
+              "l": "fortsetzen",
+              "g": "continues"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "getragen",
+              "l": "tragen",
+              "g": "carried"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "global"
+            },
+            " ",
+            {
+              "w": "KI-Boom",
+              "l": "der KI-Boom",
+              "g": "AI boom"
+            },
+            ",",
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "deutsche",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Zulieferer",
+              "l": "der Zulieferer",
+              "g": "suppliers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beteiligt",
+              "l": "beteiligen",
+              "g": "(beteiligt sein = be involved)"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            "."
+          ],
+          "en": "Economists name several reasons. Ulrich Kater, chief economist of Dekabank, pointed to investment in artificial intelligence, from which industry benefits, as well as to relief about somewhat lower oil prices. Thomas Gitzel of VP Bank expects the strongest growth in four years for 2026 and expects the upswing to continue in 2027, also carried by the global AI boom, in which many German suppliers are involved."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zurückhaltender",
+              "l": "zurückhaltend",
+              "g": "more reserved"
+            },
+            " ",
+            {
+              "w": "äußerte",
+              "l": "äußern",
+              "g": "expressed"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Jörg",
+              "l": "Jörg",
+              "g": "Jörg"
+            },
+            " ",
+            {
+              "w": "Krämer",
+              "l": "Krämer",
+              "g": "Krämer"
+            },
+            ",",
+            " ",
+            {
+              "w": "Chefvolkswirt",
+              "l": "der Chefvolkswirt",
+              "g": "chief economist"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Commerzbank",
+              "l": "die Commerzbank",
+              "g": "Commerzbank"
+            },
+            ".",
+            " ",
+            {
+              "w": "Trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "massiv",
+              "l": "massiv",
+              "g": "massively"
+            },
+            " ",
+            {
+              "w": "steigender",
+              "l": "steigend",
+              "g": "rising"
+            },
+            " ",
+            {
+              "w": "Staatsausgaben",
+              "l": "die Staatsausgaben",
+              "g": "government spending",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dürfte",
+              "l": "dürfen",
+              "g": "is likely to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wachstum",
+              "l": "das Wachstum",
+              "g": "growth"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "moderat",
+              "l": "moderat",
+              "g": "moderate"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "stay"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "Reformen",
+              "l": "die Reform",
+              "g": "reforms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausbleiben",
+              "l": "ausbleiben",
+              "g": "fail to materialise"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "US-Präsident",
+              "l": "der US-Präsident",
+              "g": "US President"
+            },
+            " ",
+            {
+              "w": "Donald",
+              "l": "Donald",
+              "g": "Donald"
+            },
+            " ",
+            {
+              "w": "Trump",
+              "l": "Trump",
+              "g": "Trump"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "chinesische",
+              "l": "chinesisch",
+              "g": "Chinese"
+            },
+            " ",
+            {
+              "w": "Konkurrenz",
+              "l": "die Konkurrenz",
+              "g": "competition"
+            },
+            " ",
+            {
+              "w": "belasten",
+              "l": "belasten",
+              "g": "weigh on"
+            },
+            "."
+          ],
+          "en": "Jörg Krämer, chief economist of Commerzbank, was more reserved. Despite massively rising government spending, growth is likely to remain moderate in 2027, because reforms are not materialising and the tariffs of US President Donald Trump as well as Chinese competition weigh on it."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "verzeichnet",
+              "l": "verzeichnen",
+              "g": "has recorded"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartalen",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "(in Folge = in a row)"
+            },
+            " ",
+            {
+              "w": "Wachstum",
+              "l": "das Wachstum",
+              "g": "growth"
+            },
+            ",",
+            " ",
+            {
+              "w": "nachdem",
+              "l": "nachdem",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "minimal",
+              "l": "minimal",
+              "g": "minimally"
+            },
+            " ",
+            {
+              "w": "gewachsen",
+              "l": "wachsen",
+              "g": "grown"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "geschrumpft",
+              "l": "schrumpfen",
+              "g": "shrunk"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Prognose",
+              "l": "die Prognose",
+              "g": "forecast"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "1,3",
+              "l": "1,3",
+              "g": "1.3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "verdoppelt",
+              "l": "verdoppeln",
+              "g": "doubled"
+            },
+            ";",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IWF",
+              "l": "der IWF",
+              "g": "IMF"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sachverständigenrat",
+              "l": "der Sachverständigenrat",
+              "g": "Council of Economic Experts"
+            },
+            " ",
+            {
+              "w": "erwarten",
+              "l": "erwarten",
+              "g": "expect"
+            },
+            " ",
+            {
+              "w": "ebenfalls",
+              "l": "ebenfalls",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "1,3",
+              "l": "1,3",
+              "g": "1.3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "In 2026 Germany has so far recorded growth in three quarters in a row, after the economy grew only minimally in 2025 and shrank in the two years before. The EU Commission has more than doubled its forecast for 2026 to 1.3 percent; the federal government, the IMF and the Council of Economic Experts also expect around 1.3 percent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie oft in Folge ist das Ifo-Geschäftsklima gestiegen?",
+          "q_en": "How many times in a row has the Ifo business climate risen?",
+          "options": [
+            "Zum siebten Mal",
+            "Zum dritten Mal",
+            "Zum sechsten Mal"
+          ],
+          "options_en": [
+            "For the seventh time",
+            "For the third time",
+            "For the sixth time"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was geschah im Verarbeitenden Gewerbe?",
+          "q_en": "What happened in manufacturing?",
+          "options": [
+            "Die Stimmung stieg zum siebten Mal.",
+            "Die Stimmung trübte sich nach sechs Anstiegen ein.",
+            "Es wurden keine Firmen befragt."
+          ],
+          "options_en": [
+            "The mood rose for the seventh time.",
+            "The mood clouded over after six rises.",
+            "No companies were surveyed."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was erwartet Thomas Gitzel für 2026?",
+          "q_en": "What does Thomas Gitzel expect for 2026?",
+          "options": [
+            "Eine Rezession",
+            "Ein moderates Wachstum von 0,3 Prozent",
+            "Das stärkste Wachstum seit vier Jahren"
+          ],
+          "options_en": [
+            "A recession",
+            "Moderate growth of 0.3 percent",
+            "The strongest growth in four years"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum ist Jörg Krämer zurückhaltend?",
+          "q_en": "Why is Jörg Krämer reserved?",
+          "options": [
+            "Wegen fehlender Reformen, US-Zöllen und chinesischer Konkurrenz",
+            "Wegen sinkender Staatsausgaben",
+            "Wegen zu niedriger Ölpreise"
+          ],
+          "options_en": [
+            "Because of missing reforms, US tariffs and Chinese competition",
+            "Because of falling government spending",
+            "Because of oil prices that are too low"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

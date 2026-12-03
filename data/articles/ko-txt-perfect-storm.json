@@ -1,0 +1,2224 @@
+{
+ "id": "ko-txt-perfect-storm",
+ "lang": "ko",
+ "date": "2026-11-24",
+ "topic": "culture",
+ "title_en": "TXT's mini album Perfect Storm sells over 1.7 million copies in its first week",
+ "sources": [
+  {
+   "name": "Star News Korea",
+   "url": "https://www.starnewskorea.com/en/music/2026/11/23/2026112310414413347"
+  },
+  {
+   "name": "The Kyunghyang Shinmun",
+   "url": "https://sports.khan.co.kr/en/article/202611240820007"
+  },
+  {
+   "name": "The Korea Daily",
+   "url": "https://www.koreadaily.com/article/20261117184812827"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "투모로우바이투게더의",
+      "l": "투모로우바이투게더",
+      "g": "TOMORROW X TOGETHER's",
+      "n": "의 = possessive marker"
+     },
+     " ",
+     {
+      "w": "새",
+      "l": "새",
+      "g": "new"
+     },
+     " ",
+     {
+      "w": "앨범이",
+      "l": "앨범",
+      "g": "album",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "많이",
+      "l": "많이",
+      "g": "a lot"
+     },
+     " ",
+     {
+      "w": "팔렸습니다",
+      "l": "팔리다",
+      "g": "was sold",
+      "n": "passive; -았/었습니다 = formal past"
+     }
+    ],
+    "en": "TXT's new album sold a lot"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "투모로우바이투게더는",
+       "l": "투모로우바이투게더",
+       "g": "TOMORROW X TOGETHER",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한국의",
+       "l": "한국",
+       "g": "Korea's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "남자",
+       "l": "남자",
+       "g": "male"
+      },
+      " ",
+      {
+       "w": "그룹입니다",
+       "l": "그룹",
+       "g": "is a group",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "그룹은",
+       "l": "그룹",
+       "g": "group",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "16일에",
+       "l": "16일",
+       "g": "on the 16th",
+       "n": "에 = on (date)"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "앨범을",
+       "l": "앨범",
+       "g": "album",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "냈습니다",
+       "l": "내다",
+       "g": "released",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "퍼펙트",
+       "l": "퍼펙트",
+       "g": "Perfect (part of title)"
+      },
+      " ",
+      {
+       "w": "스톰입니다",
+       "l": "스톰",
+       "g": "is Storm (part of title)",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "제목곡은",
+       "l": "제목곡",
+       "g": "title track",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "엔젤",
+       "l": "엔젤",
+       "g": "Angel (part of title)"
+      },
+      " ",
+      {
+       "w": "바이트입니다",
+       "l": "바이트",
+       "g": "is Bite (part of title)",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      "."
+     ],
+     "en": "TOMORROW X TOGETHER is a male group from Korea. This group released a new album on November 16. The album's name is Perfect Storm. The title track is Angel Bite."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이틀",
+       "l": "이틀",
+       "g": "two days"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during"
+      },
+      " ",
+      {
+       "w": "150만",
+       "l": "150만",
+       "g": "1.5 million"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "more than",
+       "n": "-게 = adverb ending"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "첫날에는",
+       "l": "첫날",
+       "g": "on the first day",
+       "n": "에는 = on (contrast)"
+      },
+      " ",
+      {
+       "w": "70만",
+       "l": "70만",
+       "g": "700,000"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "more than",
+       "n": "-게 = adverb ending"
+      },
+      ",",
+      " ",
+      {
+       "w": "둘째",
+       "l": "둘째",
+       "g": "second"
+      },
+      " ",
+      {
+       "w": "날에는",
+       "l": "날",
+       "g": "on the day",
+       "n": "에는 = on (contrast)"
+      },
+      " ",
+      {
+       "w": "80만",
+       "l": "80만",
+       "g": "800,000"
+      },
+      " ",
+      {
+       "w": "장쯤",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "This album sold more than 1.5 million copies in two days. It sold more than 700,000 on the first day and about 800,000 on the second."
+    },
+    {
+     "tokens": [
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주에는",
+       "l": "주",
+       "g": "week",
+       "n": "에는 = in (contrast)"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "172만",
+       "l": "172만",
+       "g": "1.72 million"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "8개",
+       "l": "8개",
+       "g": "eight"
+      },
+      " ",
+      {
+       "w": "앨범이",
+       "l": "앨범",
+       "g": "album",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "계속",
+       "l": "계속",
+       "g": "continuously"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주에",
+       "l": "주",
+       "g": "week",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "100만",
+       "l": "100만",
+       "g": "1 million"
+      },
+      " ",
+      {
+       "w": "장을",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넘었습니다",
+       "l": "넘다",
+       "g": "passed",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "In the first week, about 1.72 million copies were sold. Eight albums in a row have passed 1 million copies in their first week."
+    },
+    {
+     "tokens": [
+      {
+       "w": "일본에서도",
+       "l": "일본",
+       "g": "in Japan, too",
+       "n": "에서 = in; 도 = also"
+      },
+      " ",
+      {
+       "w": "인기가",
+       "l": "인기",
+       "g": "popularity",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "많습니다",
+       "l": "많다",
+       "g": "is great",
+       "n": "-ㅂ니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "일본",
+       "l": "일본",
+       "g": "Japan"
+      },
+      " ",
+      {
+       "w": "오리콘",
+       "l": "오리콘",
+       "g": "Oricon"
+      },
+      " ",
+      {
+       "w": "주간",
+       "l": "주간",
+       "g": "weekly"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "took (did)",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "15번",
+       "l": "15번",
+       "g": "15 times"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "1위입니다",
+       "l": "1위",
+       "g": "is first place",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      "."
+     ],
+     "en": "The group is also very popular in Japan. It took first place on Japan's Oricon weekly album chart. This is its 15th No. 1 in a row."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "새 앨범의 이름은 무엇입니까?",
+     "q_en": "What is the name of the new album?",
+     "options": [
+      "퍼펙트 스톰",
+      "골든 아워",
+      "아리랑"
+     ],
+     "options_en": [
+      "Perfect Storm",
+      "Golden Hour",
+      "Arirang"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "앨범은 이틀 동안 얼마나 팔렸습니까?",
+     "q_en": "How many copies did the album sell in two days?",
+     "options": [
+      "15만 장",
+      "150만 장 넘게",
+      "1,500만 장"
+     ],
+     "options_en": [
+      "150,000",
+      "More than 1.5 million",
+      "15 million"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "일본 오리콘 주간 앨범 차트에서 몇 번 연속 1위를 했습니까?",
+     "q_en": "How many times in a row has the group taken first place on Japan's Oricon weekly album chart?",
+     "options": [
+      "5번",
+      "10번",
+      "15번"
+     ],
+     "options_en": [
+      "5",
+      "10",
+      "15"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "투모로우바이투게더",
+      "l": "투모로우바이투게더",
+      "g": "TOMORROW X TOGETHER"
+     },
+     ",",
+     " ",
+     {
+      "w": "퍼펙트",
+      "l": "퍼펙트",
+      "g": "Perfect (part of title)"
+     },
+     " ",
+     {
+      "w": "스톰으로",
+      "l": "스톰",
+      "g": "with Storm (part of title)",
+      "n": "으로 = with"
+     },
+     " ",
+     {
+      "w": "첫",
+      "l": "첫",
+      "g": "first"
+     },
+     " ",
+     {
+      "w": "주",
+      "l": "주",
+      "g": "week"
+     },
+     " ",
+     {
+      "w": "172만",
+      "l": "172만",
+      "g": "1.72 million"
+     },
+     " ",
+     {
+      "w": "장",
+      "l": "장",
+      "g": "copies (counter)"
+     }
+    ],
+    "en": "TOMORROW X TOGETHER sells 1.72 million copies in the first week with Perfect Storm"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "투모로우바이투게더의",
+       "l": "투모로우바이투게더",
+       "g": "TOMORROW X TOGETHER's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "미니",
+       "l": "미니",
+       "g": "mini"
+      },
+      " ",
+      {
+       "w": "9집",
+       "l": "9집",
+       "g": "ninth album"
+      },
+      " ",
+      {
+       "w": "퍼펙트",
+       "l": "퍼펙트",
+       "g": "Perfect (part of title)"
+      },
+      " ",
+      {
+       "w": "스톰이",
+       "l": "스톰",
+       "g": "Storm (part of title)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "16일",
+       "l": "16일",
+       "g": "the 16th"
+      },
+      " ",
+      {
+       "w": "발매됐습니다",
+       "l": "발매되다",
+       "g": "was released",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "소속사",
+       "l": "소속사",
+       "g": "agency"
+      },
+      " ",
+      {
+       "w": "빅히트",
+       "l": "빅히트",
+       "g": "Big Hit"
+      },
+      " ",
+      {
+       "w": "뮤직에",
+       "l": "뮤직",
+       "g": "Music",
+       "n": "에 = by"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "에 따르면 = according to"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "발매",
+       "l": "발매",
+       "g": "release"
+      },
+      " ",
+      {
+       "w": "첫날",
+       "l": "첫날",
+       "g": "first day"
+      },
+      " ",
+      {
+       "w": "한터차트에서",
+       "l": "한터차트",
+       "g": "on Hanteo Chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "73만",
+       "l": "73만",
+       "g": "730,000"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "팔려",
+       "l": "팔리다",
+       "g": "being sold",
+       "n": "passive; -아 = and (linking)"
+      },
+      " ",
+      {
+       "w": "일간",
+       "l": "일간",
+       "g": "daily"
+      },
+      " ",
+      {
+       "w": "1위에",
+       "l": "1위",
+       "g": "first place",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "올랐습니다",
+       "l": "오르다",
+       "g": "rose",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "TOMORROW X TOGETHER's ninth mini album Perfect Storm was released on November 16. According to the agency Big Hit Music, it sold about 730,000 copies on its first day on Hanteo Chart and rose to No. 1 on the daily chart."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이튿날에는",
+       "l": "이튿날",
+       "g": "on the second day",
+       "n": "에는 = on (contrast)"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "80만",
+       "l": "80만",
+       "g": "800,000"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "팔려",
+       "l": "팔리다",
+       "g": "being sold",
+       "n": "passive; -아 = and (linking)"
+      },
+      " ",
+      {
+       "w": "이틀",
+       "l": "이틀",
+       "g": "two days"
+      },
+      " ",
+      {
+       "w": "만에",
+       "l": "만",
+       "g": "in just, after",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "153만",
+       "l": "153만",
+       "g": "1.53 million"
+      },
+      " ",
+      {
+       "w": "장을",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넘겼습니다",
+       "l": "넘기다",
+       "g": "surpassed",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "제목곡",
+       "l": "제목곡",
+       "g": "title track"
+      },
+      " ",
+      {
+       "w": "엔젤",
+       "l": "엔젤",
+       "g": "Angel (part of title)"
+      },
+      " ",
+      {
+       "w": "바이트도",
+       "l": "바이트",
+       "g": "Bite (part of title)",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "한국",
+       "l": "한국",
+       "g": "Korea"
+      },
+      " ",
+      {
+       "w": "음원",
+       "l": "음원",
+       "g": "music"
+      },
+      " ",
+      {
+       "w": "사이트",
+       "l": "사이트",
+       "g": "site"
+      },
+      " ",
+      {
+       "w": "벅스에서",
+       "l": "벅스",
+       "g": "on Bugs (music site)",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "일간",
+       "l": "일간",
+       "g": "daily"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "기록했습니다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "On the second day about 800,000 more copies were sold, passing 1.53 million in just two days. The title track Angel Bite also took first place on the daily chart of the Korean music site Bugs."
+    },
+    {
+     "tokens": [
+      {
+       "w": "한터차트의",
+       "l": "한터차트",
+       "g": "Hanteo Chart's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "집계에서는",
+       "l": "집계",
+       "g": "tally",
+       "n": "에서 = in; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "172만",
+       "l": "172만",
+       "g": "1.72 million"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "이로써",
+       "l": "이로써",
+       "g": "with this"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "그룹은",
+       "l": "그룹",
+       "g": "group",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "8개",
+       "l": "8개",
+       "g": "eight"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "연속으로",
+       "l": "연속",
+       "g": "in a row",
+       "n": "으로 = by, in the manner of"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주에",
+       "l": "주",
+       "g": "week",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "100만",
+       "l": "100만",
+       "g": "1 million"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "more than",
+       "n": "-게 = adverb ending"
+      },
+      " ",
+      {
+       "w": "팔았습니다",
+       "l": "팔다",
+       "g": "sold",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Hanteo Chart's first-week tally was about 1.72 million copies. With this, the group has sold more than 1 million copies in the first week for eight albums in a row."
+    },
+    {
+     "tokens": [
+      {
+       "w": "일본에서도",
+       "l": "일본",
+       "g": "in Japan, too",
+       "n": "에서 = in; 도 = also"
+      },
+      " ",
+      {
+       "w": "성적이",
+       "l": "성적",
+       "g": "results",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "좋았습니다",
+       "l": "좋다",
+       "g": "was good",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "30일",
+       "l": "30일",
+       "g": "the 30th"
+      },
+      " ",
+      {
+       "w": "자",
+       "l": "자",
+       "g": "dated"
+      },
+      " ",
+      {
+       "w": "오리콘",
+       "l": "오리콘",
+       "g": "Oricon"
+      },
+      " ",
+      {
+       "w": "주간",
+       "l": "주간",
+       "g": "weekly"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "랭킹에서",
+       "l": "랭킹",
+       "g": "on the ranking",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했고",
+       "l": "차지하다",
+       "g": "took",
+       "n": "-았/었고 = past, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "일본",
+       "l": "일본",
+       "g": "Japan"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales volume",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "25만",
+       "l": "25만",
+       "g": "250,000"
+      },
+      " ",
+      {
+       "w": "6천",
+       "l": "6천",
+       "g": "6,000"
+      },
+      " ",
+      {
+       "w": "장이었습니다",
+       "l": "장",
+       "g": "was copies (counter)",
+       "n": "이다 + -었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "15작품",
+       "l": "15작품",
+       "g": "15 works"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "1위로",
+       "l": "1위",
+       "g": "at first place",
+       "n": "로 = as"
+      },
+      ",",
+      " ",
+      {
+       "w": "해외",
+       "l": "해외",
+       "g": "overseas"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "artist"
+      },
+      " ",
+      {
+       "w": "최다",
+       "l": "최다",
+       "g": "the most"
+      },
+      " ",
+      {
+       "w": "기록을",
+       "l": "기록",
+       "g": "record",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "이어",
+       "l": "잇다",
+       "g": "continuing",
+       "n": "-어 = and (linking)"
+      },
+      " ",
+      {
+       "w": "갔습니다",
+       "l": "가다",
+       "g": "went (on)",
+       "n": "이어 가다 = to continue; -았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Results in Japan were also good. The group took first place on the Oricon weekly album ranking dated November 30, with Japanese sales of about 256,000 copies. This was its 15th No. 1 in a row, continuing its record for the most by an overseas artist."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "앨범은 발매 첫날 한터차트에서 약 얼마나 팔렸습니까?",
+     "q_en": "About how many copies did the album sell on Hanteo Chart on its first day?",
+     "options": [
+      "7만 장",
+      "73만 장",
+      "730만 장"
+     ],
+     "options_en": [
+      "70,000",
+      "730,000",
+      "7.3 million"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이틀 동안 팔린 앨범은 모두 몇 장입니까?",
+     "q_en": "How many copies were sold in total over the two days?",
+     "options": [
+      "약 153만 장",
+      "약 80만 장",
+      "약 25만 장"
+     ],
+     "options_en": [
+      "About 1.53 million",
+      "About 800,000",
+      "About 250,000"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "이 그룹은 몇 개 앨범 연속으로 첫 주 100만 장을 넘었습니까?",
+     "q_en": "For how many albums in a row has the group passed 1 million copies in the first week?",
+     "options": [
+      "5개",
+      "8개",
+      "15개"
+     ],
+     "options_en": [
+      "5",
+      "8",
+      "15"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "오리콘 주간 앨범 랭킹에서 이번이 몇 번째 연속 1위입니까?",
+     "q_en": "How many times in a row is this No. 1 on the Oricon weekly album ranking?",
+     "options": [
+      "8번째",
+      "10번째",
+      "15번째"
+     ],
+     "options_en": [
+      "8th",
+      "10th",
+      "15th"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "투모로우바이투게더",
+      "l": "투모로우바이투게더",
+      "g": "TOMORROW X TOGETHER"
+     },
+     ",",
+     " ",
+     {
+      "w": "8개",
+      "l": "8개",
+      "g": "eight"
+     },
+     " ",
+     {
+      "w": "앨범",
+      "l": "앨범",
+      "g": "album"
+     },
+     " ",
+     {
+      "w": "연속",
+      "l": "연속",
+      "g": "in a row"
+     },
+     " ",
+     {
+      "w": "첫",
+      "l": "첫",
+      "g": "first"
+     },
+     " ",
+     {
+      "w": "주",
+      "l": "주",
+      "g": "week"
+     },
+     " ",
+     {
+      "w": "밀리언셀러",
+      "l": "밀리언셀러",
+      "g": "million-seller"
+     },
+     " ",
+     {
+      "w": "달성",
+      "l": "달성",
+      "g": "achievement"
+     }
+    ],
+    "en": "TOMORROW X TOGETHER achieves first-week million sales for eight albums in a row"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "투모로우바이투게더의",
+       "l": "투모로우바이투게더",
+       "g": "TOMORROW X TOGETHER's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "미니",
+       "l": "미니",
+       "g": "mini"
+      },
+      " ",
+      {
+       "w": "9집",
+       "l": "9집",
+       "g": "ninth album"
+      },
+      " ",
+      {
+       "w": "퍼펙트",
+       "l": "퍼펙트",
+       "g": "Perfect (part of title)"
+      },
+      " ",
+      {
+       "w": "스톰은",
+       "l": "스톰",
+       "g": "Storm (part of title)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "16일",
+       "l": "16일",
+       "g": "the 16th"
+      },
+      " ",
+      {
+       "w": "발매",
+       "l": "발매",
+       "g": "release"
+      },
+      " ",
+      {
+       "w": "첫날",
+       "l": "첫날",
+       "g": "first day"
+      },
+      " ",
+      {
+       "w": "한터차트",
+       "l": "한터차트",
+       "g": "Hanteo Chart"
+      },
+      " ",
+      {
+       "w": "기준",
+       "l": "기준",
+       "g": "basis"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "73만",
+       "l": "73만",
+       "g": "730,000"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "팔렸고",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었고 = past, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "이튿날",
+       "l": "이튿날",
+       "g": "the second day"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "80만",
+       "l": "80만",
+       "g": "800,000"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "더해져",
+       "l": "더해지다",
+       "g": "being added",
+       "n": "-어 = and (linking)"
+      },
+      " ",
+      {
+       "w": "이틀",
+       "l": "이틀",
+       "g": "two days"
+      },
+      " ",
+      {
+       "w": "만에",
+       "l": "만",
+       "g": "in just, after",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "153만",
+       "l": "153만",
+       "g": "1.53 million"
+      },
+      " ",
+      {
+       "w": "4천여",
+       "l": "4천여",
+       "g": "more than 4,000",
+       "n": "여 = and more"
+      },
+      " ",
+      {
+       "w": "장을",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "기록했다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "소속사",
+       "l": "소속사",
+       "g": "agency"
+      },
+      " ",
+      {
+       "w": "빅히트",
+       "l": "빅히트",
+       "g": "Big Hit"
+      },
+      " ",
+      {
+       "w": "뮤직은",
+       "l": "뮤직",
+       "g": "Music",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이를",
+       "l": "이것",
+       "g": "this",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "두고",
+       "l": "두다",
+       "g": "regarding",
+       "n": "을 두고 = regarding"
+      },
+      " ",
+      {
+       "w": "이틀",
+       "l": "이틀",
+       "g": "two days"
+      },
+      " ",
+      {
+       "w": "만의",
+       "l": "만",
+       "g": "in just, after",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "밀리언셀러라고",
+       "l": "밀리언셀러",
+       "g": "million-seller",
+       "n": "이라고 = (quoting) that it is"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "stated",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "TOMORROW X TOGETHER's ninth mini album Perfect Storm sold about 730,000 copies on its first day, November 16, by Hanteo Chart's count, and with about 800,000 added on the second day, recorded more than 1.534 million in just two days. The agency Big Hit Music described this as a million-seller in two days."
+    },
+    {
+     "tokens": [
+      {
+       "w": "16일부터",
+       "l": "16일",
+       "g": "from the 16th",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "22일까지의",
+       "l": "22일",
+       "g": "until the 22nd",
+       "n": "까지 = until; 의 = of"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "합산",
+       "l": "합산",
+       "g": "total"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales volume",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "172만",
+       "l": "172만",
+       "g": "1.72 million"
+      },
+      " ",
+      {
+       "w": "장으로",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "으로 = being"
+      },
+      " ",
+      {
+       "w": "주간",
+       "l": "주간",
+       "g": "weekly"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "1위에",
+       "l": "1위",
+       "g": "first place",
+       "n": "에 = at, to"
+      },
+      " ",
+      {
+       "w": "올랐다",
+       "l": "오르다",
+       "g": "rose",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "이로써",
+       "l": "이로써",
+       "g": "with this"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "그룹은",
+       "l": "그룹",
+       "g": "group",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "8개",
+       "l": "8개",
+       "g": "eight"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "100만",
+       "l": "100만",
+       "g": "1 million"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "이상을",
+       "l": "이상",
+       "g": "or more",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "판매했으며",
+       "l": "판매하다",
+       "g": "sold",
+       "n": "-(으)며 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "기록은",
+       "l": "기록",
+       "g": "record",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2022년",
+       "l": "2022년",
+       "g": "2022"
+      },
+      " ",
+      {
+       "w": "발매작부터",
+       "l": "발매작",
+       "g": "released work",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "이어져",
+       "l": "이어지다",
+       "g": "continuing",
+       "n": "-어 = and (linking)"
+      },
+      " ",
+      {
+       "w": "왔다",
+       "l": "오다",
+       "g": "have come",
+       "n": "-어 오다 = has continued; -았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "Total first-week sales from the 16th to the 22nd were about 1.72 million copies, topping the weekly album chart. With this, the group has sold 1 million or more copies in the first week for eight albums in a row, a record that has continued since a 2022 release."
+    },
+    {
+     "tokens": [
+      {
+       "w": "일본에서는",
+       "l": "일본",
+       "g": "in Japan",
+       "n": "에서 = in; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "30일",
+       "l": "30일",
+       "g": "the 30th"
+      },
+      " ",
+      {
+       "w": "자",
+       "l": "자",
+       "g": "dated"
+      },
+      " ",
+      {
+       "w": "오리콘",
+       "l": "오리콘",
+       "g": "Oricon"
+      },
+      " ",
+      {
+       "w": "주간",
+       "l": "주간",
+       "g": "weekly"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "랭킹에서",
+       "l": "랭킹",
+       "g": "on the ranking",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "16일부터",
+       "l": "16일",
+       "g": "from the 16th",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "22일까지",
+       "l": "22일",
+       "g": "until the 22nd",
+       "n": "까지 = until"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "25만",
+       "l": "25만",
+       "g": "250,000"
+      },
+      " ",
+      {
+       "w": "6천",
+       "l": "6천",
+       "g": "6,000"
+      },
+      " ",
+      {
+       "w": "장이",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "팔리며",
+       "l": "팔리다",
+       "g": "being sold",
+       "n": "passive; -(으)며 = and"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했다",
+       "l": "차지하다",
+       "g": "took",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "2020년",
+       "l": "2020년",
+       "g": "2020"
+      },
+      " ",
+      {
+       "w": "시작된",
+       "l": "시작되다",
+       "g": "that began",
+       "n": "passive; -ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "consecutive"
+      },
+      " ",
+      {
+       "w": "1위",
+       "l": "1위",
+       "g": "first place"
+      },
+      " ",
+      {
+       "w": "기록은",
+       "l": "기록",
+       "g": "record",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이번에",
+       "l": "이번",
+       "g": "this time",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "15회로",
+       "l": "15회",
+       "g": "15 times",
+       "n": "로 = as, reaching"
+      },
+      " ",
+      {
+       "w": "늘었고",
+       "l": "늘다",
+       "g": "increased",
+       "n": "-았/었고 = past, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "소속사는",
+       "l": "소속사",
+       "g": "agency",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "오리콘",
+       "l": "오리콘",
+       "g": "Oricon"
+      },
+      " ",
+      {
+       "w": "역사상",
+       "l": "역사상",
+       "g": "in history"
+      },
+      " ",
+      {
+       "w": "해외",
+       "l": "해외",
+       "g": "overseas"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "artist"
+      },
+      " ",
+      {
+       "w": "최다",
+       "l": "최다",
+       "g": "the most"
+      },
+      " ",
+      {
+       "w": "기록이라고",
+       "l": "기록",
+       "g": "record",
+       "n": "이라고 = (quoting) that it is"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "stated",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "In Japan, about 256,000 copies were sold on the Oricon weekly album ranking dated November 30, from the 16th to the 22nd, taking first place. The consecutive No. 1 streak that began in 2020 reached 15 this time, and the agency said it is the most by an overseas artist in Oricon history."
+    },
+    {
+     "tokens": [
+      {
+       "w": "제목곡",
+       "l": "제목곡",
+       "g": "title track"
+      },
+      " ",
+      {
+       "w": "엔젤",
+       "l": "엔젤",
+       "g": "Angel (part of title)"
+      },
+      " ",
+      {
+       "w": "바이트는",
+       "l": "바이트",
+       "g": "Bite (part of title)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한국",
+       "l": "한국",
+       "g": "Korea"
+      },
+      " ",
+      {
+       "w": "음원",
+       "l": "음원",
+       "g": "music"
+      },
+      " ",
+      {
+       "w": "사이트",
+       "l": "사이트",
+       "g": "site"
+      },
+      " ",
+      {
+       "w": "벅스",
+       "l": "벅스",
+       "g": "Bugs"
+      },
+      " ",
+      {
+       "w": "일간",
+       "l": "일간",
+       "g": "daily"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "20일과",
+       "l": "20일",
+       "g": "the 20th",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "21일",
+       "l": "21일",
+       "g": "the 21st"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "했고",
+       "l": "하다",
+       "g": "took (did)",
+       "n": "-았/었고 = past, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "뮤직비디오는",
+       "l": "뮤직비디오",
+       "g": "music video",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "공개",
+       "l": "공개",
+       "g": "release"
+      },
+      " ",
+      {
+       "w": "일주일이",
+       "l": "일주일",
+       "g": "one week",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "안",
+       "l": "안",
+       "g": "not (negation)"
+      },
+      " ",
+      {
+       "w": "된",
+       "l": "되다",
+       "g": "has passed",
+       "n": "안 되다 = not yet; -ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "22일",
+       "l": "22일",
+       "g": "the 22nd"
+      },
+      " ",
+      {
+       "w": "유튜브",
+       "l": "유튜브",
+       "g": "YouTube"
+      },
+      " ",
+      {
+       "w": "조회수",
+       "l": "조회수",
+       "g": "view count"
+      },
+      " ",
+      {
+       "w": "3천만",
+       "l": "3천만",
+       "g": "30 million"
+      },
+      " ",
+      {
+       "w": "회를",
+       "l": "회",
+       "g": "times",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "넘어섰다",
+       "l": "넘어서다",
+       "g": "surpassed",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "The title track Angel Bite took first place on the Korean music site Bugs' daily chart on the 20th and 21st, and its music video passed 30 million YouTube views on the 22nd, less than a week after release."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "소속사는 어떤 점을 밝혔는가?",
+     "q_en": "What did the agency say?",
+     "options": [
+      "이틀 만에 밀리언셀러를 달성했다",
+      "해외 투어를 시작한다",
+      "새 멤버가 들어온다"
+     ],
+     "options_en": [
+      "It achieved million-seller status in two days",
+      "An overseas tour is starting",
+      "A new member is joining"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "한터차트 첫 주 합산 판매량은 약 얼마인가?",
+     "q_en": "About how much were total first-week sales on Hanteo Chart?",
+     "options": [
+      "약 72만 장",
+      "약 172만 장",
+      "약 1,720만 장"
+     ],
+     "options_en": [
+      "About 720,000",
+      "About 1.72 million",
+      "About 17.2 million"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "오리콘 연속 1위 기록은 이번에 몇 회가 되었는가?",
+     "q_en": "How many consecutive Oricon No. 1s is this?",
+     "options": [
+      "8회",
+      "10회",
+      "15회"
+     ],
+     "options_en": [
+      "8",
+      "10",
+      "15"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "제목곡 뮤직비디오는 22일에 무엇을 넘었는가?",
+     "q_en": "What did the title track's music video pass on the 22nd?",
+     "options": [
+      "유튜브 조회수 3천만 회",
+      "콘서트 관객 3천 명",
+      "팬클럽 3천만 명"
+     ],
+     "options_en": [
+      "30 million YouTube views",
+      "3,000 concert attendees",
+      "30 million fan club members"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

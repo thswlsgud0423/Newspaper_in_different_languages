@@ -1,0 +1,3639 @@
+{
+  "id": "de-us-tariff-proposal",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "US proposes new tariffs on EU goods, Brussels protests",
+  "sources": [
+    {
+      "name": "Handelsblatt (dpa)",
+      "url": "https://www.handelsblatt.com/politik/deutschland/zollkonflikt-usa-schlagen-neuen-15-prozent-zoll-fuer-eu-importe-vor/100272754.html"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://de.euronews.com/2026/12/01/usa-planen-zusatzliche-eu-zolle-stahl-und-aluminium-bis-zu-50"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "USA",
+            "l": "die USA",
+            "g": "USA"
+          },
+          " ",
+          {
+            "w": "planen",
+            "l": "planen",
+            "g": "plan"
+          },
+          " ",
+          {
+            "w": "neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Zölle",
+            "l": "der Zoll",
+            "g": "tariffs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Europa",
+            "l": "Europa",
+            "g": "Europe"
+          }
+        ],
+        "en": "The USA plan new tariffs for Europe"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "wollen",
+              "l": "wollen",
+              "g": "want"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zoll",
+              "l": "der Zoll",
+              "g": "tariff"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Steuer",
+              "l": "die Steuer",
+              "g": "tax"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausland",
+              "l": "das Ausland",
+              "g": "abroad"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Regierung",
+              "l": "die US-Regierung",
+              "g": "US government"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            ": ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "zahlen",
+              "l": "zahlen",
+              "g": "pay"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "The USA want new tariffs on goods from Europe. A tariff is a tax on goods from abroad. The US government names a number: 15 percent. Today most goods from the EU pay 10 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ": ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Länder",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "gives"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ". ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "billiger",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "fair",
+              "l": "fair",
+              "g": "fair"
+            },
+            ", ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            "."
+          ],
+          "en": "The USA say: many countries make too many goods. The state gives the companies money. Then the goods are cheaper. That is not fair, the USA say."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            " ",
+            {
+              "w": "Nein",
+              "l": "nein",
+              "g": "no"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vertrag",
+              "l": "der Vertrag",
+              "g": "deal"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            ". ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "it says"
+            },
+            ": ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allowed"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Politiker",
+              "l": "der Politiker",
+              "g": "politician"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorwürfe",
+              "l": "der Vorwurf",
+              "g": "accusations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "absurd",
+              "l": "absurd",
+              "g": "absurd"
+            },
+            "."
+          ],
+          "en": "The EU says no. In 2025 it made a deal with the USA. It says there: more than 15 percent is not allowed. A politician calls the accusations absurd."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "frühestens",
+              "l": "frühestens",
+              "g": "at the earliest"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(noch kein) yet"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eingeführt",
+              "l": "einführen",
+              "g": "introduced"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "reden",
+              "l": "reden",
+              "g": "talk"
+            },
+            "."
+          ],
+          "en": "The new tariffs come in January at the earliest. The EU has not introduced any tariffs of its own yet. It first wants to keep talking."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist der neue Zoll für EU-Waren?",
+          "q_en": "How high is the new tariff for EU goods?",
+          "options": [
+            "10 Prozent",
+            "15 Prozent",
+            "50 Prozent"
+          ],
+          "options_en": [
+            "10 percent",
+            "15 percent",
+            "50 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagen die USA über andere Länder?",
+          "q_en": "What do the USA say about other countries?",
+          "options": [
+            "Sie machen zu viele Waren.",
+            "Sie kaufen zu viele Waren.",
+            "Sie haben keine Firmen."
+          ],
+          "options_en": [
+            "They make too many goods.",
+            "They buy too many goods.",
+            "They have no companies."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann kommen die neuen Zölle frühestens?",
+          "q_en": "When will the new tariffs come at the earliest?",
+          "options": [
+            "Im Dezember",
+            "Im Januar",
+            "Im Sommer"
+          ],
+          "options_en": [
+            "In December",
+            "In January",
+            "In summer"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "USA",
+            "l": "die USA",
+            "g": "USA"
+          },
+          " ",
+          {
+            "w": "wollen",
+            "l": "wollen",
+            "g": "want"
+          },
+          " ",
+          {
+            "w": "neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Zölle",
+            "l": "der Zoll",
+            "g": "tariffs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "EU-Waren",
+            "l": "die EU-Waren",
+            "g": "EU goods",
+            "n": "plural"
+          }
+        ],
+        "en": "USA want new tariffs on EU goods"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Regierung",
+              "l": "die US-Regierung",
+              "g": "US government"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Importe",
+              "l": "der Import",
+              "g": "imports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ", ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "einführen",
+              "l": "einführen",
+              "g": "introduce"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Handelsbeauftragte",
+              "l": "der Handelsbeauftragte",
+              "g": "trade representative"
+            },
+            " ",
+            {
+              "w": "Jamieson",
+              "l": "Jamieson",
+              "g": "Jamieson"
+            },
+            " ",
+            {
+              "w": "Greer",
+              "l": "Greer",
+              "g": "Greer"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "EU-Waren",
+              "l": "die EU-Waren",
+              "g": "EU goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zoll",
+              "l": "der Zoll",
+              "g": "tariff"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            ", ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "until now"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            "."
+          ],
+          "en": "The US government wants to introduce new tariffs on imports from the EU, China and other countries. Trade Representative Jamieson Greer has made a proposal for this. A tariff of 15 percent is to apply to most EU goods; until now it has been 10 percent. For China, 20 percent is planned."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zur",
+              "l": "zu",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Begründung",
+              "l": "die Begründung",
+              "g": "justification"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ", ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Länder",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would (reported speech)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Subventionen",
+              "l": "die Subvention",
+              "g": "subsidies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "niedrigen",
+              "l": "niedrig",
+              "g": "low"
+            },
+            " ",
+            {
+              "w": "Standards",
+              "l": "der Standard",
+              "g": "standards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "produzieren",
+              "l": "produzieren",
+              "g": "produce"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "verzerre",
+              "l": "verzerren",
+              "g": "distorts (reported speech)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerb",
+              "l": "der Wettbewerb",
+              "g": "competition"
+            },
+            ". ",
+            {
+              "w": "Genannt",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are (passive)"
+            },
+            " ",
+            {
+              "w": "Branchen",
+              "l": "die Branche",
+              "g": "sectors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Maschinenbau",
+              "l": "der Maschinenbau",
+              "g": "mechanical engineering"
+            },
+            ", ",
+            {
+              "w": "Autos",
+              "l": "das Auto",
+              "g": "cars",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Stahl",
+              "l": "der Stahl",
+              "g": "steel"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Chemie",
+              "l": "die Chemie",
+              "g": "chemicals"
+            },
+            ". ",
+            {
+              "w": "Frühestens",
+              "l": "frühestens",
+              "g": "at the earliest"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            ", ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "beforehand"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "Anhörungen",
+              "l": "die Anhörung",
+              "g": "hearings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            "."
+          ],
+          "en": "As justification, the USA say other countries produce too much because of subsidies and low standards. This distorts competition. Sectors such as mechanical engineering, cars, steel and chemicals are named. The tariffs could apply in January at the earliest; before that there are to be hearings."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "weist",
+              "l": "zurückweisen",
+              "g": "rejects"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorwürfe",
+              "l": "der Vorwurf",
+              "g": "accusations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            ". ",
+            {
+              "w": "Bernd",
+              "l": "Bernd",
+              "g": "Bernd"
+            },
+            " ",
+            {
+              "w": "Lange",
+              "l": "Lange",
+              "g": "Lange"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorsitzende",
+              "l": "der Vorsitzende",
+              "g": "chairman"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Handelsausschusses",
+              "l": "der Handelsausschuss",
+              "g": "trade committee",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Europaparlament",
+              "l": "das Europaparlament",
+              "g": "European Parliament"
+            },
+            ", ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "absurd",
+              "l": "absurd",
+              "g": "absurd"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "suchten",
+              "l": "suchen",
+              "g": "were looking for (reported speech)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "rechtliche",
+              "l": "rechtlich",
+              "g": "legal"
+            },
+            " ",
+            {
+              "w": "Grundlage",
+              "l": "die Grundlage",
+              "g": "basis"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "willkürliche",
+              "l": "willkürlich",
+              "g": "arbitrary"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "verweist",
+              "l": "verweisen",
+              "g": "points"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abkommen",
+              "l": "das Abkommen",
+              "g": "agreement"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ": ",
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "under it"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "höchstens",
+              "l": "höchstens",
+              "g": "at most"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "betragen",
+              "l": "betragen",
+              "g": "amount to"
+            },
+            "."
+          ],
+          "en": "The EU rejects the accusations. Bernd Lange, chairman of the trade committee in the European Parliament, calls them absurd. He says the USA are looking for a new legal basis for arbitrary tariffs. The EU points to the 2025 agreement: under it the tariffs may be 15 percent at most."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Stahl",
+              "l": "der Stahl",
+              "g": "steel"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Aluminium",
+              "l": "das Aluminium",
+              "g": "aluminium"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis zu",
+              "g": "up (bis zu)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "bis zu",
+              "g": "to (bis zu)"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Verbands",
+              "l": "der Verband",
+              "g": "association",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "Eurofer",
+              "l": "Eurofer",
+              "g": "Eurofer"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Stahlexporte",
+              "l": "der EU-Stahlexport",
+              "g": "EU steel exports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "34",
+              "l": "34",
+              "g": "34"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gefallen",
+              "l": "fallen",
+              "g": "fallen"
+            },
+            ". ",
+            {
+              "w": "Gegenzölle",
+              "l": "der Gegenzoll",
+              "g": "counter-tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "until now"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "eingeführt",
+              "l": "einführen",
+              "g": "introduced"
+            },
+            "."
+          ],
+          "en": "Tariffs of up to 50 percent already apply to steel and aluminium. According to figures from the association Eurofer, EU steel exports to the USA have therefore fallen by 34 percent. The EU has not introduced any counter-tariffs so far."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat den Vorschlag für die Zölle gemacht?",
+          "q_en": "Who made the proposal for the tariffs?",
+          "options": [
+            "Bernd Lange",
+            "Jamieson Greer",
+            "Ursula von der Leyen"
+          ],
+          "options_en": [
+            "Bernd Lange",
+            "Jamieson Greer",
+            "Ursula von der Leyen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welchen Zoll plant die US-Regierung für China?",
+          "q_en": "What tariff does the US government plan for China?",
+          "options": [
+            "10 Prozent",
+            "15 Prozent",
+            "20 Prozent"
+          ],
+          "options_en": [
+            "10 percent",
+            "15 percent",
+            "20 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt Bernd Lange?",
+          "q_en": "What does Bernd Lange say?",
+          "options": [
+            "Die Vorwürfe seien absurd.",
+            "Die Zölle seien nötig.",
+            "Die EU solle sofort Gegenzölle einführen."
+          ],
+          "options_en": [
+            "The accusations are absurd.",
+            "The tariffs are necessary.",
+            "The EU should introduce counter-tariffs immediately."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist mit den EU-Stahlexporten in die USA passiert?",
+          "q_en": "What happened to EU steel exports to the USA?",
+          "options": [
+            "Sie sind um 34 Prozent gefallen.",
+            "Sie sind um 34 Prozent gestiegen.",
+            "Sie sind gleich geblieben."
+          ],
+          "options_en": [
+            "They fell by 34 percent.",
+            "They rose by 34 percent.",
+            "They stayed the same."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Zollstreit",
+            "l": "der Zollstreit",
+            "g": "tariff dispute"
+          },
+          ": ",
+          {
+            "w": "USA",
+            "l": "die USA",
+            "g": "USA"
+          },
+          " ",
+          {
+            "w": "drohen",
+            "l": "drohen",
+            "g": "threaten"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "zusätzlichen",
+            "l": "zusätzlich",
+            "g": "additional"
+          },
+          " ",
+          {
+            "w": "Abgaben",
+            "l": "die Abgabe",
+            "g": "duties",
+            "n": "plural"
+          }
+        ],
+        "en": "Tariff dispute: USA threaten the EU with additional duties"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Regierung",
+              "l": "die US-Regierung",
+              "g": "US government"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Einfuhren",
+              "l": "die Einfuhr",
+              "g": "imports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ", ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "weiteren",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Handelspartnern",
+              "l": "der Handelspartner",
+              "g": "trading partners",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "erheben",
+              "l": "erheben",
+              "g": "impose"
+            },
+            ". ",
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            " ",
+            {
+              "w": "legte",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            " ",
+            {
+              "w": "Handelsbeauftragter",
+              "l": "der Handelsbeauftragte",
+              "g": "trade representative"
+            },
+            " ",
+            {
+              "w": "Jamieson",
+              "l": "Jamieson",
+              "g": "Jamieson"
+            },
+            " ",
+            {
+              "w": "Greer",
+              "l": "Greer",
+              "g": "Greer"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorlegen",
+              "g": "(part of vorlegen)"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "EU-Waren",
+              "l": "die EU-Waren",
+              "g": "EU goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Satz",
+              "l": "der Satz",
+              "g": "rate"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            "; ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "lies"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "vorgesehen",
+              "l": "vorsehen",
+              "g": "planned"
+            },
+            ". ",
+            {
+              "w": "Sollten",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gespräche",
+              "l": "das Gespräch",
+              "g": "talks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "unbefriedigend",
+              "l": "unbefriedigend",
+              "g": "unsatisfactory"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "be considered"
+            },
+            ", ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Satz",
+              "l": "der Satz",
+              "g": "rate"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "ebenfalls",
+              "l": "ebenfalls",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            "."
+          ],
+          "en": "The US government wants to impose new tariffs on imports from the EU, China and other trading partners. Trade Representative Jamieson Greer presented the proposal on 25 November. For most EU goods a rate of 15 percent is to apply in future; currently it is 10 percent. For China 20 percent is planned. Should the talks be judged unsatisfactory, the rate for the EU could also rise to 20 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Washington",
+              "l": "Washington",
+              "g": "Washington"
+            },
+            " ",
+            {
+              "w": "begründet",
+              "l": "begründen",
+              "g": "justifies"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "with this"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Subventionen",
+              "l": "die Subvention",
+              "g": "subsidies",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Exportförderung",
+              "l": "die Exportförderung",
+              "g": "export promotion"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "niedrige",
+              "l": "niedrig",
+              "g": "low"
+            },
+            " ",
+            {
+              "w": "Arbeitsstandards",
+              "l": "der Arbeitsstandard",
+              "g": "labour standards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Überkapazitäten",
+              "l": "die Überkapazität",
+              "g": "overcapacity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "führten",
+              "l": "führen",
+              "g": "lead (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Betroffen",
+              "l": "betroffen",
+              "g": "affected"
+            },
+            " ",
+            {
+              "w": "wären",
+              "l": "sein",
+              "g": "would be"
+            },
+            " ",
+            {
+              "w": "Branchen",
+              "l": "die Branche",
+              "g": "sectors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Maschinenbau",
+              "l": "der Maschinenbau",
+              "g": "mechanical engineering"
+            },
+            ", ",
+            {
+              "w": "Autobau",
+              "l": "der Autobau",
+              "g": "car manufacturing"
+            },
+            ", ",
+            {
+              "w": "Stahl",
+              "l": "der Stahl",
+              "g": "steel"
+            },
+            ", ",
+            {
+              "w": "Chemie",
+              "l": "die Chemie",
+              "g": "chemicals"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Batterien",
+              "l": "die Batterie",
+              "g": "batteries",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Frühestens",
+              "l": "frühestens",
+              "g": "at the earliest"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kraft",
+              "l": "in Kraft treten",
+              "g": "(in Kraft treten = come into force)"
+            },
+            " ",
+            {
+              "w": "treten",
+              "l": "in Kraft treten",
+              "g": "(part of in Kraft treten)"
+            },
+            ", ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "beforehand"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "öffentliche",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Anhörungen",
+              "l": "die Anhörung",
+              "g": "hearings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            "."
+          ],
+          "en": "Washington justifies the step by saying that subsidies, export promotion and low labour standards in other countries lead to overcapacity. Sectors such as mechanical engineering, car manufacturing, steel, chemicals and batteries would be affected. The tariffs could come into force in January at the earliest; public hearings are planned beforehand."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "wies",
+              "l": "zurückweisen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorwürfe",
+              "l": "der Vorwurf",
+              "g": "accusations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            ". ",
+            {
+              "w": "Bernd",
+              "l": "Bernd",
+              "g": "Bernd"
+            },
+            " ",
+            {
+              "w": "Lange",
+              "l": "Lange",
+              "g": "Lange"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorsitzende",
+              "l": "der Vorsitzende",
+              "g": "chairman"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Handelsausschusses",
+              "l": "der Handelsausschuss",
+              "g": "trade committee",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Europaparlament",
+              "l": "das Europaparlament",
+              "g": "European Parliament"
+            },
+            ", ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "absurd",
+              "l": "absurd",
+              "g": "absurd"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Versuch",
+              "l": "der Versuch",
+              "g": "attempt"
+            },
+            ", ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Rechtsgrundlage",
+              "l": "die Rechtsgrundlage",
+              "g": "legal basis"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "willkürliche",
+              "l": "willkürlich",
+              "g": "arbitrary"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "schaffen",
+              "l": "schaffen",
+              "g": "create"
+            },
+            ". ",
+            {
+              "w": "Hintergrund",
+              "l": "der Hintergrund",
+              "g": "background"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Oberste",
+              "l": "oberst",
+              "g": "Supreme"
+            },
+            " ",
+            {
+              "w": "Gerichtshof",
+              "l": "der Gerichtshof",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früh",
+              "g": "earlier"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Basis",
+              "l": "die Basis",
+              "g": "basis"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Notstandsgesetzes",
+              "l": "das Notstandsgesetz",
+              "g": "emergency law",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "unrechtmäßig",
+              "l": "unrechtmäßig",
+              "g": "unlawful"
+            },
+            " ",
+            {
+              "w": "erklärt",
+              "l": "erklären",
+              "g": "declared"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ". ",
+            {
+              "w": "Brüssel",
+              "l": "Brüssel",
+              "g": "Brussels"
+            },
+            " ",
+            {
+              "w": "pocht",
+              "l": "pochen",
+              "g": "insists"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abkommen",
+              "l": "das Abkommen",
+              "g": "agreement"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Turnberry",
+              "l": "Turnberry",
+              "g": "Turnberry"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Zölle",
+              "l": "der US-Zoll",
+              "g": "US tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "EU-Einfuhren",
+              "l": "die EU-Einfuhr",
+              "g": "EU imports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "höchstens",
+              "l": "höchstens",
+              "g": "at most"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "begrenzt",
+              "l": "begrenzen",
+              "g": "limits"
+            },
+            "."
+          ],
+          "en": "The EU Commission rejected the accusations. Bernd Lange, chairman of the trade committee in the European Parliament, called them absurd and spoke of an attempt to create a new legal basis for arbitrary tariffs. The background is that earlier this year the US Supreme Court declared tariffs based on an emergency law unlawful. Brussels insists on the Turnberry agreement of 2025, which caps US tariffs on most EU imports at 15 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wirtschaftsverbände",
+              "l": "der Wirtschaftsverband",
+              "g": "business associations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reagierten",
+              "l": "reagieren",
+              "g": "reacted"
+            },
+            " ",
+            {
+              "w": "empört",
+              "l": "empört",
+              "g": "with outrage"
+            },
+            ": ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chemieverband",
+              "l": "der Chemieverband",
+              "g": "chemical association"
+            },
+            " ",
+            {
+              "w": "VCI",
+              "l": "der VCI",
+              "g": "VCI"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Begründung",
+              "l": "die Begründung",
+              "g": "justification"
+            },
+            " ",
+            {
+              "w": "hanebüchen",
+              "l": "hanebüchen",
+              "g": "preposterous"
+            },
+            ". ",
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "spürbar",
+              "l": "spürbar",
+              "g": "noticeable"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zölle",
+              "l": "der Zoll",
+              "g": "tariffs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Stahl",
+              "l": "der Stahl",
+              "g": "steel"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Aluminium",
+              "l": "das Aluminium",
+              "g": "aluminium"
+            },
+            ", ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis zu",
+              "g": "up (bis zu)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "bis zu",
+              "g": "to (bis zu)"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            ". ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Branchenverband",
+              "l": "der Branchenverband",
+              "g": "industry association"
+            },
+            " ",
+            {
+              "w": "Eurofer",
+              "l": "Eurofer",
+              "g": "Eurofer"
+            },
+            " ",
+            {
+              "w": "sanken",
+              "l": "sinken",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Stahlexporte",
+              "l": "der EU-Stahlexport",
+              "g": "EU steel exports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "34",
+              "l": "34",
+              "g": "34"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Business associations reacted with outrage: the chemical association VCI called the justification preposterous. The tariffs are already particularly noticeable for steel and aluminium, where up to 50 percent apply. According to the industry association Eurofer, EU steel exports to the USA fell by 34 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(verzichten auf)"
+            },
+            " ",
+            {
+              "w": "Gegenmaßnahmen",
+              "l": "die Gegenmaßnahme",
+              "g": "countermeasures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verzichtet",
+              "l": "verzichten",
+              "g": "refrained from"
+            },
+            "; ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "93",
+              "l": "93",
+              "g": "93"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "ausgesetzt",
+              "l": "aussetzen",
+              "g": "suspended"
+            },
+            ". ",
+            {
+              "w": "Nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "Brüssel",
+              "l": "Brüssel",
+              "g": "Brussels"
+            },
+            " ",
+            {
+              "w": "entscheiden",
+              "l": "entscheiden",
+              "g": "decide"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "verhandelt",
+              "l": "verhandeln",
+              "g": "negotiates"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Handelsschutzinstrumente",
+              "l": "das Handelsschutzinstrument",
+              "g": "trade protection instruments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einsetzt",
+              "l": "einsetzen",
+              "g": "uses"
+            },
+            "."
+          ],
+          "en": "So far the EU has refrained from countermeasures; a package of 93 billion euros remains suspended. Brussels must now decide whether to keep negotiating or to use its trade protection instruments."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann legte Jamieson Greer den Vorschlag vor?",
+          "q_en": "When did Jamieson Greer present the proposal?",
+          "options": [
+            "Am 25. November",
+            "Am 10. Januar",
+            "Am 1. Dezember"
+          ],
+          "options_en": [
+            "On 25 November",
+            "On 10 January",
+            "On 1 December"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was begrenzt laut Brüssel das Abkommen von Turnberry?",
+          "q_en": "According to Brussels, what does the Turnberry agreement limit?",
+          "options": [
+            "Die EU-Gegenzölle",
+            "Die US-Zölle auf die meisten EU-Einfuhren",
+            "Den Stahlhandel mit China"
+          ],
+          "options_en": [
+            "The EU counter-tariffs",
+            "US tariffs on most EU imports",
+            "Steel trade with China"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie reagierten die Wirtschaftsverbände?",
+          "q_en": "How did the business associations react?",
+          "options": [
+            "Sie begrüßten den Vorschlag.",
+            "Sie reagierten empört.",
+            "Sie schwiegen."
+          ],
+          "options_en": [
+            "They welcomed the proposal.",
+            "They reacted with outrage.",
+            "They stayed silent."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was muss Brüssel nun entscheiden?",
+          "q_en": "What must Brussels now decide?",
+          "options": [
+            "Ob es weiter verhandelt oder Schutzinstrumente einsetzt",
+            "Ob es das Abkommen von 2025 unterschreibt",
+            "Ob es neue Zölle für China einführt"
+          ],
+          "options_en": [
+            "Whether to keep negotiating or use protection instruments",
+            "Whether to sign the 2025 agreement",
+            "Whether to introduce new tariffs on China"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

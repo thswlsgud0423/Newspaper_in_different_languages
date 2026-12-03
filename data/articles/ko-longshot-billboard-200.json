@@ -1,0 +1,2295 @@
+{
+ "id": "ko-longshot-billboard-200",
+ "lang": "ko",
+ "date": "2026-11-26",
+ "topic": "culture",
+ "title_en": "Rookie group Longshot enters the Billboard 200, first result of a Kakao Entertainment and AMG project",
+ "sources": [
+  {
+   "name": "Hankyung",
+   "url": "https://www.hankyung.com/article/202611262864H"
+  },
+  {
+   "name": "Sports Kyunghyang",
+   "url": "https://sports.khan.co.kr/en/article/202611260010007"
+  },
+  {
+   "name": "Xportsnews",
+   "url": "https://www.xportsnews.com/article/2217701"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "롱샷이",
+      "l": "롱샷",
+      "g": "Longshot (group name)",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "미국",
+      "l": "미국",
+      "g": "the US"
+     },
+     " ",
+     {
+      "w": "차트에",
+      "l": "차트",
+      "g": "chart",
+      "n": "에 = on"
+     },
+     " ",
+     {
+      "w": "올랐습니다",
+      "l": "오르다",
+      "g": "went up, entered",
+      "n": "-았"
+     }
+    ],
+    "en": "Longshot entered a US chart"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "롱샷은",
+       "l": "롱샷",
+       "g": "Longshot (group name)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "한국의",
+       "l": "한국",
+       "g": "Korea's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "남자",
+       "l": "남자",
+       "g": "male"
+      },
+      " ",
+      {
+       "w": "아이돌",
+       "l": "아이돌",
+       "g": "idol"
+      },
+      " ",
+      {
+       "w": "그룹입니다",
+       "l": "그룹",
+       "g": "is a group",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      ".",
+      " ",
+      {
+       "w": "멤버는",
+       "l": "멤버",
+       "g": "members",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "명입니다",
+       "l": "명",
+       "g": "people (counter), is",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      ".",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "1월에",
+       "l": "1월",
+       "g": "in January",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "데뷔했습니다",
+       "l": "데뷔하다",
+       "g": "debuted",
+       "n": "-았"
+      },
+      "."
+     ],
+     "en": "Longshot is a Korean boy idol group. It has four members. It debuted in January this year."
+    },
+    {
+     "tokens": [
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "10일에",
+       "l": "10일",
+       "g": "on the 10th",
+       "n": "에 = on (date)"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "앨범을",
+       "l": "앨범",
+       "g": "album",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "냈습니다",
+       "l": "내다",
+       "g": "released",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미국의",
+       "l": "미국",
+       "g": "the US's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "큰",
+       "l": "크다",
+       "g": "big",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "118위를",
+       "l": "118위",
+       "g": "118th place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "got (did)",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "데뷔한",
+       "l": "데뷔하다",
+       "g": "that debuted",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "중에서",
+       "l": "중",
+       "g": "among",
+       "n": "에서 = from, among"
+      },
+      " ",
+      {
+       "w": "처음입니다",
+       "l": "처음",
+       "g": "is the first",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      "."
+     ],
+     "en": "On November 10, it released a new album. This album reached No. 118 on a big US album chart. It is the first among K-pop groups that debuted this year."
+    },
+    {
+     "tokens": [
+      {
+       "w": "롱샷은",
+       "l": "롱샷",
+       "g": "Longshot (group name)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "한국",
+       "l": "한국",
+       "g": "Korean"
+      },
+      " ",
+      {
+       "w": "회사",
+       "l": "회사",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "카카오엔터테인먼트와",
+       "l": "카카오엔터테인먼트",
+       "g": "Kakao Entertainment and",
+       "n": "와 = and"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "US"
+      },
+      " ",
+      {
+       "w": "회사",
+       "l": "회사",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "AMG의",
+       "l": "AMG",
+       "g": "AMG's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "프로젝트에",
+       "l": "프로젝트",
+       "g": "project",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "먼저",
+       "l": "먼저",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "참여했습니다",
+       "l": "참여하다",
+       "g": "took part",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "회사는",
+       "l": "회사",
+       "g": "companies",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "미국에서",
+       "l": "미국",
+       "g": "in the US",
+       "n": "에서 = in"
+      },
+      " ",
+      {
+       "w": "롱샷을",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "알리고",
+       "l": "알리다",
+       "g": "making known",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "is (doing)",
+       "n": "-고 있다 = ongoing action"
+      },
+      "."
+     ],
+     "en": "Longshot was the first to join a new project of the Korean company Kakao Entertainment and the US company AMG. The two companies are promoting Longshot in the US."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "롱샷은 몇 명으로 이루어진 그룹입니까?",
+     "q_en": "How many members does Longshot have?",
+     "options": [
+      "두 명",
+      "네 명",
+      "여덟 명"
+     ],
+     "options_en": [
+      "Two",
+      "Four",
+      "Eight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "롱샷의 새 앨범은 몇 위를 했습니까?",
+     "q_en": "What rank did the new album get?",
+     "options": [
+      "1위",
+      "18위",
+      "118위"
+     ],
+     "options_en": [
+      "1st",
+      "18th",
+      "118th"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "롱샷은 어느 회사들의 프로젝트에 참여했습니까?",
+     "q_en": "Whose project did Longshot join?",
+     "options": [
+      "카카오엔터테인먼트와 AMG",
+      "삼성과 애플",
+      "한국과 일본 방송사"
+     ],
+     "options_en": [
+      "Kakao Entertainment and AMG",
+      "Samsung and Apple",
+      "Korean and Japanese broadcasters"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "데뷔",
+      "l": "데뷔",
+      "g": "debut"
+     },
+     " ",
+     {
+      "w": "1년도",
+      "l": "1년",
+      "g": "one year, even",
+      "n": "도 = even, also"
+     },
+     " ",
+     {
+      "w": "안",
+      "l": "안",
+      "g": "not"
+     },
+     " ",
+     {
+      "w": "된",
+      "l": "되다",
+      "g": "that has been",
+      "n": "-ㄴ = past modifier"
+     },
+     " ",
+     {
+      "w": "롱샷",
+      "l": "롱샷",
+      "g": "Longshot"
+     },
+     ",",
+     " ",
+     {
+      "w": "빌보드",
+      "l": "빌보드",
+      "g": "Billboard"
+     },
+     " ",
+     {
+      "w": "200",
+      "l": "200",
+      "g": "200"
+     },
+     " ",
+     {
+      "w": "진입",
+      "l": "진입",
+      "g": "entry"
+     }
+    ],
+    "en": "Longshot, not yet one year since debut, enters the Billboard 200"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "4인조",
+       "l": "4인조",
+       "g": "four-member"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "롱샷이",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "10일",
+       "l": "10일",
+       "g": "the 10th"
+      },
+      " ",
+      {
+       "w": "발표한",
+       "l": "발표하다",
+       "g": "that was released",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "EP",
+       "l": "EP",
+       "g": "EP (mini album)"
+      },
+      " ",
+      {
+       "w": "S.W.I.S.H.로",
+       "l": "S.W.I.S.H.",
+       "g": "S.W.I.S.H. (EP title)",
+       "n": "로 = with, by"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "the US"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "118위에",
+       "l": "118위",
+       "g": "118th place",
+       "n": "에 = at, to"
+      },
+      " ",
+      {
+       "w": "올랐습니다",
+       "l": "오르다",
+       "g": "rose, entered",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200은",
+       "l": "200",
+       "g": "200",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미국의",
+       "l": "미국",
+       "g": "the US's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "대표적인",
+       "l": "대표적",
+       "g": "representative",
+       "n": "-인 = that is"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "차트입니다",
+       "l": "차트",
+       "g": "is a chart",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      ".",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "데뷔한",
+       "l": "데뷔하다",
+       "g": "that debuted",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "groups"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "차트에",
+       "l": "차트",
+       "g": "on chart",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "오른",
+       "l": "오르다",
+       "g": "that entered",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "것은",
+       "l": "것",
+       "g": "the thing",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "롱샷이",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "처음입니다",
+       "l": "처음",
+       "g": "is the first",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      "."
+     ],
+     "en": "The four-member group Longshot reached No. 118 on the US Billboard 200 with its EP S.W.I.S.H., released on November 10. The Billboard 200 is the main US album chart. Longshot is the first K-pop group that debuted this year to appear on it."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "월드",
+       "l": "월드",
+       "g": "World"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "Albums"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = on"
+      },
+      " ",
+      {
+       "w": "3위",
+       "l": "3위",
+       "g": "3rd place"
+      },
+      ",",
+      " ",
+      {
+       "w": "톱",
+       "l": "톱",
+       "g": "Top"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "Album"
+      },
+      " ",
+      {
+       "w": "세일즈",
+       "l": "세일즈",
+       "g": "Sales"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = on"
+      },
+      " ",
+      {
+       "w": "7위도",
+       "l": "7위",
+       "g": "7th place, too",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "기록했습니다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "보도에",
+       "l": "보도",
+       "g": "the reports",
+       "n": "에 = in, to"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-(으)면 = if, according to"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "38만으로",
+       "l": "38만",
+       "g": "380,000",
+       "n": "으로 = at, with"
+      },
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "EP의",
+       "l": "EP",
+       "g": "EP's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "여덟",
+       "l": "여덟",
+       "g": "eight"
+      },
+      " ",
+      {
+       "w": "배",
+       "l": "배",
+       "g": "times (as much)"
+      },
+      " ",
+      {
+       "w": "정도입니다",
+       "l": "정도",
+       "g": "is about",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      "."
+     ],
+     "en": "The album also reached No. 3 on Billboard's World Albums chart and No. 7 on its Top Album Sales chart. According to reports, first-week sales were about 380,000, roughly eight times those of the debut EP."
+    },
+    {
+     "tokens": [
+      {
+       "w": "롱샷은",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "카카오엔터테인먼트와",
+       "l": "카카오엔터테인먼트",
+       "g": "Kakao Entertainment and",
+       "n": "와 = and"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "US"
+      },
+      " ",
+      {
+       "w": "아틀란틱",
+       "l": "아틀란틱",
+       "g": "Atlantic"
+      },
+      " ",
+      {
+       "w": "뮤직",
+       "l": "뮤직",
+       "g": "Music"
+      },
+      " ",
+      {
+       "w": "그룹(AMG)이",
+       "l": "그룹",
+       "g": "Group (AMG)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "함께",
+       "l": "함께",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "시작한",
+       "l": "시작하다",
+       "g": "that started",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "글로벌",
+       "l": "글로벌",
+       "g": "global"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "프로젝트의",
+       "l": "프로젝트",
+       "g": "project's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "-th (ordinal)"
+      },
+      " ",
+      {
+       "w": "주자입니다",
+       "l": "주자",
+       "g": "is the runner (first one out)",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      ".",
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "회사는",
+       "l": "회사",
+       "g": "companies",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지나다",
+       "g": "last (past)",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "협업에",
+       "l": "협업",
+       "g": "collaboration",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "합의했고",
+       "l": "합의하다",
+       "g": "agreed, and",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "진입은",
+       "l": "진입",
+       "g": "entry",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "달",
+       "l": "달",
+       "g": "month"
+      },
+      " ",
+      {
+       "w": "뒤에",
+       "l": "뒤",
+       "g": "after",
+       "n": "에 = at, in"
+      },
+      " ",
+      {
+       "w": "나왔습니다",
+       "l": "나오다",
+       "g": "came out, happened",
+       "n": "-았"
+      },
+      "."
+     ],
+     "en": "Longshot is the first act in the global K-pop project started by Kakao Entertainment and the US company Atlantic Music Group (AMG). The two companies agreed on the collaboration last October, and the chart entry came about a month later."
+    },
+    {
+     "tokens": [
+      {
+       "w": "카카오엔터는",
+       "l": "카카오엔터",
+       "g": "Kakao Entertainment",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "음악",
+       "l": "음악",
+       "g": "music"
+      },
+      " ",
+      {
+       "w": "기획과",
+       "l": "기획",
+       "g": "planning and",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "제작",
+       "l": "제작",
+       "g": "production"
+      },
+      ",",
+      " ",
+      {
+       "w": "아티스트",
+       "l": "아티스트",
+       "g": "artist"
+      },
+      " ",
+      {
+       "w": "브랜딩을",
+       "l": "브랜딩",
+       "g": "branding",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "맡고",
+       "l": "맡다",
+       "g": "takes charge of",
+       "n": "-고 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "AMG는",
+       "l": "AMG",
+       "g": "AMG",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "북미",
+       "l": "북미",
+       "g": "North America"
+      },
+      " ",
+      {
+       "w": "유통과",
+       "l": "유통",
+       "g": "distribution and",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "현지",
+       "l": "현지",
+       "g": "local"
+      },
+      " ",
+      {
+       "w": "홍보를",
+       "l": "홍보",
+       "g": "promotion",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "맡습니다",
+       "l": "맡다",
+       "g": "takes charge of",
+       "n": "-ㅂ니다 = formal present"
+      },
+      ".",
+      " ",
+      {
+       "w": "롱샷의",
+       "l": "롱샷",
+       "g": "Longshot's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "소속사는",
+       "l": "소속사",
+       "g": "agency",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "모어비전입니다",
+       "l": "모어비전",
+       "g": "is Morevision",
+       "n": "이다 + -ㅂ니다 = formal 'is'"
+      },
+      "."
+     ],
+     "en": "Kakao Entertainment handles music planning, production and artist branding, while AMG handles North American distribution and local promotion. Longshot's agency is Morevision."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "롱샷은 올해 몇 월에 데뷔했습니까?",
+     "q_en": "What month did Longshot debut in?",
+     "options": [
+      "1월",
+      "6월",
+      "10월"
+     ],
+     "options_en": [
+      "January",
+      "June",
+      "October"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "롱샷은 이번에 무엇을 처음으로 했습니까?",
+     "q_en": "What did Longshot do for the first time among 2026 debuts?",
+     "options": [
+      "올해 데뷔한 케이팝 그룹 중 빌보드 200에 오른 것",
+      "콘서트를 연 것",
+      "미국에 간 것"
+     ],
+     "options_en": [
+      "Entered the Billboard 200 among K-pop groups that debuted this year",
+      "Held a concert",
+      "Went to the US"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "AMG는 어디에서의 유통을 맡습니까?",
+     "q_en": "Where does AMG handle distribution?",
+     "options": [
+      "아시아",
+      "북미",
+      "유럽"
+     ],
+     "options_en": [
+      "Asia",
+      "North America",
+      "Europe"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "첫 주 판매량은 데뷔 EP의 몇 배입니까?",
+     "q_en": "How many times the debut EP were first-week sales?",
+     "options": [
+      "약 두 배",
+      "약 여덟 배",
+      "약 백 배"
+     ],
+     "options_en": [
+      "About 2 times",
+      "About 8 times",
+      "About 100 times"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "데뷔",
+      "l": "데뷔",
+      "g": "debut"
+     },
+     " ",
+     {
+      "w": "1년",
+      "l": "1년",
+      "g": "one year"
+     },
+     " ",
+     {
+      "w": "안",
+      "l": "안",
+      "g": "not"
+     },
+     " ",
+     {
+      "w": "된",
+      "l": "되다",
+      "g": "that has passed",
+      "n": "-ㄴ = past modifier"
+     },
+     " ",
+     {
+      "w": "롱샷",
+      "l": "롱샷",
+      "g": "Longshot"
+     },
+     ",",
+     " ",
+     {
+      "w": "빌보드",
+      "l": "빌보드",
+      "g": "Billboard"
+     },
+     " ",
+     {
+      "w": "200",
+      "l": "200",
+      "g": "200"
+     },
+     " ",
+     {
+      "w": "진입",
+      "l": "진입",
+      "g": "entry"
+     },
+     ",",
+     " ",
+     {
+      "w": "카카오엔터·AMG",
+      "l": "카카오엔터·AMG",
+      "g": "Kakao Entertainment and AMG"
+     },
+     " ",
+     {
+      "w": "협업",
+      "l": "협업",
+      "g": "collaboration"
+     },
+     " ",
+     {
+      "w": "첫",
+      "l": "첫",
+      "g": "first"
+     },
+     " ",
+     {
+      "w": "성과",
+      "l": "성과",
+      "g": "result"
+     }
+    ],
+    "en": "Longshot, less than a year after debut, enters the Billboard 200: first result of the Kakao Entertainment-AMG collaboration"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "1월",
+       "l": "1월",
+       "g": "January"
+      },
+      " ",
+      {
+       "w": "데뷔한",
+       "l": "데뷔하다",
+       "g": "that debuted",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "4인조",
+       "l": "4인조",
+       "g": "four-member"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "롱샷이",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지나다",
+       "g": "last (past)",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "10일",
+       "l": "10일",
+       "g": "the 10th"
+      },
+      " ",
+      {
+       "w": "발매한",
+       "l": "발매하다",
+       "g": "that was released",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "EP",
+       "l": "EP",
+       "g": "EP (mini album)"
+      },
+      " ",
+      {
+       "w": "S.W.I.S.H.로",
+       "l": "S.W.I.S.H.",
+       "g": "S.W.I.S.H. (EP title)",
+       "n": "로 = with, by"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "the US"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "차트에",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "118위로",
+       "l": "118위",
+       "g": "at 118th place",
+       "n": "로 = as, at"
+      },
+      " ",
+      {
+       "w": "진입했다",
+       "l": "진입하다",
+       "g": "entered",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "28일",
+       "l": "28일",
+       "g": "the 28th"
+      },
+      " ",
+      {
+       "w": "자",
+       "l": "자",
+       "g": "dated"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "기준이며",
+       "l": "기준",
+       "g": "is based on, and",
+       "n": "이다 + -(으)며 = is, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "데뷔한",
+       "l": "데뷔하다",
+       "g": "that debuted",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "그룹으로는",
+       "l": "그룹",
+       "g": "as a group",
+       "n": "으로는 = as (contrast)"
+      },
+      " ",
+      {
+       "w": "유일하게",
+       "l": "유일하다",
+       "g": "as the only one",
+       "n": "-게 = adverb ending"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "차트에",
+       "l": "차트",
+       "g": "on chart",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "이름을",
+       "l": "이름",
+       "g": "name",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "올렸다",
+       "l": "올리다",
+       "g": "put up (listed)",
+       "n": "-았"
+      },
+      "."
+     ],
+     "en": "Longshot, a four-member group that debuted in January, entered the US Billboard 200 at No. 118 with its EP S.W.I.S.H., released on the 10th. This is based on the chart dated November 28, and it was the only K-pop group debuting this year to make the chart."
+    },
+    {
+     "tokens": [
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "월드",
+       "l": "월드",
+       "g": "World"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "Albums"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "3위",
+       "l": "3위",
+       "g": "3rd place"
+      },
+      ",",
+      " ",
+      {
+       "w": "톱",
+       "l": "톱",
+       "g": "Top"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "Album"
+      },
+      " ",
+      {
+       "w": "세일즈",
+       "l": "세일즈",
+       "g": "Sales"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "7위에",
+       "l": "7위",
+       "g": "7th place",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "올랐다",
+       "l": "오르다",
+       "g": "rose, reached",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "보도에",
+       "l": "보도",
+       "g": "reports",
+       "n": "에 = in, to"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-(으)면 = if, according to"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "38만으로",
+       "l": "38만",
+       "g": "380,000",
+       "n": "으로 = at, with"
+      },
+      ",",
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "EP의",
+       "l": "EP",
+       "g": "EP's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "8배에",
+       "l": "8배",
+       "g": "eight times",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "이른다",
+       "l": "이르다",
+       "g": "reaches",
+       "n": "-ㄴ다 = plain present"
+      },
+      "."
+     ],
+     "en": "The same album reached No. 3 on the World Albums chart and No. 7 on the Top Album Sales chart. According to reports, first-week sales were about 380,000, around eight times those of the debut EP."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이번",
+       "l": "이번",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "성과는",
+       "l": "성과",
+       "g": "result",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "카카오엔터테인먼트와",
+       "l": "카카오엔터테인먼트",
+       "g": "Kakao Entertainment and",
+       "n": "와 = and"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "US"
+      },
+      " ",
+      {
+       "w": "아틀란틱",
+       "l": "아틀란틱",
+       "g": "Atlantic"
+      },
+      " ",
+      {
+       "w": "뮤직",
+       "l": "뮤직",
+       "g": "Music"
+      },
+      " ",
+      {
+       "w": "그룹(AMG)이",
+       "l": "그룹",
+       "g": "Group (AMG)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "추진하는",
+       "l": "추진하다",
+       "g": "that is promoting",
+       "n": "-는 = present modifier"
+      },
+      " ",
+      {
+       "w": "글로벌",
+       "l": "글로벌",
+       "g": "global"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "슈퍼",
+       "l": "슈퍼",
+       "g": "super"
+      },
+      " ",
+      {
+       "w": "IP",
+       "l": "IP",
+       "g": "IP (intellectual property)"
+      },
+      " ",
+      {
+       "w": "프로젝트의",
+       "l": "프로젝트",
+       "g": "project's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "가시적",
+       "l": "가시적",
+       "g": "visible"
+      },
+      " ",
+      {
+       "w": "결과로",
+       "l": "결과",
+       "g": "result",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "평가된다",
+       "l": "평가되다",
+       "g": "is assessed",
+       "n": "-ㄴ다 = plain present"
+      },
+      ".",
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "회사는",
+       "l": "회사",
+       "g": "companies",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지나다",
+       "g": "last (past)",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "협업에",
+       "l": "협업",
+       "g": "collaboration",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "합의했으며",
+       "l": "합의하다",
+       "g": "agreed, and",
+       "n": "-(으)며 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "롱샷이",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "참여한",
+       "l": "참여하다",
+       "g": "that took part",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "아티스트다",
+       "l": "아티스트",
+       "g": "is the artist",
+       "n": "이다 = to be; -다 = plain ending"
+      },
+      "."
+     ],
+     "en": "The result is seen as the first visible outcome of the global K-pop super IP project run by Kakao Entertainment and the US company Atlantic Music Group (AMG). The two companies agreed on the partnership last October, and Longshot is the first artist to take part."
+    },
+    {
+     "tokens": [
+      {
+       "w": "한국경제는",
+       "l": "한국경제",
+       "g": "Hankyung (Korea Economic Daily)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "협업을",
+       "l": "협업",
+       "g": "collaboration",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "완성된",
+       "l": "완성되다",
+       "g": "finished",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "음악을",
+       "l": "음악",
+       "g": "music",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "해외에",
+       "l": "해외",
+       "g": "overseas",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "유통하는",
+       "l": "유통하다",
+       "g": "distributing",
+       "n": "-는 = present modifier"
+      },
+      " ",
+      {
+       "w": "데",
+       "l": "데",
+       "g": "point, matter"
+      },
+      " ",
+      {
+       "w": "그치지",
+       "l": "그치다",
+       "g": "stop at",
+       "n": "-지 않다 = negation"
+      },
+      " ",
+      {
+       "w": "않고",
+       "l": "않다",
+       "g": "not",
+       "n": "-고 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "아티스트",
+       "l": "아티스트",
+       "g": "artist"
+      },
+      " ",
+      {
+       "w": "기획",
+       "l": "기획",
+       "g": "planning"
+      },
+      " ",
+      {
+       "w": "초기부터",
+       "l": "초기",
+       "g": "early stage",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "현지",
+       "l": "현지",
+       "g": "local"
+      },
+      " ",
+      {
+       "w": "파트너와",
+       "l": "파트너",
+       "g": "partner",
+       "n": "와 = with"
+      },
+      " ",
+      {
+       "w": "전략을",
+       "l": "전략",
+       "g": "strategy",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "함께",
+       "l": "함께",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "짜는",
+       "l": "짜다",
+       "g": "devise",
+       "n": "-는 = present modifier"
+      },
+      " ",
+      {
+       "w": "새로운",
+       "l": "새롭다",
+       "g": "new",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "모델이라고",
+       "l": "모델",
+       "g": "model",
+       "n": "이라고 = quoting 'is'"
+      },
+      " ",
+      {
+       "w": "설명했다",
+       "l": "설명하다",
+       "g": "explained",
+       "n": "-았"
+      },
+      ".",
+      " ",
+      {
+       "w": "카카오엔터는",
+       "l": "카카오엔터",
+       "g": "Kakao Entertainment",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "음악",
+       "l": "음악",
+       "g": "music"
+      },
+      " ",
+      {
+       "w": "기획·제작",
+       "l": "기획·제작",
+       "g": "planning and production"
+      },
+      ",",
+      " ",
+      {
+       "w": "브랜딩",
+       "l": "브랜딩",
+       "g": "branding"
+      },
+      ",",
+      " ",
+      {
+       "w": "글로벌",
+       "l": "글로벌",
+       "g": "global"
+      },
+      " ",
+      {
+       "w": "유통을",
+       "l": "유통",
+       "g": "distribution",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "맡고",
+       "l": "맡다",
+       "g": "takes charge of",
+       "n": "-고 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "AMG는",
+       "l": "AMG",
+       "g": "AMG",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "북미",
+       "l": "북미",
+       "g": "North America"
+      },
+      " ",
+      {
+       "w": "유통망과",
+       "l": "유통망",
+       "g": "distribution network and",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "힙합·R&B",
+       "l": "힙합·R&B",
+       "g": "hip-hop and R&B"
+      },
+      " ",
+      {
+       "w": "역량을",
+       "l": "역량",
+       "g": "capability",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "제공한다",
+       "l": "제공하다",
+       "g": "provides",
+       "n": "-ㄴ다 = plain present"
+      },
+      "."
+     ],
+     "en": "Hankyung explained that the collaboration goes beyond distributing finished music overseas and is a new model in which strategy is designed with local partners from the artist's earliest planning stage. Kakao Entertainment handles music planning and production, branding and global distribution, while AMG provides its North American distribution network and hip-hop and R&B know-how."
+    },
+    {
+     "tokens": [
+      {
+       "w": "롱샷은",
+       "l": "롱샷",
+       "g": "Longshot",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "모어비전",
+       "l": "모어비전",
+       "g": "Morevision"
+      },
+      " ",
+      {
+       "w": "소속으로",
+       "l": "소속",
+       "g": "affiliation",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "힙합과",
+       "l": "힙합",
+       "g": "hip-hop and",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "R&B를",
+       "l": "R&B",
+       "g": "R&B",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "기반으로",
+       "l": "기반",
+       "g": "base",
+       "n": "으로 = on the basis of"
+      },
+      " ",
+      {
+       "w": "한다",
+       "l": "하다",
+       "g": "does (works)",
+       "n": "-ㄴ다 = plain present"
+      },
+      ".",
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "10개월여",
+       "l": "10개월여",
+       "g": "about ten months"
+      },
+      " ",
+      {
+       "w": "만에",
+       "l": "만",
+       "g": "after, within",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "스포티파이",
+       "l": "스포티파이",
+       "g": "Spotify"
+      },
+      " ",
+      {
+       "w": "누적",
+       "l": "누적",
+       "g": "cumulative"
+      },
+      " ",
+      {
+       "w": "스트리밍",
+       "l": "스트리밍",
+       "g": "streams"
+      },
+      " ",
+      {
+       "w": "4억",
+       "l": "4억",
+       "g": "400 million"
+      },
+      " ",
+      {
+       "w": "회를",
+       "l": "회",
+       "g": "times",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "넘겼다는",
+       "l": "넘기다",
+       "g": "passed",
+       "n": "-았"
+      },
+      " ",
+      {
+       "w": "보도도",
+       "l": "보도",
+       "g": "report, too",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있다",
+       "l": "있다",
+       "g": "there is",
+       "n": "-다 = plain ending"
+      },
+      "."
+     ],
+     "en": "Longshot is part of the agency Morevision and works in hip-hop and R&B. There are also reports that it passed 400 million cumulative Spotify streams within about ten months of debut."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "롱샷이 빌보드 200에서 기록한 순위는?",
+     "q_en": "What rank did Longshot get on the Billboard 200?",
+     "options": [
+      "18위",
+      "118위",
+      "200위"
+     ],
+     "options_en": [
+      "18th",
+      "118th",
+      "200th"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이번 성과는 어떤 프로젝트의 첫 결과인가?",
+     "q_en": "The result is the first outcome of which project?",
+     "options": [
+      "카카오엔터와 AMG의 글로벌 케이팝 프로젝트",
+      "빌보드의 신인상",
+      "스포티파이의 시상식"
+     ],
+     "options_en": [
+      "The Kakao Entertainment and AMG global K-pop project",
+      "A Billboard rookie award",
+      "A Spotify award show"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "기사가 설명한 협업의 특징은?",
+     "q_en": "What feature of the collaboration did the article describe?",
+     "options": [
+      "완성된 음악만 해외에 유통한다",
+      "기획 초기부터 현지 파트너와 전략을 짠다",
+      "공연만 함께 연다"
+     ],
+     "options_en": [
+      "Only finished music is distributed overseas",
+      "Strategy is made with local partners from early planning",
+      "They only hold concerts together"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "AMG가 제공하는 것으로 언급된 것은?",
+     "q_en": "What is AMG mentioned as providing?",
+     "options": [
+      "북미 유통망",
+      "한국 방송 출연",
+      "의상 제작"
+     ],
+     "options_en": [
+      "North American distribution network",
+      "Korean TV appearances",
+      "Costume making"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

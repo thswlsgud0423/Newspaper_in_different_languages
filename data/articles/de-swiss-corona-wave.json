@@ -1,0 +1,3162 @@
+{
+ "id": "de-swiss-corona-wave",
+ "lang": "de",
+ "date": "2026-12-02",
+ "topic": "society",
+ "title_en": "Swiss Covid wave tops last season's peak as flu wave looms",
+ "sources": [
+  {
+   "name": "SRF",
+   "url": "https://www.srf.ch/news/schweiz/grippewelle-corona-welle-uebertrifft-den-hoechststand-der-vergangenen-saison"
+  },
+  {
+   "name": "nau.ch (Keystone-SDA)",
+   "url": "https://www.nau.ch/news/schweiz/corona-welle-ubertrifft-bereits-vorjahres-hochststand-67209785"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Mehr",
+      "l": "mehr",
+      "g": "more"
+     },
+     " ",
+     {
+      "w": "Corona-Fälle",
+      "l": "der Corona-Fall",
+      "g": "Covid cases",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "der",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Schweiz",
+      "l": "die Schweiz",
+      "g": "Switzerland"
+     }
+    ],
+    "en": "More Covid cases in Switzerland"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schweiz",
+       "l": "die Schweiz",
+       "g": "Switzerland"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "geben",
+       "g": "(es gibt: there are)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "at the"
+      },
+      " ",
+      {
+       "w": "Moment",
+       "l": "der Moment",
+       "g": "moment"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Corona-Fälle",
+       "l": "der Corona-Fall",
+       "g": "Covid cases",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "schlimmsten",
+       "l": "schlimm",
+       "g": "worst"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Winters",
+       "l": "der Winter",
+       "g": "of the winter"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bundesamt",
+       "l": "das Bundesamt",
+       "g": "federal office"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Gesundheit",
+       "l": "die Gesundheit",
+       "g": "health"
+      },
+      " ",
+      {
+       "w": "mitgeteilt",
+       "l": "mitteilen",
+       "g": "announced"
+      },
+      "."
+     ],
+     "en": "In Switzerland there are many Covid cases at the moment. There are more than in the worst week of last winter. The Federal Office of Public Health has announced this."
+    },
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "gab",
+       "l": "geben",
+       "g": "(es gab: there were)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "639",
+       "l": "639",
+       "g": "639"
+      },
+      " ",
+      {
+       "w": "Fälle",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "davor",
+       "l": "davor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "waren",
+       "l": "sein",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "677",
+       "l": "677",
+       "g": "677"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "davor",
+       "l": "davor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "war",
+       "l": "sein",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "höchste",
+       "l": "hoch",
+       "g": "highest"
+      },
+      " ",
+      {
+       "w": "Wert",
+       "l": "der Wert",
+       "g": "value"
+      },
+      " ",
+      {
+       "w": "634",
+       "l": "634",
+       "g": "634"
+      },
+      "."
+     ],
+     "en": "Last week there were 639 cases. In the week before it was 677. In the year before, the highest value was 634."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Bald",
+       "l": "bald",
+       "g": "soon"
+      },
+      " ",
+      {
+       "w": "kommt",
+       "l": "kommen",
+       "g": "comes"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Grippe",
+       "l": "die Grippe",
+       "g": "flu"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "gab",
+       "l": "geben",
+       "g": "(es gab: there were)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "211",
+       "l": "211",
+       "g": "211"
+      },
+      " ",
+      {
+       "w": "Grippe-Fälle",
+       "l": "der Grippe-Fall",
+       "g": "flu cases",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "weniger",
+       "l": "weniger",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Corona",
+       "l": "Corona",
+       "g": "Covid"
+      },
+      "."
+     ],
+     "en": "The flu is also coming soon. In one week there were already 211 flu cases. That is fewer than with Covid."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "hohen",
+       "l": "hoch",
+       "g": "high"
+      },
+      " ",
+      {
+       "w": "Risiko",
+       "l": "das Risiko",
+       "g": "risk"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are to"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "impfen",
+       "l": "impfen",
+       "g": "(impfen lassen: get vaccinated)"
+      },
+      " ",
+      {
+       "w": "lassen",
+       "l": "lassen",
+       "g": "(impfen lassen: get vaccinated)"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "empfiehlt",
+       "l": "empfehlen",
+       "g": "recommends"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bund",
+       "l": "der Bund",
+       "g": "federal government"
+      },
+      "."
+     ],
+     "en": "People at high risk should get vaccinated. The federal government recommends this."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viele Corona-Fälle gab es in der letzten Woche?",
+     "q_en": "How many Covid cases were there last week?",
+     "options": [
+      "639",
+      "677",
+      "211"
+     ],
+     "options_en": [
+      "639",
+      "677",
+      "211"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was kommt bald in die Schweiz?",
+     "q_en": "What is coming to Switzerland soon?",
+     "options": [
+      "die Grippewelle",
+      "ein Sturm",
+      "ein Streik"
+     ],
+     "options_en": [
+      "the flu wave",
+      "a storm",
+      "a strike"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wer sollte sich impfen lassen?",
+     "q_en": "Who should get vaccinated?",
+     "options": [
+      "Menschen mit hohem Risiko",
+      "nur Kinder",
+      "niemand"
+     ],
+     "options_en": [
+      "people at high risk",
+      "only children",
+      "nobody"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Corona-Welle",
+      "l": "die Corona-Welle",
+      "g": "Covid wave"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "der",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Schweiz",
+      "l": "die Schweiz",
+      "g": "Switzerland"
+     },
+     " ",
+     {
+      "w": "übertrifft",
+      "l": "übertreffen",
+      "g": "exceeds"
+     },
+     " ",
+     {
+      "w": "den",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Höchststand",
+      "l": "der Höchststand",
+      "g": "peak"
+     },
+     " ",
+     {
+      "w": "des",
+      "l": "der",
+      "g": "of the"
+     },
+     " ",
+     {
+      "w": "Vorjahres",
+      "l": "das Vorjahr",
+      "g": "of the previous year"
+     }
+    ],
+    "en": "Covid wave in Switzerland exceeds last year's peak"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schweiz",
+       "l": "die Schweiz",
+       "g": "Switzerland"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Corona-Welle",
+       "l": "die Corona-Welle",
+       "g": "Covid wave"
+      },
+      " ",
+      {
+       "w": "bereits",
+       "l": "bereits",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Höchststand",
+       "l": "der Höchststand",
+       "g": "peak"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "vergangenen",
+       "l": "vergangen",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Saison",
+       "l": "die Saison",
+       "g": "season"
+      },
+      " ",
+      {
+       "w": "überschritten",
+       "l": "überschreiten",
+       "g": "exceeded"
+      },
+      ". ",
+      {
+       "w": "Nach",
+       "l": "nach",
+       "g": "according to"
+      },
+      " ",
+      {
+       "w": "Daten",
+       "l": "die Daten",
+       "g": "data",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Bundesamts",
+       "l": "das Bundesamt",
+       "g": "of the federal office"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Gesundheit",
+       "l": "die Gesundheit",
+       "g": "health"
+      },
+      " (",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      ") ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "639",
+       "l": "639",
+       "g": "639"
+      },
+      " ",
+      {
+       "w": "Fälle",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "gemeldet",
+       "l": "melden",
+       "g": "reported"
+      },
+      ", ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "davor",
+       "l": "davor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "sogar",
+       "l": "sogar",
+       "g": "even"
+      },
+      " ",
+      {
+       "w": "677",
+       "l": "677",
+       "g": "677"
+      },
+      ". ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Höchstwert",
+       "l": "der Höchstwert",
+       "g": "peak value"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Saison",
+       "l": "die Saison",
+       "g": "season"
+      },
+      " ",
+      {
+       "w": "lag",
+       "l": "liegen",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "634",
+       "l": "634",
+       "g": "634"
+      },
+      " ",
+      {
+       "w": "Fällen",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      "."
+     ],
+     "en": "In Switzerland the Covid wave has already exceeded the peak of the last season. According to data from the Federal Office of Public Health (BAG), 639 cases were reported last week and as many as 677 in the week before. The peak value of the last season was 634 cases."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      " ",
+      {
+       "w": "sieht",
+       "l": "sehen",
+       "g": "sees"
+      },
+      " ",
+      {
+       "w": "keine",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Hinweise",
+       "l": "der Hinweis",
+       "g": "signs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "darauf",
+       "l": "darauf",
+       "g": "(of this)"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Welle",
+       "l": "die Welle",
+       "g": "wave"
+      },
+      " ",
+      {
+       "w": "ihren",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Höhepunkt",
+       "l": "der Höhepunkt",
+       "g": "peak"
+      },
+      " ",
+      {
+       "w": "schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "erreicht",
+       "l": "erreichen",
+       "g": "reached"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Abwasser",
+       "l": "das Abwasser",
+       "g": "wastewater"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Untergruppen",
+       "l": "die Untergruppe",
+       "g": "sublineages",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Omikron-Virus",
+       "l": "das Omikron-Virus",
+       "g": "Omicron virus"
+      },
+      " ",
+      {
+       "w": "entdeckt",
+       "l": "entdecken",
+       "g": "detected"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "davon",
+       "l": "davon",
+       "g": "of them"
+      },
+      " ",
+      {
+       "w": "sieht",
+       "l": "sehen",
+       "g": "sees"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Weltgesundheitsorganisation",
+       "l": "die Weltgesundheitsorganisation",
+       "g": "World Health Organization"
+      },
+      " ",
+      {
+       "w": "keine",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Hinweise",
+       "l": "der Hinweis",
+       "g": "signs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "schwerere",
+       "l": "schwer",
+       "g": "more severe"
+      },
+      " ",
+      {
+       "w": "Krankheitsverläufe",
+       "l": "der Krankheitsverlauf",
+       "g": "courses of illness",
+       "n": "plural"
+      },
+      "."
+     ],
+     "en": "The BAG sees no signs that the wave has already reached its peak. Two new sublineages of the Omicron virus were detected in wastewater. For one of them the World Health Organization sees no evidence of more severe courses of illness."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Zugleich",
+       "l": "zugleich",
+       "g": "at the same time"
+      },
+      " ",
+      {
+       "w": "steht",
+       "l": "bevorstehen",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Grippewelle",
+       "l": "die Grippewelle",
+       "g": "flu wave"
+      },
+      " ",
+      {
+       "w": "kurz",
+       "l": "kurz",
+       "g": "shortly"
+      },
+      " ",
+      {
+       "w": "bevor",
+       "l": "bevorstehen",
+       "g": "(part of bevorstehen)"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "211",
+       "l": "211",
+       "g": "211"
+      },
+      " ",
+      {
+       "w": "Grippefälle",
+       "l": "der Grippefall",
+       "g": "flu cases",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "gemeldet",
+       "l": "melden",
+       "g": "reported"
+      },
+      ", ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Drittel",
+       "l": "das Drittel",
+       "g": "third"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Corona-Fälle",
+       "l": "der Corona-Fall",
+       "g": "Covid cases",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      " ",
+      {
+       "w": "rechnet",
+       "l": "rechnen",
+       "g": "expects"
+      },
+      " ",
+      {
+       "w": "damit",
+       "l": "damit",
+       "g": "(rechnen damit: expects that)"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "beide",
+       "l": "beide",
+       "g": "both"
+      },
+      " ",
+      {
+       "w": "Wellen",
+       "l": "die Welle",
+       "g": "waves",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "überschneiden",
+       "l": "überschneiden",
+       "g": "overlap"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "könnte",
+       "l": "können",
+       "g": "could"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Gesundheitswesen",
+       "l": "das Gesundheitswesen",
+       "g": "health system"
+      },
+      " ",
+      {
+       "w": "zusätzlich",
+       "l": "zusätzlich",
+       "g": "additionally"
+      },
+      " ",
+      {
+       "w": "belasten",
+       "l": "belasten",
+       "g": "strain"
+      },
+      ", ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Beispiel",
+       "l": "das Beispiel",
+       "g": "example"
+      },
+      " ",
+      {
+       "w": "durch",
+       "l": "durch",
+       "g": "through"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Patienten",
+       "l": "der Patient",
+       "g": "patients",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "kranke",
+       "l": "krank",
+       "g": "sick"
+      },
+      " ",
+      {
+       "w": "Mitarbeitende",
+       "l": "der Mitarbeitende",
+       "g": "staff"
+      },
+      "."
+     ],
+     "en": "At the same time the flu wave is imminent. Last week 211 flu cases were reported, about a third of the Covid cases. The BAG expects the two waves to overlap. That could put additional strain on the health system, for example through more patients and sick staff."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bund",
+       "l": "der Bund",
+       "g": "federal government"
+      },
+      " ",
+      {
+       "w": "empfiehlt",
+       "l": "empfehlen",
+       "g": "recommends"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "hohen",
+       "l": "hoch",
+       "g": "high"
+      },
+      " ",
+      {
+       "w": "Risiko",
+       "l": "das Risiko",
+       "g": "risk"
+      },
+      ", ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "gegen",
+       "l": "gegen",
+       "g": "against"
+      },
+      " ",
+      {
+       "w": "Grippe",
+       "l": "die Grippe",
+       "g": "flu"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Covid-19",
+       "l": "Covid-19",
+       "g": "Covid-19"
+      },
+      " ",
+      {
+       "w": "impfen",
+       "l": "impfen",
+       "g": "(impfen lassen: get vaccinated)"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "(infinitive marker)"
+      },
+      " ",
+      {
+       "w": "lassen",
+       "l": "lassen",
+       "g": "(impfen lassen: get vaccinated)"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Virus",
+       "l": "das Virus",
+       "g": "virus"
+      },
+      " ",
+      {
+       "w": "RSV",
+       "l": "RSV",
+       "g": "RSV (respiratory virus)"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "dagegen",
+       "l": "dagegen",
+       "g": "by contrast"
+      },
+      " ",
+      {
+       "w": "bisher",
+       "l": "bisher",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "kaum",
+       "l": "kaum",
+       "g": "hardly"
+      },
+      " ",
+      {
+       "w": "verbreitet",
+       "l": "verbreitet",
+       "g": "widespread"
+      },
+      "."
+     ],
+     "en": "The federal government recommends that people at high risk get vaccinated against flu and Covid-19. The RSV virus, by contrast, is so far hardly widespread."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie hoch war der Höchstwert der letzten Saison?",
+     "q_en": "How high was the peak value of the last season?",
+     "options": [
+      "634 Fälle",
+      "677 Fälle",
+      "211 Fälle"
+     ],
+     "options_en": [
+      "634 cases",
+      "677 cases",
+      "211 cases"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wo wurden die neuen Untergruppen entdeckt?",
+     "q_en": "Where were the new sublineages detected?",
+     "options": [
+      "im Abwasser",
+      "in der Luft",
+      "in Lebensmitteln"
+     ],
+     "options_en": [
+      "in wastewater",
+      "in the air",
+      "in food"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was erwartet das BAG?",
+     "q_en": "What does the BAG expect?",
+     "options": [
+      "Die Wellen überschneiden sich.",
+      "Die Wellen enden sofort.",
+      "Es gibt keine Grippe."
+     ],
+     "options_en": [
+      "The waves overlap.",
+      "The waves end immediately.",
+      "There is no flu."
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Corona-Welle",
+      "l": "die Corona-Welle",
+      "g": "Covid wave"
+     },
+     " ",
+     {
+      "w": "übertrifft",
+      "l": "übertreffen",
+      "g": "exceeds"
+     },
+     " ",
+     {
+      "w": "Vorjahreshöhepunkt",
+      "l": "der Vorjahreshöhepunkt",
+      "g": "last year's peak"
+     },
+     ", ",
+     {
+      "w": "Grippewelle",
+      "l": "die Grippewelle",
+      "g": "flu wave"
+     },
+     " ",
+     {
+      "w": "steht",
+      "l": "bevorstehen",
+      "g": "is"
+     },
+     " ",
+     {
+      "w": "bevor",
+      "l": "bevorstehen",
+      "g": "(part of bevorstehen)"
+     }
+    ],
+    "en": "Covid wave tops last year's peak, flu wave imminent"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schweiz",
+       "l": "die Schweiz",
+       "g": "Switzerland"
+      },
+      " ",
+      {
+       "w": "erlebt",
+       "l": "erleben",
+       "g": "is experiencing"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "diesem",
+       "l": "dies-",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Winter",
+       "l": "der Winter",
+       "g": "winter"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "stärkere",
+       "l": "stark",
+       "g": "stronger"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "spätere",
+       "l": "spät",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "Corona-Welle",
+       "l": "die Corona-Welle",
+       "g": "Covid wave"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Vorjahr",
+       "l": "das Vorjahr",
+       "g": "previous year"
+      },
+      ". ",
+      {
+       "w": "Wie",
+       "l": "wie",
+       "g": "as"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "am",
+       "l": "an",
+       "g": "on the"
+      },
+      " ",
+      {
+       "w": "Mittwoch",
+       "l": "der Mittwoch",
+       "g": "Wednesday"
+      },
+      " ",
+      {
+       "w": "veröffentlichten",
+       "l": "veröffentlichen",
+       "g": "published"
+      },
+      " ",
+      {
+       "w": "Daten",
+       "l": "die Daten",
+       "g": "data",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Bundesamts",
+       "l": "das Bundesamt",
+       "g": "of the federal office"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Gesundheit",
+       "l": "die Gesundheit",
+       "g": "health"
+      },
+      " (",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      ") ",
+      {
+       "w": "hervorgeht",
+       "l": "hervorgehen",
+       "g": "is shown"
+      },
+      ", ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "vergangenen",
+       "l": "vergangen",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "639",
+       "l": "639",
+       "g": "639"
+      },
+      " ",
+      {
+       "w": "Fälle",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "gemeldet",
+       "l": "melden",
+       "g": "reported"
+      },
+      ", ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "zuvor",
+       "l": "zuvor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "677",
+       "l": "677",
+       "g": "677"
+      },
+      ". ",
+      {
+       "w": "Beide",
+       "l": "beide",
+       "g": "both"
+      },
+      " ",
+      {
+       "w": "Werte",
+       "l": "der Wert",
+       "g": "values",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "liegen",
+       "l": "liegen",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "above"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Höchststand",
+       "l": "der Höchststand",
+       "g": "peak"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "letzten",
+       "l": "letzt-",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Saison",
+       "l": "die Saison",
+       "g": "season"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "634",
+       "l": "634",
+       "g": "634"
+      },
+      " ",
+      {
+       "w": "Fällen",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Wegen",
+       "l": "wegen",
+       "g": "because of"
+      },
+      " ",
+      {
+       "w": "Meldeverzögerungen",
+       "l": "die Meldeverzögerung",
+       "g": "reporting delays",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "können",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "jüngsten",
+       "l": "jung",
+       "g": "latest"
+      },
+      " ",
+      {
+       "w": "Zahlen",
+       "l": "die Zahl",
+       "g": "figures",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "steigen",
+       "l": "steigen",
+       "g": "rise"
+      },
+      "."
+     ],
+     "en": "This winter Switzerland is experiencing a stronger and later Covid wave than last year. According to the data of the Federal Office of Public Health (BAG) published on Wednesday, 639 cases were reported last week and 677 in the week before. Both values are above the peak of the last season of 634 cases. Because of reporting delays the latest figures may still rise."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Hinweise",
+       "l": "der Hinweis",
+       "g": "signs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "darauf",
+       "l": "darauf",
+       "g": "(of this)"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Höhepunkt",
+       "l": "der Höhepunkt",
+       "g": "peak"
+      },
+      " ",
+      {
+       "w": "überschritten",
+       "l": "überschreiten",
+       "g": "passed"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      ", ",
+      {
+       "w": "gebe",
+       "l": "geben",
+       "g": "(there are, reported speech)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "bislang",
+       "l": "bislang",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      ", ",
+      {
+       "w": "teilte",
+       "l": "mitteilen",
+       "g": "announced"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mitteilen",
+       "g": "(part of mitteilen)"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Vorjahr",
+       "l": "das Vorjahr",
+       "g": "previous year"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Welle",
+       "l": "die Welle",
+       "g": "wave"
+      },
+      " ",
+      {
+       "w": "zwischen",
+       "l": "zwischen",
+       "g": "between"
+      },
+      " ",
+      {
+       "w": "Oktober",
+       "l": "der Oktober",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Dezember",
+       "l": "der Dezember",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Plateau",
+       "l": "das Plateau",
+       "g": "plateau"
+      },
+      " ",
+      {
+       "w": "erreicht",
+       "l": "erreichen",
+       "g": "reached"
+      },
+      ". ",
+      {
+       "w": "Einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "einzelnen",
+       "l": "einzeln",
+       "g": "single"
+      },
+      " ",
+      {
+       "w": "Grund",
+       "l": "der Grund",
+       "g": "reason"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "späteren",
+       "l": "spät",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "stärkeren",
+       "l": "stark",
+       "g": "stronger"
+      },
+      " ",
+      {
+       "w": "Verlauf",
+       "l": "der Verlauf",
+       "g": "course"
+      },
+      " ",
+      {
+       "w": "nennt",
+       "l": "nennen",
+       "g": "names"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Behörde",
+       "l": "die Behörde",
+       "g": "authority"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      "; ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Varianten",
+       "l": "die Variante",
+       "g": "variants",
+       "n": "plural"
+      },
+      ", ",
+      {
+       "w": "nachlassende",
+       "l": "nachlassend",
+       "g": "waning"
+      },
+      " ",
+      {
+       "w": "Immunität",
+       "l": "die Immunität",
+       "g": "immunity"
+      },
+      ", ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kontaktverhalten",
+       "l": "das Kontaktverhalten",
+       "g": "contact behaviour"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Wetter",
+       "l": "das Wetter",
+       "g": "weather"
+      },
+      " ",
+      {
+       "w": "spielten",
+       "l": "spielen",
+       "g": "play (a role)"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rolle",
+       "l": "die Rolle",
+       "g": "role"
+      },
+      "."
+     ],
+     "en": "There were no indications so far that the peak had been passed, the BAG announced. Last year the wave had reached a plateau between October and December. The authority names no single reason for the later and stronger course; new variants, waning immunity, contact behaviour and the weather play a role."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Abwasser",
+       "l": "das Abwasser",
+       "g": "wastewater"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "zudem",
+       "l": "zudem",
+       "g": "in addition"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Omikron-Untergruppen",
+       "l": "die Omikron-Untergruppe",
+       "g": "Omicron sublineages",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "nachgewiesen",
+       "l": "nachweisen",
+       "g": "detected"
+      },
+      ": ",
+      {
+       "w": "ST.1",
+       "l": "ST.1",
+       "g": "ST.1 (variant)"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "for, since"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Herbst",
+       "l": "der Herbst",
+       "g": "autumn"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "mehreren",
+       "l": "mehrere",
+       "g": "several"
+      },
+      " ",
+      {
+       "w": "europäischen",
+       "l": "europäisch",
+       "g": "European"
+      },
+      " ",
+      {
+       "w": "Ländern",
+       "l": "das Land",
+       "g": "countries",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "verbreitet",
+       "l": "sich verbreiten",
+       "g": "spreads"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "PJ.2.1",
+       "l": "PJ.2.1",
+       "g": "PJ.2.1 (variant)"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "zunehmend",
+       "l": "zunehmend",
+       "g": "increasingly"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Nordamerika",
+       "l": "Nordamerika",
+       "g": "North America"
+      },
+      " ",
+      {
+       "w": "kursiert",
+       "l": "kursieren",
+       "g": "circulates"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "PJ.2.1",
+       "l": "PJ.2.1",
+       "g": "PJ.2.1 (variant)"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "geben",
+       "g": "(es gibt: there is)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "laut",
+       "l": "laut",
+       "g": "according to"
+      },
+      " ",
+      {
+       "w": "Weltgesundheitsorganisation",
+       "l": "die Weltgesundheitsorganisation",
+       "g": "World Health Organization"
+      },
+      " ",
+      {
+       "w": "keine",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Hinweise",
+       "l": "der Hinweis",
+       "g": "signs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "schwerere",
+       "l": "schwer",
+       "g": "more severe"
+      },
+      " ",
+      {
+       "w": "Verläufe",
+       "l": "der Verlauf",
+       "g": "courses",
+       "n": "plural"
+      },
+      "; ",
+      {
+       "w": "ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Varianten",
+       "l": "die Variante",
+       "g": "variants",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "aktuellen",
+       "l": "aktuell",
+       "g": "current"
+      },
+      " ",
+      {
+       "w": "Trend",
+       "l": "der Trend",
+       "g": "trend"
+      },
+      " ",
+      {
+       "w": "antreiben",
+       "l": "antreiben",
+       "g": "drive"
+      },
+      ", ",
+      {
+       "w": "kann",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "yet"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "sagen",
+       "l": "sagen",
+       "g": "say"
+      },
+      "."
+     ],
+     "en": "In addition, two new Omicron sublineages were detected in wastewater: ST.1, which has been spreading in several European countries since autumn, and PJ.2.1, which is circulating increasingly in North America. According to the World Health Organization there is no evidence of more severe courses for PJ.2.1; whether the variants are driving the current trend, the BAG cannot yet say."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Parallel",
+       "l": "parallel",
+       "g": "in parallel"
+      },
+      " ",
+      {
+       "w": "dazu",
+       "l": "dazu",
+       "g": "to this"
+      },
+      " ",
+      {
+       "w": "steht",
+       "l": "bevorstehen",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Grippewelle",
+       "l": "die Grippewelle",
+       "g": "flu wave"
+      },
+      " ",
+      {
+       "w": "unmittelbar",
+       "l": "unmittelbar",
+       "g": "imminent"
+      },
+      " ",
+      {
+       "w": "bevor",
+       "l": "bevorstehen",
+       "g": "(part of bevorstehen)"
+      },
+      ". ",
+      {
+       "w": "Zuletzt",
+       "l": "zuletzt",
+       "g": "most recently"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "211",
+       "l": "211",
+       "g": "211"
+      },
+      " ",
+      {
+       "w": "Fälle",
+       "l": "der Fall",
+       "g": "cases",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schweiz",
+       "l": "die Schweiz",
+       "g": "Switzerland"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Liechtenstein",
+       "l": "Liechtenstein",
+       "g": "Liechtenstein"
+      },
+      " ",
+      {
+       "w": "gemeldet",
+       "l": "melden",
+       "g": "reported"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Positivitätsrate",
+       "l": "die Positivitätsrate",
+       "g": "positivity rate"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Meldesystem",
+       "l": "das Meldesystem",
+       "g": "reporting system"
+      },
+      " ",
+      {
+       "w": "Sentinella",
+       "l": "Sentinella",
+       "g": "Sentinella (surveillance system)"
+      },
+      " ",
+      {
+       "w": "lag",
+       "l": "liegen",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "zweite",
+       "l": "zweit-",
+       "g": "second"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Folge",
+       "l": "die Folge",
+       "g": "row (in a row)"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "above"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Epidemieschwelle",
+       "l": "die Epidemieschwelle",
+       "g": "epidemic threshold"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "zehn",
+       "l": "zehn",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "BAG",
+       "l": "das BAG",
+       "g": "BAG (Federal Office of Public Health)"
+      },
+      " ",
+      {
+       "w": "erwartet",
+       "l": "erwarten",
+       "g": "expects"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "beide",
+       "l": "beide",
+       "g": "both"
+      },
+      " ",
+      {
+       "w": "Wellen",
+       "l": "die Welle",
+       "g": "waves",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "überlagern",
+       "l": "überlagern",
+       "g": "overlap"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "könne",
+       "l": "können",
+       "g": "could (reported speech)"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Gesundheitssystem",
+       "l": "das Gesundheitssystem",
+       "g": "health system"
+      },
+      " ",
+      {
+       "w": "durch",
+       "l": "durch",
+       "g": "through"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Patienten",
+       "l": "der Patient",
+       "g": "patients",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Personalausfälle",
+       "l": "der Personalausfall",
+       "g": "staff absences",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "zusätzlich",
+       "l": "zusätzlich",
+       "g": "additionally"
+      },
+      " ",
+      {
+       "w": "belasten",
+       "l": "belasten",
+       "g": "strain"
+      },
+      ", ",
+      {
+       "w": "müsse",
+       "l": "müssen",
+       "g": "need (reported speech)"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Überlastung",
+       "l": "die Überlastung",
+       "g": "overload"
+      },
+      " ",
+      {
+       "w": "führen",
+       "l": "führen",
+       "g": "lead"
+      },
+      ". ",
+      {
+       "w": "Risikopersonen",
+       "l": "die Risikoperson",
+       "g": "people at risk",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "empfiehlt",
+       "l": "empfehlen",
+       "g": "recommends"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bund",
+       "l": "der Bund",
+       "g": "federal government"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Impfung",
+       "l": "die Impfung",
+       "g": "vaccination"
+      },
+      " ",
+      {
+       "w": "gegen",
+       "l": "gegen",
+       "g": "against"
+      },
+      " ",
+      {
+       "w": "Grippe",
+       "l": "die Grippe",
+       "g": "flu"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Covid-19",
+       "l": "Covid-19",
+       "g": "Covid-19"
+      },
+      "."
+     ],
+     "en": "In parallel the flu wave is imminent. Most recently 211 cases were reported in Switzerland and Liechtenstein, and the positivity rate in the Sentinella reporting system was above the epidemic threshold of ten percent for the second week in a row. The BAG expects the two waves to overlap. This could put additional strain on the health system through more patients and staff absences, but need not lead to overload. The federal government recommends vaccination against flu and Covid-19 for people at risk."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum können die jüngsten Zahlen noch steigen?",
+     "q_en": "Why may the latest figures still rise?",
+     "options": [
+      "wegen Meldeverzögerungen",
+      "wegen neuer Tests",
+      "wegen Ferien"
+     ],
+     "options_en": [
+      "because of reporting delays",
+      "because of new tests",
+      "because of holidays"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was sagt die WHO zu PJ.2.1?",
+     "q_en": "What does the WHO say about PJ.2.1?",
+     "options": [
+      "Es gibt keine Hinweise auf schwerere Verläufe.",
+      "Es ist die gefährlichste Variante.",
+      "Es ist verschwunden."
+     ],
+     "options_en": [
+      "There is no evidence of more severe courses.",
+      "It is the most dangerous variant.",
+      "It has disappeared."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was zeigt die Positivitätsrate bei der Grippe?",
+     "q_en": "What does the positivity rate show for the flu?",
+     "options": [
+      "Sie liegt über der Epidemieschwelle.",
+      "Sie liegt bei null.",
+      "Sie ist gesunken."
+     ],
+     "options_en": [
+      "It is above the epidemic threshold.",
+      "It is at zero.",
+      "It has fallen."
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie reagiert das BAG auf eine mögliche Überlagerung?",
+     "q_en": "What does the BAG say about a possible overlap?",
+     "options": [
+      "Sie könnte belasten, muss aber nicht überlasten.",
+      "Sie führt sicher zum Zusammenbruch.",
+      "Sie ist unmöglich."
+     ],
+     "options_en": [
+      "It could cause strain but need not overload.",
+      "It will certainly lead to collapse.",
+      "It is impossible."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

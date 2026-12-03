@@ -1,0 +1,2780 @@
+{
+  "id": "ja-gasoline-subsidy-cut",
+  "lang": "ja",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "Government starts phasing out the gasoline subsidy",
+  "sources": [
+    {
+      "name": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85335"
+    },
+    {
+      "name": "共同通信",
+      "url": "https://373news.com/news/national/detail/2026120301000346"
+    },
+    {
+      "name": "nippon.com",
+      "url": "https://www.nippon.com/ja/articles/-/57298"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "国",
+              "l": "国",
+              "g": "the government",
+              "r": "くに"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "値段",
+              "l": "値段",
+              "g": "price",
+              "r": "ねだん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "安く",
+              "l": "安く",
+              "g": "cheap",
+              "r": "やすく"
+            },
+            {
+              "w": "する",
+              "l": "する",
+              "g": "make"
+            },
+            {
+              "w": "ために",
+              "l": "ために",
+              "g": "(in order to)"
+            },
+            "、",
+            {
+              "w": "お金",
+              "l": "お金",
+              "g": "money",
+              "r": "おかね"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "出して",
+              "l": "出す",
+              "g": "paying",
+              "r": "だして"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "12月3日",
+              "l": "12月3日",
+              "g": "December 3",
+              "r": "じゅうにがつみっか"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            "、",
+            {
+              "w": "この",
+              "l": "この",
+              "g": "this"
+            },
+            {
+              "w": "お金",
+              "l": "お金",
+              "g": "money",
+              "r": "おかね"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "少なく",
+              "l": "少なく",
+              "g": "less",
+              "r": "すくなく"
+            },
+            {
+              "w": "なります",
+              "l": "なる",
+              "g": "becomes"
+            },
+            "。"
+          ],
+          "en": "The government is paying money to make the price of gasoline cheaper. From December 3, this money will become smaller."
+        },
+        {
+          "tokens": [
+            {
+              "w": "国",
+              "l": "国",
+              "g": "the government",
+              "r": "くに"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "値段",
+              "l": "値段",
+              "g": "price",
+              "r": "ねだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "1リットル",
+              "l": "1リットル",
+              "g": "1 liter"
+            },
+            {
+              "w": "170円",
+              "l": "170円",
+              "g": "170 yen",
+              "r": "ひゃくななじゅうえん"
+            },
+            {
+              "w": "ぐらい",
+              "l": "ぐらい",
+              "g": "about"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: becomes)"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "becomes"
+            },
+            {
+              "w": "ように",
+              "l": "ように",
+              "g": "(so that)"
+            },
+            {
+              "w": "してきました",
+              "l": "する",
+              "g": "has been doing"
+            },
+            "。",
+            {
+              "w": "12月",
+              "l": "12月",
+              "g": "December",
+              "r": "じゅうにがつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "175円",
+              "l": "175円",
+              "g": "175 yen",
+              "r": "ひゃくななじゅうごえん"
+            },
+            {
+              "w": "ぐらい",
+              "l": "ぐらい",
+              "g": "about"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(to)"
+            },
+            {
+              "w": "します",
+              "l": "する",
+              "g": "will make"
+            },
+            "。"
+          ],
+          "en": "The government has been making the gasoline price about 170 yen per liter. In December, it will make it about 175 yen."
+        },
+        {
+          "tokens": [
+            {
+              "w": "どうして",
+              "l": "どうして",
+              "g": "why"
+            },
+            {
+              "w": "少なく",
+              "l": "少なく",
+              "g": "less",
+              "r": "すくなく"
+            },
+            {
+              "w": "しますか",
+              "l": "する",
+              "g": "do they make it?"
+            },
+            "。",
+            {
+              "w": "お金",
+              "l": "お金",
+              "g": "money",
+              "r": "おかね"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "たくさん",
+              "l": "たくさん",
+              "g": "a lot"
+            },
+            {
+              "w": "かかる",
+              "l": "かかる",
+              "g": "costs"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(because)"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "(it is)"
+            },
+            "。",
+            {
+              "w": "2022年",
+              "l": "2022年",
+              "g": "2022",
+              "r": "にせんにじゅうにねん"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(since)"
+            },
+            "、",
+            {
+              "w": "国",
+              "l": "国",
+              "g": "the government",
+              "r": "くに"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "10兆円",
+              "l": "10兆円",
+              "g": "10 trillion yen",
+              "r": "じゅっちょうえん"
+            },
+            {
+              "w": "より",
+              "l": "より",
+              "g": "(than)"
+            },
+            {
+              "w": "多い",
+              "l": "多い",
+              "g": "large",
+              "r": "おおい"
+            },
+            {
+              "w": "お金",
+              "l": "お金",
+              "g": "money",
+              "r": "おかね"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "使いました",
+              "l": "使う",
+              "g": "used",
+              "r": "つかいました"
+            },
+            "。"
+          ],
+          "en": "Why will they make it smaller? Because it costs a lot of money. Since 2022, the government has used more than 10 trillion yen."
+        },
+        {
+          "tokens": [
+            {
+              "w": "1月",
+              "l": "1月",
+              "g": "January",
+              "r": "いちがつ"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "ことは",
+              "l": "ことは",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "まだ",
+              "l": "まだ",
+              "g": "yet"
+            },
+            {
+              "w": "決まって",
+              "l": "決まる",
+              "g": "being decided",
+              "r": "きまって"
+            },
+            {
+              "w": "いません",
+              "l": "いる",
+              "g": "has not"
+            },
+            "。",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "使う",
+              "l": "使う",
+              "g": "use",
+              "r": "つかう"
+            },
+            {
+              "w": "人",
+              "l": "人",
+              "g": "people",
+              "r": "ひと"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "これから",
+              "l": "これから",
+              "g": "from now"
+            },
+            {
+              "w": "値段",
+              "l": "値段",
+              "g": "price",
+              "r": "ねだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "少し",
+              "l": "少し",
+              "g": "a little",
+              "r": "すこし"
+            },
+            {
+              "w": "高く",
+              "l": "高く",
+              "g": "high",
+              "r": "たかく"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "become"
+            },
+            {
+              "w": "かもしれません",
+              "l": "かもしれません",
+              "g": "may"
+            },
+            "。"
+          ],
+          "en": "Things from January have not been decided yet. People who use gasoline may see the price become a little higher from now on."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "ガソリンの補助が少なくなるのは、いつからですか。",
+          "q_en": "From when does the gasoline subsidy become smaller?",
+          "options": [
+            "12月3日",
+            "1月3日",
+            "2022年"
+          ],
+          "options_en": [
+            "December 3",
+            "January 3",
+            "2022"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12月に、ガソリンは1リットルいくらぐらいにしますか。",
+          "q_en": "About how much per liter will gasoline be made in December?",
+          "options": [
+            "170円",
+            "175円",
+            "200円"
+          ],
+          "options_en": [
+            "170 yen",
+            "175 yen",
+            "200 yen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "補助を少なくするのは、どうしてですか。",
+          "q_en": "Why are they reducing the subsidy?",
+          "options": [
+            "車が少なくなったから",
+            "ガソリンが安くなったから",
+            "お金がたくさんかかるから"
+          ],
+          "options_en": [
+            "Because there are fewer cars",
+            "Because gasoline became cheaper",
+            "Because it costs a lot of money"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "1月からのことは、どうなっていますか。",
+          "q_en": "What is the situation about January onward?",
+          "options": [
+            "まだ決まっていない",
+            "すべて決まった",
+            "補助がなくなる"
+          ],
+          "options_en": [
+            "It has not been decided yet",
+            "Everything has been decided",
+            "The subsidy will end"
+          ],
+          "answer": 0
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "ガソリン",
+            "l": "ガソリン",
+            "g": "gasoline"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(of)"
+          },
+          {
+            "w": "補助",
+            "l": "補助",
+            "g": "subsidy",
+            "r": "ほじょ"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "少なく",
+            "l": "少なく",
+            "g": "less",
+            "r": "すくなく"
+          },
+          {
+            "w": "なります",
+            "l": "なる",
+            "g": "will become"
+          }
+        ],
+        "en": "The gasoline subsidy will become smaller"
+      }
+    },
+    "B1": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "政府",
+              "l": "政府",
+              "g": "the government",
+              "r": "せいふ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            "、",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "抑える",
+              "l": "抑える",
+              "g": "hold down",
+              "r": "おさえる"
+            },
+            {
+              "w": "ための",
+              "l": "ための",
+              "g": "(for the purpose of)"
+            },
+            {
+              "w": "補助金",
+              "l": "補助金",
+              "g": "subsidy",
+              "r": "ほじょきん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "段階的",
+              "l": "段階的",
+              "g": "gradual",
+              "r": "だんかいてき"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(manner)"
+            },
+            {
+              "w": "縮小し",
+              "l": "縮小する",
+              "g": "reducing",
+              "r": "しゅくしょうし"
+            },
+            {
+              "w": "始めた",
+              "l": "始める",
+              "g": "started",
+              "r": "はじめた"
+            },
+            "。",
+            {
+              "w": "レギュラーガソリン",
+              "l": "レギュラーガソリン",
+              "g": "regular gasoline"
+            },
+            {
+              "w": "1リットル",
+              "l": "1リットル",
+              "g": "1 liter"
+            },
+            {
+              "w": "あたり",
+              "l": "あたり",
+              "g": "per"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "2円分",
+              "l": "2円分",
+              "g": "2 yen's worth",
+              "r": "にえんぶん"
+            },
+            {
+              "w": "減り",
+              "l": "減る",
+              "g": "decreases",
+              "r": "へり"
+            },
+            "、",
+            {
+              "w": "12月中",
+              "l": "12月中",
+              "g": "within December",
+              "r": "じゅうにがつちゅう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(within)"
+            },
+            {
+              "w": "合わせて",
+              "l": "合わせる",
+              "g": "in total",
+              "r": "あわせて"
+            },
+            {
+              "w": "5円分",
+              "l": "5円分",
+              "g": "5 yen's worth",
+              "r": "ごえんぶん"
+            },
+            {
+              "w": "減る",
+              "l": "減る",
+              "g": "will decrease",
+              "r": "へる"
+            },
+            "。"
+          ],
+          "en": "From the 3rd, the government began reducing in stages the subsidy meant to hold down gasoline prices. The subsidy per liter of regular gasoline falls by 2 yen on the 3rd and by a total of 5 yen within December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "政府",
+              "l": "政府",
+              "g": "the government",
+              "r": "せいふ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "全国",
+              "l": "全国",
+              "g": "nationwide",
+              "r": "ぜんこく"
+            },
+            {
+              "w": "平均",
+              "l": "平均",
+              "g": "average",
+              "r": "へいきん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "170円",
+              "l": "170円",
+              "g": "170 yen",
+              "r": "ひゃくななじゅうえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: becomes)"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "becomes"
+            },
+            {
+              "w": "よう",
+              "l": "よう",
+              "g": "so that"
+            },
+            {
+              "w": "補助して",
+              "l": "補助する",
+              "g": "subsidizing",
+              "r": "ほじょして"
+            },
+            {
+              "w": "きた",
+              "l": "くる",
+              "g": "has been"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "目安",
+              "l": "目安",
+              "g": "guideline",
+              "r": "めやす"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "172円",
+              "l": "172円",
+              "g": "172 yen",
+              "r": "ひゃくななじゅうにえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            "、",
+            {
+              "w": "10日",
+              "l": "10日",
+              "g": "the 10th",
+              "r": "とおか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "174円",
+              "l": "174円",
+              "g": "174 yen",
+              "r": "ひゃくななじゅうよえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            "、",
+            {
+              "w": "17日",
+              "l": "17日",
+              "g": "the 17th",
+              "r": "じゅうしちにち"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "175円",
+              "l": "175円",
+              "g": "175 yen",
+              "r": "ひゃくななじゅうごえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            {
+              "w": "へと",
+              "l": "へと",
+              "g": "(to)"
+            },
+            {
+              "w": "引き上げる",
+              "l": "引き上げる",
+              "g": "raise",
+              "r": "ひきあげる"
+            },
+            "。",
+            {
+              "w": "ガソリンスタンド",
+              "l": "ガソリンスタンド",
+              "g": "gas station"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "店頭",
+              "l": "店頭",
+              "g": "over-the-counter",
+              "r": "てんとう"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "今後",
+              "l": "今後",
+              "g": "from now on",
+              "r": "こんご"
+            },
+            {
+              "w": "少しずつ",
+              "l": "少しずつ",
+              "g": "little by little",
+              "r": "すこしずつ"
+            },
+            {
+              "w": "上がる",
+              "l": "上がる",
+              "g": "rise",
+              "r": "あがる"
+            },
+            {
+              "w": "見通し",
+              "l": "見通し",
+              "g": "outlook",
+              "r": "みとおし"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "The government has been subsidizing so that the nationwide average price is about 170 yen, but it will raise the guideline to about 172 yen on the 3rd, about 174 yen on the 10th and about 175 yen on the 17th. Prices at the gas station are expected to rise little by little from now on."
+        },
+        {
+          "tokens": [
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2022年",
+              "l": "2022年",
+              "g": "2022",
+              "r": "にせんにじゅうにねん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "始まり",
+              "l": "始まる",
+              "g": "began",
+              "r": "はじまり"
+            },
+            "、",
+            {
+              "w": "いったん",
+              "l": "いったん",
+              "g": "once"
+            },
+            {
+              "w": "終わった",
+              "l": "終わる",
+              "g": "ended",
+              "r": "おわった"
+            },
+            {
+              "w": "後",
+              "l": "後",
+              "g": "after",
+              "r": "あと"
+            },
+            "、",
+            {
+              "w": "中東情勢",
+              "l": "中東情勢",
+              "g": "the Middle East situation",
+              "r": "ちゅうとうじょうせい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "悪化",
+              "l": "悪化",
+              "g": "worsening",
+              "r": "あっか"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(because of)"
+            },
+            {
+              "w": "今年",
+              "l": "今年",
+              "g": "this year",
+              "r": "ことし"
+            },
+            {
+              "w": "3月",
+              "l": "3月",
+              "g": "March",
+              "r": "さんがつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "再開された",
+              "l": "再開する",
+              "g": "was resumed",
+              "r": "さいかいされた"
+            },
+            "。",
+            {
+              "w": "2022年",
+              "l": "2022年",
+              "g": "2022",
+              "r": "にせんにじゅうにねん"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(since)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "予算措置",
+              "l": "予算措置",
+              "g": "budget measures",
+              "r": "よさんそち"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "合計",
+              "l": "合計",
+              "g": "in total",
+              "r": "ごうけい"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in)"
+            },
+            {
+              "w": "約",
+              "l": "約",
+              "g": "about",
+              "r": "やく"
+            },
+            {
+              "w": "10兆7000億円",
+              "l": "10兆7000億円",
+              "g": "10.7 trillion yen",
+              "r": "じゅっちょうななせんおくえん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(to)"
+            },
+            {
+              "w": "上る",
+              "l": "上る",
+              "g": "amount",
+              "r": "のぼる"
+            },
+            "。",
+            {
+              "w": "財政",
+              "l": "財政",
+              "g": "public finances",
+              "r": "ざいせい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "負担",
+              "l": "負担",
+              "g": "burden",
+              "r": "ふたん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "大きい",
+              "l": "大きい",
+              "g": "is large",
+              "r": "おおきい"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(fact)"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "縮小",
+              "l": "縮小",
+              "g": "reduction",
+              "r": "しゅくしょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "理由",
+              "l": "理由",
+              "g": "reason",
+              "r": "りゆう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "一つ",
+              "l": "一つ",
+              "g": "one",
+              "r": "ひとつ"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "The subsidy began in 2022, and after ending once, it was resumed this March because of the worsening Middle East situation. Budget measures since 2022 come to about 10.7 trillion yen in total. The large burden on public finances is one reason for the reduction."
+        },
+        {
+          "tokens": [
+            {
+              "w": "高市首相",
+              "l": "高市首相",
+              "g": "Prime Minister Takaichi",
+              "r": "たかいちしゅしょう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "春先",
+              "l": "春先",
+              "g": "early spring",
+              "r": "はるさき"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "向けて",
+              "l": "向ける",
+              "g": "toward",
+              "r": "むけて"
+            },
+            {
+              "w": "毎月",
+              "l": "毎月",
+              "g": "every month",
+              "r": "まいつき"
+            },
+            {
+              "w": "5円",
+              "l": "5円",
+              "g": "5 yen",
+              "r": "ごえん"
+            },
+            {
+              "w": "ずつ",
+              "l": "ずつ",
+              "g": "each"
+            },
+            {
+              "w": "基準",
+              "l": "基準",
+              "g": "standard",
+              "r": "きじゅん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "上げる",
+              "l": "上げる",
+              "g": "raise",
+              "r": "あげる"
+            },
+            {
+              "w": "方針",
+              "l": "方針",
+              "g": "policy",
+              "r": "ほうしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "示している",
+              "l": "示す",
+              "g": "has indicated",
+              "r": "しめしている"
+            },
+            "。",
+            {
+              "w": "ただ",
+              "l": "ただ",
+              "g": "however"
+            },
+            "、",
+            {
+              "w": "決まって",
+              "l": "決まる",
+              "g": "being decided",
+              "r": "きまって"
+            },
+            {
+              "w": "いる",
+              "l": "いる",
+              "g": "is"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(the thing)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月分",
+              "l": "12月分",
+              "g": "December's portion",
+              "r": "じゅうにがつぶん"
+            },
+            {
+              "w": "だけ",
+              "l": "だけ",
+              "g": "only"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is; connective)"
+            },
+            "、",
+            {
+              "w": "1月",
+              "l": "1月",
+              "g": "January",
+              "r": "いちがつ"
+            },
+            {
+              "w": "以降",
+              "l": "以降",
+              "g": "onward",
+              "r": "いこう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "対応",
+              "l": "対応",
+              "g": "response",
+              "r": "たいおう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "中東情勢",
+              "l": "中東情勢",
+              "g": "the Middle East situation",
+              "r": "ちゅうとうじょうせい"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "見て",
+              "l": "見る",
+              "g": "looking at",
+              "r": "みて"
+            },
+            {
+              "w": "判断する",
+              "l": "判断する",
+              "g": "decide",
+              "r": "はんだんする"
+            },
+            {
+              "w": "という",
+              "l": "という",
+              "g": "(reportedly)"
+            },
+            "。"
+          ],
+          "en": "Prime Minister Takaichi has indicated a policy of raising the standard by 5 yen every month toward early spring. However, only December's portion has been decided, and the response from January onward will reportedly be decided by watching the Middle East situation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "12月3日に、補助は1リットルあたりいくら減りますか。",
+          "q_en": "By how much per liter does the subsidy fall on December 3?",
+          "options": [
+            "1円",
+            "2円",
+            "5円"
+          ],
+          "options_en": [
+            "1 yen",
+            "2 yen",
+            "5 yen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "目安の価格は、17日に何円程度になりますか。",
+          "q_en": "About what price does the guideline reach on the 17th?",
+          "options": [
+            "172円",
+            "174円",
+            "175円"
+          ],
+          "options_en": [
+            "172 yen",
+            "174 yen",
+            "175 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "補助が2022年に始まった後、どうなりましたか。",
+          "q_en": "What happened after the subsidy began in 2022?",
+          "options": [
+            "いったん終わり、今年3月に再開された",
+            "ずっと続いている",
+            "去年から始まった"
+          ],
+          "options_en": [
+            "It ended once and was resumed this March",
+            "It has continued all along",
+            "It began last year"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "決まっているのは、いつの分ですか。",
+          "q_en": "Which period's portion has been decided?",
+          "options": [
+            "1月分",
+            "12月分",
+            "春の分"
+          ],
+          "options_en": [
+            "January's",
+            "December's",
+            "Spring's"
+          ],
+          "answer": 1
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "ガソリン補助金",
+            "l": "ガソリン補助金",
+            "g": "gasoline subsidy",
+            "r": "ほじょきん"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(of)"
+          },
+          {
+            "w": "縮小",
+            "l": "縮小",
+            "g": "reduction",
+            "r": "しゅくしょう"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "始まる",
+            "l": "始まる",
+            "g": "begins",
+            "r": "はじまる"
+          }
+        ],
+        "en": "The reduction of the gasoline subsidy begins"
+      }
+    },
+    "B2": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "政府",
+              "l": "政府",
+              "g": "the government",
+              "r": "せいふ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月3日",
+              "l": "12月3日",
+              "g": "December 3",
+              "r": "じゅうにがつみっか"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            "、",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "抑える",
+              "l": "抑える",
+              "g": "hold down",
+              "r": "おさえる"
+            },
+            {
+              "w": "補助金",
+              "l": "補助金",
+              "g": "subsidy",
+              "r": "ほじょきん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "段階的",
+              "l": "段階的",
+              "g": "gradual",
+              "r": "だんかいてき"
+            },
+            {
+              "w": "な",
+              "l": "な",
+              "g": "(adjectival)"
+            },
+            {
+              "w": "縮小",
+              "l": "縮小",
+              "g": "reduction",
+              "r": "しゅくしょう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(to)"
+            },
+            {
+              "w": "踏み切った",
+              "l": "踏み切る",
+              "g": "took the step",
+              "r": "ふみきった"
+            },
+            "。",
+            {
+              "w": "レギュラーガソリン",
+              "l": "レギュラーガソリン",
+              "g": "regular gasoline"
+            },
+            {
+              "w": "1リットル",
+              "l": "1リットル",
+              "g": "1 liter"
+            },
+            {
+              "w": "当たり",
+              "l": "当たり",
+              "g": "per",
+              "r": "あたり"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "2円分",
+              "l": "2円分",
+              "g": "2 yen's worth",
+              "r": "にえんぶん"
+            },
+            {
+              "w": "減らされ",
+              "l": "減らす",
+              "g": "is reduced",
+              "r": "へらされ"
+            },
+            "、",
+            {
+              "w": "12月中",
+              "l": "12月中",
+              "g": "within December",
+              "r": "じゅうにがつちゅう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(within)"
+            },
+            {
+              "w": "合計",
+              "l": "合計",
+              "g": "in total",
+              "r": "ごうけい"
+            },
+            {
+              "w": "5円分",
+              "l": "5円分",
+              "g": "5 yen's worth",
+              "r": "ごえんぶん"
+            },
+            {
+              "w": "減る",
+              "l": "減る",
+              "g": "decreases",
+              "r": "へる"
+            },
+            "。",
+            {
+              "w": "店頭",
+              "l": "店頭",
+              "g": "over-the-counter",
+              "r": "てんとう"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "上昇",
+              "l": "上昇",
+              "g": "rise",
+              "r": "じょうしょう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(toward)"
+            },
+            {
+              "w": "向かう",
+              "l": "向かう",
+              "g": "head",
+              "r": "むかう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(nominalizer)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "避けられない",
+              "l": "避ける",
+              "g": "unavoidable",
+              "r": "さけられない"
+            },
+            {
+              "w": "見通し",
+              "l": "見通し",
+              "g": "outlook",
+              "r": "みとおし"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "From December 3, the government took the step of gradually reducing the subsidy that holds down gasoline prices. The subsidy per liter of regular gasoline is reduced by 2 yen from the 3rd and by a total of 5 yen within December. It is expected to be unavoidable that pump prices head upward."
+        },
+        {
+          "tokens": [
+            {
+              "w": "政府",
+              "l": "政府",
+              "g": "the government",
+              "r": "せいふ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "全国",
+              "l": "全国",
+              "g": "nationwide",
+              "r": "ぜんこく"
+            },
+            {
+              "w": "平均",
+              "l": "平均",
+              "g": "average",
+              "r": "へいきん"
+            },
+            {
+              "w": "価格",
+              "l": "価格",
+              "g": "price",
+              "r": "かかく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "170円",
+              "l": "170円",
+              "g": "170 yen",
+              "r": "ひゃくななじゅうえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(to)"
+            },
+            {
+              "w": "抑える",
+              "l": "抑える",
+              "g": "hold down",
+              "r": "おさえる"
+            },
+            {
+              "w": "よう",
+              "l": "よう",
+              "g": "so as to"
+            },
+            {
+              "w": "支援して",
+              "l": "支援する",
+              "g": "supporting",
+              "r": "しえんして"
+            },
+            {
+              "w": "きた",
+              "l": "くる",
+              "g": "has been"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "この",
+              "l": "この",
+              "g": "this"
+            },
+            {
+              "w": "目安",
+              "l": "目安",
+              "g": "guideline",
+              "r": "めやす"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "172円",
+              "l": "172円",
+              "g": "172 yen",
+              "r": "ひゃくななじゅうにえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            "、",
+            {
+              "w": "10日",
+              "l": "10日",
+              "g": "the 10th",
+              "r": "とおか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "174円",
+              "l": "174円",
+              "g": "174 yen",
+              "r": "ひゃくななじゅうよえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            "、",
+            {
+              "w": "17日",
+              "l": "17日",
+              "g": "the 17th",
+              "r": "じゅうしちにち"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            {
+              "w": "175円",
+              "l": "175円",
+              "g": "175 yen",
+              "r": "ひゃくななじゅうごえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            {
+              "w": "へと",
+              "l": "へと",
+              "g": "(to)"
+            },
+            {
+              "w": "順",
+              "l": "順",
+              "g": "in order",
+              "r": "じゅん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(manner)"
+            },
+            {
+              "w": "引き上げる",
+              "l": "引き上げる",
+              "g": "raise",
+              "r": "ひきあげる"
+            },
+            "。",
+            {
+              "w": "確定",
+              "l": "確定",
+              "g": "confirmed",
+              "r": "かくてい"
+            },
+            {
+              "w": "している",
+              "l": "する",
+              "g": "is"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(the thing)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月分",
+              "l": "12月分",
+              "g": "December's portion",
+              "r": "じゅうにがつぶん"
+            },
+            {
+              "w": "だけ",
+              "l": "だけ",
+              "g": "only"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is; connective)"
+            },
+            "、",
+            {
+              "w": "1月",
+              "l": "1月",
+              "g": "January",
+              "r": "いちがつ"
+            },
+            {
+              "w": "以降",
+              "l": "以降",
+              "g": "onward",
+              "r": "いこう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "引き上げ幅",
+              "l": "引き上げ幅",
+              "g": "size of increases",
+              "r": "ひきあげはば"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "終了",
+              "l": "終了",
+              "g": "ending",
+              "r": "しゅうりょう"
+            },
+            {
+              "w": "時期",
+              "l": "時期",
+              "g": "timing",
+              "r": "じき"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "中東情勢",
+              "l": "中東情勢",
+              "g": "the Middle East situation",
+              "r": "ちゅうとうじょうせい"
+            },
+            {
+              "w": "などを",
+              "l": "などを",
+              "g": "(and so on)"
+            },
+            {
+              "w": "踏まえて",
+              "l": "踏まえる",
+              "g": "taking into account",
+              "r": "ふまえて"
+            },
+            {
+              "w": "判断される",
+              "l": "判断する",
+              "g": "will be judged",
+              "r": "はんだんされる"
+            },
+            "。"
+          ],
+          "en": "The government has been supporting prices so that the nationwide average is held to about 170 yen, but it will raise this guideline in order, to about 172 yen on the 3rd, about 174 yen on the 10th and about 175 yen on the 17th. Only December's portion is confirmed; the size of increases from January and the timing of the subsidy's end will be judged in light of the Middle East situation and other factors."
+        },
+        {
+          "tokens": [
+            {
+              "w": "高市首相",
+              "l": "高市首相",
+              "g": "Prime Minister Takaichi",
+              "r": "たかいちしゅしょう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "10月下旬",
+              "l": "10月下旬",
+              "g": "late October",
+              "r": "じゅうがつげじゅん"
+            },
+            "、",
+            {
+              "w": "春先",
+              "l": "春先",
+              "g": "early spring",
+              "r": "はるさき"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "向けて",
+              "l": "向ける",
+              "g": "toward",
+              "r": "むけて"
+            },
+            {
+              "w": "毎月",
+              "l": "毎月",
+              "g": "every month",
+              "r": "まいつき"
+            },
+            {
+              "w": "5円",
+              "l": "5円",
+              "g": "5 yen",
+              "r": "ごえん"
+            },
+            {
+              "w": "ずつ",
+              "l": "ずつ",
+              "g": "each"
+            },
+            {
+              "w": "基準",
+              "l": "基準",
+              "g": "standard",
+              "r": "きじゅん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "引き上げる",
+              "l": "引き上げる",
+              "g": "raise",
+              "r": "ひきあげる"
+            },
+            {
+              "w": "基本方針",
+              "l": "基本方針",
+              "g": "basic policy",
+              "r": "きほんほうしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "表明した",
+              "l": "表明する",
+              "g": "announced",
+              "r": "ひょうめいした"
+            },
+            "。",
+            {
+              "w": "仮に",
+              "l": "仮に",
+              "g": "supposing",
+              "r": "かりに"
+            },
+            {
+              "w": "来年",
+              "l": "来年",
+              "g": "next year",
+              "r": "らいねん"
+            },
+            {
+              "w": "3月",
+              "l": "3月",
+              "g": "March",
+              "r": "さんがつ"
+            },
+            {
+              "w": "まで",
+              "l": "まで",
+              "g": "(until)"
+            },
+            {
+              "w": "続ければ",
+              "l": "続ける",
+              "g": "if continued",
+              "r": "つづければ"
+            },
+            "、",
+            {
+              "w": "目安",
+              "l": "目安",
+              "g": "guideline",
+              "r": "めやす"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "190円",
+              "l": "190円",
+              "g": "190 yen",
+              "r": "ひゃくきゅうじゅうえん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(at)"
+            },
+            {
+              "w": "達する",
+              "l": "達する",
+              "g": "reach",
+              "r": "たっする"
+            },
+            {
+              "w": "計算",
+              "l": "計算",
+              "g": "calculation",
+              "r": "けいさん"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is; connective)"
+            },
+            "、",
+            {
+              "w": "民間",
+              "l": "民間",
+              "g": "private-sector",
+              "r": "みんかん"
+            },
+            {
+              "w": "エコノミスト",
+              "l": "エコノミスト",
+              "g": "economist"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "後",
+              "l": "後",
+              "g": "after",
+              "r": "ご"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "過去",
+              "l": "過去",
+              "g": "past",
+              "r": "かこ"
+            },
+            {
+              "w": "最高",
+              "l": "最高",
+              "g": "highest",
+              "r": "さいこう"
+            },
+            {
+              "w": "水準",
+              "l": "水準",
+              "g": "level",
+              "r": "すいじゅん"
+            },
+            {
+              "w": "だった",
+              "l": "だ",
+              "g": "was"
+            },
+            {
+              "w": "185円",
+              "l": "185円",
+              "g": "185 yen",
+              "r": "ひゃくはちじゅうごえん"
+            },
+            {
+              "w": "程度",
+              "l": "程度",
+              "g": "about",
+              "r": "ていど"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "ceiling",
+              "r": "じょうげん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(as)"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "becomes"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation)"
+            },
+            {
+              "w": "みている",
+              "l": "みる",
+              "g": "sees"
+            },
+            "。"
+          ],
+          "en": "In late October, Prime Minister Takaichi announced a basic policy of raising the standard by 5 yen every month toward early spring. If continued until next March, the guideline would reach 190 yen by calculation, and a private-sector economist sees the ceiling as about 185 yen, the highest post-subsidy level in the past."
+        },
+        {
+          "tokens": [
+            {
+              "w": "背景",
+              "l": "背景",
+              "g": "background",
+              "r": "はいけい"
+            },
+            {
+              "w": "には",
+              "l": "には",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "財政",
+              "l": "財政",
+              "g": "public finances",
+              "r": "ざいせい"
+            },
+            {
+              "w": "負担",
+              "l": "負担",
+              "g": "burden",
+              "r": "ふたん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "重さ",
+              "l": "重さ",
+              "g": "heaviness",
+              "r": "おもさ"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "ある",
+              "l": "ある",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "ガソリン",
+              "l": "ガソリン",
+              "g": "gasoline"
+            },
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2022年",
+              "l": "2022年",
+              "g": "2022",
+              "r": "にせんにじゅうにねん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "始まり",
+              "l": "始まる",
+              "g": "began",
+              "r": "はじまり"
+            },
+            "、",
+            {
+              "w": "暫定税率",
+              "l": "暫定税率",
+              "g": "provisional tax rate",
+              "r": "ざんていぜいりつ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "廃止",
+              "l": "廃止",
+              "g": "abolition",
+              "r": "はいし"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(with)"
+            },
+            {
+              "w": "伴い",
+              "l": "伴う",
+              "g": "accompanying",
+              "r": "ともない"
+            },
+            {
+              "w": "昨年末",
+              "l": "昨年末",
+              "g": "end of last year",
+              "r": "さくねんまつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(at)"
+            },
+            {
+              "w": "いったん",
+              "l": "いったん",
+              "g": "once"
+            },
+            {
+              "w": "終わった",
+              "l": "終わる",
+              "g": "ended",
+              "r": "おわった"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "中東情勢",
+              "l": "中東情勢",
+              "g": "the Middle East situation",
+              "r": "ちゅうとうじょうせい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "悪化",
+              "l": "悪化",
+              "g": "worsening",
+              "r": "あっか"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(because of)"
+            },
+            {
+              "w": "3月",
+              "l": "3月",
+              "g": "March",
+              "r": "さんがつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in)"
+            },
+            {
+              "w": "再開された",
+              "l": "再開する",
+              "g": "was resumed",
+              "r": "さいかいされた"
+            },
+            "。",
+            {
+              "w": "2022年",
+              "l": "2022年",
+              "g": "2022",
+              "r": "にせんにじゅうにねん"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(since)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "予算措置",
+              "l": "予算措置",
+              "g": "budget measures",
+              "r": "よさんそち"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "累計",
+              "l": "累計",
+              "g": "cumulative total",
+              "r": "るいけい"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in)"
+            },
+            {
+              "w": "約",
+              "l": "約",
+              "g": "about",
+              "r": "やく"
+            },
+            {
+              "w": "10兆7000億円",
+              "l": "10兆7000億円",
+              "g": "10.7 trillion yen",
+              "r": "じゅっちょうななせんおくえん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(to)"
+            },
+            {
+              "w": "達する",
+              "l": "達する",
+              "g": "reach",
+              "r": "たっする"
+            },
+            "。",
+            {
+              "w": "政府",
+              "l": "政府",
+              "g": "the government",
+              "r": "せいふ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "補助",
+              "l": "補助",
+              "g": "subsidy",
+              "r": "ほじょ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "一気",
+              "l": "一気",
+              "g": "all at once",
+              "r": "いっき"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(manner)"
+            },
+            {
+              "w": "やめる",
+              "l": "やめる",
+              "g": "stop"
+            },
+            {
+              "w": "のではなく",
+              "l": "のではなく",
+              "g": "(instead of)"
+            },
+            "、",
+            {
+              "w": "段階的",
+              "l": "段階的",
+              "g": "gradual",
+              "r": "だんかいてき"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(manner)"
+            },
+            {
+              "w": "縮小する",
+              "l": "縮小する",
+              "g": "reduce",
+              "r": "しゅくしょうする"
+            },
+            {
+              "w": "方式",
+              "l": "方式",
+              "g": "method",
+              "r": "ほうしき"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "取った",
+              "l": "取る",
+              "g": "took",
+              "r": "とった"
+            },
+            "。"
+          ],
+          "en": "There is the heavy fiscal burden in the background. The gasoline subsidy began in 2022 and ended once at the end of last year with the abolition of the provisional tax rate, but was resumed in March because of the worsening Middle East situation. Budget measures since 2022 reach about 10.7 trillion yen cumulatively. The government took the method of reducing the subsidy gradually instead of stopping it all at once."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "12月中に、補助は1リットルあたり合計いくら減りますか。",
+          "q_en": "By how much per liter in total does the subsidy fall within December?",
+          "options": [
+            "2円",
+            "5円",
+            "10円"
+          ],
+          "options_en": [
+            "2 yen",
+            "5 yen",
+            "10 yen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "確定しているのは、いつの分の引き上げ幅ですか。",
+          "q_en": "For which period are the increases confirmed?",
+          "options": [
+            "12月分だけ",
+            "3月分まで",
+            "来年の春まで"
+          ],
+          "options_en": [
+            "Only December",
+            "Up to March",
+            "Until next spring"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "毎月5円ずつ来年3月まで続けた場合、目安はいくらに達しますか。",
+          "q_en": "If increases of 5 yen per month continued until next March, what would the guideline reach?",
+          "options": [
+            "185円",
+            "190円",
+            "175円"
+          ],
+          "options_en": [
+            "185 yen",
+            "190 yen",
+            "175 yen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "補助が昨年末にいったん終わった理由はどれですか。",
+          "q_en": "What was the reason the subsidy ended once at the end of last year?",
+          "options": [
+            "中東情勢が悪化したため",
+            "原油が足りなくなったため",
+            "暫定税率が廃止されたため"
+          ],
+          "options_en": [
+            "Because the Middle East situation worsened",
+            "Because crude oil ran short",
+            "Because the provisional tax rate was abolished"
+          ],
+          "answer": 2
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "ガソリン補助金",
+            "l": "ガソリン補助金",
+            "g": "gasoline subsidy",
+            "r": "ほじょきん"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(of)"
+          },
+          {
+            "w": "縮小",
+            "l": "縮小",
+            "g": "reduction",
+            "r": "しゅくしょう"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "始まる",
+            "l": "始まる",
+            "g": "begins",
+            "r": "はじまる"
+          },
+          "、",
+          {
+            "w": "12月中",
+            "l": "12月中",
+            "g": "within December",
+            "r": "じゅうにがつちゅう"
+          },
+          {
+            "w": "に",
+            "l": "に",
+            "g": "(within)"
+          },
+          {
+            "w": "基準価格",
+            "l": "基準価格",
+            "g": "reference price",
+            "r": "きじゅんかかく"
+          },
+          {
+            "w": "175円",
+            "l": "175円",
+            "g": "175 yen",
+            "r": "ひゃくななじゅうごえん"
+          },
+          {
+            "w": "へ",
+            "l": "へ",
+            "g": "(to)"
+          }
+        ],
+        "en": "Gasoline subsidy reduction begins; reference price to reach 175 yen within December"
+      }
+    }
+  }
+}

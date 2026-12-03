@@ -1,0 +1,2890 @@
+{
+  "id": "de-sap-github-incident",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "SAP investigates IT incident on GitHub",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html"
+    },
+    {
+      "name": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/softwarekonzern-sap-haben-verdaechtige-aktivitaeten-identifiziert/100273127.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "meldet",
+            "l": "melden",
+            "g": "reports"
+          },
+          " ",
+          {
+            "w": "einen",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "IT-Vorfall",
+            "l": "der IT-Vorfall",
+            "g": "IT incident"
+          }
+        ],
+        "en": "SAP reports an IT incident"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "deutsche",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Software-Firma",
+              "l": "die Software-Firma",
+              "g": "software company"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sitzt",
+              "l": "sitzen",
+              "g": "is based"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Walldorf",
+              "l": "Walldorf",
+              "g": "Walldorf"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "IT-Vorfall",
+              "l": "der IT-Vorfall",
+              "g": "IT incident"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "registered"
+            },
+            "."
+          ],
+          "en": "SAP is a large German software company. It is based in Walldorf. The company has reported an IT incident."
+        },
+        {
+          "tokens": [
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "verdächtige",
+              "l": "verdächtig",
+              "g": "suspicious"
+            },
+            " ",
+            {
+              "w": "Aktivitäten",
+              "l": "die Aktivität",
+              "g": "activity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefunden",
+              "l": "finden",
+              "g": "found"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            ".",
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "Programmierer",
+              "l": "der Programmierer",
+              "g": "programmers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            "."
+          ],
+          "en": "SAP found suspicious activity. That was on GitHub. GitHub is a platform on the internet. Programmers work on software there."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "schnell",
+              "l": "schnell",
+              "g": "quickly"
+            },
+            " ",
+            {
+              "w": "reagiert",
+              "l": "reagieren",
+              "g": "reacted"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Zugangsdaten",
+              "l": "die Zugangsdaten",
+              "g": "login details",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            "."
+          ],
+          "en": "The company reacted quickly. Employees are to check whether they have to change their login details."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wichtig",
+              "l": "wichtig",
+              "g": "important"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Hinweise",
+              "l": "der Hinweis",
+              "g": "indications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Geschäftsdaten",
+              "l": "die Geschäftsdaten",
+              "g": "business data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Details",
+              "l": "das Detail",
+              "g": "details",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            "."
+          ],
+          "en": "Important for customers: SAP says there are so far no indications of access to customers' business data. Many details are still unclear."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo sitzt SAP?",
+          "q_en": "Where is SAP based?",
+          "options": [
+            "In Walldorf",
+            "In Berlin",
+            "In Hamburg"
+          ],
+          "options_en": [
+            "In Walldorf",
+            "In Berlin",
+            "In Hamburg"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo wurden verdächtige Aktivitäten gefunden?",
+          "q_en": "Where was suspicious activity found?",
+          "options": [
+            "Auf einem Handy",
+            "Auf GitHub",
+            "In der Kantine"
+          ],
+          "options_en": [
+            "On a mobile phone",
+            "On GitHub",
+            "In the canteen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt SAP über Kundendaten?",
+          "q_en": "What does SAP say about customer data?",
+          "options": [
+            "Sie sind gestohlen worden.",
+            "Sie sind gelöscht worden.",
+            "Es gibt keine Hinweise auf einen Zugriff."
+          ],
+          "options_en": [
+            "They have been stolen.",
+            "They have been deleted.",
+            "There are no indications of access."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "meldet",
+            "l": "melden",
+            "g": "reports"
+          },
+          " ",
+          {
+            "w": "Sicherheitsvorfall",
+            "l": "der Sicherheitsvorfall",
+            "g": "security incident"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "Entwicklerplattform",
+            "l": "die Entwicklerplattform",
+            "g": "developer platform"
+          },
+          " ",
+          {
+            "w": "GitHub",
+            "l": "GitHub",
+            "g": "GitHub"
+          }
+        ],
+        "en": "SAP reports security incident on developer platform GitHub"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Softwarekonzern",
+              "l": "der Softwarekonzern",
+              "g": "software group"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Walldorf",
+              "l": "Walldorf",
+              "g": "Walldorf"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "IT-Vorfall",
+              "l": "der IT-Vorfall",
+              "g": "IT incident"
+            },
+            " ",
+            {
+              "w": "bestätigt",
+              "l": "bestätigen",
+              "g": "confirmed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Unternehmens",
+              "l": "das Unternehmen",
+              "g": "company",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "verdächtige",
+              "l": "verdächtig",
+              "g": "suspicious"
+            },
+            " ",
+            {
+              "w": "Aktivitäten",
+              "l": "die Aktivität",
+              "g": "activity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sofort",
+              "l": "sofort",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ergriffen",
+              "l": "ergreifen",
+              "g": "taken"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Magazin",
+              "l": "das Magazin",
+              "g": "magazine"
+            },
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spiegel",
+              "l": "der Spiegel",
+              "g": "Spiegel"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hackerangriff",
+              "l": "der Hackerangriff",
+              "g": "hacker attack"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            ".",
+            " ",
+            {
+              "w": "Details",
+              "l": "das Detail",
+              "g": "details",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Art",
+              "l": "die Art",
+              "g": "kind"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Aktivitäten",
+              "l": "die Aktivität",
+              "g": "activity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "gave"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "The software group SAP from Walldorf has confirmed an IT incident. According to the company, suspicious activity was discovered and measures were taken immediately. The magazine Der Spiegel had reported a hacker attack. SAP did not give details on the nature of the activity."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Betroffen",
+              "l": "betreffen",
+              "g": "affected"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "offenbar",
+              "l": "offenbar",
+              "g": "apparently"
+            },
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Entwickler",
+              "l": "der Entwickler",
+              "g": "developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auslieferung",
+              "l": "die Auslieferung",
+              "g": "delivery"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "nutzt",
+              "l": "nutzen",
+              "g": "uses"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "internen",
+              "l": "intern",
+              "g": "internal"
+            },
+            " ",
+            {
+              "w": "Nachricht",
+              "l": "die Nachricht",
+              "g": "message"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "gebeten",
+              "l": "bitten",
+              "g": "asked"
+            },
+            ",",
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "Zugangsdaten",
+              "l": "die Zugangsdaten",
+              "g": "login details",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Handelsblatt",
+              "l": "das Handelsblatt",
+              "g": "Handelsblatt"
+            },
+            " ",
+            {
+              "w": "schränkte",
+              "l": "einschränken",
+              "g": "restricted"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einschränken",
+              "g": "(part of einschränken)"
+            },
+            ",",
+            " ",
+            {
+              "w": "stoppte",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            " ",
+            {
+              "w": "automatisierte",
+              "l": "automatisiert",
+              "g": "automated"
+            },
+            " ",
+            {
+              "w": "Entwicklungsprozesse",
+              "l": "der Entwicklungsprozess",
+              "g": "development processes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "tauschte",
+              "l": "austauschen",
+              "g": "replaced"
+            },
+            " ",
+            {
+              "w": "Signaturschlüssel",
+              "l": "der Signaturschlüssel",
+              "g": "signing keys",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "austauschen",
+              "g": "(part of austauschen)"
+            },
+            "."
+          ],
+          "en": "GitHub is apparently affected, the platform that SAP uses for the work of its developers and for delivering software. In an internal message the employees were asked to check whether they have to change login details. According to Handelsblatt, SAP restricted access to GitHub, stopped automated development processes and replaced signing keys."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ",",
+            " ",
+            {
+              "w": "wann",
+              "l": "wann",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorfall",
+              "l": "der Vorfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "welche",
+              "l": "welcher",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Bereiche",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betroffen",
+              "l": "betreffen",
+              "g": "affected"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "aktuell",
+              "l": "aktuell",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Hinweise",
+              "l": "der Hinweis",
+              "g": "indications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(darauf, dass = that)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Unbefugte",
+              "l": "der Unbefugte",
+              "g": "unauthorised people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "zugreifen",
+              "g": "(zugreifen auf = access)"
+            },
+            " ",
+            {
+              "w": "Geschäftsdaten",
+              "l": "die Geschäftsdaten",
+              "g": "business data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zugegriffen",
+              "l": "zugreifen",
+              "g": "accessed"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            "."
+          ],
+          "en": "It is unclear when the incident was discovered and which areas are affected. According to SAP, there are currently no indications that unauthorised people have accessed customers' business data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "zuletzt",
+              "l": "zuletzt",
+              "g": "recently"
+            },
+            " ",
+            {
+              "w": "öfter",
+              "l": "oft",
+              "g": "more often"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ziel",
+              "l": "das Ziel",
+              "g": "target"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Cyberkriminellen",
+              "l": "der Cyberkriminelle",
+              "g": "cybercriminals",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "gewesen",
+              "l": "sein",
+              "g": "been"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Tausende",
+              "l": "das Tausend",
+              "g": "thousands"
+            },
+            " ",
+            {
+              "w": "Projekte",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "übernommen",
+              "l": "übernehmen",
+              "g": "taken over"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Zugänge",
+              "l": "der Zugang",
+              "g": "access",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "missbraucht",
+              "l": "missbrauchen",
+              "g": "misused"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spiegel",
+              "l": "der Spiegel",
+              "g": "Spiegel"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorfall",
+              "l": "der Vorfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "intern",
+              "l": "intern",
+              "g": "internally"
+            },
+            " ",
+            "„",
+            {
+              "w": "Project",
+              "l": "Project",
+              "g": "Project"
+            },
+            " ",
+            {
+              "w": "Granite",
+              "l": "Granite",
+              "g": "Granite"
+            },
+            "“",
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            "."
+          ],
+          "en": "GitHub has recently been a target of cybercriminals more often. They have taken over thousands of projects and misused access. Der Spiegel also reports that SAP internally calls the incident \"Project Granite\"."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was hat SAP bestätigt?",
+          "q_en": "What has SAP confirmed?",
+          "options": [
+            "Einen IT-Vorfall",
+            "Einen Verkauf der Firma",
+            "Einen Streik"
+          ],
+          "options_en": [
+            "An IT incident",
+            "A sale of the company",
+            "A strike"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was tat SAP laut Handelsblatt?",
+          "q_en": "What did SAP do, according to Handelsblatt?",
+          "options": [
+            "Es schaltete alle Server ab.",
+            "Es schränkte den Zugang zu GitHub ein und tauschte Signaturschlüssel aus.",
+            "Es entließ Entwickler."
+          ],
+          "options_en": [
+            "It switched off all servers.",
+            "It restricted access to GitHub and replaced signing keys.",
+            "It dismissed developers."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ist bisher unklar?",
+          "q_en": "What is so far unclear?",
+          "options": [
+            "Wo SAP sitzt",
+            "Was GitHub ist",
+            "Wann der Vorfall entdeckt wurde und welche Bereiche betroffen sind"
+          ],
+          "options_en": [
+            "Where SAP is based",
+            "What GitHub is",
+            "When the incident was discovered and which areas are affected"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt SAP zu Kundendaten?",
+          "q_en": "What does SAP say about customer data?",
+          "options": [
+            "Keine Hinweise auf unbefugten Zugriff auf Geschäftsdaten von Kunden",
+            "Alle Daten sind verloren",
+            "Kunden müssen ihre Verträge kündigen"
+          ],
+          "options_en": [
+            "No indications of unauthorised access to customers' business data",
+            "All data is lost",
+            "Customers must cancel their contracts"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Verdächtige",
+            "l": "verdächtig",
+            "g": "suspicious"
+          },
+          " ",
+          {
+            "w": "Aktivitäten",
+            "l": "die Aktivität",
+            "g": "activity",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "GitHub",
+            "l": "GitHub",
+            "g": "GitHub"
+          },
+          ":",
+          " ",
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "untersucht",
+            "l": "untersuchen",
+            "g": "investigates"
+          },
+          " ",
+          {
+            "w": "IT-Vorfall",
+            "l": "der IT-Vorfall",
+            "g": "IT incident"
+          }
+        ],
+        "en": "Suspicious activity on GitHub: SAP investigates IT incident"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Walldorfer",
+              "l": "Walldorfer",
+              "g": "Walldorf-based"
+            },
+            " ",
+            {
+              "w": "Softwarekonzern",
+              "l": "der Softwarekonzern",
+              "g": "software group"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Medienberichten",
+              "l": "der Medienbericht",
+              "g": "media reports",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hackerangriff",
+              "l": "der Hackerangriff",
+              "g": "hacker attack"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "IT-Vorfall",
+              "l": "der IT-Vorfall",
+              "g": "IT incident"
+            },
+            " ",
+            {
+              "w": "eingeräumt",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            ".",
+            " ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "they (impersonal)"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "verdächtige",
+              "l": "verdächtig",
+              "g": "suspicious"
+            },
+            " ",
+            {
+              "w": "Aktivitäten",
+              "l": "die Aktivität",
+              "g": "activity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "festgestellt",
+              "l": "feststellen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "unverzüglich",
+              "l": "unverzüglich",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "notwendigen",
+              "l": "notwendig",
+              "g": "necessary"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ergriffen",
+              "l": "ergreifen",
+              "g": "taken"
+            },
+            ",",
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mitteilen",
+              "g": "(part of mitteilen)"
+            },
+            ";",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "handeln",
+              "g": "(sich handeln um = be a case of)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "handelte",
+              "l": "handeln",
+              "g": "was a case of"
+            },
+            ",",
+            " ",
+            {
+              "w": "bestätigte",
+              "l": "bestätigen",
+              "g": "confirmed"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Presse-Agentur",
+              "l": "die Presse-Agentur",
+              "g": "Press Agency"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "initially"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Following media reports of a hacker attack, the Walldorf-based software group SAP has admitted an IT incident. It had detected suspicious activity and immediately taken the necessary measures, the company said; whether it was an attack, it did not initially confirm to the German Press Agency."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "internen",
+              "l": "intern",
+              "g": "internal"
+            },
+            " ",
+            {
+              "w": "Nachricht",
+              "l": "die Nachricht",
+              "g": "message"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Belegschaft",
+              "l": "die Belegschaft",
+              "g": "workforce"
+            },
+            ",",
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Medien",
+              "l": "die Medien",
+              "g": "media",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "berichteten",
+              "l": "berichten",
+              "g": "reported"
+            },
+            ",",
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Aktivitäten",
+              "l": "die Aktivität",
+              "g": "activity",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Entwicklerproduktivität",
+              "l": "die Entwicklerproduktivität",
+              "g": "developer productivity"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auslieferung",
+              "l": "die Auslieferung",
+              "g": "delivery"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "nutzt",
+              "l": "nutzen",
+              "g": "uses"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollten",
+              "l": "sollen",
+              "g": "were supposed to"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "Sicherheitsmaßnahmen",
+              "l": "die Sicherheitsmaßnahme",
+              "g": "security measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wechsel",
+              "l": "der Wechsel",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Zugangsdaten",
+              "l": "die Zugangsdaten",
+              "g": "login details",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ergreifen",
+              "l": "ergreifen",
+              "g": "take"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Handelsblatt",
+              "l": "das Handelsblatt",
+              "g": "Handelsblatt"
+            },
+            " ",
+            {
+              "w": "beschränkte",
+              "l": "beschränken",
+              "g": "restricted"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            ",",
+            " ",
+            {
+              "w": "hielt",
+              "l": "anhalten",
+              "g": "halted"
+            },
+            " ",
+            {
+              "w": "automatisierte",
+              "l": "automatisiert",
+              "g": "automated"
+            },
+            " ",
+            {
+              "w": "Entwicklungsprozesse",
+              "l": "der Entwicklungsprozess",
+              "g": "development processes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anhalten",
+              "g": "(part of anhalten)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ersetzte",
+              "l": "ersetzen",
+              "g": "replaced"
+            },
+            " ",
+            {
+              "w": "Signaturschlüssel",
+              "l": "der Signaturschlüssel",
+              "g": "signing keys",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "According to an internal message to the workforce, reported on by several media outlets, the activity was discovered on GitHub, the platform that SAP uses for developer productivity and the delivery of software. Employees were to check whether they need to take security measures such as changing login credentials. According to Handelsblatt, SAP also restricted access to GitHub, halted automated development processes and replaced signing keys."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Welche",
+              "l": "welcher",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Projekte",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betroffen",
+              "l": "betreffen",
+              "g": "affected"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ",",
+            " ",
+            {
+              "w": "wann",
+              "l": "wann",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorfall",
+              "l": "der Vorfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "handeln",
+              "g": "(sich handeln um = be about)"
+            },
+            " ",
+            {
+              "w": "welche",
+              "l": "welcher",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Art",
+              "l": "die Art",
+              "g": "kind"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Aktivität",
+              "l": "die Aktivität",
+              "g": "activity"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "handeln",
+              "g": "is (sich handeln um = be about)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "öffentlich",
+              "l": "öffentlich",
+              "g": "publicly"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekannt",
+              "g": "known"
+            },
+            ".",
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "stated"
+            },
+            ",",
+            " ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "gebe",
+              "l": "geben",
+              "g": "(es gebe = there are)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gebe = there are)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Hinweise",
+              "l": "der Hinweis",
+              "g": "indications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "unbefugten",
+              "l": "unbefugt",
+              "g": "unauthorised"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Geschäftsdaten",
+              "l": "die Geschäftsdaten",
+              "g": "business data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            ";",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sicherheitsmaßnahmen",
+              "l": "die Sicherheitsmaßnahme",
+              "g": "security measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would"
+            },
+            " ",
+            {
+              "w": "laufend",
+              "l": "laufend",
+              "g": "continuously"
+            },
+            " ",
+            {
+              "w": "weiterentwickelt",
+              "l": "weiterentwickeln",
+              "g": "developed further"
+            },
+            "."
+          ],
+          "en": "Which projects are affected, when the incident was discovered and what kind of activity it is, is not publicly known. SAP stated that there are currently no indications of unauthorised access to customers' business data; the security measures are being continuously developed."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fall",
+              "l": "der Fall",
+              "g": "case"
+            },
+            " ",
+            {
+              "w": "reiht",
+              "l": "einreihen",
+              "g": "fits"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "einreihen",
+              "g": "(part of einreihen)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Serie",
+              "l": "die Serie",
+              "g": "series"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Angriffen",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Entwicklerplattformen",
+              "l": "die Entwicklerplattform",
+              "g": "developer platforms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            ":",
+            " ",
+            {
+              "w": "GitHub",
+              "l": "GitHub",
+              "g": "GitHub"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "zuletzt",
+              "l": "zuletzt",
+              "g": "recently"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "bevorzugtes",
+              "l": "bevorzugt",
+              "g": "preferred"
+            },
+            " ",
+            {
+              "w": "Ziel",
+              "l": "das Ziel",
+              "g": "target"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Cyberkriminellen",
+              "l": "der Cyberkriminelle",
+              "g": "cybercriminals",
+              "n": "dative plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tausende",
+              "l": "das Tausend",
+              "g": "thousands"
+            },
+            " ",
+            {
+              "w": "Repositories",
+              "l": "das Repository",
+              "g": "repositories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "übernommen",
+              "l": "übernehmen",
+              "g": "taken over"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Zugänge",
+              "l": "der Zugang",
+              "g": "access",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "missbraucht",
+              "l": "missbrauchen",
+              "g": "misused"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Spiegel",
+              "l": "der Spiegel",
+              "g": "Spiegel"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorfall",
+              "l": "der Vorfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "intern",
+              "l": "intern",
+              "g": "internally"
+            },
+            " ",
+            "„",
+            {
+              "w": "Project",
+              "l": "Project",
+              "g": "Project"
+            },
+            " ",
+            {
+              "w": "Granite",
+              "l": "Granite",
+              "g": "Granite"
+            },
+            "“",
+            " ",
+            {
+              "w": "genannt",
+              "l": "nennen",
+              "g": "called"
+            },
+            "."
+          ],
+          "en": "The case fits into a series of attacks on developer platforms: GitHub has recently been a preferred target of cybercriminals, who have taken over thousands of repositories and misused access. According to Spiegel, the incident is internally called \"Project Granite\" at SAP."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was hat SAP laut Text zunächst nicht bestätigt?",
+          "q_en": "What did SAP, according to the text, initially not confirm?",
+          "options": [
+            "Dass es sich um einen Angriff handelte",
+            "Dass es einen Vorfall gab",
+            "Dass es in Walldorf sitzt"
+          ],
+          "options_en": [
+            "That it was an attack",
+            "That there was an incident",
+            "That it is based in Walldorf"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür nutzt SAP GitHub?",
+          "q_en": "What does SAP use GitHub for?",
+          "options": [
+            "Für die Buchhaltung",
+            "Für Entwicklerproduktivität und die Auslieferung von Software",
+            "Für Werbung"
+          ],
+          "options_en": [
+            "For accounting",
+            "For developer productivity and delivering software",
+            "For advertising"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sollten die Mitarbeiter tun?",
+          "q_en": "What were employees supposed to do?",
+          "options": [
+            "Zu Hause bleiben",
+            "Neue Software installieren",
+            "Prüfen, ob sie Zugangsdaten wechseln müssen"
+          ],
+          "options_en": [
+            "Stay at home",
+            "Install new software",
+            "Check whether they need to change login credentials"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist über den Umfang des Vorfalls bekannt?",
+          "q_en": "What is known about the extent of the incident?",
+          "options": [
+            "Er ist öffentlich nicht bekannt.",
+            "Es sind alle Kundendaten betroffen.",
+            "Nur ein Projekt ist betroffen."
+          ],
+          "options_en": [
+            "It is not publicly known.",
+            "All customer data is affected.",
+            "Only one project is affected."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

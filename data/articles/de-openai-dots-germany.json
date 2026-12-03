@@ -1,0 +1,4033 @@
+{
+  "id": "de-openai-dots-germany",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "OpenAI launches personal AI agents \"dots\" in Germany",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html"
+    },
+    {
+      "name": "i6eal",
+      "url": "https://i6eal.de/en/newsroom/openai-dots-agents-eu-chatgpt-plus-rollout/"
+    },
+    {
+      "name": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/openai-startet-always-on-agenten-dots-gegen-metas-muse/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "KI-Helfer",
+            "l": "der KI-Helfer",
+            "g": "AI helpers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "ChatGPT-Nutzer",
+            "l": "der ChatGPT-Nutzer",
+            "g": "ChatGPT users",
+            "n": "plural"
+          }
+        ],
+        "en": "New AI helpers for ChatGPT users"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Helfer",
+              "l": "der Helfer",
+              "g": "helpers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "heißen",
+              "l": "heißen",
+              "g": "are called"
+            },
+            " ",
+            "„",
+            {
+              "w": "dots",
+              "l": "dots",
+              "g": "dots"
+            },
+            "“.",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "persönlicher",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "KI-Agent",
+              "l": "der KI-Agent",
+              "g": "AI agent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "arbeitet",
+              "l": "arbeiten",
+              "g": "works"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "(auch wenn = even if)"
+            },
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "(auch wenn = even if)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "da",
+              "l": "da",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            "."
+          ],
+          "en": "The company OpenAI has new helpers for ChatGPT. They are called \"dots\". A dot is a personal AI agent. It works on the internet for its user, even when the user is not there."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "see"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Versicherung",
+              "l": "die Versicherung",
+              "g": "insurance"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "becomes"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "looks for"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "billigere",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "offers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vertrag",
+              "l": "der Vertrag",
+              "g": "contract"
+            },
+            " ",
+            {
+              "w": "schließt",
+              "l": "abschließen",
+              "g": "conclude"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "allein",
+              "l": "allein",
+              "g": "on its own"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "(part of abschließen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "immer",
+              "l": "immer",
+              "g": "always"
+            },
+            " ",
+            {
+              "w": "Ja",
+              "l": "ja",
+              "g": "yes"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            "."
+          ],
+          "en": "A dot can, for example, notice: the insurance is getting more expensive. Then it looks for cheaper offers. But it does not conclude a contract on its own. The user always has to say yes."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "Mittwoch",
+              "l": "der Mittwoch",
+              "g": "Wednesday"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dots",
+              "l": "der Dot",
+              "g": "dots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schweiz",
+              "l": "die Schweiz",
+              "g": "Switzerland"
+            },
+            ".",
+            " ",
+            {
+              "w": "Erwachsene",
+              "l": "der Erwachsene",
+              "g": "adults",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "Plus",
+              "g": "Plus (subscription tier)"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Pro",
+              "l": "Pro",
+              "g": "Pro (subscription tier)"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach und nach = step by step)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach und nach = step by step)"
+            },
+            "."
+          ],
+          "en": "Since Wednesday the dots have also been available in Germany, Austria and Switzerland. Adults with ChatGPT Plus or Pro get them step by step."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Fragen",
+              "l": "die Frage",
+              "g": "questions",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "lernt",
+              "l": "lernen",
+              "g": "learns"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clear"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "alles",
+              "l": "alles",
+              "g": "everything"
+            },
+            " ",
+            {
+              "w": "löschen",
+              "l": "löschen",
+              "g": "delete"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            ".",
+            " ",
+            {
+              "w": "Passwörter",
+              "l": "das Passwort",
+              "g": "passwords",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Überweisungen",
+              "l": "die Überweisung",
+              "g": "bank transfers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "handles"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "himself"
+            },
+            "."
+          ],
+          "en": "But there are also questions. A dot learns a lot about its user. It is not yet clear whether one can delete everything. The user handles passwords and bank transfers himself."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was ist ein Dot?",
+          "q_en": "What is a dot?",
+          "options": [
+            "Ein Handy",
+            "Ein persönlicher KI-Agent",
+            "Ein Computerspiel"
+          ],
+          "options_en": [
+            "A mobile phone",
+            "A personal AI agent",
+            "A computer game"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer muss einen Vertrag bestätigen?",
+          "q_en": "Who has to confirm a contract?",
+          "options": [
+            "Der Nutzer",
+            "Die Versicherung",
+            "Der Dot"
+          ],
+          "options_en": [
+            "The user",
+            "The insurance company",
+            "The dot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer bekommt die Dots zuerst?",
+          "q_en": "Who gets the dots first?",
+          "options": [
+            "Alle Kinder",
+            "Erwachsene mit ChatGPT Plus oder Pro",
+            "Nur Firmen in den USA"
+          ],
+          "options_en": [
+            "All children",
+            "Adults with ChatGPT Plus or Pro",
+            "Only companies in the USA"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "OpenAI",
+            "l": "OpenAI",
+            "g": "OpenAI"
+          },
+          " ",
+          {
+            "w": "startet",
+            "l": "starten",
+            "g": "launches"
+          },
+          " ",
+          {
+            "w": "persönliche",
+            "l": "persönlich",
+            "g": "personal"
+          },
+          " ",
+          {
+            "w": "KI-Agenten",
+            "l": "der KI-Agent",
+            "g": "AI agents",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          }
+        ],
+        "en": "OpenAI launches personal AI agents in Germany"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "bringt",
+              "l": "bringen",
+              "g": "brings"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "persönlichen",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Namen",
+              "l": "der Name",
+              "g": "name",
+              "n": "dative"
+            },
+            " ",
+            "„",
+            {
+              "w": "dots",
+              "l": "dots",
+              "g": "dots"
+            },
+            "“",
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schweiz",
+              "l": "die Schweiz",
+              "g": "Switzerland"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fachmagazin",
+              "l": "das Fachmagazin",
+              "g": "trade magazine"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            ",",
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "initially"
+            },
+            " ",
+            {
+              "w": "erwachsene",
+              "l": "erwachsen",
+              "g": "adult"
+            },
+            " ",
+            {
+              "w": "Abonnenten",
+              "l": "der Abonnent",
+              "g": "subscribers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "Plus",
+              "g": "Plus (subscription tier)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Pro",
+              "l": "Pro",
+              "g": "Pro (subscription tier)"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zwar",
+              "l": "zwar",
+              "g": "(und zwar = and indeed)"
+            },
+            " ",
+            {
+              "w": "schrittweise",
+              "l": "schrittweise",
+              "g": "step by step"
+            },
+            "."
+          ],
+          "en": "OpenAI is bringing its personal AI agents called \"dots\" to Germany, Austria and Switzerland. As the trade magazine heise reports, adult subscribers of ChatGPT Plus and Pro get access first, and gradually."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Anders",
+              "l": "anders",
+              "g": "(anders als = unlike)"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(anders als = unlike)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "normaler",
+              "l": "normal",
+              "g": "normal"
+            },
+            " ",
+            {
+              "w": "Chatbot",
+              "l": "der Chatbot",
+              "g": "chatbot"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "längere",
+              "l": "lang",
+              "g": "longer"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Aufgaben",
+              "l": "die Aufgabe",
+              "g": "tasks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "(von sich aus = on its own)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(von sich aus = on its own)"
+            },
+            " ",
+            {
+              "w": "aktiv",
+              "l": "aktiv",
+              "g": "active"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "bemerken",
+              "l": "bemerken",
+              "g": "notice"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Versicherung",
+              "l": "die Versicherung",
+              "g": "insurance"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "becomes"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "günstigeren",
+              "l": "günstig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Angeboten",
+              "l": "das Angebot",
+              "g": "offers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "suchen",
+              "l": "suchen",
+              "g": "look for"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zu",
+              "l": "zu",
+              "g": "(zu den Partnern gehören = to be among the partners)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Partnern",
+              "l": "der Partner",
+              "g": "partners",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "include"
+            },
+            " ",
+            {
+              "w": "Check24",
+              "l": "Check24",
+              "g": "Check24"
+            },
+            ",",
+            " ",
+            {
+              "w": "Kleinanzeigen",
+              "l": "Kleinanzeigen",
+              "g": "Kleinanzeigen"
+            },
+            ",",
+            " ",
+            {
+              "w": "Knuspr",
+              "l": "Knuspr",
+              "g": "Knuspr"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "MyHammer",
+              "l": "MyHammer",
+              "g": "MyHammer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Verträge",
+              "l": "der Vertrag",
+              "g": "contracts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Bestellungen",
+              "l": "die Bestellung",
+              "g": "orders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "himself"
+            },
+            " ",
+            {
+              "w": "bestätigen",
+              "l": "bestätigen",
+              "g": "confirm"
+            },
+            "."
+          ],
+          "en": "Unlike a normal chatbot, a dot is supposed to work on tasks over a longer time and become active on its own. It could, for example, notice that an insurance is getting more expensive and then look for cheaper offers. The partners include Check24, Kleinanzeigen, Knuspr and MyHammer. Contracts and orders, however, must be confirmed by the user himself."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jeder",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "arbeitet",
+              "l": "arbeiten",
+              "g": "works"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Cloud-Computer",
+              "l": "der Cloud-Computer",
+              "g": "cloud computer"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "E-Mail-Konten",
+              "l": "das E-Mail-Konto",
+              "g": "email accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10,000"
+            },
+            " ",
+            {
+              "w": "Plug-ins",
+              "l": "das Plug-in",
+              "g": "plug-ins",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verbinden",
+              "l": "verbinden",
+              "g": "connect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "festlegen",
+              "l": "festlegen",
+              "g": "specify"
+            },
+            ",",
+            " ",
+            {
+              "w": "welche",
+              "l": "welche",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Aktionen",
+              "l": "die Aktion",
+              "g": "actions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Nachfrage",
+              "l": "die Nachfrage",
+              "g": "(ohne Nachfrage = without asking)"
+            },
+            " ",
+            {
+              "w": "ausführen",
+              "l": "ausführen",
+              "g": "carry out"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ".",
+            " ",
+            {
+              "w": "Passwortänderungen",
+              "l": "die Passwortänderung",
+              "g": "password changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Geldüberweisungen",
+              "l": "die Geldüberweisung",
+              "g": "money transfers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "themselves"
+            },
+            " ",
+            {
+              "w": "erledigen",
+              "l": "erledigen",
+              "g": "handle"
+            },
+            "."
+          ],
+          "en": "Each dot works on its own cloud computer and can connect to email accounts and more than 10,000 plug-ins. Users can specify which actions it may carry out without asking. They have to handle password changes and money transfers themselves."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Beim",
+              "l": "bei",
+              "g": "regarding the"
+            },
+            " ",
+            {
+              "w": "Datenschutz",
+              "l": "der Datenschutz",
+              "g": "data protection"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "Fragen",
+              "l": "die Frage",
+              "g": "questions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Widerspruch",
+              "l": "der Widerspruch",
+              "g": "opt-out"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Dots",
+              "l": "der Dot",
+              "g": "dots",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "einzelne",
+              "l": "einzeln",
+              "g": "individual"
+            },
+            " ",
+            {
+              "w": "Erinnerungen",
+              "l": "die Erinnerung",
+              "g": "memories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "löschen",
+              "l": "löschen",
+              "g": "delete"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "can (lassen sich = can be)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "weist",
+              "l": "hinweisen",
+              "g": "points"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(hinweisen darauf = point out)"
+            },
+            " ",
+            {
+              "w": "hin",
+              "l": "hin",
+              "g": "(part of hinweisen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "gravierendere",
+              "l": "gravierend",
+              "g": "more serious"
+            },
+            " ",
+            {
+              "w": "Folgen",
+              "l": "die Folge",
+              "g": "consequences",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Agent",
+              "l": "der Agent",
+              "g": "agent"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "mistake"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            "."
+          ],
+          "en": "Questions remain about data protection. The opt-out from model training also applies to dots, but it is unclear whether individual memories can be deleted. Heise points out that more access can also have more serious consequences if the agent makes a mistake."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer bekommt zuerst Zugang zu den Dots?",
+          "q_en": "Who gets access to the dots first?",
+          "options": [
+            "Erwachsene Abonnenten von ChatGPT Plus und Pro",
+            "Alle Nutzer von ChatGPT",
+            "Nur Firmenkunden"
+          ],
+          "options_en": [
+            "Adult subscribers of ChatGPT Plus and Pro",
+            "All ChatGPT users",
+            "Only business customers"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was muss der Nutzer selbst bestätigen?",
+          "q_en": "What must the user confirm himself?",
+          "options": [
+            "Neue Plug-ins",
+            "Verträge und Bestellungen",
+            "Die Namen der Partner"
+          ],
+          "options_en": [
+            "New plug-ins",
+            "Contracts and orders",
+            "The names of the partners"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo arbeitet jeder Dot?",
+          "q_en": "Where does each dot work?",
+          "options": [
+            "Auf dem Handy des Nutzers",
+            "Bei Check24",
+            "Auf einem eigenen Cloud-Computer"
+          ],
+          "options_en": [
+            "On the user's phone",
+            "At Check24",
+            "On its own cloud computer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist beim Datenschutz unklar?",
+          "q_en": "What is unclear regarding data protection?",
+          "options": [
+            "Ob sich einzelne Erinnerungen löschen lassen",
+            "Ob Dots Geld kosten",
+            "Ob Dots Deutsch sprechen"
+          ],
+          "options_en": [
+            "Whether individual memories can be deleted",
+            "Whether dots cost money",
+            "Whether dots speak German"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "OpenAI",
+            "l": "OpenAI",
+            "g": "OpenAI"
+          },
+          " ",
+          {
+            "w": "bringt",
+            "l": "bringen",
+            "g": "brings"
+          },
+          " ",
+          "„",
+          {
+            "w": "dots",
+            "l": "dots",
+            "g": "dots"
+          },
+          "“",
+          " ",
+          {
+            "w": "nach",
+            "l": "nach",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          ":",
+          " ",
+          {
+            "w": "KI-Agenten",
+            "l": "der KI-Agent",
+            "g": "AI agents",
+            "n": "plural"
+          },
+          ",",
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "dauerhaft",
+            "l": "dauerhaft",
+            "g": "continuously"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "ihre",
+            "l": "ihr",
+            "g": "their"
+          },
+          " ",
+          {
+            "w": "Nutzer",
+            "l": "der Nutzer",
+            "g": "user"
+          },
+          " ",
+          {
+            "w": "arbeiten",
+            "l": "arbeiten",
+            "g": "work"
+          }
+        ],
+        "en": "OpenAI brings \"dots\" to Germany: AI agents that work for their users around the clock"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Start",
+              "l": "der Start",
+              "g": "launch"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schweiz",
+              "l": "die Schweiz",
+              "g": "Switzerland"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reaches"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Generation",
+              "l": "die Generation",
+              "g": "generation"
+            },
+            " ",
+            {
+              "w": "persönlicher",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschsprachigen",
+              "l": "deutschsprachig",
+              "g": "German-speaking"
+            },
+            " ",
+            {
+              "w": "Raum",
+              "l": "der Raum",
+              "g": "region"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "dots",
+              "l": "dots",
+              "g": "dots"
+            },
+            "“",
+            " ",
+            {
+              "w": "genannten",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "Agenten",
+              "l": "der Agent",
+              "g": "agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "(zur Verfügung stehen = be available)"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "initially"
+            },
+            " ",
+            {
+              "w": "erwachsenen",
+              "l": "erwachsen",
+              "g": "adult"
+            },
+            " ",
+            {
+              "w": "Abonnenten",
+              "l": "der Abonnent",
+              "g": "subscribers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "Plus",
+              "g": "Plus (subscription tier)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Pro",
+              "l": "Pro",
+              "g": "Pro (subscription tier)"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "(zur Verfügung stehen = be available)"
+            },
+            " ",
+            {
+              "w": "Verfügung",
+              "l": "die Verfügung",
+              "g": "(zur Verfügung stehen = be available)"
+            },
+            ";",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "schrittweise",
+              "l": "schrittweise",
+              "g": "step by step"
+            },
+            " ",
+            {
+              "w": "freigeschaltet",
+              "l": "freischalten",
+              "g": "unlocked"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Monate",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "earlier"
+            },
+            " ",
+            {
+              "w": "gestartet",
+              "l": "starten",
+              "g": "launched"
+            },
+            ".",
+            " ",
+            {
+              "w": "Vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Entwicklerkonferenz",
+              "l": "die Entwicklerkonferenz",
+              "g": "developer conference"
+            },
+            ",",
+            " ",
+            {
+              "w": "damals",
+              "l": "damals",
+              "g": "at that time"
+            },
+            " ",
+            {
+              "w": "blieben",
+              "l": "bleiben",
+              "g": "remained"
+            },
+            " ",
+            {
+              "w": "Pro-Konten",
+              "l": "das Pro-Konto",
+              "g": "Pro accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Europäischen",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Wirtschaftsraum",
+              "l": "der Wirtschaftsraum",
+              "g": "economic area"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "außen",
+              "l": "außen",
+              "g": "(außen vor bleiben = be left out)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(außen vor bleiben = be left out)"
+            },
+            "."
+          ],
+          "en": "With the launch in Germany, Austria and Switzerland, OpenAI's new generation of personal AI agents now also reaches the German-speaking world. The agents, called \"dots\", are initially available to adult subscribers of ChatGPT Plus and Pro; access is being unlocked gradually. In the USA and other countries they had already launched a few months earlier. OpenAI presented them at the end of September at its developer conference, when Pro accounts in the European Economic Area were still left out."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzept",
+              "l": "das Konzept",
+              "g": "concept"
+            },
+            " ",
+            {
+              "w": "unterscheidet",
+              "l": "sich unterscheiden",
+              "g": "differs"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "klassischen",
+              "l": "klassisch",
+              "g": "classic"
+            },
+            " ",
+            {
+              "w": "Chatbots",
+              "l": "der Chatbot",
+              "g": "chatbots",
+              "n": "dative plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "dauerhaft",
+              "l": "dauerhaft",
+              "g": "continuously"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "vorausschauend",
+              "l": "vorausschauend",
+              "g": "proactively"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            ".",
+            " ",
+            {
+              "w": "Heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "cites"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Agenten",
+              "l": "der Agent",
+              "g": "agent"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Preiserhöhung",
+              "l": "die Preiserhöhung",
+              "g": "price increase"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Versicherer",
+              "l": "der Versicherer",
+              "g": "insurer"
+            },
+            " ",
+            {
+              "w": "bemerkt",
+              "l": "bemerken",
+              "g": "notices"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eigenständig",
+              "l": "eigenständig",
+              "g": "independently"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "günstigeren",
+              "l": "günstig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Tarifen",
+              "l": "der Tarif",
+              "g": "tariffs",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "looks for"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Start",
+              "l": "der Start",
+              "g": "launch"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Check24",
+              "l": "Check24",
+              "g": "Check24"
+            },
+            ",",
+            " ",
+            {
+              "w": "Kleinanzeigen",
+              "l": "Kleinanzeigen",
+              "g": "Kleinanzeigen"
+            },
+            ",",
+            " ",
+            {
+              "w": "Knuspr",
+              "l": "Knuspr",
+              "g": "Knuspr"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "MyHammer",
+              "l": "MyHammer",
+              "g": "MyHammer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Partner",
+              "l": "der Partner",
+              "g": "partners",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dabei",
+              "l": "dabei",
+              "g": "on board"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for instance"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Versicherungsvergleiche",
+              "l": "der Versicherungsvergleich",
+              "g": "insurance comparisons",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Suche",
+              "l": "die Suche",
+              "g": "search"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "gebrauchten",
+              "l": "gebraucht",
+              "g": "second-hand"
+            },
+            " ",
+            {
+              "w": "Waren",
+              "l": "die Ware",
+              "g": "goods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "vorbereitete",
+              "l": "vorbereitet",
+              "g": "prepared"
+            },
+            " ",
+            {
+              "w": "Lebensmittelbestellungen",
+              "l": "die Lebensmittelbestellung",
+              "g": "grocery orders",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Verträge",
+              "l": "der Vertrag",
+              "g": "contracts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Bestellungen",
+              "l": "die Bestellung",
+              "g": "orders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "user"
+            },
+            " ",
+            {
+              "w": "bestätigen",
+              "l": "bestätigen",
+              "g": "confirm"
+            },
+            "."
+          ],
+          "en": "The concept differs from classic chatbots: a dot is meant to work continuously and proactively. Heise cites as an example an agent that notices a price increase at an insurer and independently searches for cheaper tariffs. At launch Check24, Kleinanzeigen, Knuspr and MyHammer are on board as partners, for instance for insurance comparisons, searching for second-hand goods or prepared grocery orders. The user has to confirm contracts and orders."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Technisch",
+              "l": "technisch",
+              "g": "technically"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Cloud-Rechner",
+              "l": "der Cloud-Rechner",
+              "g": "cloud computer"
+            },
+            ",",
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Postfächer",
+              "l": "das Postfach",
+              "g": "mailboxes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Gmail",
+              "l": "Gmail",
+              "g": "Gmail"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Outlook",
+              "l": "Outlook",
+              "g": "Outlook"
+            },
+            " ",
+            {
+              "w": "anbinden",
+              "l": "anbinden",
+              "g": "link"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(zugreifen auf = access)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Katalog",
+              "l": "der Katalog",
+              "g": "catalogue"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10,000"
+            },
+            " ",
+            {
+              "w": "Plug-ins",
+              "l": "das Plug-in",
+              "g": "plug-ins",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zugreifen",
+              "l": "zugreifen",
+              "g": "access"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "legen",
+              "l": "festlegen",
+              "g": "set"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fest",
+              "l": "fest",
+              "g": "(part of festlegen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "welche",
+              "l": "welche",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Aktionen",
+              "l": "die Aktion",
+              "g": "actions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Agent",
+              "l": "der Agent",
+              "g": "agent"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Rückfrage",
+              "l": "die Rückfrage",
+              "g": "(ohne Rückfrage = without asking)"
+            },
+            " ",
+            {
+              "w": "ausführen",
+              "l": "ausführen",
+              "g": "carry out"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ".",
+            " ",
+            {
+              "w": "Passwortwechsel",
+              "l": "der Passwortwechsel",
+              "g": "password changes"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Überweisungen",
+              "l": "die Überweisung",
+              "g": "bank transfers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "Sache",
+              "l": "die Sache",
+              "g": "(Sache des Nutzers = the user's responsibility)"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Nutzers",
+              "l": "der Nutzer",
+              "g": "user",
+              "n": "genitive"
+            },
+            ";",
+            " ",
+            {
+              "w": "bestimmte",
+              "l": "bestimmt",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "Aktionen",
+              "l": "die Aktion",
+              "g": "actions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausführung",
+              "l": "die Ausführung",
+              "g": "execution"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(um ... zu = in order to)"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "per",
+              "l": "per",
+              "g": "by means of"
+            },
+            " ",
+            {
+              "w": "Prompt-Injection",
+              "l": "die Prompt-Injection",
+              "g": "prompt injection"
+            },
+            " ",
+            {
+              "w": "abzuwehren",
+              "l": "abwehren",
+              "g": "to fend off"
+            },
+            "."
+          ],
+          "en": "Technically, each dot runs on its own cloud computer, can link mailboxes such as Gmail or Outlook and can access a catalogue of more than 10,000 plug-ins. Users set rules for which actions the agent may carry out without asking, app by app. Password changes and transfers remain the user's responsibility; according to OpenAI, certain actions are checked before execution to fend off attacks via prompt injection."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Beim",
+              "l": "bei",
+              "g": "regarding the"
+            },
+            " ",
+            {
+              "w": "Datenschutz",
+              "l": "der Datenschutz",
+              "g": "data protection"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "Fragen",
+              "l": "die Frage",
+              "g": "questions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zwar",
+              "l": "zwar",
+              "g": "admittedly"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "bestehende",
+              "l": "bestehend",
+              "g": "existing"
+            },
+            " ",
+            {
+              "w": "Widerspruch",
+              "l": "der Widerspruch",
+              "g": "opt-out"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelltraining",
+              "l": "das Modelltraining",
+              "g": "model training"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Dots",
+              "l": "der Dot",
+              "g": "dots",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "Einrichten",
+              "l": "das Einrichten",
+              "g": "setting up"
+            },
+            " ",
+            {
+              "w": "erscheint",
+              "l": "erscheinen",
+              "g": "appears"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuer",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Datenschutzbereich",
+              "l": "der Datenschutzbereich",
+              "g": "privacy section"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "konnte",
+              "l": "können",
+              "g": "was able to"
+            },
+            " ",
+            {
+              "w": "diesen",
+              "l": "dieser",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "testen",
+              "l": "testen",
+              "g": "test"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "zudem",
+              "l": "zudem",
+              "g": "also"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Speichern",
+              "l": "das Speichern",
+              "g": "storing"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Informationen",
+              "l": "die Information",
+              "g": "information"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Voraus",
+              "l": "der Voraus",
+              "g": "(im Voraus = in advance)"
+            },
+            " ",
+            {
+              "w": "verhindern",
+              "l": "verhindern",
+              "g": "prevent"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "einzelne",
+              "l": "einzeln",
+              "g": "individual"
+            },
+            " ",
+            {
+              "w": "Erinnerungen",
+              "l": "die Erinnerung",
+              "g": "memories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "löschen",
+              "l": "löschen",
+              "g": "delete"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "can (lassen sich = can be)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abschalten",
+              "l": "das Abschalten",
+              "g": "turning off"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "ChatGPT-Gedächtnisses",
+              "l": "das ChatGPT-Gedächtnis",
+              "g": "ChatGPT's memory",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "verhindert",
+              "l": "verhindern",
+              "g": "prevents"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dot",
+              "l": "der Dot",
+              "g": "dot"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Gesprächen",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "lernt",
+              "l": "lernen",
+              "g": "learns"
+            },
+            "."
+          ],
+          "en": "Questions remain about data protection. The existing opt-out from model training does apply to dots, and a new privacy section appears during setup, but heise has not yet been able to test it. It is also unclear whether the storing of information can be prevented in advance or individual memories deleted. Turning off ChatGPT's memory does not stop a dot from learning from conversations."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Magazin",
+              "l": "das Magazin",
+              "g": "magazine"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(zu bedenken geben = point out)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu bedenken geben = point out)"
+            },
+            " ",
+            {
+              "w": "bedenken",
+              "l": "bedenken",
+              "g": "(zu bedenken geben = point out)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "größerer",
+              "l": "groß",
+              "g": "bigger"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Folgen",
+              "l": "die Folge",
+              "g": "consequences",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "Fehlers",
+              "l": "der Fehler",
+              "g": "mistake",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "entsprechend",
+              "l": "entsprechend",
+              "g": "correspondingly"
+            },
+            " ",
+            {
+              "w": "schwerwiegender",
+              "l": "schwerwiegend",
+              "g": "more serious"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Funktionen",
+              "l": "die Funktion",
+              "g": "functions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ":",
+            " ",
+            {
+              "w": "So",
+              "l": "so",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bezahlen",
+              "l": "das Bezahlen",
+              "g": "paying"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Wallet",
+              "l": "die Wallet",
+              "g": "wallet"
+            },
+            "“",
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "weiteren",
+              "l": "weiter",
+              "g": "another"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "vorerst",
+              "l": "vorerst",
+              "g": "for the time being"
+            },
+            " ",
+            {
+              "w": "Nutzern",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "vorbehalten",
+              "l": "vorbehalten",
+              "g": "reserved"
+            },
+            "."
+          ],
+          "en": "The magazine points out that broader access to accounts and data makes the consequences of a mistake correspondingly more serious. Not all functions are available in Europe: according to another report, paying with the \"ChatGPT Wallet\" remains reserved for users in the USA for the time being."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer bekommt laut Text zunächst Zugang zu den Dots?",
+          "q_en": "According to the text, who gets access to the dots first?",
+          "options": [
+            "Alle ChatGPT-Nutzer",
+            "Erwachsene Abonnenten von ChatGPT Plus und Pro",
+            "Nur Unternehmen mit eigenem Rechenzentrum"
+          ],
+          "options_en": [
+            "All ChatGPT users",
+            "Adult subscribers of ChatGPT Plus and Pro",
+            "Only companies with their own data centre"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welches Beispiel nennt heise für die Arbeit eines Dots?",
+          "q_en": "Which example does heise give for the work of a dot?",
+          "options": [
+            "Er schreibt Romane.",
+            "Er repariert das Auto des Nutzers.",
+            "Er bemerkt eine Preiserhöhung beim Versicherer und sucht günstigere Tarife."
+          ],
+          "options_en": [
+            "It writes novels.",
+            "It repairs the user's car.",
+            "It notices a price increase at the insurer and looks for cheaper tariffs."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was bleibt laut Text Sache des Nutzers?",
+          "q_en": "According to the text, what remains the user's responsibility?",
+          "options": [
+            "Passwortwechsel und Überweisungen",
+            "Das Einrichten der Cloud",
+            "Die Wahl der Partnerfirmen"
+          ],
+          "options_en": [
+            "Password changes and transfers",
+            "Setting up the cloud",
+            "Choosing the partner companies"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was verhindert das Abschalten des ChatGPT-Gedächtnisses nicht?",
+          "q_en": "What does turning off ChatGPT's memory not prevent?",
+          "options": [
+            "Dass ein Dot aus Gesprächen lernt",
+            "Dass ein Dot E-Mails liest",
+            "Dass ein Dot Verträge abschließt"
+          ],
+          "options_en": [
+            "That a dot learns from conversations",
+            "That a dot reads emails",
+            "That a dot concludes contracts"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

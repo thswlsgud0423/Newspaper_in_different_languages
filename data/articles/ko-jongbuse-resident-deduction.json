@@ -1,0 +1,3562 @@
+{
+ "id": "ko-jongbuse-resident-deduction",
+ "lang": "ko",
+ "date": "2026-12-02",
+ "topic": "economy",
+ "title_en": "National Assembly raises property holding tax deduction for owner-occupied single homes to 1.4 billion won",
+ "sources": [
+  {
+   "name": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612022137260119"
+  },
+  {
+   "name": "미디어펜",
+   "url": "https://www.mediapen.com/news/view/1141945"
+  },
+  {
+   "name": "시사매거진",
+   "url": "https://www.sisamagazine.co.kr/article/1000000001285"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "2일에",
+       "l": "2일",
+       "g": "on the 2nd",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "국회가",
+       "l": "국회",
+       "g": "the National Assembly",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "종부세",
+       "l": "종부세",
+       "g": "property holding tax (jongbuse)"
+      },
+      " ",
+      {
+       "w": "법을",
+       "l": "법",
+       "g": "law",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "바꿨습니다",
+       "l": "바꾸다",
+       "g": "changed",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "종부세는",
+       "l": "종부세",
+       "g": "the jongbuse",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "비싼",
+       "l": "비싸다",
+       "g": "expensive",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "house",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람이",
+       "l": "사람",
+       "g": "person",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "내는",
+       "l": "내다",
+       "g": "pays",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "세금입니다",
+       "l": "세금",
+       "g": "is a tax",
+       "n": "-입니다 = formal 'to be'"
+      },
+      ".",
+      " ",
+      {
+       "w": "집이",
+       "l": "집",
+       "g": "house",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "채여도",
+       "l": "채",
+       "g": "even if it is one (house)",
+       "n": "-(이)어도 = even if (counter for houses: 채)"
+      },
+      " ",
+      {
+       "w": "아주",
+       "l": "아주",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "비싸면",
+       "l": "비싸다",
+       "g": "if (it) is expensive",
+       "n": "-(으)면 = if"
+      },
+      " ",
+      {
+       "w": "세금을",
+       "l": "세금",
+       "g": "tax",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "냅니다",
+       "l": "내다",
+       "g": "pay",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      "."
+     ],
+     "en": "On December 2, the National Assembly changed the property holding tax law. The jongbuse is a tax paid by people who own expensive houses. Even if you have only one house, you pay it if the house is very expensive."
+    },
+    {
+     "tokens": [
+      {
+       "w": "내년부터",
+       "l": "내년",
+       "g": "from next year",
+       "n": "부터 = from, since"
+      },
+      " ",
+      {
+       "w": "자기",
+       "l": "자기",
+       "g": "one's own"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in a house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "lives",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "집값에서",
+       "l": "집값",
+       "g": "from the house price",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "14억",
+       "l": "14억",
+       "g": "1.4 billion",
+       "n": "억 = 100 million"
+      },
+      " ",
+      {
+       "w": "원을",
+       "l": "원",
+       "g": "won",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "빼고",
+       "l": "빼다",
+       "g": "subtract",
+       "n": "-고 = and (connects clauses)"
+      },
+      " ",
+      {
+       "w": "세금을",
+       "l": "세금",
+       "g": "tax",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "계산합니다",
+       "l": "계산하다",
+       "g": "calculate",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "지금은",
+       "l": "지금",
+       "g": "now",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion"
+      },
+      " ",
+      {
+       "w": "원을",
+       "l": "원",
+       "g": "won",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "뺍니다",
+       "l": "빼다",
+       "g": "subtract",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in a house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않는",
+       "l": "않다",
+       "g": "does not",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "지금처럼",
+       "l": "지금",
+       "g": "like now",
+       "n": "처럼 = like"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion"
+      },
+      " ",
+      {
+       "w": "원을",
+       "l": "원",
+       "g": "won",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "뺍니다",
+       "l": "빼다",
+       "g": "subtract",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      "."
+     ],
+     "en": "From next year, people who live in their own house subtract 1.4 billion won from the house price when the tax is calculated. Now they subtract 1.2 billion won. People who do not live in the house subtract 1.2 billion won, as now."
+    },
+    {
+     "tokens": [
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "the government",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "처음에",
+       "l": "처음",
+       "g": "at first",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않는",
+       "l": "않다",
+       "g": "does not",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사람의",
+       "l": "사람",
+       "g": "person's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "금액을",
+       "l": "금액",
+       "g": "amount",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "9억",
+       "l": "9억",
+       "g": "900 million"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "줄이려고",
+       "l": "줄이다",
+       "g": "to reduce",
+       "n": "-(으)려고 하다 = try to"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "tried",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "많은",
+       "l": "많다",
+       "g": "many",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람이",
+       "l": "사람",
+       "g": "people",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "반대했어요",
+       "l": "반대하다",
+       "g": "opposed",
+       "n": "-았/었어요 = polite past"
+      },
+      ".",
+      " ",
+      {
+       "w": "그래서",
+       "l": "그래서",
+       "g": "so"
+      },
+      " ",
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "the government",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "at won",
+       "n": "(으)로 = at (a result)"
+      },
+      " ",
+      {
+       "w": "유지했습니다",
+       "l": "유지하다",
+       "g": "kept",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "At first the government tried to cut the amount for people who do not live there to 900 million won. But many people opposed it. So the government kept it at 1.2 billion won."
+    },
+    {
+     "tokens": [
+      {
+       "w": "일이나",
+       "l": "일",
+       "g": "work or",
+       "n": "(이)나 = or"
+      },
+      " ",
+      {
+       "w": "학교",
+       "l": "학교",
+       "g": "school"
+      },
+      ",",
+      " ",
+      {
+       "w": "병",
+       "l": "병",
+       "g": "illness"
+      },
+      " ",
+      {
+       "w": "때문에",
+       "l": "때문",
+       "g": "because of",
+       "n": "때문에 = because of"
+      },
+      " ",
+      {
+       "w": "이사해도",
+       "l": "이사하다",
+       "g": "even if (one) moves",
+       "n": "-아/어도 = even if"
+      },
+      " ",
+      {
+       "w": "4년까지는",
+       "l": "4년",
+       "g": "up to 4 years",
+       "n": "까지 = until; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in the house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "(thing) as",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "봅니다",
+       "l": "보다",
+       "g": "regard, treat",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "the People Power Party",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "법에",
+       "l": "법",
+       "g": "the law",
+       "n": "에 = against, to"
+      },
+      " ",
+      {
+       "w": "반대했습니다",
+       "l": "반대하다",
+       "g": "opposed",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "그래도",
+       "l": "그래도",
+       "g": "even so"
+      },
+      " ",
+      {
+       "w": "법은",
+       "l": "법",
+       "g": "the law",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "국회를",
+       "l": "국회",
+       "g": "the National Assembly",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "통과했습니다",
+       "l": "통과하다",
+       "g": "passed",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Even if someone moves because of work, school or illness, they are treated as still living in that house for up to 4 years. The People Power Party opposed this law. Even so, the law passed the National Assembly."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "내년부터 자기 집에 사는 사람은 집값에서 얼마를 뺍니까?",
+     "q_en": "From next year, how much do people who live in their own home subtract from the house price?",
+     "options": [
+      "12억 원",
+      "14억 원",
+      "9억 원"
+     ],
+     "options_en": [
+      "1.2 billion won",
+      "1.4 billion won",
+      "900 million won"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "정부가 처음에 줄이려고 한 금액은 얼마입니까?",
+     "q_en": "What amount did the government first try to cut to?",
+     "options": [
+      "9억 원",
+      "14억 원",
+      "6억 원"
+     ],
+     "options_en": [
+      "900 million won",
+      "1.4 billion won",
+      "600 million won"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "이사해도 몇 년까지 그 집에 사는 것으로 봅니까?",
+     "q_en": "Up to how many years are they treated as still living in that house even after moving?",
+     "options": [
+      "1년",
+      "2년",
+      "4년"
+     ],
+     "options_en": [
+      "1 year",
+      "2 years",
+      "4 years"
+     ],
+     "answer": 2
+    }
+   ],
+   "title": {
+    "tokens": [
+     {
+      "w": "종부세",
+      "l": "종부세",
+      "g": "property holding tax (jongbuse)"
+     },
+     " ",
+     {
+      "w": "법이",
+      "l": "법",
+      "g": "the law",
+      "n": "이/가 = subject marker"
+     },
+     " ",
+     {
+      "w": "바뀌었어요",
+      "l": "바뀌다",
+      "g": "changed",
+      "n": "-았/었어요 = polite past"
+     }
+    ],
+    "en": "The property holding tax law has changed"
+   }
+  },
+  "B1": {
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "국회는",
+       "l": "국회",
+       "g": "the National Assembly",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "the 2nd"
+      },
+      " ",
+      {
+       "w": "본회의에서",
+       "l": "본회의",
+       "g": "at the plenary session",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "종합부동산세법",
+       "l": "종합부동산세법",
+       "g": "Comprehensive Real Estate Holding Tax Act"
+      },
+      " ",
+      {
+       "w": "개정안을",
+       "l": "개정안",
+       "g": "amendment bill",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "통과시켰습니다",
+       "l": "통과시키다",
+       "g": "passed",
+       "n": "-시키다 = cause to; $었"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "법은",
+       "l": "법",
+       "g": "law",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "내년",
+       "l": "내년",
+       "g": "next year"
+      },
+      " ",
+      {
+       "w": "예산안과",
+       "l": "예산안",
+       "g": "budget bill",
+       "n": "와/과 = with, together"
+      },
+      " ",
+      {
+       "w": "함께",
+       "l": "함께",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "처리된",
+       "l": "처리되다",
+       "g": "handled",
+       "n": "-되다 = passive; $은m"
+      },
+      " ",
+      {
+       "w": "세금",
+       "l": "세금",
+       "g": "tax"
+      },
+      " ",
+      {
+       "w": "법안",
+       "l": "법안",
+       "g": "bill"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "하나입니다",
+       "l": "하나",
+       "g": "one",
+       "n": "-입니다 = formal 'to be'"
+      },
+      ".",
+      " ",
+      {
+       "w": "종합부동산세",
+       "l": "종합부동산세",
+       "g": "comprehensive real estate holding tax"
+      },
+      ",",
+      " ",
+      {
+       "w": "줄여서",
+       "l": "줄이다",
+       "g": "shortened (for short)",
+       "n": "-아/어서 = and so, (by) doing"
+      },
+      " ",
+      {
+       "w": "종부세는",
+       "l": "종부세",
+       "g": "jongbuse",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "공시가격이",
+       "l": "공시가격",
+       "g": "officially assessed price",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "일정",
+       "l": "일정",
+       "g": "a certain"
+      },
+      " ",
+      {
+       "w": "금액을",
+       "l": "금액",
+       "g": "amount",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "넘는",
+       "l": "넘다",
+       "g": "exceeding",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "house",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람에게",
+       "l": "사람",
+       "g": "from people",
+       "n": "에게 = to, from (a person)"
+      },
+      " ",
+      {
+       "w": "나라가",
+       "l": "나라",
+       "g": "the state",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "따로",
+       "l": "따로",
+       "g": "separately"
+      },
+      " ",
+      {
+       "w": "걷는",
+       "l": "걷다",
+       "g": "collects",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "세금입니다",
+       "l": "세금",
+       "g": "is a tax",
+       "n": "-입니다 = formal 'to be'"
+      },
+      "."
+     ],
+     "en": "On December 2 the National Assembly passed an amendment to the Comprehensive Real Estate Holding Tax Act at its plenary session. It is one of the tax bills handled along with next year's budget. The comprehensive real estate holding tax, or jongbuse for short, is a tax the state collects separately from people who own homes whose assessed price exceeds a certain amount."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "큰",
+       "l": "크다",
+       "g": "biggest",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "변화는",
+       "l": "변화",
+       "g": "change",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "집이",
+       "l": "집",
+       "g": "house",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "채인",
+       "l": "채",
+       "g": "that is one (counter for houses)",
+       "n": "-인 = that is (be)"
+      },
+      " ",
+      {
+       "w": "사람의",
+       "l": "사람",
+       "g": "person's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "공제",
+       "l": "공제",
+       "g": "deduction"
+      },
+      " ",
+      {
+       "w": "금액입니다",
+       "l": "금액",
+       "g": "is the amount",
+       "n": "-입니다 = formal 'to be'"
+      },
+      ".",
+      " ",
+      {
+       "w": "내년부터",
+       "l": "내년",
+       "g": "from next year",
+       "n": "부터 = from, since"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in the house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "실제로",
+       "l": "실제",
+       "g": "actually",
+       "n": "(으)로 = by, as, toward"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "lives",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "공시가격에서",
+       "l": "공시가격",
+       "g": "from the assessed price",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "빼",
+       "l": "빼다",
+       "g": "subtract",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "주는",
+       "l": "주다",
+       "g": "grants (is deducted)",
+       "n": "-아/어 주다 = do for (someone)"
+      },
+      " ",
+      {
+       "w": "금액이",
+       "l": "금액",
+       "g": "amount",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "지금의",
+       "l": "지금",
+       "g": "the current",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion",
+       "n": "억 = 100 million"
+      },
+      " ",
+      {
+       "w": "원에서",
+       "l": "원",
+       "g": "from (1.2 billion) won",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "14억",
+       "l": "14억",
+       "g": "1.4 billion"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "늘어납니다",
+       "l": "늘어나다",
+       "g": "increases",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "반면",
+       "l": "반면",
+       "g": "on the other hand"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in the house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않는",
+       "l": "않다",
+       "g": "does not",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "지금처럼",
+       "l": "지금",
+       "g": "like now",
+       "n": "처럼 = like"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion",
+       "n": "억 = 100 million"
+      },
+      " ",
+      {
+       "w": "원이",
+       "l": "원",
+       "g": "won",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "유지됩니다",
+       "l": "유지되다",
+       "g": "is maintained",
+       "n": "-되다 = passive; $합"
+      },
+      ".",
+      " ",
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "the government",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지난",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "8월",
+       "l": "8월",
+       "g": "August"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "금액을",
+       "l": "금액",
+       "g": "amount",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "9억",
+       "l": "9억",
+       "g": "900 million"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "줄이겠다고",
+       "l": "줄이다",
+       "g": "would reduce (that)",
+       "n": "-겠다고 = (said) it would"
+      },
+      " ",
+      {
+       "w": "했지만",
+       "l": "하다",
+       "g": "said, but",
+       "n": "-지만 = but"
+      },
+      " ",
+      {
+       "w": "비판이",
+       "l": "비판",
+       "g": "criticism",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "커지자",
+       "l": "커지다",
+       "g": "grew (when)",
+       "n": "-자 = as soon as, when"
+      },
+      " ",
+      {
+       "w": "계획을",
+       "l": "계획",
+       "g": "plan",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "바꿨습니다",
+       "l": "바꾸다",
+       "g": "changed",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "The biggest change is the deduction for people with one house. From next year, for people who actually live in that house, the amount subtracted from the assessed price rises from the current 1.2 billion won to 1.4 billion won. On the other hand, for people who do not live there, 1.2 billion won stays as it is. The government said last August that it would cut this amount to 900 million won, but changed its plan when criticism grew."
+    },
+    {
+     "tokens": [
+      {
+       "w": "세금을",
+       "l": "세금",
+       "g": "tax",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "계산할",
+       "l": "계산하다",
+       "g": "calculate",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "때",
+       "l": "때",
+       "g": "when"
+      },
+      " ",
+      {
+       "w": "공시가격에",
+       "l": "공시가격",
+       "g": "to the assessed price",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "곱하는",
+       "l": "곱하다",
+       "g": "multiply by",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "비율인",
+       "l": "비율",
+       "g": "ratio that is",
+       "n": "-인 = that is (be)"
+      },
+      " ",
+      {
+       "w": "공정시장가액비율의",
+       "l": "공정시장가액비율",
+       "g": "fair market value ratio's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "법정",
+       "l": "법정",
+       "g": "statutory, legal"
+      },
+      " ",
+      {
+       "w": "하한은",
+       "l": "하한",
+       "g": "lower limit",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "60%에서",
+       "l": "60%",
+       "g": "from 60%",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "70%로",
+       "l": "70%",
+       "g": "to 70%",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "올라갑니다",
+       "l": "올라가다",
+       "g": "goes up",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "house",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three (before a counter)"
+      },
+      " ",
+      {
+       "w": "채",
+       "l": "채",
+       "g": "(counter for houses)"
+      },
+      " ",
+      {
+       "w": "이상",
+       "l": "이상",
+       "g": "or more"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람에게",
+       "l": "사람",
+       "g": "to people",
+       "n": "에게 = to (a person)"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more, higher"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "세율을",
+       "l": "세율",
+       "g": "tax rate",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "매기는",
+       "l": "매기다",
+       "g": "impose",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "방식도",
+       "l": "방식",
+       "g": "method",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "집의",
+       "l": "집",
+       "g": "of houses",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "수가",
+       "l": "수",
+       "g": "number",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "아니라",
+       "l": "아니다",
+       "g": "but rather",
+       "n": "-(이)가 아니라 = not A but B"
+      },
+      " ",
+      {
+       "w": "집의",
+       "l": "집",
+       "g": "of the house",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "가격을",
+       "l": "가격",
+       "g": "price",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "기준으로",
+       "l": "기준",
+       "g": "as the basis",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "단계적으로",
+       "l": "단계적",
+       "g": "step by step",
+       "n": "(으)로 = in a manner"
+      },
+      " ",
+      {
+       "w": "바뀝니다",
+       "l": "바뀌다",
+       "g": "changes",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "따라서",
+       "l": "따라서",
+       "g": "therefore"
+      },
+      " ",
+      {
+       "w": "값비싼",
+       "l": "값비싸다",
+       "g": "expensive",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "houses",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "여러",
+       "l": "여러",
+       "g": "several"
+      },
+      " ",
+      {
+       "w": "채",
+       "l": "채",
+       "g": "(counter for houses)"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "세금이",
+       "l": "세금",
+       "g": "tax",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "늘",
+       "l": "늘다",
+       "g": "increase",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability",
+       "n": "-ㄹ 수 있다 = can"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "may (it is possible)",
+       "n": "-ㅂ니다/습니다 = formal polite ending"
+      },
+      "."
+     ],
+     "en": "The statutory lower limit of the fair market value ratio, the ratio multiplied by the assessed price when calculating tax, rises from 60% to 70%. The way higher tax rates are applied to people with three or more houses will also change step by step to be based on the price of houses, not their number. Therefore, people who own several expensive houses may pay more tax."
+    },
+    {
+     "tokens": [
+      {
+       "w": "일이나",
+       "l": "일",
+       "g": "work or",
+       "n": "(이)나 = or"
+      },
+      " ",
+      {
+       "w": "학교",
+       "l": "학교",
+       "g": "school"
+      },
+      ",",
+      " ",
+      {
+       "w": "병",
+       "l": "병",
+       "g": "illness"
+      },
+      " ",
+      {
+       "w": "때문에",
+       "l": "때문",
+       "g": "because of",
+       "n": "때문에 = because of"
+      },
+      " ",
+      {
+       "w": "어쩔",
+       "l": "어쩌다",
+       "g": "unavoidably (with 수 없이)",
+       "n": "어쩔 수 없이 = unavoidably"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "(part of 어쩔 수 없이)"
+      },
+      " ",
+      {
+       "w": "없이",
+       "l": "없다",
+       "g": "(part of 어쩔 수 없이)",
+       "n": "-이 = adverb"
+      },
+      " ",
+      {
+       "w": "이사한",
+       "l": "이사하다",
+       "g": "moved",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "person",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "at most"
+      },
+      " ",
+      {
+       "w": "4년까지",
+       "l": "4년",
+       "g": "up to 4 years",
+       "n": "까지 = until, up to"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in the house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "산",
+       "l": "살다",
+       "g": "lived",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "(thing) as",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "인정됩니다",
+       "l": "인정되다",
+       "g": "is recognized",
+       "n": "-되다 = passive; $합"
+      },
+      ".",
+      " ",
+      {
+       "w": "손주를",
+       "l": "손주",
+       "g": "grandchildren",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "돌보거나",
+       "l": "돌보다",
+       "g": "take care of",
+       "n": "-거나 = or"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "house",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "고치는",
+       "l": "고치다",
+       "g": "repair",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "경우도",
+       "l": "경우",
+       "g": "case",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "사유로",
+       "l": "사유",
+       "g": "as a reason",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "인정하기로",
+       "l": "인정하다",
+       "g": "to recognize",
+       "n": "-기로 하다 = decide to"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "decided",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "the People Power Party",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "실제로",
+       "l": "실제",
+       "g": "actually",
+       "n": "(으)로 = by, as, toward"
+      },
+      " ",
+      {
+       "w": "사는지에",
+       "l": "살다",
+       "g": "on whether (one) lives",
+       "n": "-는지 = whether; 에 = on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "depending",
+       "n": "-에 따라 = depending on"
+      },
+      " ",
+      {
+       "w": "세금을",
+       "l": "세금",
+       "g": "tax",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "다르게",
+       "l": "다르다",
+       "g": "differently",
+       "n": "-게 = adverb"
+      },
+      " ",
+      {
+       "w": "매기면",
+       "l": "매기다",
+       "g": "if (it) imposes",
+       "n": "-(으)면 = if"
+      },
+      " ",
+      {
+       "w": "전월세",
+       "l": "전월세",
+       "g": "rental (lump-sum deposit or monthly rent)"
+      },
+      " ",
+      {
+       "w": "시장에",
+       "l": "시장",
+       "g": "market",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "나쁜",
+       "l": "나쁘다",
+       "g": "bad",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "영향을",
+       "l": "영향",
+       "g": "influence",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "줄",
+       "l": "주다",
+       "g": "give",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability",
+       "n": "-ㄹ 수 있다 = can"
+      },
+      " ",
+      {
+       "w": "있다며",
+       "l": "있다",
+       "g": "can (and says)",
+       "n": "-다며 = saying that"
+      },
+      " ",
+      {
+       "w": "반대했습니다",
+       "l": "반대하다",
+       "g": "opposed",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Someone who has to move out because of work, school or illness is recognized as having lived in the house for up to four years. Caring for grandchildren or repairing the house were also decided to count as reasons. The People Power Party opposed the bill, saying that taxing differently depending on whether someone actually lives in the home could hurt the rental market."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "실제로 사는 1주택자의 공제 금액은 얼마로 늘어납니까?",
+     "q_en": "To how much does the deduction rise for single-home owners who actually live there?",
+     "options": [
+      "9억 원",
+      "12억 원",
+      "14억 원"
+     ],
+     "options_en": [
+      "900 million won",
+      "1.2 billion won",
+      "1.4 billion won"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "정부는 처음에 살지 않는 사람의 금액을 얼마로 줄이려고 했습니까?",
+     "q_en": "What did the government first try to cut the non-resident amount to?",
+     "options": [
+      "9억 원",
+      "12억 원",
+      "14억 원"
+     ],
+     "options_en": [
+      "900 million won",
+      "1.2 billion won",
+      "1.4 billion won"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "공정시장가액비율의 법정 하한은 어떻게 바뀝니까?",
+     "q_en": "How does the statutory lower limit of the fair market value ratio change?",
+     "options": [
+      "50%에서 60%로",
+      "60%에서 70%로",
+      "70%에서 80%로"
+     ],
+     "options_en": [
+      "From 50% to 60%",
+      "From 60% to 70%",
+      "From 70% to 80%"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "어쩔 수 없이 이사한 사람은 최대 몇 년까지 그 집에 산 것으로 인정됩니까?",
+     "q_en": "For up to how many years is someone who had to move out recognized as having lived in the house?",
+     "options": [
+      "2년",
+      "3년",
+      "4년"
+     ],
+     "options_en": [
+      "2 years",
+      "3 years",
+      "4 years"
+     ],
+     "answer": 2
+    }
+   ],
+   "title": {
+    "tokens": [
+     {
+      "w": "종부세",
+      "l": "종부세",
+      "g": "property holding tax (jongbuse)"
+     },
+     " ",
+     {
+      "w": "개정안",
+      "l": "개정안",
+      "g": "amendment bill"
+     },
+     " ",
+     {
+      "w": "국회",
+      "l": "국회",
+      "g": "National Assembly"
+     },
+     " ",
+     {
+      "w": "통과",
+      "l": "통과",
+      "g": "passage"
+     },
+     ",",
+     " ",
+     {
+      "w": "실거주",
+      "l": "실거주",
+      "g": "actual residence"
+     },
+     " ",
+     {
+      "w": "1주택",
+      "l": "1주택",
+      "g": "one-home"
+     },
+     " ",
+     {
+      "w": "공제",
+      "l": "공제",
+      "g": "deduction"
+     },
+     " ",
+     {
+      "w": "14억으로",
+      "l": "14억",
+      "g": "to 1.4 billion",
+      "n": "(으)로 = to (a result)"
+     }
+    ],
+    "en": "Property holding tax bill passes the Assembly, with the deduction for resident single-home owners rising to 1.4 billion won"
+   }
+  },
+  "B2": {
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "국회는",
+       "l": "국회",
+       "g": "the National Assembly",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "the 2nd"
+      },
+      " ",
+      {
+       "w": "본회의를",
+       "l": "본회의",
+       "g": "plenary session",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "열어",
+       "l": "열다",
+       "g": "holding (opening)",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "종합부동산세법",
+       "l": "종합부동산세법",
+       "g": "Comprehensive Real Estate Holding Tax Act"
+      },
+      " ",
+      {
+       "w": "개정안을",
+       "l": "개정안",
+       "g": "amendment bill",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "처리했다",
+       "l": "처리하다",
+       "g": "handled, passed",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      ".",
+      " ",
+      {
+       "w": "내년도",
+       "l": "내년도",
+       "g": "next fiscal year's"
+      },
+      " ",
+      {
+       "w": "예산안의",
+       "l": "예산안",
+       "g": "budget bill's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "부수",
+       "l": "부수",
+       "g": "accompanying"
+      },
+      " ",
+      {
+       "w": "법안으로",
+       "l": "법안",
+       "g": "as a bill",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "올라온",
+       "l": "올라오다",
+       "g": "came up (was submitted)",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "개정안의",
+       "l": "개정안",
+       "g": "amendment's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "핵심은",
+       "l": "핵심",
+       "g": "core",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "1주택자의",
+       "l": "1주택자",
+       "g": "one-home owner's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "기본공제를",
+       "l": "기본공제",
+       "g": "basic deduction",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "실거주",
+       "l": "실거주",
+       "g": "actual residence"
+      },
+      " ",
+      {
+       "w": "여부에",
+       "l": "여부",
+       "g": "whether or not",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "depending",
+       "n": "-에 따라 = depending on"
+      },
+      " ",
+      {
+       "w": "다르게",
+       "l": "다르다",
+       "g": "differently",
+       "n": "-게 = adverb"
+      },
+      " ",
+      {
+       "w": "정한",
+       "l": "정하다",
+       "g": "set",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "것이다",
+       "l": "것",
+       "g": "is (the fact) that",
+       "n": "-ㄴ 것이다 = nominalizer + is"
+      },
+      ".",
+      " ",
+      {
+       "w": "내년부터",
+       "l": "내년",
+       "g": "from next year",
+       "n": "부터 = from, since"
+      },
+      " ",
+      {
+       "w": "해당",
+       "l": "해당",
+       "g": "the relevant"
+      },
+      " ",
+      {
+       "w": "주택에",
+       "l": "주택",
+       "g": "in the home",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "실제로",
+       "l": "실제",
+       "g": "actually",
+       "n": "(으)로 = by, as, toward"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "lives",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "1주택자는",
+       "l": "1주택자",
+       "g": "one-home owner",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "공시가격에서",
+       "l": "공시가격",
+       "g": "from the assessed price",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "빼",
+       "l": "빼다",
+       "g": "subtract",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "주는",
+       "l": "주다",
+       "g": "grants (is deducted)",
+       "n": "-아/어 주다 = do for (someone)"
+      },
+      " ",
+      {
+       "w": "금액이",
+       "l": "금액",
+       "g": "amount",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion",
+       "n": "억 = 100 million"
+      },
+      " ",
+      {
+       "w": "원에서",
+       "l": "원",
+       "g": "from (1.2 billion) won",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "14억",
+       "l": "14억",
+       "g": "1.4 billion"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "늘고",
+       "l": "늘다",
+       "g": "increases (and)",
+       "n": "-고 = and (connects clauses)"
+      },
+      ",",
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않는",
+       "l": "않다",
+       "g": "does not",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "1주택자는",
+       "l": "1주택자",
+       "g": "one-home owner",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "현행",
+       "l": "현행",
+       "g": "current, existing"
+      },
+      " ",
+      {
+       "w": "12억",
+       "l": "12억",
+       "g": "1.2 billion",
+       "n": "억 = 100 million"
+      },
+      " ",
+      {
+       "w": "원이",
+       "l": "원",
+       "g": "won",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "유지된다",
+       "l": "유지되다",
+       "g": "is maintained",
+       "n": "-되다 = passive; $다"
+      },
+      "."
+     ],
+     "en": "On December 2 the National Assembly held a plenary session and passed an amendment to the Comprehensive Real Estate Holding Tax Act. The core of the amendment, submitted as a bill accompanying next year's budget, is that the basic deduction for single-home owners is set differently depending on whether they actually live in the home. From next year, the amount deducted from the assessed price rises from 1.2 billion to 1.4 billion won for single-home owners who actually live in the home, while the current 1.2 billion won is kept for those who do not."
+    },
+    {
+     "tokens": [
+      {
+       "w": "결론에",
+       "l": "결론",
+       "g": "to the conclusion",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "이르기까지는",
+       "l": "이르다",
+       "g": "until reaching",
+       "n": "-기까지 = until doing; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "우여곡절이",
+       "l": "우여곡절",
+       "g": "twists and turns",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었다",
+       "l": "있다",
+       "g": "there were",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      ".",
+      " ",
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "the government",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지난",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "8월",
+       "l": "8월",
+       "g": "August"
+      },
+      " ",
+      {
+       "w": "세제",
+       "l": "세제",
+       "g": "tax system"
+      },
+      " ",
+      {
+       "w": "개편안에서",
+       "l": "개편안",
+       "g": "in the revision plan",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "집에",
+       "l": "집",
+       "g": "in a house",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않는",
+       "l": "않다",
+       "g": "does not",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "1주택자의",
+       "l": "1주택자",
+       "g": "one-home owner's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "공제액을",
+       "l": "공제액",
+       "g": "deduction amount",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "9억",
+       "l": "9억",
+       "g": "900 million"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "낮추겠다고",
+       "l": "낮추다",
+       "g": "would lower (that)",
+       "n": "-겠다고 = (said) would"
+      },
+      " ",
+      {
+       "w": "밝혔다가",
+       "l": "밝히다",
+       "g": "announced and then",
+       "n": "-았/었다가 = did, and then (switched)"
+      },
+      ",",
+      " ",
+      {
+       "w": "비판이",
+       "l": "비판",
+       "g": "criticism",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "커지자",
+       "l": "커지다",
+       "g": "grew (when)",
+       "n": "-자 = as soon as, when"
+      },
+      " ",
+      {
+       "w": "현행",
+       "l": "현행",
+       "g": "current, existing"
+      },
+      " ",
+      {
+       "w": "수준을",
+       "l": "수준",
+       "g": "level",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "유지하는",
+       "l": "유지하다",
+       "g": "maintaining",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "쪽으로",
+       "l": "쪽",
+       "g": "in the direction of",
+       "n": "(으)로 = toward"
+      },
+      " ",
+      {
+       "w": "방향을",
+       "l": "방향",
+       "g": "direction",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "틀었다",
+       "l": "틀다",
+       "g": "turned (changed)",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      ".",
+      " ",
+      {
+       "w": "거주",
+       "l": "거주",
+       "g": "residence"
+      },
+      " ",
+      {
+       "w": "여부와",
+       "l": "여부",
+       "g": "whether or not",
+       "n": "와/과 = and"
+      },
+      " ",
+      {
+       "w": "상관없이",
+       "l": "상관없다",
+       "g": "regardless",
+       "n": "-이 = adverb; 상관없이 = regardless"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "14억",
+       "l": "14억",
+       "g": "1.4 billion"
+      },
+      " ",
+      {
+       "w": "원으로",
+       "l": "원",
+       "g": "to won",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "올리자는",
+       "l": "올리다",
+       "g": "let's raise (proposal)",
+       "n": "-자는 = proposal 'let's'"
+      },
+      " ",
+      {
+       "w": "주장도",
+       "l": "주장",
+       "g": "argument",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "국민의힘과",
+       "l": "국민의힘",
+       "g": "the People Power Party and",
+       "n": "와/과 = and, with"
+      },
+      " ",
+      {
+       "w": "더불어민주당",
+       "l": "더불어민주당",
+       "g": "the Democratic Party"
+      },
+      " ",
+      {
+       "w": "일부",
+       "l": "일부",
+       "g": "some"
+      },
+      " ",
+      {
+       "w": "의원들",
+       "l": "의원",
+       "g": "lawmakers",
+       "n": "-들 = plural"
+      },
+      " ",
+      {
+       "w": "사이에서",
+       "l": "사이",
+       "g": "among",
+       "n": "에서 = among (in)"
+      },
+      " ",
+      {
+       "w": "나왔지만",
+       "l": "나오다",
+       "g": "came out",
+       "n": "-지만 = but"
+      },
+      " ",
+      {
+       "w": "받아들여지지",
+       "l": "받아들여지다",
+       "g": "be accepted",
+       "n": "-아/어지다 = passive; -지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않았다",
+       "l": "않다",
+       "g": "was not",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      "."
+     ],
+     "en": "There were twists on the way to this outcome. In its August tax revision plan the government announced it would lower the deduction for single-home owners who do not live in the home to 900 million won, but changed course to keep the current level when criticism grew. The argument to raise it to 1.4 billion won for everyone regardless of residence also came up among some lawmakers of the People Power Party and the Democratic Party, but it was not accepted."
+    },
+    {
+     "tokens": [
+      {
+       "w": "세",
+       "l": "세",
+       "g": "tax"
+      },
+      " ",
+      {
+       "w": "부담에",
+       "l": "부담",
+       "g": "burden",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "영향을",
+       "l": "영향",
+       "g": "influence",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "줄",
+       "l": "주다",
+       "g": "have, give",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다른",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "변화도",
+       "l": "변화",
+       "g": "change also",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "담겼다",
+       "l": "담기다",
+       "g": "was included",
+       "n": "-기- = passive; $었다"
+      },
+      ".",
+      " ",
+      {
+       "w": "공시가격에",
+       "l": "공시가격",
+       "g": "the assessed price",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "곱해",
+       "l": "곱하다",
+       "g": "multiplying",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "과세",
+       "l": "과세",
+       "g": "taxation"
+      },
+      " ",
+      {
+       "w": "대상",
+       "l": "대상",
+       "g": "target"
+      },
+      " ",
+      {
+       "w": "금액을",
+       "l": "금액",
+       "g": "amount",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "정하는",
+       "l": "정하다",
+       "g": "determines",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "공정시장가액비율의",
+       "l": "공정시장가액비율",
+       "g": "fair market value ratio's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "법정",
+       "l": "법정",
+       "g": "statutory, legal"
+      },
+      " ",
+      {
+       "w": "하한이",
+       "l": "하한",
+       "g": "lower limit",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "60%에서",
+       "l": "60%",
+       "g": "from 60%",
+       "n": "에서 = at, in (place); from"
+      },
+      " ",
+      {
+       "w": "70%로",
+       "l": "70%",
+       "g": "to 70%",
+       "n": "(으)로 = to (a result)"
+      },
+      " ",
+      {
+       "w": "오르고",
+       "l": "오르다",
+       "g": "rises (and)",
+       "n": "-고 = and (connects clauses)"
+      },
+      ",",
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three (before a counter)"
+      },
+      " ",
+      {
+       "w": "채",
+       "l": "채",
+       "g": "(counter for houses)"
+      },
+      " ",
+      {
+       "w": "이상을",
+       "l": "이상",
+       "g": "or more",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람에게",
+       "l": "사람",
+       "g": "to people",
+       "n": "에게 = to (a person)"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more, higher"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "세율을",
+       "l": "세율",
+       "g": "tax rate",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "매기는",
+       "l": "매기다",
+       "g": "impose",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "체계도",
+       "l": "체계",
+       "g": "system",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "주택",
+       "l": "주택",
+       "g": "housing, home"
+      },
+      " ",
+      {
+       "w": "수가",
+       "l": "수",
+       "g": "number",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "아닌",
+       "l": "아니다",
+       "g": "not (rather than)",
+       "n": "-ㄴ/은 = modifier"
+      },
+      " ",
+      {
+       "w": "주택",
+       "l": "주택",
+       "g": "housing, home"
+      },
+      " ",
+      {
+       "w": "가격을",
+       "l": "가격",
+       "g": "price",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "기준으로",
+       "l": "기준",
+       "g": "as the basis",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "단계적으로",
+       "l": "단계적",
+       "g": "step by step",
+       "n": "(으)로 = in a manner"
+      },
+      " ",
+      {
+       "w": "바뀐다",
+       "l": "바뀌다",
+       "g": "changes",
+       "n": "-ㄴ/는다 = plain news-style ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "때문에",
+       "l": "때문",
+       "g": "because of",
+       "n": "때문에 = because of"
+      },
+      " ",
+      {
+       "w": "값비싼",
+       "l": "값비싸다",
+       "g": "expensive",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "houses",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "여러",
+       "l": "여러",
+       "g": "several"
+      },
+      " ",
+      {
+       "w": "채",
+       "l": "채",
+       "g": "(counter for houses)"
+      },
+      " ",
+      {
+       "w": "가진",
+       "l": "가지다",
+       "g": "owning",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "people",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "tax"
+      },
+      " ",
+      {
+       "w": "부담이",
+       "l": "부담",
+       "g": "burden",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "커질",
+       "l": "커지다",
+       "g": "grow",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability",
+       "n": "-ㄹ 수 있다 = can"
+      },
+      " ",
+      {
+       "w": "있다는",
+       "l": "있다",
+       "g": "can (that)",
+       "n": "-다는 = that (reported)"
+      },
+      " ",
+      {
+       "w": "분석이",
+       "l": "분석",
+       "g": "analysis",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "나온다",
+       "l": "나오다",
+       "g": "appears",
+       "n": "-ㄴ/는다 = plain news-style ending"
+      },
+      "."
+     ],
+     "en": "Other changes affecting the tax burden were also included. The statutory lower limit of the fair market value ratio, multiplied by the assessed price to set the taxable amount, rises from 60% to 70%, and the system of applying higher rates to people with three or more homes shifts step by step to be based on home prices rather than the number of homes. Because of this, there is analysis that people who own several expensive houses could face a heavier tax burden."
+    },
+    {
+     "tokens": [
+      {
+       "w": "실거주로",
+       "l": "실거주",
+       "g": "as actual residence",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "인정받는",
+       "l": "인정받다",
+       "g": "being recognized",
+       "n": "-받다 = receive; $는m"
+      },
+      " ",
+      {
+       "w": "범위도",
+       "l": "범위",
+       "g": "range",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "넓어졌다",
+       "l": "넓어지다",
+       "g": "widened",
+       "n": "-아/어지다 = become; $었다"
+      },
+      ".",
+      " ",
+      {
+       "w": "취학이나",
+       "l": "취학",
+       "g": "school attendance or",
+       "n": "(이)나 = or"
+      },
+      " ",
+      {
+       "w": "근무",
+       "l": "근무",
+       "g": "work"
+      },
+      ",",
+      " ",
+      {
+       "w": "질병처럼",
+       "l": "질병",
+       "g": "like illness",
+       "n": "처럼 = like"
+      },
+      " ",
+      {
+       "w": "어쩔",
+       "l": "어쩌다",
+       "g": "(어쩔 수 없다 = unavoidable)"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "(part of 어쩔 수 없다)"
+      },
+      " ",
+      {
+       "w": "없는",
+       "l": "없다",
+       "g": "that is not (unavoidable)",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "사정으로",
+       "l": "사정",
+       "g": "circumstances",
+       "n": "(으)로 = due to"
+      },
+      " ",
+      {
+       "w": "이사해",
+       "l": "이사하다",
+       "g": "moving",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 못하다 = cannot"
+      },
+      " ",
+      {
+       "w": "못하더라도",
+       "l": "못하다",
+       "g": "even if (one) cannot",
+       "n": "-더라도 = even if"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "at most"
+      },
+      " ",
+      {
+       "w": "4년까지는",
+       "l": "4년",
+       "g": "up to 4 years",
+       "n": "까지 = until; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "실거주한",
+       "l": "실거주하다",
+       "g": "lived there actually",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "(thing) as",
+       "n": "(으)로 = as"
+      },
+      " ",
+      {
+       "w": "본다",
+       "l": "보다",
+       "g": "(it) is regarded",
+       "n": "-ㄴ/는다 = plain news-style ending"
+      },
+      ".",
+      " ",
+      {
+       "w": "여기에",
+       "l": "여기",
+       "g": "on top of this",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "손주를",
+       "l": "손주",
+       "g": "grandchildren",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "돌보거나",
+       "l": "돌보다",
+       "g": "take care of",
+       "n": "-거나 = or"
+      },
+      " ",
+      {
+       "w": "집을",
+       "l": "집",
+       "g": "house",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "고치는",
+       "l": "고치다",
+       "g": "repair",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "경우처럼",
+       "l": "경우",
+       "g": "like the case",
+       "n": "처럼 = like"
+      },
+      " ",
+      {
+       "w": "불가피한",
+       "l": "불가피하다",
+       "g": "unavoidable",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "사유도",
+       "l": "사유",
+       "g": "reason also",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "폭넓게",
+       "l": "폭넓다",
+       "g": "broadly",
+       "n": "-게 = adverb"
+      },
+      " ",
+      {
+       "w": "인정하기로",
+       "l": "인정하다",
+       "g": "to recognize",
+       "n": "-기로 하다 = decide to"
+      },
+      " ",
+      {
+       "w": "했다",
+       "l": "하다",
+       "g": "decided",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      "."
+     ],
+     "en": "The range recognized as actual residence has also widened. Even if someone moves out and cannot live there for unavoidable reasons such as schooling, work or illness, they are regarded as having lived there for up to four years. It was also decided to broadly recognize unavoidable reasons such as caring for grandchildren or repairing the house."
+    },
+    {
+     "tokens": [
+      {
+       "w": "표결에서는",
+       "l": "표결",
+       "g": "in the vote",
+       "n": "에서 = in; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "재석",
+       "l": "재석",
+       "g": "present (in the chamber)"
+      },
+      " ",
+      {
+       "w": "의원",
+       "l": "의원",
+       "g": "lawmakers"
+      },
+      " ",
+      {
+       "w": "257명",
+       "l": "257명",
+       "g": "257 people"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "163명이",
+       "l": "163명",
+       "g": "163 people",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "찬성했고",
+       "l": "찬성하다",
+       "g": "voted in favor (and)",
+       "n": "-고 = and (connects clauses)"
+      },
+      " ",
+      {
+       "w": "88명이",
+       "l": "88명",
+       "g": "88 people",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "반대했으며",
+       "l": "반대하다",
+       "g": "opposed (and)",
+       "n": "-(으)며 = and"
+      },
+      " ",
+      {
+       "w": "6명이",
+       "l": "6명",
+       "g": "6 people",
+       "n": "이/가 = subject marker"
+      },
+      " ",
+      {
+       "w": "기권했다",
+       "l": "기권하다",
+       "g": "abstained",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      ".",
+      " ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "the People Power Party",
+       "n": "는/은 = topic marker"
+      },
+      " ",
+      {
+       "w": "실거주",
+       "l": "실거주",
+       "g": "actual residence"
+      },
+      " ",
+      {
+       "w": "여부에",
+       "l": "여부",
+       "g": "whether or not",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "depending",
+       "n": "-에 따라 = depending on"
+      },
+      " ",
+      {
+       "w": "과세를",
+       "l": "과세",
+       "g": "taxation",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "다르게",
+       "l": "다르다",
+       "g": "differently",
+       "n": "-게 = adverb"
+      },
+      " ",
+      {
+       "w": "하면",
+       "l": "하다",
+       "g": "if (one) does",
+       "n": "-(으)면 = if"
+      },
+      " ",
+      {
+       "w": "임대차",
+       "l": "임대차",
+       "g": "leasing, rental"
+      },
+      " ",
+      {
+       "w": "시장에",
+       "l": "시장",
+       "g": "market",
+       "n": "에 = at, in, to"
+      },
+      " ",
+      {
+       "w": "부정적인",
+       "l": "부정적",
+       "g": "negative",
+       "n": "-인 = (adjective-forming)"
+      },
+      " ",
+      {
+       "w": "영향을",
+       "l": "영향",
+       "g": "influence",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "줄",
+       "l": "주다",
+       "g": "give",
+       "n": "-ㄹ/을 = future/prospective modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability",
+       "n": "-ㄹ 수 있다 = can"
+      },
+      " ",
+      {
+       "w": "있다고",
+       "l": "있다",
+       "g": "can (that)",
+       "n": "-다고 = (said) that"
+      },
+      " ",
+      {
+       "w": "주장했고",
+       "l": "주장하다",
+       "g": "argued (and)",
+       "n": "-고 = and (connects clauses)"
+      },
+      ",",
+      " ",
+      {
+       "w": "앞서",
+       "l": "앞서",
+       "g": "earlier"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "30일",
+       "l": "30일",
+       "g": "the 30th"
+      },
+      " ",
+      {
+       "w": "상임위",
+       "l": "상임위",
+       "g": "standing committee"
+      },
+      " ",
+      {
+       "w": "표결에는",
+       "l": "표결",
+       "g": "in the vote",
+       "n": "에 = in; 는 = topic marker"
+      },
+      " ",
+      {
+       "w": "충분한",
+       "l": "충분하다",
+       "g": "sufficient",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "논의",
+       "l": "논의",
+       "g": "discussion"
+      },
+      " ",
+      {
+       "w": "없이",
+       "l": "없다",
+       "g": "without",
+       "n": "없이 = without"
+      },
+      " ",
+      {
+       "w": "처리됐다며",
+       "l": "처리되다",
+       "g": "was handled (saying)",
+       "n": "-되다 = passive; -다며 = saying that"
+      },
+      " ",
+      {
+       "w": "참여하지",
+       "l": "참여하다",
+       "g": "take part",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않았다",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았/었다 = plain past (news style)"
+      },
+      ".",
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same",
+       "n": "-ㄴ/은 = past/adjective modifier"
+      },
+      " ",
+      {
+       "w": "날",
+       "l": "날",
+       "g": "day"
+      },
+      " ",
+      {
+       "w": "양도소득세의",
+       "l": "양도소득세",
+       "g": "capital gains tax's",
+       "n": "의 = of (possessive)"
+      },
+      " ",
+      {
+       "w": "장기보유특별공제를",
+       "l": "장기보유특별공제",
+       "g": "long-term holding special deduction",
+       "n": "을/를 = object marker"
+      },
+      " ",
+      {
+       "w": "보유",
+       "l": "보유",
+       "g": "holding, ownership"
+      },
+      " ",
+      {
+       "w": "기간",
+       "l": "기간",
+       "g": "period"
+      },
+      " ",
+      {
+       "w": "대신",
+       "l": "대신",
+       "g": "instead of"
+      },
+      " ",
+      {
+       "w": "거주",
+       "l": "거주",
+       "g": "residence"
+      },
+      " ",
+      {
+       "w": "기간",
+       "l": "기간",
+       "g": "period"
+      },
+      " ",
+      {
+       "w": "중심으로",
+       "l": "중심",
+       "g": "centered on",
+       "n": "(으)로 = toward, centered"
+      },
+      " ",
+      {
+       "w": "바꾸는",
+       "l": "바꾸다",
+       "g": "changes",
+       "n": "-는 = present modifier (that ...)"
+      },
+      " ",
+      {
+       "w": "소득세법",
+       "l": "소득세법",
+       "g": "Income Tax Act"
+      },
+      " ",
+      {
+       "w": "개정안도",
+       "l": "개정안",
+       "g": "amendment also",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "통과됐다",
+       "l": "통과되다",
+       "g": "was passed",
+       "n": "-되다 = passive; $었다"
+      },
+      "."
+     ],
+     "en": "In the vote, 163 of the 257 lawmakers present were in favor, 88 opposed and 6 abstained. The People Power Party argued that taxing differently depending on actual residence could hurt the rental market, and earlier it did not take part in the committee vote on November 30, saying the bills were handled without enough discussion. An amendment to the Income Tax Act that shifts the capital gains long-term holding deduction toward the length of residence instead of the holding period also passed the same day."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "실거주 1주택자의 공제 금액은 어떻게 바뀝니까?",
+     "q_en": "How does the deduction for resident single-home owners change?",
+     "options": [
+      "9억 원에서 12억 원으로",
+      "12억 원에서 14억 원으로",
+      "14억 원에서 16억 원으로"
+     ],
+     "options_en": [
+      "From 900 million to 1.2 billion won",
+      "From 1.2 billion to 1.4 billion won",
+      "From 1.4 billion to 1.6 billion won"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "정부는 8월에 살지 않는 1주택자의 공제액을 얼마로 낮추려고 했습니까?",
+     "q_en": "To how much did the government try to lower the non-resident single-home deduction in August?",
+     "options": [
+      "6억 원",
+      "12억 원",
+      "9억 원"
+     ],
+     "options_en": [
+      "600 million won",
+      "1.2 billion won",
+      "900 million won"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "공정시장가액비율의 법정 하한은 어떻게 바뀝니까?",
+     "q_en": "How does the statutory lower limit of the fair market value ratio change?",
+     "options": [
+      "60%에서 70%로",
+      "70%에서 60%로",
+      "50%에서 60%로"
+     ],
+     "options_en": [
+      "From 60% to 70%",
+      "From 70% to 60%",
+      "From 50% to 60%"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "국민의힘은 어떤 점을 우려했습니까?",
+     "q_en": "What concern did the People Power Party raise?",
+     "options": [
+      "예산안이 너무 작다는 점",
+      "거주 여부에 따라 과세를 다르게 하면 임대차 시장에 나쁜 영향이 있을 수 있다는 점",
+      "공시가격이 낮아진다는 점"
+     ],
+     "options_en": [
+      "That the budget is too small",
+      "That taxing by residence could hurt the rental market",
+      "That assessed prices will fall"
+     ],
+     "answer": 1
+    }
+   ],
+   "title": {
+    "tokens": [
+     {
+      "w": "실거주",
+      "l": "실거주",
+      "g": "actual residence"
+     },
+     " ",
+     {
+      "w": "1주택",
+      "l": "1주택",
+      "g": "one-home"
+     },
+     " ",
+     {
+      "w": "종부세",
+      "l": "종부세",
+      "g": "property holding tax"
+     },
+     " ",
+     {
+      "w": "공제",
+      "l": "공제",
+      "g": "deduction"
+     },
+     " ",
+     {
+      "w": "14억으로",
+      "l": "14억",
+      "g": "to 1.4 billion",
+      "n": "(으)로 = to (a result)"
+     },
+     " ",
+     {
+      "w": "상향",
+      "l": "상향",
+      "g": "raising"
+     },
+     ",",
+     " ",
+     {
+      "w": "국회",
+      "l": "국회",
+      "g": "National Assembly"
+     },
+     " ",
+     {
+      "w": "본회의",
+      "l": "본회의",
+      "g": "plenary session"
+     },
+     " ",
+     {
+      "w": "통과",
+      "l": "통과",
+      "g": "passage"
+     }
+    ],
+    "en": "Deduction for resident single-home owners raised to 1.4 billion won as the National Assembly's plenary session passes the bill"
+   }
+  }
+ }
+}

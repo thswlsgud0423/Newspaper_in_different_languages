@@ -1,0 +1,2928 @@
+{
+  "id": "de-labour-market-november",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "economy",
+  "title_en": "German unemployment falls slightly in November, but no revival",
+  "sources": [
+    {
+      "name": "zdfheute.de",
+      "url": "https://www.zdfheute.de/wirtschaft/arbeitslosigkeit-deutschland-arbeitsmarkt-november-100.html"
+    },
+    {
+      "name": "t-online",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101549112/agentur-fuer-arbeit-weniger-arbeitslose-im-november.html"
+    },
+    {
+      "name": "Bundesagentur für Arbeit",
+      "url": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Weniger",
+            "l": "wenig",
+            "g": "fewer"
+          },
+          " ",
+          {
+            "w": "Arbeitslose",
+            "l": "der Arbeitslose",
+            "g": "unemployed people",
+            "n": "plural"
+          },
+          ",",
+          " ",
+          {
+            "w": "aber",
+            "l": "aber",
+            "g": "but"
+          },
+          " ",
+          {
+            "w": "keine",
+            "l": "kein",
+            "g": "no"
+          },
+          " ",
+          {
+            "w": "Besserung",
+            "l": "die Besserung",
+            "g": "improvement"
+          }
+        ],
+        "en": "Fewer unemployed, but no improvement"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "2,936",
+              "l": "2,936",
+              "g": "2.936"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "arbeitslos",
+              "l": "arbeitslos",
+              "g": "unemployed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "19.000",
+              "l": "19.000",
+              "g": "19,000"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesagentur",
+              "l": "die Bundesagentur",
+              "g": "Federal Agency"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "mitgeteilt",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            "."
+          ],
+          "en": "In November 2.936 million people in Germany were unemployed. That is 19,000 fewer than in October. The Federal Employment Agency announced this on Friday."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Herbst",
+              "l": "der Herbst",
+              "g": "autumn"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "find"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "so"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Arbeitslose",
+              "l": "der Arbeitslose",
+              "g": "unemployed people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ":",
+            " ",
+            {
+              "w": "51.000",
+              "l": "51.000",
+              "g": "51,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            "."
+          ],
+          "en": "In autumn many people find work again. That is the case every year. But there are more unemployed people than a year ago: 51,000 more."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "wächst",
+              "l": "wachsen",
+              "g": "grows"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "bisschen",
+              "l": "das Bisschen",
+              "g": "(ein bisschen = a little)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "suchen",
+              "l": "suchen",
+              "g": "look for"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "wenige",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "646.000",
+              "l": "646.000",
+              "g": "646,000"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "vacancies",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "23.000",
+              "l": "23.000",
+              "g": "23,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "The economy is growing a little. But companies are looking for only a few new employees. There are 646,000 vacancies. That is 23,000 more than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorstand",
+              "l": "der Vorstand",
+              "g": "board member"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Agentur",
+              "l": "die Agentur",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "Erholung",
+              "l": "die Erholung",
+              "g": "recovery"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitsmarkt",
+              "l": "der Arbeitsmarkt",
+              "g": "job market"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "A board member of the agency says: the small recovery of the economy does not yet help the job market."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Menschen waren im November arbeitslos?",
+          "q_en": "How many people were unemployed in November?",
+          "options": [
+            "2,936 Millionen",
+            "646.000",
+            "51.000"
+          ],
+          "options_en": [
+            "2.936 million",
+            "646,000",
+            "51,000"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer hat die Zahlen mitgeteilt?",
+          "q_en": "Who announced the figures?",
+          "options": [
+            "Die Firmen",
+            "Die Bundesagentur für Arbeit",
+            "Die Wirtschaft"
+          ],
+          "options_en": [
+            "The companies",
+            "The Federal Employment Agency",
+            "The economy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele offene Stellen gibt es?",
+          "q_en": "How many vacancies are there?",
+          "options": [
+            "23.000",
+            "19.000",
+            "646.000"
+          ],
+          "options_en": [
+            "23,000",
+            "19,000",
+            "646,000"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Arbeitsmarkt",
+            "l": "der Arbeitsmarkt",
+            "g": "job market"
+          },
+          ":",
+          " ",
+          {
+            "w": "Herbstbelebung",
+            "l": "die Herbstbelebung",
+            "g": "autumn upturn"
+          },
+          " ",
+          {
+            "w": "ohne",
+            "l": "ohne",
+            "g": "without"
+          },
+          " ",
+          {
+            "w": "neuen",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Schwung",
+            "l": "der Schwung",
+            "g": "momentum"
+          }
+        ],
+        "en": "Job market: autumn upturn without new momentum"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitslosen",
+              "l": "der Arbeitslose",
+              "g": "unemployed people",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "19.000",
+              "l": "19.000",
+              "g": "19,000"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "2,936",
+              "l": "2,936",
+              "g": "2.936"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitslosenquote",
+              "l": "die Arbeitslosenquote",
+              "g": "unemployment rate"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "6,2",
+              "l": "6,2",
+              "g": "6.2"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "0,1",
+              "l": "0,1",
+              "g": "0.1"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "niedriger",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is regarded"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "saisonal",
+              "l": "saisonal",
+              "g": "seasonally"
+            },
+            " ",
+            {
+              "w": "bedingt",
+              "l": "bedingen",
+              "g": "(saisonbedingt = for seasonal reasons)"
+            },
+            ":",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Herbst",
+              "l": "der Herbst",
+              "g": "autumn"
+            },
+            " ",
+            {
+              "w": "stellen",
+              "l": "einstellen",
+              "g": "hire"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Weihnachten",
+              "l": "das Weihnachten",
+              "g": "Christmas"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Leute",
+              "l": "die Leute",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einstellen",
+              "g": "(part of einstellen)"
+            },
+            "."
+          ],
+          "en": "The number of unemployed fell by 19,000 to 2.936 million in November. The unemployment rate is 6.2 percent, 0.1 points lower than in October. The decline is regarded as seasonal: in autumn many companies hire more people before Christmas."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "allerdings",
+              "l": "allerdings",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "51.000",
+              "l": "51.000",
+              "g": "51,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Arbeitslose",
+              "l": "der Arbeitslose",
+              "g": "unemployed people",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Rechnet",
+              "l": "herausrechnen",
+              "g": "calculate out"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "jahreszeitlichen",
+              "l": "jahreszeitlich",
+              "g": "seasonal"
+            },
+            " ",
+            {
+              "w": "Schwankungen",
+              "l": "die Schwankung",
+              "g": "fluctuations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heraus",
+              "l": "herausrechnen",
+              "g": "(part of herausrechnen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vormonat",
+              "l": "der Vormonat",
+              "g": "previous month"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "9.000",
+              "l": "9.000",
+              "g": "9,000"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            "."
+          ],
+          "en": "Compared with November 2025, however, there are 51,000 more unemployed people. If you remove the seasonal fluctuations, the number has even risen by 9,000 compared with the previous month."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitsagenturen",
+              "l": "die Arbeitsagentur",
+              "g": "employment agencies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "646.000",
+              "l": "646.000",
+              "g": "646,000"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "vacancies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "registered"
+            },
+            ",",
+            " ",
+            {
+              "w": "23.000",
+              "l": "23.000",
+              "g": "23,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachfrage",
+              "l": "die Nachfrage",
+              "g": "demand"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "schwach",
+              "l": "schwach",
+              "g": "weak"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "receive"
+            },
+            " ",
+            {
+              "w": "1,068",
+              "l": "1,068",
+              "g": "1.068"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Arbeitslosengeld",
+              "l": "das Arbeitslosengeld",
+              "g": "unemployment benefit"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "84.000",
+              "l": "84.000",
+              "g": "84,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            "."
+          ],
+          "en": "646,000 vacancies are registered with the employment agencies, 23,000 more than a year ago. Employers' demand for new staff is still weak, though. In addition, 1.068 million people receive unemployment benefit, which is 84,000 more than last year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Daniel",
+              "l": "Daniel",
+              "g": "Daniel"
+            },
+            " ",
+            {
+              "w": "Terzenbach",
+              "l": "Terzenbach",
+              "g": "Terzenbach"
+            },
+            ",",
+            " ",
+            {
+              "w": "Vorstand",
+              "l": "der Vorstand",
+              "g": "board member"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesagentur",
+              "l": "die Bundesagentur",
+              "g": "Federal Agency"
+            },
+            ",",
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "leichte",
+              "l": "leicht",
+              "g": "slight"
+            },
+            " ",
+            {
+              "w": "Erholung",
+              "l": "die Erholung",
+              "g": "recovery"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaft",
+              "l": "die Wirtschaft",
+              "g": "economy"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Bewegung",
+              "l": "die Bewegung",
+              "g": "movement"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Arbeitsmarkt",
+              "l": "der Arbeitsmarkt",
+              "g": "job market"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "führen",
+              "g": "leads"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kurzarbeitergeld",
+              "l": "das Kurzarbeitergeld",
+              "g": "short-time work benefit"
+            },
+            " ",
+            {
+              "w": "erhielten",
+              "l": "erhalten",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "113.000",
+              "l": "113.000",
+              "g": "113,000"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "68.000",
+              "l": "68.000",
+              "g": "68,000"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "Daniel Terzenbach, board member of the Federal Agency, said that the slight recovery of the economy does not lead to more movement in the job market. In September 113,000 employees received short-time work benefit, 68,000 fewer than a year ago."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist die Arbeitslosenquote im November?",
+          "q_en": "How high is the unemployment rate in November?",
+          "options": [
+            "6,2 Prozent",
+            "6,3 Prozent",
+            "2,9 Prozent"
+          ],
+          "options_en": [
+            "6.2 percent",
+            "6.3 percent",
+            "2.9 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist die Zahl der Arbeitslosen im November gesunken?",
+          "q_en": "Why did the number of unemployed fall in November?",
+          "options": [
+            "Wegen neuer Gesetze",
+            "Wegen der Herbstbelebung",
+            "Wegen weniger Kurzarbeit"
+          ],
+          "options_en": [
+            "Because of new laws",
+            "Because of the autumn upturn",
+            "Because of less short-time work"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was passiert, wenn man die jahreszeitlichen Schwankungen herausrechnet?",
+          "q_en": "What happens when the seasonal fluctuations are removed?",
+          "options": [
+            "Die Zahl sinkt um 19.000.",
+            "Die Zahl bleibt gleich.",
+            "Die Zahl steigt um 9.000."
+          ],
+          "options_en": [
+            "The number falls by 19,000.",
+            "The number stays the same.",
+            "The number rises by 9,000."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt Daniel Terzenbach?",
+          "q_en": "What does Daniel Terzenbach say?",
+          "options": [
+            "Die Erholung bringt noch keine Belebung am Arbeitsmarkt.",
+            "Der Arbeitsmarkt boomt.",
+            "Es gibt keine offenen Stellen mehr."
+          ],
+          "options_en": [
+            "The recovery does not yet bring a revival in the job market.",
+            "The job market is booming.",
+            "There are no vacancies any more."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Arbeitsmarkt",
+            "l": "der Arbeitsmarkt",
+            "g": "job market"
+          },
+          " ",
+          {
+            "w": "bleibt",
+            "l": "bleiben",
+            "g": "remains"
+          },
+          " ",
+          {
+            "w": "trotz",
+            "l": "trotz",
+            "g": "despite"
+          },
+          " ",
+          {
+            "w": "leichter",
+            "l": "leicht",
+            "g": "more easily"
+          },
+          " ",
+          {
+            "w": "Konjunkturerholung",
+            "l": "die Konjunkturerholung",
+            "g": "economic recovery"
+          },
+          " ",
+          {
+            "w": "schwach",
+            "l": "schwach",
+            "g": "weak"
+          }
+        ],
+        "en": "Job market remains weak despite slight economic recovery"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitslosen",
+              "l": "der Arbeitslose",
+              "g": "unemployed people",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "saisonbedingt",
+              "l": "saisonbedingt",
+              "g": "for seasonal reasons"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "19.000",
+              "l": "19.000",
+              "g": "19,000"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "2,936",
+              "l": "2,936",
+              "g": "2.936"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesagentur",
+              "l": "die Bundesagentur",
+              "g": "Federal Agency"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            "(",
+            {
+              "w": "BA",
+              "l": "die BA",
+              "g": "BA (Federal Employment Agency)"
+            },
+            ")",
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "mitteilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitslosenquote",
+              "l": "die Arbeitslosenquote",
+              "g": "unemployment rate"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "zurückgehen",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vormonat",
+              "l": "der Vormonat",
+              "g": "previous month"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,1",
+              "l": "0,1",
+              "g": "0.1"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "6,2",
+              "l": "6,2",
+              "g": "6.2"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückgehen",
+              "g": "(part of zurückgehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "erhoben",
+              "l": "erheben",
+              "g": "collected"
+            },
+            "."
+          ],
+          "en": "The number of unemployed in Germany fell by 19,000 to 2.936 million in November for seasonal reasons, as the Federal Employment Agency (BA) announced on Friday. The unemployment rate fell by 0.1 points to 6.2 percent compared with the previous month. The data were collected up to 12 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahresmonat",
+              "l": "der Vorjahresmonat",
+              "g": "same month last year"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "allerdings",
+              "l": "allerdings",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "51.000",
+              "l": "51.000",
+              "g": "51,000"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Bereinigung",
+              "l": "die Bereinigung",
+              "g": "adjustment"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(Bereinigung um = adjustment for)"
+            },
+            " ",
+            {
+              "w": "jahreszeitliche",
+              "l": "jahreszeitlich",
+              "g": "seasonal"
+            },
+            " ",
+            {
+              "w": "Effekte",
+              "l": "der Effekt",
+              "g": "effects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ergibt",
+              "l": "ergeben",
+              "g": "results"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Anstieg",
+              "l": "der Anstieg",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "9.000",
+              "l": "9.000",
+              "g": "9,000"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "zurückgehen",
+              "g": "is due (zurückgehen auf)"
+            },
+            " ",
+            {
+              "w": "somit",
+              "l": "somit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor allem",
+              "g": "mainly"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "vor allem",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übliche",
+              "l": "üblich",
+              "g": "usual"
+            },
+            " ",
+            {
+              "w": "Herbstbelebung",
+              "l": "die Herbstbelebung",
+              "g": "autumn upturn"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückgehen",
+              "g": "(part of zurückgehen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weihnachtsgeschäft",
+              "l": "das Weihnachtsgeschäft",
+              "g": "Christmas season"
+            },
+            " ",
+            {
+              "w": "zusätzliches",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Personal",
+              "l": "das Personal",
+              "g": "staff"
+            },
+            " ",
+            {
+              "w": "einstellen",
+              "l": "einstellen",
+              "g": "take on"
+            },
+            "."
+          ],
+          "en": "Compared with the same month last year, however, the number is 51,000 higher. After adjustment for seasonal effects there is even a rise of 9,000 compared with October. The decline is thus mainly due to the usual autumn upturn, in which companies take on additional staff before the Christmas season."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachfrage",
+              "l": "die Nachfrage",
+              "g": "demand"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Arbeitskräften",
+              "l": "die Arbeitskraft",
+              "g": "workers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "abgesehen",
+              "l": "absehen",
+              "g": "(abgesehen von = apart from)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "saisonalen",
+              "l": "saisonal",
+              "g": "seasonal"
+            },
+            " ",
+            {
+              "w": "Effekten",
+              "l": "der Effekt",
+              "g": "effects",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "schwach",
+              "l": "schwach",
+              "g": "weak"
+            },
+            ":",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Agenturen",
+              "l": "die Agentur",
+              "g": "agencies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "646.000",
+              "l": "646.000",
+              "g": "646,000"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "vacancies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "registered"
+            },
+            ",",
+            " ",
+            {
+              "w": "23.000",
+              "l": "23.000",
+              "g": "23,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Arbeitslosengeld",
+              "l": "das Arbeitslosengeld",
+              "g": "unemployment benefit"
+            },
+            " ",
+            {
+              "w": "bezogen",
+              "l": "beziehen",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "1,068",
+              "l": "1,068",
+              "g": "1.068"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "84.000",
+              "l": "84.000",
+              "g": "84,000"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ",",
+            " ",
+            {
+              "w": "während",
+              "l": "während",
+              "g": "while"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erwerbsfähigen",
+              "l": "erwerbsfähig",
+              "g": "able to work"
+            },
+            " ",
+            {
+              "w": "Grundsicherungsempfänger",
+              "l": "der Grundsicherungsempfänger",
+              "g": "basic-income recipients",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "162.000",
+              "l": "162.000",
+              "g": "162,000"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "3,646",
+              "l": "3,646",
+              "g": "3.646"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "sank",
+              "l": "sinken",
+              "g": "fell"
+            },
+            "."
+          ],
+          "en": "Apart from seasonal effects, demand for workers remains weak: 646,000 vacancies were registered with the agencies, 23,000 more than a year ago. 1.068 million people received unemployment benefit, 84,000 more than last year, while the number of basic-income recipients able to work fell by 162,000 to 3.646 million."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Konjunkturelles",
+              "l": "konjunkturell",
+              "g": "cyclical"
+            },
+            " ",
+            {
+              "w": "Kurzarbeitergeld",
+              "l": "das Kurzarbeitergeld",
+              "g": "short-time work benefit"
+            },
+            " ",
+            {
+              "w": "erhielten",
+              "l": "erhalten",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "113.000",
+              "l": "113.000",
+              "g": "113,000"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "68.000",
+              "l": "68.000",
+              "g": "68,000"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            ".",
+            " ",
+            {
+              "w": "Daniel",
+              "l": "Daniel",
+              "g": "Daniel"
+            },
+            " ",
+            {
+              "w": "Terzenbach",
+              "l": "Terzenbach",
+              "g": "Terzenbach"
+            },
+            ",",
+            " ",
+            {
+              "w": "Vorstand",
+              "l": "der Vorstand",
+              "g": "board member"
+            },
+            " ",
+            {
+              "w": "Regionen",
+              "l": "die Region",
+              "g": "Regions"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BA",
+              "l": "die BA",
+              "g": "BA (Federal Employment Agency)"
+            },
+            ",",
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ":",
+            " ",
+            "„",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "leichte",
+              "l": "leicht",
+              "g": "slight"
+            },
+            " ",
+            {
+              "w": "konjunkturelle",
+              "l": "konjunkturell",
+              "g": "economic"
+            },
+            " ",
+            {
+              "w": "Erholung",
+              "l": "die Erholung",
+              "g": "recovery"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "führen",
+              "g": "leads"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Belebung",
+              "l": "die Belebung",
+              "g": "revival"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeitsmarktes",
+              "l": "der Arbeitsmarkt",
+              "g": "job market",
+              "n": "genitive"
+            },
+            ".",
+            "“",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Einschätzung",
+              "l": "die Einschätzung",
+              "g": "assessment"
+            },
+            " ",
+            {
+              "w": "setzen",
+              "l": "fortsetzen",
+              "g": "continue"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Trends",
+              "l": "der Trend",
+              "g": "trends",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "past"
+            },
+            " ",
+            {
+              "w": "Monate",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fort",
+              "l": "fortsetzen",
+              "g": "(part of fortsetzen)"
+            },
+            "."
+          ],
+          "en": "In September 113,000 employees received cyclical short-time work benefit, which was 68,000 fewer than a year earlier. Daniel Terzenbach, regional board member of the BA, said: \"The slight economic recovery does not lead to a revival of the job market in November either.\" In his assessment the trends of the past months are continuing."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hat sich die Zahl der Arbeitslosen im Vergleich zum Vorjahresmonat entwickelt?",
+          "q_en": "How has the number of unemployed developed compared with the same month last year?",
+          "options": [
+            "Sie ist um 51.000 höher.",
+            "Sie ist um 19.000 niedriger.",
+            "Sie ist unverändert."
+          ],
+          "options_en": [
+            "It is 51,000 higher.",
+            "It is 19,000 lower.",
+            "It is unchanged."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was zeigt die saisonbereinigte Zahl?",
+          "q_en": "What does the seasonally adjusted figure show?",
+          "options": [
+            "Einen Rückgang um 19.000",
+            "Einen Anstieg um 9.000",
+            "Keine Veränderung"
+          ],
+          "options_en": [
+            "A fall of 19,000",
+            "A rise of 9,000",
+            "No change"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele offene Stellen waren gemeldet?",
+          "q_en": "How many vacancies were registered?",
+          "options": [
+            "84.000",
+            "113.000",
+            "646.000"
+          ],
+          "options_en": [
+            "84,000",
+            "113,000",
+            "646,000"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie bewertet Daniel Terzenbach die Lage?",
+          "q_en": "How does Daniel Terzenbach assess the situation?",
+          "options": [
+            "Die Erholung führt nicht zu einer Belebung des Arbeitsmarktes.",
+            "Die Erholung führt zu einem Boom.",
+            "Die Kurzarbeit ist stark gestiegen."
+          ],
+          "options_en": [
+            "The recovery does not lead to a revival of the job market.",
+            "The recovery leads to a boom.",
+            "Short-time work has risen sharply."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

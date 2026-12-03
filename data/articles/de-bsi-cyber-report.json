@@ -1,0 +1,3644 @@
+{
+  "id": "de-bsi-cyber-report",
+  "lang": "de",
+  "date": "2026-11-19",
+  "topic": "science",
+  "title_en": "BSI warns: cyber threat level \"tense to critical\" because of AI",
+  "sources": [
+    {
+      "name": "zdfheute.de",
+      "url": "https://www.zdfheute.de/politik/deutschland/bsi-lagebericht-warnung-cyberangriff-ki-100.html"
+    },
+    {
+      "name": "web.de",
+      "url": "https://web.de/magazine/politik/inland/alltagsgeraete-visier-bsi-warnt-cyberangriffen-42962618"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Das",
+            "l": "das",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Internet",
+            "l": "das Internet",
+            "g": "internet"
+          },
+          " ",
+          {
+            "w": "wird",
+            "l": "werden",
+            "g": "gets"
+          },
+          " ",
+          {
+            "w": "gefährlicher",
+            "l": "gefährlich",
+            "g": "more dangerous"
+          }
+        ],
+        "en": "The internet is getting more dangerous"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "schützt",
+              "l": "schützen",
+              "g": "protects"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Netze",
+              "l": "das Netz",
+              "g": "networks",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "19",
+              "l": "19",
+              "g": "19"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " „",
+            {
+              "w": "angespannt",
+              "l": "angespannt",
+              "g": "tense"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "kritisch",
+              "l": "kritisch",
+              "g": "critical"
+            },
+            "“. ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "schlechter",
+              "l": "schlecht",
+              "g": "worse"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "The BSI is an authority in Germany. It protects computers and networks. On 19 November it presented a report. The situation is now \"tense to critical\". That is worse than in the year before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ". ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "find"
+            },
+            " ",
+            {
+              "w": "Hacker",
+              "l": "der Hacker",
+              "g": "hackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "errors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Programmen",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "dative plural"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "61",
+              "l": "61",
+              "g": "61"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Reparatur",
+              "l": "die Reparatur",
+              "g": "repair"
+            },
+            ". ",
+            {
+              "w": "Heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "(nur noch) only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "nur noch",
+              "g": "(part of nur noch)"
+            },
+            " ",
+            {
+              "w": "8",
+              "l": "8",
+              "g": "8"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The reason is artificial intelligence. With AI, hackers find errors in programs faster. In 2024 companies had on average 61 days to fix a problem. Today it is only 8 days."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "infiziert",
+              "l": "infiziert",
+              "g": "infected"
+            },
+            ", ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for (zum Beispiel)"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "(zum Beispiel) example"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "Boxen",
+              "l": "die Box",
+              "g": "boxes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fernseher",
+              "l": "der Fernseher",
+              "g": "TV"
+            },
+            ". ",
+            {
+              "w": "Jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            " ",
+            {
+              "w": "melden",
+              "l": "melden",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "75.400",
+              "l": "75.400",
+              "g": "75,400"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "Many devices are also infected, for example small boxes for the TV. Every day the authorities report about 75,400 such devices in Germany. That is 89 percent more than in the year before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI-Chefin",
+              "l": "die BSI-Chefin",
+              "g": "BSI head"
+            },
+            " ",
+            {
+              "w": "Claudia",
+              "l": "Claudia",
+              "g": "Claudia"
+            },
+            " ",
+            {
+              "w": "Plattner",
+              "l": "Plattner",
+              "g": "Plattner"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "sorglos",
+              "l": "sorglos",
+              "g": "careless"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "schützen",
+              "l": "schützen",
+              "g": "protect"
+            },
+            "."
+          ],
+          "en": "BSI head Claudia Plattner says: many companies are too careless. They must protect their computers better."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie ist die Lage laut dem BSI jetzt?",
+          "q_en": "How is the situation now according to the BSI?",
+          "options": [
+            "Gut",
+            "Angespannt bis kritisch",
+            "Ruhig"
+          ],
+          "options_en": [
+            "Good",
+            "Tense to critical",
+            "Calm"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Tage hatten Firmen im Jahr 2024 für eine Reparatur?",
+          "q_en": "How many days did companies have for a fix in 2024?",
+          "options": [
+            "8 Tage",
+            "61 Tage",
+            "89 Tage"
+          ],
+          "options_en": [
+            "8 days",
+            "61 days",
+            "89 days"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt Claudia Plattner?",
+          "q_en": "What does Claudia Plattner say?",
+          "options": [
+            "Viele Firmen sind zu sorglos.",
+            "Das Internet ist sicher.",
+            "KI ist verboten."
+          ],
+          "options_en": [
+            "Many companies are too careless.",
+            "The internet is safe.",
+            "AI is banned."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "BSI",
+            "l": "das BSI",
+            "g": "BSI (Federal Office for Information Security)"
+          },
+          ": ",
+          {
+            "w": "Cyber-Lage",
+            "l": "die Cyber-Lage",
+            "g": "cyber situation"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          " „",
+          {
+            "w": "angespannt",
+            "l": "angespannt",
+            "g": "tense"
+          },
+          " ",
+          {
+            "w": "bis",
+            "l": "bis",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "kritisch",
+            "l": "kritisch",
+            "g": "critical"
+          },
+          "“"
+        ],
+        "en": "BSI: Cyber situation in Germany \"tense to critical\""
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnik",
+              "l": "die Informationstechnik",
+              "g": "information technology"
+            },
+            " (",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            ") ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "19",
+              "l": "19",
+              "g": "19"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Lagebericht",
+              "l": "der Lagebericht",
+              "g": "situation report"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "schätzt",
+              "l": "einschätzen",
+              "g": "rates"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IT-Sicherheit",
+              "l": "die IT-Sicherheit",
+              "g": "IT security"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " „",
+            {
+              "w": "angespannt",
+              "l": "angespannt",
+              "g": "tense"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "kritisch",
+              "l": "kritisch",
+              "g": "critical"
+            },
+            "“ ",
+            {
+              "w": "ein",
+              "l": "einschätzen",
+              "g": "(part of einschätzen)"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "lautete",
+              "l": "lauten",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einschätzung",
+              "l": "die Einschätzung",
+              "g": "assessment"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " „",
+            {
+              "w": "angespannt",
+              "l": "angespannt",
+              "g": "tense"
+            },
+            "“."
+          ],
+          "en": "The Federal Office for Information Security (BSI) presented its situation report on 19 November. The authority now rates IT security in Germany as \"tense to critical\". The year before, the assessment was still \"tense\"."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "wichtigsten",
+              "l": "wichtig",
+              "g": "most important",
+              "n": "superlative"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ". ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ihrer",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Sicherheitslücken",
+              "l": "die Sicherheitslücke",
+              "g": "security gaps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "find"
+            },
+            ". ",
+            {
+              "w": "Innenminister",
+              "l": "der Innenminister",
+              "g": "interior minister"
+            },
+            " ",
+            {
+              "w": "Alexander",
+              "l": "Alexander",
+              "g": "Alexander"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "explained"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "zwischen",
+              "l": "zwischen",
+              "g": "between"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bekanntwerden",
+              "l": "das Bekanntwerden",
+              "g": "becoming known"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "durchschnittlich",
+              "l": "durchschnittlich",
+              "g": "on average"
+            },
+            " ",
+            {
+              "w": "61",
+              "l": "61",
+              "g": "61"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "(nur noch) only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "nur noch",
+              "g": "(part of nur noch)"
+            },
+            " ",
+            {
+              "w": "8",
+              "l": "8",
+              "g": "8"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manch",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Fällen",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "dauere",
+              "l": "dauern",
+              "g": "takes (reported speech)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "wenige",
+              "l": "wenig",
+              "g": "a few"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "As the most important reason the BSI names artificial intelligence. With its help, attackers can find security gaps much faster. Interior Minister Alexander Dobrindt explained that the time between a gap becoming known and the first attack had fallen from an average of 61 days in 2024 to only 8 days. In some cases it even takes only a few hours."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "betroffen",
+              "l": "betroffen",
+              "g": "affected"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mittlere",
+              "l": "mittler",
+              "g": "medium"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "ausmachen",
+              "g": "account for"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "gemeldeten",
+              "l": "gemeldet",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Erpressersoftware",
+              "l": "die Erpressersoftware",
+              "g": "ransomware"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausmachen",
+              "g": "(part of ausmachen)"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "melden",
+              "l": "melden",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "75.400",
+              "l": "75.400",
+              "g": "75,400"
+            },
+            " ",
+            {
+              "w": "infizierte",
+              "l": "infiziert",
+              "g": "infected"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ", ",
+            {
+              "w": "meist",
+              "l": "meist",
+              "g": "mostly"
+            },
+            " ",
+            {
+              "w": "Android-Geräte",
+              "l": "das Android-Gerät",
+              "g": "Android devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "TV-Boxen",
+              "l": "die TV-Box",
+              "g": "TV boxes",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(time) ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "Small and medium-sized companies are particularly affected. They account for 90 percent of the reported cases of ransomware. In addition, the authorities report around 75,400 infected devices in Germany every day, mostly Android devices such as TV boxes. That is 89 percent more than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "BSI-Präsidentin",
+              "l": "die BSI-Präsidentin",
+              "g": "BSI President"
+            },
+            " ",
+            {
+              "w": "Claudia",
+              "l": "Claudia",
+              "g": "Claudia"
+            },
+            " ",
+            {
+              "w": "Plattner",
+              "l": "Plattner",
+              "g": "Plattner"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "schlechter",
+              "l": "schlecht",
+              "g": "worse"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "gets"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächster",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Stufe",
+              "l": "die Stufe",
+              "g": "stage"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects (rechnen mit)"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "she"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit)"
+            },
+            " ",
+            {
+              "w": "Angriffen",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "autonome",
+              "l": "autonom",
+              "g": "autonomous"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Betriebe",
+              "l": "der Betrieb",
+              "g": "businesses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überschätzten",
+              "l": "überschätzen",
+              "g": "overestimate"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Angriffen",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Kühlanlagen",
+              "l": "die Kühlanlage",
+              "g": "cooling systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Supermärkten",
+              "l": "der Supermarkt",
+              "g": "supermarkets",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "fehlte",
+              "l": "fehlen",
+              "g": "was missing"
+            },
+            " ",
+            {
+              "w": "offenbar",
+              "l": "offenbar",
+              "g": "apparently"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "sicherer",
+              "l": "sicher",
+              "g": "secure"
+            },
+            " ",
+            {
+              "w": "Fernzugang",
+              "l": "der Fernzugang",
+              "g": "remote access"
+            },
+            ". „",
+            {
+              "w": "Diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Sorglosigkeit",
+              "l": "die Sorglosigkeit",
+              "g": "carelessness"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "uns",
+              "l": "sich",
+              "g": "ourselves (reflexive)"
+            },
+            " ",
+            {
+              "w": "abgewöhnen",
+              "l": "abgewöhnen",
+              "g": "break (a habit)"
+            },
+            "“, ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "she"
+            },
+            "."
+          ],
+          "en": "BSI President Claudia Plattner expects the situation to get even worse. As the next stage she expects attacks by autonomous AI agents. Many businesses overestimate their security. In attacks on the cooling systems of supermarkets, a secure remote access was apparently missing. \"We must break this carelessness,\" she said."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie schätzte das BSI die Lage im Jahr davor ein?",
+          "q_en": "How did the BSI rate the situation the year before?",
+          "options": [
+            "Angespannt",
+            "Kritisch",
+            "Ruhig"
+          ],
+          "options_en": [
+            "Tense",
+            "Critical",
+            "Calm"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum finden Angreifer Lücken jetzt schneller?",
+          "q_en": "Why do attackers now find gaps faster?",
+          "options": [
+            "Wegen künstlicher Intelligenz",
+            "Wegen neuer Gesetze",
+            "Wegen langsamer Netze"
+          ],
+          "options_en": [
+            "Because of artificial intelligence",
+            "Because of new laws",
+            "Because of slow networks"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Prozent der gemeldeten Erpressersoftware-Fälle betreffen kleine und mittlere Firmen?",
+          "q_en": "What percentage of the reported ransomware cases concern small and medium-sized companies?",
+          "options": [
+            "50 Prozent",
+            "75 Prozent",
+            "90 Prozent"
+          ],
+          "options_en": [
+            "50 percent",
+            "75 percent",
+            "90 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was erwartet Claudia Plattner als nächste Stufe?",
+          "q_en": "What does Claudia Plattner expect as the next stage?",
+          "options": [
+            "Weniger Angriffe",
+            "Angriffe durch autonome KI-Agenten",
+            "Ein Verbot von Android"
+          ],
+          "options_en": [
+            "Fewer attacks",
+            "Attacks by autonomous AI agents",
+            "A ban on Android"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Lagebericht",
+            "l": "der Lagebericht",
+            "g": "situation report"
+          },
+          ": ",
+          {
+            "w": "BSI",
+            "l": "das BSI",
+            "g": "BSI (Federal Office for Information Security)"
+          },
+          " ",
+          {
+            "w": "stuft",
+            "l": "hochstufen",
+            "g": "raises"
+          },
+          " ",
+          {
+            "w": "Cyber-Bedrohung",
+            "l": "die Cyber-Bedrohung",
+            "g": "cyber threat"
+          },
+          " ",
+          {
+            "w": "wegen",
+            "l": "wegen",
+            "g": "because of"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "hoch",
+            "l": "hoch",
+            "g": "up"
+          }
+        ],
+        "en": "Situation report: BSI raises cyber threat level because of AI"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnik",
+              "l": "die Informationstechnik",
+              "g": "information technology"
+            },
+            " (",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            ") ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IT-Sicherheitslage",
+              "l": "die IT-Sicherheitslage",
+              "g": "IT security situation"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " „",
+            {
+              "w": "angespannt",
+              "l": "angespannt",
+              "g": "tense"
+            },
+            "“ ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " „",
+            {
+              "w": "angespannt",
+              "l": "angespannt",
+              "g": "tense"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "kritisch",
+              "l": "kritisch",
+              "g": "critical"
+            },
+            "“ ",
+            {
+              "w": "hochgestuft",
+              "l": "hochstufen",
+              "g": "raised"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lagebericht",
+              "l": "der Lagebericht",
+              "g": "situation report"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zeitraum",
+              "l": "der Zeitraum",
+              "g": "period"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "middle"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "middle"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "abdeckt",
+              "l": "abdecken",
+              "g": "covers"
+            },
+            ", ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "19",
+              "l": "19",
+              "g": "19"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Innenminister",
+              "l": "der Innenminister",
+              "g": "interior minister"
+            },
+            " ",
+            {
+              "w": "Alexander",
+              "l": "Alexander",
+              "g": "Alexander"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "BSI-Präsidentin",
+              "l": "die BSI-Präsidentin",
+              "g": "BSI President"
+            },
+            " ",
+            {
+              "w": "Claudia",
+              "l": "Claudia",
+              "g": "Claudia"
+            },
+            " ",
+            {
+              "w": "Plattner",
+              "l": "Plattner",
+              "g": "Plattner"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            "."
+          ],
+          "en": "The Federal Office for Information Security (BSI) has raised the IT security situation in Germany from \"tense\" to \"tense to critical\". The situation report, which covers the period from mid-2025 to mid-2026, was presented on 19 November by Interior Minister Alexander Dobrindt and BSI President Claudia Plattner."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Hauptgrund",
+              "l": "der Hauptgrund",
+              "g": "main reason"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-gestützte",
+              "l": "KI-gestützt",
+              "g": "AI-assisted"
+            },
+            " ",
+            {
+              "w": "Suche",
+              "l": "die Suche",
+              "g": "search"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Schwachstellen",
+              "l": "die Schwachstelle",
+              "g": "vulnerabilities",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "previously"
+            },
+            " ",
+            {
+              "w": "ungekannten",
+              "l": "ungekannt",
+              "g": "unknown"
+            },
+            " ",
+            {
+              "w": "Mengen",
+              "l": "die Menge",
+              "g": "volumes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Geschwindigkeiten",
+              "l": "die Geschwindigkeit",
+              "g": "speeds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ermögliche",
+              "l": "ermöglichen",
+              "g": "enables (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Täglich",
+              "l": "täglich",
+              "g": "every day"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "160",
+              "l": "160",
+              "g": "160"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Schwachstellen",
+              "l": "die Schwachstelle",
+              "g": "vulnerabilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekannt",
+              "g": "known"
+            },
+            ", ",
+            {
+              "w": "35",
+              "l": "35",
+              "g": "35"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "earlier"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zeitfenster",
+              "l": "das Zeitfenster",
+              "g": "time window"
+            },
+            ", ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "in order"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "durchschnittlich",
+              "l": "durchschnittlich",
+              "g": "on average"
+            },
+            " ",
+            {
+              "w": "61",
+              "l": "61",
+              "g": "61"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "zweiten",
+              "l": "zweite",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "Quartal",
+              "l": "das Quartal",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "geschrumpft",
+              "l": "schrumpfen",
+              "g": "shrunk"
+            },
+            ". ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "exponentiellen",
+              "l": "exponentiell",
+              "g": "exponential"
+            },
+            " ",
+            {
+              "w": "Verschärfung",
+              "l": "die Verschärfung",
+              "g": "worsening"
+            },
+            ": „",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausblick",
+              "l": "der Ausblick",
+              "g": "outlook"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "kritisch",
+              "l": "kritisch",
+              "g": "critical"
+            },
+            ".“"
+          ],
+          "en": "As the main reason the authority names the AI-assisted search for vulnerabilities, which, it says, enables attacks in previously unknown volumes and speeds. Around 160 new vulnerabilities become known every day, 35 percent more than a year earlier. The time window to close a gap has shrunk from an average of 61 days in 2024 to eight days in the second quarter of 2026. Dobrindt spoke of an exponential worsening: \"The outlook is critical.\""
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Alltagsgeräte",
+              "l": "das Alltagsgerät",
+              "g": "everyday devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geraten",
+              "l": "geraten",
+              "g": "come (ins Visier geraten)"
+            },
+            " ",
+            {
+              "w": "ins",
+              "l": "in",
+              "g": "into the"
+            },
+            " ",
+            {
+              "w": "Visier",
+              "l": "das Visier",
+              "g": "crosshairs"
+            },
+            ". ",
+            {
+              "w": "Täglich",
+              "l": "täglich",
+              "g": "every day"
+            },
+            " ",
+            {
+              "w": "meldet",
+              "l": "melden",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "das BSI",
+              "g": "BSI (Federal Office for Information Security)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Providern",
+              "l": "der Provider",
+              "g": "providers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "durchschnittlich",
+              "l": "durchschnittlich",
+              "g": "on average"
+            },
+            " ",
+            {
+              "w": "75.400",
+              "l": "75.400",
+              "g": "75,400"
+            },
+            " ",
+            {
+              "w": "infizierte",
+              "l": "infiziert",
+              "g": "infected"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "88",
+              "l": "88",
+              "g": "88"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "handeln",
+              "g": "is (sich handeln um)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(sich handeln um)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(sich handeln um)"
+            },
+            " ",
+            {
+              "w": "Android-Geräte",
+              "l": "das Android-Gerät",
+              "g": "Android devices",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "vor",
+              "l": "vor allem",
+              "g": "mainly"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "vor allem",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(sich handeln um)"
+            },
+            " ",
+            {
+              "w": "Produkte",
+              "l": "das Produkt",
+              "g": "products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "TV-Boxen",
+              "l": "die TV-Box",
+              "g": "TV boxes",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Schadsoftware",
+              "l": "die Schadsoftware",
+              "g": "malware"
+            },
+            " ",
+            {
+              "w": "teils",
+              "l": "teils",
+              "g": "sometimes"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "vorinstalliert",
+              "l": "vorinstalliert",
+              "g": "preinstalled"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            "."
+          ],
+          "en": "Everyday devices are also coming into the crosshairs. Every day the BSI reports an average of 75,400 infected systems to providers, 89 percent more than the year before. In 88 percent of cases these are Android devices, mainly products such as TV boxes, on which malware is sometimes already preinstalled."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "gefährdet",
+              "l": "gefährdet",
+              "g": "at risk"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mittlere",
+              "l": "mittler",
+              "g": "medium"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "enterprises",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "auf",
+              "l": "entfallen auf",
+              "g": "(entfallen auf) to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "inzwischen",
+              "l": "inzwischen",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gemeldeten",
+              "l": "gemeldet",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "Erpressungsfälle",
+              "l": "der Erpressungsfall",
+              "g": "ransomware cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Schadsoftware",
+              "l": "die Schadsoftware",
+              "g": "malware"
+            },
+            " ",
+            {
+              "w": "entfallen",
+              "l": "entfallen",
+              "g": "account"
+            },
+            ", ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            ". ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Betriebe",
+              "l": "der Betrieb",
+              "g": "businesses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überschätzten",
+              "l": "überschätzen",
+              "g": "overestimate"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            ", ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "Plattner",
+              "l": "Plattner",
+              "g": "Plattner"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "machten",
+              "l": "machen",
+              "g": "make"
+            },
+            " ",
+            {
+              "w": "Angreifern",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "leicht",
+              "l": "leicht",
+              "g": "easy"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächster",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Stufe",
+              "l": "die Stufe",
+              "g": "stage"
+            },
+            " ",
+            {
+              "w": "erwarte",
+              "l": "erwarten",
+              "g": "expects (reported speech)"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "she"
+            },
+            " ",
+            {
+              "w": "zunehmend",
+              "l": "zunehmend",
+              "g": "increasingly"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "autonom",
+              "l": "autonom",
+              "g": "autonomously"
+            },
+            " ",
+            {
+              "w": "agierende",
+              "l": "agieren",
+              "g": "acting"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Small and medium-sized enterprises are particularly at risk; they now account for 90 percent of reported ransomware cases, up from 80 percent in 2024. Many businesses overestimate their security, Plattner said, and make attackers' work too easy. As the next stage she expects increasingly attacks by autonomously acting AI agents."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "baut",
+              "l": "aufbauen",
+              "g": "builds"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "zentral",
+              "l": "zentral",
+              "g": "centrally"
+            },
+            " ",
+            {
+              "w": "gesteuerten",
+              "l": "gesteuert",
+              "g": "controlled"
+            },
+            " ",
+            {
+              "w": "digitalen",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Schutzschirm",
+              "l": "der Schutzschirm",
+              "g": "protective shield"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "aufbauen",
+              "g": "(part of aufbauen)"
+            },
+            ", ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "sogenannten",
+              "l": "sogenannt",
+              "g": "so-called"
+            },
+            " ",
+            {
+              "w": "Cyberdome",
+              "l": "der Cyberdome",
+              "g": "Cyberdome"
+            },
+            "; ",
+            {
+              "w": "erste",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Pilotprojekte",
+              "l": "das Pilotprojekt",
+              "g": "pilot projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "are running"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            ". ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Lockvogelsysteme",
+              "l": "das Lockvogelsystem",
+              "g": "decoy systems",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "sogenannte",
+              "l": "sogenannt",
+              "g": "so-called"
+            },
+            " ",
+            {
+              "w": "Honeypots",
+              "l": "der Honeypot",
+              "g": "honeypots",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Methoden",
+              "l": "die Methode",
+              "g": "methods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "verstehen",
+              "l": "verstehen",
+              "g": "understand"
+            },
+            ". „",
+            {
+              "w": "Wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "wollen",
+              "l": "wollen",
+              "g": "want"
+            },
+            " ",
+            {
+              "w": "lernen",
+              "l": "lernen",
+              "g": "learn"
+            },
+            ", ",
+            {
+              "w": "wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "uns",
+              "l": "wir",
+              "g": "us"
+            },
+            " ",
+            {
+              "w": "angreift",
+              "l": "angreifen",
+              "g": "is attacking"
+            },
+            "“, ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            "."
+          ],
+          "en": "The federal government is therefore building a centrally controlled digital protective shield, the so-called Cyberdome; first pilot projects are already running. In addition, decoy systems, so-called honeypots, are to help understand the attackers' methods. \"We want to learn who is attacking us,\" Dobrindt said."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welchen Zeitraum deckt der Lagebericht ab?",
+          "q_en": "What period does the situation report cover?",
+          "options": [
+            "Mitte 2025 bis Mitte 2026",
+            "Das Jahr 2024",
+            "Nur das zweite Quartal 2026"
+          ],
+          "options_en": [
+            "Mid-2025 to mid-2026",
+            "The year 2024",
+            "Only the second quarter of 2026"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie lang war das Zeitfenster zum Schließen einer Lücke im zweiten Quartal 2026?",
+          "q_en": "How long was the time window to close a gap in the second quarter of 2026?",
+          "options": [
+            "61 Tage",
+            "Acht Tage",
+            "160 Tage"
+          ],
+          "options_en": [
+            "61 days",
+            "Eight days",
+            "160 days"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo ist Schadsoftware teils schon vorinstalliert?",
+          "q_en": "Where is malware sometimes already preinstalled?",
+          "options": [
+            "Auf Android-Geräten wie TV-Boxen",
+            "Auf Bankcomputern",
+            "Auf Zügen"
+          ],
+          "options_en": [
+            "On Android devices such as TV boxes",
+            "On bank computers",
+            "On trains"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wozu sollen die Honeypots dienen?",
+          "q_en": "What are the honeypots meant to be used for?",
+          "options": [
+            "Um Daten zu verkaufen",
+            "Um die Methoden der Angreifer zu verstehen",
+            "Um Geräte zu reparieren"
+          ],
+          "options_en": [
+            "To sell data",
+            "To understand the attackers' methods",
+            "To repair devices"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

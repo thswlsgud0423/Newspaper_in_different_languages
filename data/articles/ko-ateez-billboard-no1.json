@@ -1,0 +1,2610 @@
+{
+ "id": "ko-ateez-billboard-no1",
+ "lang": "ko",
+ "date": "2026-11-23",
+ "topic": "culture",
+ "title_en": "ATEEZ tops the Billboard 200 for the fourth time",
+ "sources": [
+  {
+   "name": "The Herald Business (Herald Corp)",
+   "url": "https://biz.heraldcorp.com/article/10946553"
+  },
+  {
+   "name": "Soompi",
+   "url": "https://www.soompi.com/article/1889578wpp/ateez-scores-fourth-no-1-on-billboard-200-breaks-record-for-most-top-10s-of-any-group-this-decade"
+  },
+  {
+   "name": "The Kyunghyang Shinmun",
+   "url": "https://www.khan.co.kr/en/article/202611231155017"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "에이티즈",
+      "l": "에이티즈",
+      "g": "ATEEZ"
+     },
+     ",",
+     " ",
+     {
+      "w": "미국",
+      "l": "미국",
+      "g": "the US"
+     },
+     " ",
+     {
+      "w": "앨범",
+      "l": "앨범",
+      "g": "album"
+     },
+     " ",
+     {
+      "w": "차트",
+      "l": "차트",
+      "g": "chart"
+     },
+     " ",
+     {
+      "w": "1위",
+      "l": "1위",
+      "g": "first place"
+     }
+    ],
+    "en": "ATEEZ is No. 1 on the US album chart"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "에이티즈는",
+       "l": "에이티즈",
+       "g": "ATEEZ",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한국의",
+       "l": "한국",
+       "g": "Korea's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "남자",
+       "l": "남자",
+       "g": "male"
+      },
+      " ",
+      {
+       "w": "아이돌",
+       "l": "아이돌",
+       "g": "idol"
+      },
+      " ",
+      {
+       "w": "그룹입니다",
+       "l": "그룹",
+       "g": "is a group",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "그룹이",
+       "l": "그룹",
+       "g": "group",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "앨범을",
+       "l": "앨범",
+       "g": "album",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "냈습니다",
+       "l": "내다",
+       "g": "released",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "골든",
+       "l": "골든",
+       "g": "Golden (part of title)"
+      },
+      " ",
+      {
+       "w": "아워",
+       "l": "아워",
+       "g": "Hour (part of title)"
+      },
+      " ",
+      {
+       "w": "파트",
+       "l": "파트",
+       "g": "Part (part of title)"
+      },
+      " ",
+      {
+       "w": "6입니다",
+       "l": "6",
+       "g": "is 6",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      "."
+     ],
+     "en": "ATEEZ is a male idol group from Korea. This group released a new album. The album's name is Golden Hour Part 6."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미국의",
+       "l": "미국",
+       "g": "the US's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "took (did)",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200은",
+       "l": "200",
+       "g": "200",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미국의",
+       "l": "미국",
+       "g": "the US's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "대표적인",
+       "l": "대표적이다",
+       "g": "leading, main",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "차트입니다",
+       "l": "차트",
+       "g": "is a chart",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "미국에서",
+       "l": "미국",
+       "g": "in the US",
+       "n": "에서 = in"
+      },
+      " ",
+      {
+       "w": "일주일",
+       "l": "일주일",
+       "g": "one week"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during"
+      },
+      " ",
+      {
+       "w": "앨범이",
+       "l": "앨범",
+       "g": "album",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "19만",
+       "l": "19만",
+       "g": "190,000"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "22일에",
+       "l": "22일",
+       "g": "on the 22nd",
+       "n": "에 = on (date)"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "소식이",
+       "l": "소식",
+       "g": "news",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "나왔습니다",
+       "l": "나오다",
+       "g": "came out",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "This album took first place on the US Billboard 200 chart. The Billboard 200 is a leading album chart in the US. In one week in the US, about 190,000 copies of the album were sold. The news came out on November 22."
+    },
+    {
+     "tokens": [
+      {
+       "w": "에이티즈의",
+       "l": "에이티즈",
+       "g": "ATEEZ's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "1위는",
+       "l": "1위",
+       "g": "first place",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이번이",
+       "l": "이번",
+       "g": "this time",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "번째입니다",
+       "l": "번째",
+       "g": "-th time",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "7월에도",
+       "l": "7월",
+       "g": "in July, too",
+       "n": "에 = in; 도 = also"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "took (did)",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "한국에서도",
+       "l": "한국",
+       "g": "in Korea, too",
+       "n": "에서 = in; 도 = also"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주에",
+       "l": "주",
+       "g": "week",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "앨범이",
+       "l": "앨범",
+       "g": "album",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "200만",
+       "l": "200만",
+       "g": "2 million"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "copies (counter)"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "more than",
+       "n": "-게 = adverb ending"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "was sold",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "This is ATEEZ's fourth time at No. 1 on the Billboard 200. They also took first place in July this year. In Korea, too, the album sold more than 2 million copies in the first week."
+    },
+    {
+     "tokens": [
+      {
+       "w": "리더",
+       "l": "리더",
+       "g": "leader"
+      },
+      " ",
+      {
+       "w": "홍중은",
+       "l": "홍중",
+       "g": "Hongjoong",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "팬들에게",
+       "l": "팬",
+       "g": "to the fans",
+       "n": "들 = plural; 에게 = to (a person)"
+      },
+      " ",
+      {
+       "w": "고맙다고",
+       "l": "고맙다",
+       "g": "(that he is) thankful",
+       "n": "-다고 = quoting"
+      },
+      " ",
+      {
+       "w": "말했습니다",
+       "l": "말하다",
+       "g": "said",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "앞으로도",
+       "l": "앞으로",
+       "g": "from now on, too",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "음악과",
+       "l": "음악",
+       "g": "music",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "무대로",
+       "l": "무대",
+       "g": "stage",
+       "n": "로 = through, by means of"
+      },
+      " ",
+      {
+       "w": "보답하겠다고",
+       "l": "보답하다",
+       "g": "will repay",
+       "n": "-겠- = will; -다고 = quoting"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "said (did)",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Leader Hongjoong said he is thankful to the fans. He also said they will repay them through music and the stage from now on."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "새 앨범은 어느 차트에서 1위를 했습니까?",
+     "q_en": "On which chart did the new album take first place?",
+     "options": [
+      "한국 음악방송 차트",
+      "미국 빌보드 200",
+      "일본 오리콘"
+     ],
+     "options_en": [
+      "A Korean music-show chart",
+      "The US Billboard 200",
+      "Japan's Oricon"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "에이티즈의 빌보드 200 1위는 몇 번째입니까?",
+     "q_en": "How many times has ATEEZ been No. 1 on the Billboard 200?",
+     "options": [
+      "두 번째",
+      "세 번째",
+      "네 번째"
+     ],
+     "options_en": [
+      "Second",
+      "Third",
+      "Fourth"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "한국에서 첫 주에 앨범이 얼마나 팔렸습니까?",
+     "q_en": "How many copies did the album sell in Korea in the first week?",
+     "options": [
+      "200만 장이 넘게",
+      "20만 장",
+      "2만 장"
+     ],
+     "options_en": [
+      "More than 2 million",
+      "200,000",
+      "20,000"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "에이티즈",
+      "l": "에이티즈",
+      "g": "ATEEZ"
+     },
+     ",",
+     " ",
+     {
+      "w": "빌보드",
+      "l": "빌보드",
+      "g": "Billboard"
+     },
+     " ",
+     {
+      "w": "200에서",
+      "l": "200",
+      "g": "on the 200",
+      "n": "에서 = at, on"
+     },
+     " ",
+     {
+      "w": "네",
+      "l": "네",
+      "g": "four"
+     },
+     " ",
+     {
+      "w": "번째",
+      "l": "번째",
+      "g": "-th time"
+     },
+     " ",
+     {
+      "w": "1위",
+      "l": "1위",
+      "g": "first place"
+     }
+    ],
+    "en": "ATEEZ is No. 1 on the Billboard 200 for the fourth time"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "에이티즈의",
+       "l": "에이티즈",
+       "g": "ATEEZ's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "골든",
+       "l": "골든",
+       "g": "Golden (part of title)"
+      },
+      " ",
+      {
+       "w": "아워",
+       "l": "아워",
+       "g": "Hour (part of title)"
+      },
+      " ",
+      {
+       "w": "파트",
+       "l": "파트",
+       "g": "Part (part of title)"
+      },
+      " ",
+      {
+       "w": "6이",
+       "l": "6",
+       "g": "6",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "the US"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "차트에서",
+       "l": "차트",
+       "g": "on the chart",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "1위로",
+       "l": "1위",
+       "g": "at first place",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "데뷔했습니다",
+       "l": "데뷔하다",
+       "g": "debuted",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "빌보드는",
+       "l": "빌보드",
+       "g": "Billboard",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "22일에",
+       "l": "22일",
+       "g": "on the 22nd",
+       "n": "에 = on (date)"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "결과를",
+       "l": "결과",
+       "g": "result",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "먼저",
+       "l": "먼저",
+       "g": "first, in advance"
+      },
+      " ",
+      {
+       "w": "알렸습니다",
+       "l": "알리다",
+       "g": "announced",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "ATEEZ's new album Golden Hour Part 6 debuted at No. 1 on the US Billboard 200 chart. Billboard announced the result in advance on November 22."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "13일부터",
+       "l": "13일",
+       "g": "from the 13th",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "19일까지",
+       "l": "19일",
+       "g": "until the 19th",
+       "n": "까지 = until"
+      },
+      " ",
+      {
+       "w": "일주일",
+       "l": "일주일",
+       "g": "one week"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during"
+      },
+      " ",
+      {
+       "w": "미국에서",
+       "l": "미국",
+       "g": "in the US",
+       "n": "에서 = in"
+      },
+      " ",
+      {
+       "w": "19만",
+       "l": "19만",
+       "g": "190,000"
+      },
+      " ",
+      {
+       "w": "5천",
+       "l": "5천",
+       "g": "5,000"
+      },
+      " ",
+      {
+       "w": "유닛을",
+       "l": "유닛",
+       "g": "units (album units)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "기록했습니다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "그중",
+       "l": "그중",
+       "g": "of those"
+      },
+      " ",
+      {
+       "w": "19만",
+       "l": "19만",
+       "g": "190,000"
+      },
+      " ",
+      {
+       "w": "1천",
+       "l": "1천",
+       "g": "1,000"
+      },
+      " ",
+      {
+       "w": "유닛은",
+       "l": "유닛",
+       "g": "units",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "실제",
+       "l": "실제",
+       "g": "actual"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "판매량입니다",
+       "l": "판매량",
+       "g": "is sales volume",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "지난주",
+       "l": "지난주",
+       "g": "last week"
+      },
+      " ",
+      {
+       "w": "1위였던",
+       "l": "1위",
+       "g": "who was first",
+       "n": "이다 + -었던 = which was (past)"
+      },
+      " ",
+      {
+       "w": "올리비아",
+       "l": "올리비아",
+       "g": "Olivia"
+      },
+      " ",
+      {
+       "w": "로드리고는",
+       "l": "로드리고",
+       "g": "Rodrigo",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "2위로",
+       "l": "2위",
+       "g": "to second place",
+       "n": "로 = to"
+      },
+      " ",
+      {
+       "w": "내려갔습니다",
+       "l": "내려가다",
+       "g": "dropped",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "From November 13 to 19, the album recorded 195,000 album units in the US. Of these, 191,000 units were actual album sales. Olivia Rodrigo, who had been No. 1 the week before, dropped to second place."
+    },
+    {
+     "tokens": [
+      {
+       "w": "에이티즈가",
+       "l": "에이티즈",
+       "g": "ATEEZ",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "차트",
+       "l": "차트",
+       "g": "chart"
+      },
+      " ",
+      {
+       "w": "1위에",
+       "l": "1위",
+       "g": "first place",
+       "n": "에 = at, to"
+      },
+      " ",
+      {
+       "w": "오른",
+       "l": "오르다",
+       "g": "who reached",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "것은",
+       "l": "것",
+       "g": "thing",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이번이",
+       "l": "이번",
+       "g": "this time",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "번째이고",
+       "l": "번째",
+       "g": "is the -th time, and",
+       "n": "이다; -고 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "해에",
+       "l": "해",
+       "g": "year",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "번",
+       "l": "번",
+       "g": "times"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "하다",
+       "g": "having done",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "것은",
+       "l": "것",
+       "g": "thing",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "후",
+       "l": "후",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "처음입니다",
+       "l": "처음",
+       "g": "is the first time",
+       "n": "이다 + -ㅂ니다 = \"is\" (formal)"
+      },
+      ".",
+      " ",
+      {
+       "w": "또",
+       "l": "또",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "10위",
+       "l": "10위",
+       "g": "tenth place"
+      },
+      " ",
+      {
+       "w": "안에",
+       "l": "안",
+       "g": "within",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "앨범을",
+       "l": "앨범",
+       "g": "album",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "열",
+       "l": "열",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "(counter for albums)"
+      },
+      " ",
+      {
+       "w": "연속으로",
+       "l": "연속",
+       "g": "in a row",
+       "n": "으로 = by, in the manner of"
+      },
+      " ",
+      {
+       "w": "올려",
+       "l": "올리다",
+       "g": "putting up, placing",
+       "n": "-어 = and (linking)"
+      },
+      " ",
+      {
+       "w": "2020년대",
+       "l": "2020년대",
+       "g": "the 2020s"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "많은",
+       "l": "많다",
+       "g": "many",
+       "n": "-ㄴ = adjective modifier"
+      },
+      " ",
+      {
+       "w": "기록을",
+       "l": "기록",
+       "g": "record",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "세웠습니다",
+       "l": "세우다",
+       "g": "set",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "consecutive"
+      },
+      " ",
+      {
+       "w": "기록은",
+       "l": "기록",
+       "g": "record",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2022년에",
+       "l": "2022년",
+       "g": "in 2022",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "시작됐습니다",
+       "l": "시작되다",
+       "g": "began",
+       "n": "passive; -았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "This is the fourth time ATEEZ has reached No. 1 on this chart, and it is their first time at No. 1 twice in the same year since their debut. They also placed ten albums in a row in the top 10, setting the biggest record among groups in the 2020s. This streak began in 2022."
+    },
+    {
+     "tokens": [
+      {
+       "w": "한국에서도",
+       "l": "한국",
+       "g": "in Korea, too",
+       "n": "에서 = in; 도 = also"
+      },
+      " ",
+      {
+       "w": "인기가",
+       "l": "인기",
+       "g": "popularity",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "뜨거웠습니다",
+       "l": "뜨겁다",
+       "g": "was hot",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "한터차트에",
+       "l": "한터차트",
+       "g": "Hanteo Chart",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-(으)면 = if; 에 따르면 = according to"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales volume",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "205만",
+       "l": "205만",
+       "g": "2.05 million"
+      },
+      " ",
+      {
+       "w": "장으로",
+       "l": "장",
+       "g": "copies (counter), and",
+       "n": "으로 = being"
+      },
+      ",",
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "후",
+       "l": "후",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "처음으로",
+       "l": "처음",
+       "g": "for the first time",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "200만",
+       "l": "200만",
+       "g": "2 million"
+      },
+      " ",
+      {
+       "w": "장을",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넘었습니다",
+       "l": "넘다",
+       "g": "exceeded",
+       "n": "-았/었습니다 = formal past"
+      },
+      ".",
+      " ",
+      {
+       "w": "리더",
+       "l": "리더",
+       "g": "leader"
+      },
+      " ",
+      {
+       "w": "홍중은",
+       "l": "홍중",
+       "g": "Hongjoong",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "팬들",
+       "l": "팬",
+       "g": "fans",
+       "n": "들 = plural"
+      },
+      " ",
+      {
+       "w": "덕분이라며",
+       "l": "덕분",
+       "g": "thanks to, because of",
+       "n": "이다 + -라며 = saying that it is"
+      },
+      " ",
+      {
+       "w": "처음의",
+       "l": "처음",
+       "g": "the beginning",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "마음을",
+       "l": "마음",
+       "g": "heart, attitude",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "잊지",
+       "l": "잊다",
+       "g": "forget",
+       "n": "-지 않다 = not (negative)"
+      },
+      " ",
+      {
+       "w": "않겠다고",
+       "l": "않다",
+       "g": "will not",
+       "n": "-겠- = will; -다고 = quoting"
+      },
+      " ",
+      {
+       "w": "말했습니다",
+       "l": "말하다",
+       "g": "said",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "Its popularity in Korea was also hot. According to Hanteo Chart, first-week sales were about 2.05 million copies, passing 2 million for the first time since their debut. Leader Hongjoong said it was thanks to the fans and that they will not forget where they started."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "빌보드가 이 결과를 먼저 알린 날은 언제입니까?",
+     "q_en": "When did Billboard announce this result in advance?",
+     "options": [
+      "11월 13일",
+      "11월 22일",
+      "11월 28일"
+     ],
+     "options_en": [
+      "November 13",
+      "November 22",
+      "November 28"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "지난주에 1위였던 가수는 누구입니까?",
+     "q_en": "Who was No. 1 the week before?",
+     "options": [
+      "U2",
+      "올리비아 로드리고",
+      "테일러 스위프트"
+     ],
+     "options_en": [
+      "U2",
+      "Olivia Rodrigo",
+      "Taylor Swift"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "에이티즈가 데뷔 후 처음 한 일은 무엇입니까?",
+     "q_en": "What did ATEEZ do for the first time since debut?",
+     "options": [
+      "한 해에 빌보드 200 1위를 두 번 한 것",
+      "미국 투어를 연 것",
+      "새 그룹을 만든 것"
+     ],
+     "options_en": [
+      "Reached No. 1 on the Billboard 200 twice in a year",
+      "Held a US tour",
+      "Formed a new group"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "한터차트 기준 첫 주 판매량은 약 얼마입니까?",
+     "q_en": "According to Hanteo Chart, about how much did it sell in the first week?",
+     "options": [
+      "20만 장",
+      "205만 장",
+      "1,000만 장"
+     ],
+     "options_en": [
+      "200,000",
+      "2.05 million",
+      "10 million"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "에이티즈",
+      "l": "에이티즈",
+      "g": "ATEEZ"
+     },
+     ",",
+     " ",
+     {
+      "w": "빌보드",
+      "l": "빌보드",
+      "g": "Billboard"
+     },
+     " ",
+     {
+      "w": "200",
+      "l": "200",
+      "g": "200"
+     },
+     " ",
+     {
+      "w": "통산",
+      "l": "통산",
+      "g": "in total"
+     },
+     " ",
+     {
+      "w": "네",
+      "l": "네",
+      "g": "four"
+     },
+     " ",
+     {
+      "w": "번째",
+      "l": "번째",
+      "g": "-th"
+     },
+     " ",
+     {
+      "w": "1위",
+      "l": "1위",
+      "g": "first place"
+     },
+     ",",
+     " ",
+     {
+      "w": "올해만",
+      "l": "올해",
+      "g": "only this year",
+      "n": "만 = only"
+     },
+     " ",
+     {
+      "w": "두",
+      "l": "두",
+      "g": "two"
+     },
+     " ",
+     {
+      "w": "번째",
+      "l": "번째",
+      "g": "-th"
+     }
+    ],
+    "en": "ATEEZ reaches the top of the Billboard 200 for a fourth time overall, a second time this year alone"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "에이티즈의",
+       "l": "에이티즈",
+       "g": "ATEEZ's",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "골든",
+       "l": "골든",
+       "g": "Golden (part of title)"
+      },
+      " ",
+      {
+       "w": "아워",
+       "l": "아워",
+       "g": "Hour (part of title)"
+      },
+      " ",
+      {
+       "w": "파트",
+       "l": "파트",
+       "g": "Part (part of title)"
+      },
+      " ",
+      {
+       "w": "6이",
+       "l": "6",
+       "g": "6",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "the US"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200에서",
+       "l": "200",
+       "g": "on the 200",
+       "n": "에서 = at, on"
+      },
+      " ",
+      {
+       "w": "1위로",
+       "l": "1위",
+       "g": "at first place",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "데뷔했다",
+       "l": "데뷔하다",
+       "g": "debuted",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "빌보드가",
+       "l": "빌보드",
+       "g": "Billboard",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "22일",
+       "l": "22일",
+       "g": "the 22nd"
+      },
+      " ",
+      {
+       "w": "공개한",
+       "l": "공개하다",
+       "g": "that was released",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "28일",
+       "l": "28일",
+       "g": "the 28th"
+      },
+      " ",
+      {
+       "w": "자",
+       "l": "자",
+       "g": "dated"
+      },
+      " ",
+      {
+       "w": "차트에",
+       "l": "차트",
+       "g": "chart",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "에 따르면 = according to"
+      },
+      ",",
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앨범은",
+       "l": "앨범",
+       "g": "album",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "13일부터",
+       "l": "13일",
+       "g": "from the 13th",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "19일까지",
+       "l": "19일",
+       "g": "until the 19th",
+       "n": "까지 = until"
+      },
+      " ",
+      {
+       "w": "루미네이트",
+       "l": "루미네이트",
+       "g": "Luminate (data firm)"
+      },
+      " ",
+      {
+       "w": "집계로",
+       "l": "집계",
+       "g": "tally",
+       "n": "로 = by means of"
+      },
+      " ",
+      {
+       "w": "19만",
+       "l": "19만",
+       "g": "190,000"
+      },
+      " ",
+      {
+       "w": "5천",
+       "l": "5천",
+       "g": "5,000"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "유닛을",
+       "l": "유닛",
+       "g": "units",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "기록했다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "ATEEZ's new album Golden Hour Part 6 debuted at No. 1 on the US Billboard 200. According to the chart dated November 28 released by Billboard on the 22nd, the album recorded 195,000 album units for November 13 to 19, by Luminate's tally."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "19만",
+       "l": "19만",
+       "g": "190,000"
+      },
+      " ",
+      {
+       "w": "1천",
+       "l": "1천",
+       "g": "1,000"
+      },
+      " ",
+      {
+       "w": "유닛이",
+       "l": "유닛",
+       "g": "units",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "순수",
+       "l": "순수",
+       "g": "pure"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "판매량으로",
+       "l": "판매량",
+       "g": "sales volume",
+       "n": "으로 = being"
+      },
+      ",",
+      " ",
+      {
+       "w": "톱",
+       "l": "톱",
+       "g": "Top"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "Album"
+      },
+      " ",
+      {
+       "w": "세일즈",
+       "l": "세일즈",
+       "g": "Sales"
+      },
+      " ",
+      {
+       "w": "차트에서도",
+       "l": "차트",
+       "g": "on the chart, too",
+       "n": "에서 = on; 도 = also"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "first place",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했다",
+       "l": "차지하다",
+       "g": "took, occupied",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "직전",
+       "l": "직전",
+       "g": "immediately before"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "1위였던",
+       "l": "1위",
+       "g": "who was No. 1",
+       "n": "이다 + -었던 = which was (past)"
+      },
+      " ",
+      {
+       "w": "올리비아",
+       "l": "올리비아",
+       "g": "Olivia"
+      },
+      " ",
+      {
+       "w": "로드리고는",
+       "l": "로드리고",
+       "g": "Rodrigo",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "2위로",
+       "l": "2위",
+       "g": "to second place",
+       "n": "로 = to"
+      },
+      " ",
+      {
+       "w": "내려앉았고",
+       "l": "내려앉다",
+       "g": "dropped down",
+       "n": "-았/었고 = past, and"
+      },
+      ",",
+      " ",
+      {
+       "w": "U2가",
+       "l": "U2",
+       "g": "U2",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "4위로",
+       "l": "4위",
+       "g": "at fourth place",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "진입했다",
+       "l": "진입하다",
+       "g": "entered",
+       "n": "-았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "에이티즈는",
+       "l": "에이티즈",
+       "g": "ATEEZ",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "케이팝",
+       "l": "케이팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "artists"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "빌보드",
+       "l": "빌보드",
+       "g": "Billboard"
+      },
+      " ",
+      {
+       "w": "200",
+       "l": "200",
+       "g": "200"
+      },
+      " ",
+      {
+       "w": "1위",
+       "l": "1위",
+       "g": "first place"
+      },
+      " ",
+      {
+       "w": "횟수가",
+       "l": "횟수",
+       "g": "number of times",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "스트레이",
+       "l": "스트레이",
+       "g": "Stray (group name)"
+      },
+      " ",
+      {
+       "w": "키즈",
+       "l": "키즈",
+       "g": "Kids (group name)"
+      },
+      " ",
+      {
+       "w": "방탄소년단에",
+       "l": "방탄소년단",
+       "g": "BTS",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "이어",
+       "l": "잇다",
+       "g": "following",
+       "n": "-어 = and (linking)"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three"
+      },
+      " ",
+      {
+       "w": "번째로",
+       "l": "번째",
+       "g": "-th",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "많다",
+       "l": "많다",
+       "g": "is many",
+       "n": "-다 = plain ending"
+      },
+      "."
+     ],
+     "en": "Of this, 191,000 units were pure album sales, which also took first place on the Top Album Sales chart. Olivia Rodrigo, who had been No. 1 the previous week, dropped to second place, and U2 entered at fourth. Among K-pop acts, ATEEZ has the third-most Billboard 200 No. 1s, after Stray Kids and BTS."
+    },
+    {
+     "tokens": [
+      {
+       "w": "에이티즈는",
+       "l": "에이티즈",
+       "g": "ATEEZ",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "2023년",
+       "l": "2023년",
+       "g": "2023"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "THE",
+       "l": "THE",
+       "g": "THE (part of title)"
+      },
+      " ",
+      {
+       "w": "WORLD",
+       "l": "WORLD",
+       "g": "WORLD (part of title)"
+      },
+      " ",
+      {
+       "w": "EP.FIN",
+       "l": "EP.FIN",
+       "g": "EP.FIN (part of title)"
+      },
+      " ",
+      {
+       "w": "WILL로",
+       "l": "WILL",
+       "g": "WILL (part of title)",
+       "n": "로 = with"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first time"
+      },
+      " ",
+      {
+       "w": "1위에",
+       "l": "1위",
+       "g": "first place",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "오른",
+       "l": "오르다",
+       "g": "who reached",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "지난해",
+       "l": "지난해",
+       "g": "last year"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "골든",
+       "l": "골든",
+       "g": "Golden (part of title)"
+      },
+      " ",
+      {
+       "w": "아워",
+       "l": "아워",
+       "g": "Hour (part of title)"
+      },
+      " ",
+      {
+       "w": "파트",
+       "l": "파트",
+       "g": "Part (part of title)"
+      },
+      " ",
+      {
+       "w": "2",
+       "l": "2",
+       "g": "2"
+      },
+      ",",
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "7월",
+       "l": "7월",
+       "g": "July"
+      },
+      " ",
+      {
+       "w": "파트",
+       "l": "파트",
+       "g": "Part (part of title)"
+      },
+      " ",
+      {
+       "w": "5로",
+       "l": "5",
+       "g": "5",
+       "n": "로 = with"
+      },
+      " ",
+      {
+       "w": "정상에",
+       "l": "정상",
+       "g": "the top",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "올랐다",
+       "l": "오르다",
+       "g": "climbed",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "ATEEZ first reached No. 1 with THE WORLD EP.FIN : WILL in December 2023, and then topped the chart with Golden Hour Part 2 in November last year and Part 5 this July."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이번",
+       "l": "이번",
+       "g": "this time"
+      },
+      " ",
+      {
+       "w": "1위는",
+       "l": "1위",
+       "g": "first place",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "2018년",
+       "l": "2018년",
+       "g": "2018"
+      },
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "해에",
+       "l": "해",
+       "g": "year",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "번",
+       "l": "번",
+       "g": "times"
+      },
+      " ",
+      {
+       "w": "정상에",
+       "l": "정상",
+       "g": "the top",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "오른",
+       "l": "오르다",
+       "g": "who reached",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "사례다",
+       "l": "사례",
+       "g": "case",
+       "n": "이다 + -다 = plain \"is\""
+      },
+      ".",
+      " ",
+      {
+       "w": "또",
+       "l": "또",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "2022년부터",
+       "l": "2022년",
+       "g": "since 2022",
+       "n": "부터 = from"
+      },
+      " ",
+      {
+       "w": "이어진",
+       "l": "이어지다",
+       "g": "that continued",
+       "n": "-ㄴ = past modifier"
+      },
+      " ",
+      {
+       "w": "열",
+       "l": "열",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "장",
+       "l": "장",
+       "g": "(counter for albums)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "consecutive"
+      },
+      " ",
+      {
+       "w": "톱10",
+       "l": "톱10",
+       "g": "top 10"
+      },
+      " ",
+      {
+       "w": "진입은",
+       "l": "진입",
+       "g": "entry",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2020년대",
+       "l": "2020년대",
+       "g": "the 2020s"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "최다",
+       "l": "최다",
+       "g": "the most"
+      },
+      " ",
+      {
+       "w": "기록으로",
+       "l": "기록",
+       "g": "record",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "소개됐다",
+       "l": "소개되다",
+       "g": "was introduced",
+       "n": "passive; -았/었다 = plain past"
+      },
+      ".",
+      " ",
+      {
+       "w": "한터차트",
+       "l": "한터차트",
+       "g": "Hanteo Chart"
+      },
+      " ",
+      {
+       "w": "집계",
+       "l": "집계",
+       "g": "tally"
+      },
+      " ",
+      {
+       "w": "기준",
+       "l": "기준",
+       "g": "basis"
+      },
+      " ",
+      {
+       "w": "국내",
+       "l": "국내",
+       "g": "domestic"
+      },
+      " ",
+      {
+       "w": "첫",
+       "l": "첫",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "판매량은",
+       "l": "판매량",
+       "g": "sales volume",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "205만",
+       "l": "205만",
+       "g": "2.05 million"
+      },
+      " ",
+      {
+       "w": "장으로",
+       "l": "장",
+       "g": "copies (counter), and",
+       "n": "으로 = being"
+      },
+      ",",
+      " ",
+      {
+       "w": "데뷔",
+       "l": "데뷔",
+       "g": "debut"
+      },
+      " ",
+      {
+       "w": "후",
+       "l": "후",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "for the first time"
+      },
+      " ",
+      {
+       "w": "200만",
+       "l": "200만",
+       "g": "2 million"
+      },
+      " ",
+      {
+       "w": "장을",
+       "l": "장",
+       "g": "copies (counter)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넘겼다",
+       "l": "넘기다",
+       "g": "surpassed",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "This is the first time since their 2018 debut that ATEEZ has reached the top twice in one year. Their ten consecutive top-10 entries since 2022 were also described as the most among groups in the 2020s. By Hanteo Chart's tally, first-week domestic sales were about 2.05 million copies, passing 2 million for the first time since debut."
+    },
+    {
+     "tokens": [
+      {
+       "w": "리더",
+       "l": "리더",
+       "g": "leader"
+      },
+      " ",
+      {
+       "w": "홍중은",
+       "l": "홍중",
+       "g": "Hongjoong",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "팬덤",
+       "l": "팬덤",
+       "g": "fandom"
+      },
+      " ",
+      {
+       "w": "아티니",
+       "l": "아티니",
+       "g": "ATINY (fan club name)"
+      },
+      " ",
+      {
+       "w": "덕분이라며",
+       "l": "덕분",
+       "g": "thanks to",
+       "n": "이다 + -라며 = saying it is"
+      },
+      " ",
+      {
+       "w": "감사를",
+       "l": "감사",
+       "g": "gratitude",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "전하고",
+       "l": "전하다",
+       "g": "conveyed",
+       "n": "-고 = and"
+      },
+      ",",
+      " ",
+      {
+       "w": "처음의",
+       "l": "처음",
+       "g": "the beginning",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "마음을",
+       "l": "마음",
+       "g": "heart, attitude",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "잊지",
+       "l": "잊다",
+       "g": "forget",
+       "n": "-지 않다 = not"
+      },
+      " ",
+      {
+       "w": "않겠다는",
+       "l": "않다",
+       "g": "will not",
+       "n": "-겠- = will; -다는 = that (quoting modifier)"
+      },
+      " ",
+      {
+       "w": "뜻을",
+       "l": "뜻",
+       "g": "intention",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "stated",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "Leader Hongjoong conveyed gratitude, saying it was thanks to the fandom ATINY, and said they will not forget where they started."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "이번 앨범의 순수 앨범 판매량은 얼마인가?",
+     "q_en": "How many units were pure album sales for this album?",
+     "options": [
+      "19만 1천 유닛",
+      "19만 5천 유닛",
+      "2만 유닛"
+     ],
+     "options_en": [
+      "191,000 units",
+      "195,000 units",
+      "20,000 units"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "이번 1위 직전 주에 1위였던 가수는 누구인가?",
+     "q_en": "Who was No. 1 the week before?",
+     "options": [
+      "U2",
+      "에이티즈",
+      "올리비아 로드리고"
+     ],
+     "options_en": [
+      "U2",
+      "ATEEZ",
+      "Olivia Rodrigo"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "이번 1위는 어떤 점에서 처음인가?",
+     "q_en": "In what way is this No. 1 a first?",
+     "options": [
+      "미국 차트 첫 진입",
+      "한 해에 두 번 정상에 오른 것",
+      "한터차트 첫 1위"
+     ],
+     "options_en": [
+      "First entry on a US chart",
+      "Reaching the top twice in one year",
+      "First No. 1 on Hanteo Chart"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "2020년대 그룹 가운데 최다 기록으로 소개된 것은?",
+     "q_en": "What was described as the most among groups in the 2020s?",
+     "options": [
+      "콘서트 횟수",
+      "연속 톱10 진입",
+      "유튜브 조회수"
+     ],
+     "options_en": [
+      "Number of concerts",
+      "Consecutive top-10 entries",
+      "YouTube views"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

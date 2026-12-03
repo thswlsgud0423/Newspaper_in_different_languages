@@ -1,0 +1,2995 @@
+{
+  "id": "ja-mlb-lockout",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "sport",
+  "title_en": "MLB begins a lockout over a salary cap; Ohtani shows a limited-edition watch",
+  "sources": [
+    {
+      "name": "サンケイスポーツ",
+      "url": "https://news.yahoo.co.jp/articles/84d8e62e051530d5fb8089ebda65f6ef0b4c246c"
+    },
+    {
+      "name": "産経新聞",
+      "url": "https://news.yahoo.co.jp/articles/957d8058205262c86da77e0637a9eef87e715e61"
+    },
+    {
+      "name": "Full-Count",
+      "url": "https://news.yahoo.co.jp/articles/1d5b6c84a7a6c9ebefe79a4ee3ae65f9008e726a"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "アメリカ",
+              "l": "アメリカ",
+              "g": "America"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "大リーグ",
+              "l": "大リーグ",
+              "g": "major league baseball",
+              "r": "だいりーぐ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in)"
+            },
+            "、",
+            "「",
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout (clubs shut players out)"
+            },
+            "」",
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "始まりました",
+              "l": "始まる",
+              "g": "began",
+              "r": "はじまりました"
+            },
+            "。",
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "matter"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(and)"
+            },
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "お金",
+              "l": "お金",
+              "g": "money",
+              "r": "おかね"
+            },
+            {
+              "w": "について",
+              "l": "について",
+              "g": "(about)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "新しい",
+              "l": "新しい",
+              "g": "new",
+              "r": "あたらしい"
+            },
+            {
+              "w": "約束",
+              "l": "約束",
+              "g": "agreement",
+              "r": "やくそく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "決められなかった",
+              "l": "決める",
+              "g": "could not decide",
+              "r": "きめられなかった"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(because)"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "(it is)"
+            },
+            "。"
+          ],
+          "en": "A lockout has begun in the American major leagues. It began on December 2. The players and the teams could not decide on a new agreement about money."
+        },
+        {
+          "tokens": [
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "施設",
+              "l": "施設",
+              "g": "facilities",
+              "r": "しせつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(into)"
+            },
+            {
+              "w": "入れない",
+              "l": "入れる",
+              "g": "do not let in",
+              "r": "いれない"
+            },
+            {
+              "w": "ことです",
+              "l": "ことです",
+              "g": "(it means)"
+            },
+            "。",
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "契約",
+              "l": "契約",
+              "g": "contracts",
+              "r": "けいやく"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "移籍",
+              "l": "移籍",
+              "g": "transfers",
+              "r": "いせき"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "できません",
+              "l": "できる",
+              "g": "cannot do"
+            },
+            "。"
+          ],
+          "en": "A lockout means the teams do not let the players into their facilities. The players cannot sign contracts or move to other teams."
+        },
+        {
+          "tokens": [
+            {
+              "w": "大きな",
+              "l": "大きな",
+              "g": "big",
+              "r": "おおきな"
+            },
+            {
+              "w": "問題",
+              "l": "問題",
+              "g": "problem",
+              "r": "もんだい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "給料",
+              "l": "給料",
+              "g": "salary",
+              "r": "きゅうりょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "upper limit",
+              "r": "じょうげん"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "limit",
+              "r": "じょうげん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "作りたい",
+              "l": "作る",
+              "g": "want to make",
+              "r": "つくりたい"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation)"
+            },
+            {
+              "w": "言って",
+              "l": "言う",
+              "g": "saying",
+              "r": "いって"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "are"
+            },
+            "。",
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "組合",
+              "l": "組合",
+              "g": "union",
+              "r": "くみあい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "反対",
+              "l": "反対",
+              "g": "opposition",
+              "r": "はんたい"
+            },
+            {
+              "w": "して",
+              "l": "する",
+              "g": "doing"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "are"
+            },
+            "。"
+          ],
+          "en": "The big problem is a limit on salaries. The teams say they want to make a limit. The players' union is against it."
+        },
+        {
+          "tokens": [
+            {
+              "w": "大谷翔平",
+              "l": "大谷翔平",
+              "g": "Ohtani Shohei",
+              "r": "おおたにしょうへい"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "player",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "限定",
+              "l": "限定",
+              "g": "limited-edition",
+              "r": "げんてい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "時計",
+              "l": "時計",
+              "g": "watch",
+              "r": "とけい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "写真",
+              "l": "写真",
+              "g": "photo",
+              "r": "しゃしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "SNS",
+              "l": "SNS",
+              "g": "social media"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on)"
+            },
+            {
+              "w": "のせました",
+              "l": "のせる",
+              "g": "posted"
+            },
+            "。",
+            {
+              "w": "日本",
+              "l": "日本",
+              "g": "Japan",
+              "r": "にほん"
+            },
+            {
+              "w": "だけ",
+              "l": "だけ",
+              "g": "(only)"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in)"
+            },
+            {
+              "w": "売って",
+              "l": "売る",
+              "g": "selling",
+              "r": "うって"
+            },
+            {
+              "w": "いる",
+              "l": "いる",
+              "g": "is"
+            },
+            {
+              "w": "1700個",
+              "l": "1700個",
+              "g": "1,700 pieces",
+              "r": "せんななひゃっこ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "時計",
+              "l": "時計",
+              "g": "watch",
+              "r": "とけい"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "Ohtani Shohei posted a photo of a limited-edition watch on social media. It is a watch of which only 1,700 are sold, only in Japan."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "ロックアウトが始まったのはいつですか。",
+          "q_en": "When did the lockout begin?",
+          "options": [
+            "12月2日",
+            "12月12日",
+            "12月20日"
+          ],
+          "options_en": [
+            "December 2",
+            "December 12",
+            "December 20"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ロックアウトでは、選手は何ができませんか。",
+          "q_en": "What can players not do during a lockout?",
+          "options": [
+            "SNSを使うこと",
+            "家で休むこと",
+            "球団の施設に入ること"
+          ],
+          "options_en": [
+            "Use social media",
+            "Rest at home",
+            "Enter the team's facilities"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "大きな問題は何ですか。",
+          "q_en": "What is the big problem?",
+          "options": [
+            "試合の数",
+            "給料の上限",
+            "球場の大きさ"
+          ],
+          "options_en": [
+            "The number of games",
+            "A limit on salaries",
+            "The size of the stadiums"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "大谷選手が写真をのせたのは何ですか。",
+          "q_en": "What did Ohtani post a photo of?",
+          "options": [
+            "新しいバット",
+            "犬",
+            "限定の時計"
+          ],
+          "options_en": [
+            "A new bat",
+            "A dog",
+            "A limited-edition watch"
+          ],
+          "answer": 2
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "大リーグ",
+            "l": "大リーグ",
+            "g": "major league baseball",
+            "r": "だいりーぐ"
+          },
+          {
+            "w": "で",
+            "l": "で",
+            "g": "(in)"
+          },
+          {
+            "w": "ロックアウト",
+            "l": "ロックアウト",
+            "g": "lockout"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "始まる",
+            "l": "始まる",
+            "g": "begins",
+            "r": "はじまる"
+          }
+        ],
+        "en": "A lockout begins in the major leagues"
+      }
+    },
+    "B1": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "アメリカ",
+              "l": "アメリカ",
+              "g": "America"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "大リーグ機構",
+              "l": "大リーグ機構",
+              "g": "Major League Baseball (MLB)",
+              "r": "だいりーぐきこう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on: date)"
+            },
+            "「",
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            "」",
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(into)"
+            },
+            {
+              "w": "入った",
+              "l": "入る",
+              "g": "entered",
+              "r": "はいった"
+            },
+            "。",
+            {
+              "w": "選手会",
+              "l": "選手会",
+              "g": "players' union",
+              "r": "せんしゅかい"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(with)"
+            },
+            {
+              "w": "新しい",
+              "l": "新しい",
+              "g": "new",
+              "r": "あたらしい"
+            },
+            {
+              "w": "労使協定",
+              "l": "労使協定",
+              "g": "labor agreement",
+              "r": "ろうしきょうてい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "まとまらず",
+              "l": "まとまる",
+              "g": "not coming together"
+            },
+            "、",
+            {
+              "w": "前",
+              "l": "前",
+              "g": "previous",
+              "r": "まえ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "協定",
+              "l": "協定",
+              "g": "agreement",
+              "r": "きょうてい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "切れた",
+              "l": "切れる",
+              "g": "expired",
+              "r": "きれた"
+            },
+            {
+              "w": "ためだ",
+              "l": "ためだ",
+              "g": "(it is because)"
+            },
+            "。",
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "球団側",
+              "l": "球団側",
+              "g": "the teams' side",
+              "r": "きゅうだんがわ"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "施設",
+              "l": "施設",
+              "g": "facilities",
+              "r": "しせつ"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "締め出す",
+              "l": "締め出す",
+              "g": "shut out",
+              "r": "しめだす"
+            },
+            {
+              "w": "措置",
+              "l": "措置",
+              "g": "measure",
+              "r": "そち"
+            },
+            {
+              "w": "である",
+              "l": "である",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "Major League Baseball in the United States entered a \"lockout\" on December 2. This is because it could not reach a new labor agreement with the players' union and the previous agreement expired. A lockout is a measure in which the teams shut the players out of their facilities."
+        },
+        {
+          "tokens": [
+            {
+              "w": "最大",
+              "l": "最大",
+              "g": "biggest",
+              "r": "さいだい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "争点",
+              "l": "争点",
+              "g": "point of dispute",
+              "r": "そうてん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "年俸総額",
+              "l": "年俸総額",
+              "g": "total payroll",
+              "r": "ねんぽうそうがく"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on)"
+            },
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "upper limit",
+              "r": "じょうげん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "設ける",
+              "l": "設ける",
+              "g": "set",
+              "r": "もうける"
+            },
+            "「",
+            {
+              "w": "サラリーキャップ",
+              "l": "サラリーキャップ",
+              "g": "salary cap"
+            },
+            "」",
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "球団側",
+              "l": "球団側",
+              "g": "the teams' side",
+              "r": "きゅうだんがわ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "導入",
+              "l": "導入",
+              "g": "introduction",
+              "r": "どうにゅう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "求めている",
+              "l": "求める",
+              "g": "is demanding",
+              "r": "もとめている"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "選手会",
+              "l": "選手会",
+              "g": "players' union",
+              "r": "せんしゅかい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "年俸",
+              "l": "年俸",
+              "g": "salaries",
+              "r": "ねんぽう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "抑えられる",
+              "l": "抑える",
+              "g": "would be held down",
+              "r": "おさえられる"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "(on the grounds that)"
+            },
+            {
+              "w": "強く",
+              "l": "強く",
+              "g": "strongly",
+              "r": "つよく"
+            },
+            {
+              "w": "反対している",
+              "l": "反対する",
+              "g": "opposes",
+              "r": "はんたいしている"
+            },
+            "。",
+            {
+              "w": "ほか",
+              "l": "ほか",
+              "g": "others"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(as)"
+            },
+            {
+              "w": "最低年俸",
+              "l": "最低年俸",
+              "g": "minimum salary",
+              "r": "さいていねんぽう"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "収入",
+              "l": "収入",
+              "g": "revenue",
+              "r": "しゅうにゅう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "分配",
+              "l": "分配",
+              "g": "sharing",
+              "r": "ぶんぱい"
+            },
+            {
+              "w": "なども",
+              "l": "なども",
+              "g": "(and so on)"
+            },
+            {
+              "w": "決まって",
+              "l": "決まる",
+              "g": "being decided",
+              "r": "きまって"
+            },
+            {
+              "w": "いない",
+              "l": "いる",
+              "g": "have not"
+            },
+            "。"
+          ],
+          "en": "The biggest point of dispute is a \"salary cap\" that would set an upper limit on the teams' total payroll. The teams' side demands its introduction, but the players' union strongly opposes it on the grounds that salaries would be held down. Other matters, such as the minimum salary and the sharing of revenue, are also undecided."
+        },
+        {
+          "tokens": [
+            {
+              "w": "ロックアウト中",
+              "l": "ロックアウト中",
+              "g": "during the lockout",
+              "r": "ろっくあうとちゅう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "フリーエージェント",
+              "l": "フリーエージェント",
+              "g": "free agent"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "との",
+              "l": "との",
+              "g": "(with)"
+            },
+            {
+              "w": "契約",
+              "l": "契約",
+              "g": "contracts",
+              "r": "けいやく"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "トレード",
+              "l": "トレード",
+              "g": "trades"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "できない",
+              "l": "できる",
+              "g": "cannot do"
+            },
+            "。",
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "施設",
+              "l": "施設",
+              "g": "facilities",
+              "r": "しせつ"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "使えない",
+              "l": "使える",
+              "g": "cannot use",
+              "r": "つかえない"
+            },
+            "。",
+            {
+              "w": "横浜高校",
+              "l": "横浜高校",
+              "g": "Yokohama High School",
+              "r": "よこはまこうこう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "織田翔希",
+              "l": "織田翔希",
+              "g": "Oda Shoki",
+              "r": "おだしょうき"
+            },
+            {
+              "w": "投手",
+              "l": "投手",
+              "g": "pitcher",
+              "r": "とうしゅ"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "アメリカ",
+              "l": "アメリカ",
+              "g": "America"
+            },
+            {
+              "w": "へ",
+              "l": "へ",
+              "g": "(to)"
+            },
+            {
+              "w": "移る",
+              "l": "移る",
+              "g": "move",
+              "r": "うつる"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "talks",
+              "r": "はなし"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            "、",
+            {
+              "w": "止まった",
+              "l": "止まる",
+              "g": "stopped",
+              "r": "とまった"
+            },
+            "。"
+          ],
+          "en": "During the lockout, contracts with free-agent players and trades cannot be made. Players also cannot use the teams' facilities. The talks about Yokohama High School pitcher Oda Shoki moving to the United States have also stopped."
+        },
+        {
+          "tokens": [
+            {
+              "w": "前回",
+              "l": "前回",
+              "g": "last time",
+              "r": "ぜんかい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "2021年",
+              "l": "2021年",
+              "g": "2021",
+              "r": "にせんにじゅういちねん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "99日間",
+              "l": "99日間",
+              "g": "99 days",
+              "r": "きゅうじゅうきゅうにちかん"
+            },
+            {
+              "w": "続き",
+              "l": "続く",
+              "g": "continued",
+              "r": "つづき"
+            },
+            "、",
+            {
+              "w": "開幕",
+              "l": "開幕",
+              "g": "season opening",
+              "r": "かいまく"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "1週間",
+              "l": "1週間",
+              "g": "one week",
+              "r": "いっしゅうかん"
+            },
+            {
+              "w": "遅れた",
+              "l": "遅れる",
+              "g": "was delayed",
+              "r": "おくれた"
+            },
+            "。",
+            {
+              "w": "今回",
+              "l": "今回",
+              "g": "this time",
+              "r": "こんかい"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "too"
+            },
+            {
+              "w": "長引く",
+              "l": "長引く",
+              "g": "drag on",
+              "r": "ながびく"
+            },
+            {
+              "w": "との",
+              "l": "との",
+              "g": "(that: quotation)"
+            },
+            {
+              "w": "見方",
+              "l": "見方",
+              "g": "view",
+              "r": "みかた"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "強い",
+              "l": "強い",
+              "g": "is strong",
+              "r": "つよい"
+            },
+            "。",
+            {
+              "w": "そんな",
+              "l": "そんな",
+              "g": "such"
+            },
+            {
+              "w": "中",
+              "l": "中",
+              "g": "amid",
+              "r": "なか"
+            },
+            "、",
+            {
+              "w": "大谷翔平",
+              "l": "大谷翔平",
+              "g": "Ohtani Shohei",
+              "r": "おおたにしょうへい"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "player",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "日本",
+              "l": "日本",
+              "g": "Japan",
+              "r": "にほん"
+            },
+            {
+              "w": "限定",
+              "l": "限定",
+              "g": "limited",
+              "r": "げんてい"
+            },
+            {
+              "w": "1700個",
+              "l": "1700個",
+              "g": "1,700 pieces",
+              "r": "せんななひゃっこ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "セイコー",
+              "l": "セイコー",
+              "g": "Seiko"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "腕時計",
+              "l": "腕時計",
+              "g": "wristwatch",
+              "r": "うでどけい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "写真",
+              "l": "写真",
+              "g": "photo",
+              "r": "しゃしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "SNS",
+              "l": "SNS",
+              "g": "social media"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on)"
+            },
+            {
+              "w": "載せた",
+              "l": "載せる",
+              "g": "posted",
+              "r": "のせた"
+            },
+            "。"
+          ],
+          "en": "The previous lockout, in 2021, lasted 99 days and the season opening was delayed by a week. Many expect this one to drag on as well. Amid this, Ohtani posted on social media a photo of a Seiko wristwatch limited to 1,700 pieces in Japan."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "ロックアウトとは、どういう措置ですか。",
+          "q_en": "What kind of measure is a lockout?",
+          "options": [
+            "選手がストライキをすること",
+            "球団側が選手を施設から締め出すこと",
+            "試合の数を減らすこと"
+          ],
+          "options_en": [
+            "Players going on strike",
+            "The teams shutting the players out of facilities",
+            "Reducing the number of games"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "最大の争点は何ですか。",
+          "q_en": "What is the biggest point of dispute?",
+          "options": [
+            "サラリーキャップ",
+            "外国人選手の数",
+            "球場の新設"
+          ],
+          "options_en": [
+            "The salary cap",
+            "The number of foreign players",
+            "Building new stadiums"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ロックアウト中にできないことは、どれですか。",
+          "q_en": "Which of these cannot be done during the lockout?",
+          "options": [
+            "SNSに書くこと",
+            "トレード",
+            "家族と会うこと"
+          ],
+          "options_en": [
+            "Writing on social media",
+            "Trades",
+            "Meeting family"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "前回のロックアウトについて、正しいものはどれですか。",
+          "q_en": "Which is correct about the previous lockout?",
+          "options": [
+            "99日間続いた",
+            "1日で終わった",
+            "開幕は変わらなかった"
+          ],
+          "options_en": [
+            "It lasted 99 days",
+            "It ended in a day",
+            "The season opening did not change"
+          ],
+          "answer": 0
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "米大リーグ",
+            "l": "米大リーグ",
+            "g": "US major leagues",
+            "r": "べいだいりーぐ"
+          },
+          "、",
+          {
+            "w": "ロックアウト",
+            "l": "ロックアウト",
+            "g": "lockout"
+          },
+          {
+            "w": "に",
+            "l": "に",
+            "g": "(into)"
+          },
+          {
+            "w": "突入",
+            "l": "突入する",
+            "g": "plunge",
+            "r": "とつにゅう"
+          }
+        ],
+        "en": "US major leagues enter a lockout"
+      }
+    },
+    "B2": {
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "米大リーグ",
+              "l": "米大リーグ",
+              "g": "US major leagues",
+              "r": "べいだいりーぐ"
+            },
+            "（",
+            {
+              "w": "MLB",
+              "l": "MLB",
+              "g": "MLB"
+            },
+            "）",
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            "、",
+            {
+              "w": "選手会",
+              "l": "選手会",
+              "g": "players' union",
+              "r": "せんしゅかい"
+            },
+            {
+              "w": "との",
+              "l": "との",
+              "g": "(with)"
+            },
+            {
+              "w": "新た",
+              "l": "新た",
+              "g": "new",
+              "r": "あらた"
+            },
+            {
+              "w": "な",
+              "l": "な",
+              "g": "(adjectival)"
+            },
+            {
+              "w": "労使協定",
+              "l": "労使協定",
+              "g": "labor agreement",
+              "r": "ろうしきょうてい"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(on)"
+            },
+            {
+              "w": "合意",
+              "l": "合意",
+              "g": "agreement",
+              "r": "ごうい"
+            },
+            {
+              "w": "できない",
+              "l": "できる",
+              "g": "could not"
+            },
+            {
+              "w": "まま",
+              "l": "まま",
+              "g": "while"
+            },
+            {
+              "w": "従来",
+              "l": "従来",
+              "g": "existing",
+              "r": "じゅうらい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "協定",
+              "l": "協定",
+              "g": "agreement",
+              "r": "きょうてい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "失効し",
+              "l": "失効する",
+              "g": "expired",
+              "r": "しっこうし"
+            },
+            "、",
+            {
+              "w": "球団側",
+              "l": "球団側",
+              "g": "the owners' side",
+              "r": "きゅうだんがわ"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "締め出す",
+              "l": "締め出す",
+              "g": "shut out",
+              "r": "しめだす"
+            },
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(into)"
+            },
+            {
+              "w": "踏み切った",
+              "l": "踏み切る",
+              "g": "took the step",
+              "r": "ふみきった"
+            },
+            "。",
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "5年ぶり",
+              "l": "5年ぶり",
+              "g": "first in five years",
+              "r": "ごねんぶり"
+            },
+            "、",
+            {
+              "w": "史上",
+              "l": "史上",
+              "g": "in history",
+              "r": "しじょう"
+            },
+            {
+              "w": "5度目",
+              "l": "5度目",
+              "g": "fifth time",
+              "r": "ごどめ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is; connective)"
+            },
+            "、",
+            {
+              "w": "1994年",
+              "l": "1994年",
+              "g": "1994",
+              "r": "せんきゅうひゃくきゅうじゅうよねん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "ストライキ",
+              "l": "ストライキ",
+              "g": "strike"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "含める",
+              "l": "含める",
+              "g": "include",
+              "r": "ふくめる"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(if)"
+            },
+            {
+              "w": "労使紛争",
+              "l": "労使紛争",
+              "g": "labor dispute",
+              "r": "ろうしふんそう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "10回目",
+              "l": "10回目",
+              "g": "tenth time",
+              "r": "じっかいめ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(result: becomes)"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "becomes"
+            },
+            "。"
+          ],
+          "en": "On December 2, MLB went ahead with a lockout, shutting out players, as the existing agreement expired without a new labor deal with the players' union. It is the first lockout in five years and the fifth in history, and counting the 1994 strike it is the tenth labor dispute."
+        },
+        {
+          "tokens": [
+            {
+              "w": "最大",
+              "l": "最大",
+              "g": "biggest",
+              "r": "さいだい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "争点",
+              "l": "争点",
+              "g": "point of dispute",
+              "r": "そうてん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "総年俸",
+              "l": "総年俸",
+              "g": "total payroll",
+              "r": "そうねんぽう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(on)"
+            },
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "ceiling",
+              "r": "じょうげん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "設ける",
+              "l": "設ける",
+              "g": "set",
+              "r": "もうける"
+            },
+            {
+              "w": "サラリーキャップ",
+              "l": "サラリーキャップ",
+              "g": "salary cap"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "球団側",
+              "l": "球団側",
+              "g": "the owners' side",
+              "r": "きゅうだんがわ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2028年",
+              "l": "2028年",
+              "g": "2028",
+              "r": "にせんにじゅうはちねん"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "導入",
+              "l": "導入",
+              "g": "introduction",
+              "r": "どうにゅう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "主張し",
+              "l": "主張する",
+              "g": "insisting on",
+              "r": "しゅちょうし"
+            },
+            "、",
+            {
+              "w": "上限",
+              "l": "上限",
+              "g": "ceiling",
+              "r": "じょうげん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "約",
+              "l": "約",
+              "g": "about",
+              "r": "やく"
+            },
+            {
+              "w": "2億5820万ドル",
+              "l": "2億5820万ドル",
+              "g": "258.2 million dollars",
+              "r": "におくごせんはっぴゃくにじゅうまんどる"
+            },
+            "、",
+            {
+              "w": "下限",
+              "l": "下限",
+              "g": "floor",
+              "r": "かげん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "約",
+              "l": "約",
+              "g": "about",
+              "r": "やく"
+            },
+            {
+              "w": "1億8020万ドル",
+              "l": "1億8020万ドル",
+              "g": "180.2 million dollars",
+              "r": "いちおくはっせんにじゅうまんどる"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation)"
+            },
+            {
+              "w": "する",
+              "l": "する",
+              "g": "make"
+            },
+            {
+              "w": "構想",
+              "l": "構想",
+              "g": "plan",
+              "r": "こうそう"
+            },
+            {
+              "w": "だが",
+              "l": "だが",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "選手会",
+              "l": "選手会",
+              "g": "players' union",
+              "r": "せんしゅかい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "年俸",
+              "l": "年俸",
+              "g": "salaries",
+              "r": "ねんぽう"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "契約",
+              "l": "契約",
+              "g": "contracts",
+              "r": "けいやく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "価値",
+              "l": "価値",
+              "g": "value",
+              "r": "かち"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "押し下げる",
+              "l": "押し下げる",
+              "g": "push down",
+              "r": "おしさげる"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "(on the grounds that)"
+            },
+            {
+              "w": "強硬",
+              "l": "強硬",
+              "g": "hard-line",
+              "r": "きょうこう"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(manner)"
+            },
+            {
+              "w": "反対している",
+              "l": "反対する",
+              "g": "opposes",
+              "r": "はんたいしている"
+            },
+            "。",
+            {
+              "w": "最低年俸",
+              "l": "最低年俸",
+              "g": "minimum salary",
+              "r": "さいていねんぽう"
+            },
+            "、",
+            {
+              "w": "収益",
+              "l": "収益",
+              "g": "revenue",
+              "r": "しゅうえき"
+            },
+            {
+              "w": "分配",
+              "l": "分配",
+              "g": "sharing",
+              "r": "ぶんぱい"
+            },
+            "、",
+            {
+              "w": "契約期間",
+              "l": "契約期間",
+              "g": "contract length",
+              "r": "けいやくきかん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "制限",
+              "l": "制限",
+              "g": "limits",
+              "r": "せいげん"
+            },
+            "、",
+            {
+              "w": "国際",
+              "l": "国際",
+              "g": "international",
+              "r": "こくさい"
+            },
+            {
+              "w": "ドラフト",
+              "l": "ドラフト",
+              "g": "draft"
+            },
+            {
+              "w": "なども",
+              "l": "なども",
+              "g": "(and so on)"
+            },
+            {
+              "w": "未解決",
+              "l": "未解決",
+              "g": "unresolved",
+              "r": "みかいけつ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "まま",
+              "l": "まま",
+              "g": "as is"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "The biggest point of dispute is the salary cap, which would set a ceiling on total team payroll. The owners' side insists on introducing it from 2028, with a plan for a ceiling of about 258.2 million dollars and a floor of about 180.2 million dollars, but the players' union strongly opposes it on the grounds that it would push down salaries and contract values. The minimum salary, revenue sharing, limits on contract length, and the international draft also remain unresolved."
+        },
+        {
+          "tokens": [
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockout"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "間",
+              "l": "間",
+              "g": "during",
+              "r": "あいだ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "FA",
+              "l": "FA",
+              "g": "free agent"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "契約",
+              "l": "契約",
+              "g": "contracts",
+              "r": "けいやく"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "トレード",
+              "l": "トレード",
+              "g": "trades"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "凍結",
+              "l": "凍結",
+              "g": "frozen",
+              "r": "とうけつ"
+            },
+            {
+              "w": "され",
+              "l": "される",
+              "g": "being done"
+            },
+            "、",
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "players",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "球団",
+              "l": "球団",
+              "g": "teams",
+              "r": "きゅうだん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "施設",
+              "l": "施設",
+              "g": "facilities",
+              "r": "しせつ"
+            },
+            {
+              "w": "やコーチ",
+              "l": "やコーチ",
+              "g": "coaching"
+            },
+            "、",
+            {
+              "w": "チーム",
+              "l": "チーム",
+              "g": "team"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "医療",
+              "l": "医療",
+              "g": "medical care",
+              "r": "いりょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "受けられなく",
+              "l": "受けられる",
+              "g": "become unable to receive",
+              "r": "うけられなく"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "become"
+            },
+            "。",
+            {
+              "w": "海外",
+              "l": "海外",
+              "g": "overseas",
+              "r": "かいがい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "アマチュア選手",
+              "l": "アマチュア選手",
+              "g": "amateur players",
+              "r": "あまちゅあせんしゅ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "契約",
+              "l": "契約",
+              "g": "contracts",
+              "r": "けいやく"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "止まり",
+              "l": "止まる",
+              "g": "stop",
+              "r": "とまり"
+            },
+            "、",
+            {
+              "w": "横浜高校",
+              "l": "横浜高校",
+              "g": "Yokohama High School",
+              "r": "よこはまこうこう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "織田翔希",
+              "l": "織田翔希",
+              "g": "Oda Shoki",
+              "r": "おだしょうき"
+            },
+            {
+              "w": "投手",
+              "l": "投手",
+              "g": "pitcher",
+              "r": "とうしゅ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "米国",
+              "l": "米国",
+              "g": "US",
+              "r": "べいこく"
+            },
+            {
+              "w": "挑戦",
+              "l": "挑戦",
+              "g": "challenge",
+              "r": "ちょうせん"
+            },
+            {
+              "w": "にも",
+              "l": "にも",
+              "g": "(also)"
+            },
+            {
+              "w": "影響",
+              "l": "影響",
+              "g": "influence",
+              "r": "えいきょう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "及ぶ",
+              "l": "及ぶ",
+              "g": "extends",
+              "r": "およぶ"
+            },
+            "。",
+            {
+              "w": "プロ野球",
+              "l": "プロ野球",
+              "g": "Japanese pro baseball",
+              "r": "ぷろやきゅう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "球団関係者",
+              "l": "球団関係者",
+              "g": "team officials",
+              "r": "きゅうだんかんけいしゃ"
+            },
+            {
+              "w": "からは",
+              "l": "からは",
+              "g": "(from)"
+            },
+            "、",
+            {
+              "w": "外国人選手",
+              "l": "外国人選手",
+              "g": "foreign players",
+              "r": "がいこくじんせんしゅ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "獲得",
+              "l": "獲得",
+              "g": "acquisition",
+              "r": "かくとく"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "難しい",
+              "l": "難しい",
+              "g": "difficult",
+              "r": "むずかしい"
+            },
+            {
+              "w": "オフ",
+              "l": "オフ",
+              "g": "offseason"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: becomes)"
+            },
+            {
+              "w": "なる",
+              "l": "なる",
+              "g": "becomes"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "声",
+              "l": "声",
+              "g": "voices",
+              "r": "こえ"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "出ている",
+              "l": "出る",
+              "g": "are coming out",
+              "r": "でている"
+            },
+            "。"
+          ],
+          "en": "During the lockout, contracts with free-agent players and trades are frozen, and players can no longer receive team facilities, coaching, or the team's medical care. Contracts for overseas amateur players also stop, and the effect extends to Yokohama High School pitcher Oda Shoki's challenge in the US. Officials of Japanese pro teams say it will be a difficult offseason for acquiring foreign players."
+        },
+        {
+          "tokens": [
+            {
+              "w": "過去",
+              "l": "過去",
+              "g": "past",
+              "r": "かこ"
+            },
+            {
+              "w": "4回",
+              "l": "4回",
+              "g": "four times",
+              "r": "よんかい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "ロックアウト",
+              "l": "ロックアウト",
+              "g": "lockouts"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in)"
+            },
+            {
+              "w": "レギュラーシーズン",
+              "l": "レギュラーシーズン",
+              "g": "regular season"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "試合",
+              "l": "試合",
+              "g": "games",
+              "r": "しあい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "削られた",
+              "l": "削る",
+              "g": "were cut",
+              "r": "けずられた"
+            },
+            {
+              "w": "ことは",
+              "l": "ことは",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "なく",
+              "l": "なく",
+              "g": "never"
+            },
+            "、",
+            {
+              "w": "前回",
+              "l": "前回",
+              "g": "last time",
+              "r": "ぜんかい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "2021",
+              "l": "2021",
+              "g": "2021",
+              "r": "にせんにじゅういち"
+            },
+            "〜",
+            {
+              "w": "22年",
+              "l": "22年",
+              "g": "22",
+              "r": "にじゅうにねん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "99日間",
+              "l": "99日間",
+              "g": "99 days",
+              "r": "きゅうじゅうきゅうにちかん"
+            },
+            {
+              "w": "続いた",
+              "l": "続く",
+              "g": "lasted",
+              "r": "つづいた"
+            },
+            {
+              "w": "ものの",
+              "l": "ものの",
+              "g": "(although)"
+            },
+            {
+              "w": "162試合",
+              "l": "162試合",
+              "g": "162 games",
+              "r": "ひゃくろくじゅうにしあい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "実施された",
+              "l": "実施する",
+              "g": "was carried out",
+              "r": "じっしされた"
+            },
+            "。",
+            {
+              "w": "ただ",
+              "l": "ただ",
+              "g": "however"
+            },
+            "、",
+            {
+              "w": "今回",
+              "l": "今回",
+              "g": "this time",
+              "r": "こんかい"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "双方",
+              "l": "双方",
+              "g": "both sides",
+              "r": "そうほう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "歩み寄る",
+              "l": "歩み寄る",
+              "g": "compromise",
+              "r": "あゆみよる"
+            },
+            {
+              "w": "気配",
+              "l": "気配",
+              "g": "sign",
+              "r": "けはい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "見えず",
+              "l": "見える",
+              "g": "not seen",
+              "r": "みえず"
+            },
+            "、",
+            {
+              "w": "長期化",
+              "l": "長期化",
+              "g": "prolongation",
+              "r": "ちょうきか"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "避けられない",
+              "l": "避ける",
+              "g": "unavoidable",
+              "r": "さけられない"
+            },
+            {
+              "w": "との",
+              "l": "との",
+              "g": "(that: quotation)"
+            },
+            {
+              "w": "見方",
+              "l": "見方",
+              "g": "view",
+              "r": "みかた"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "強い",
+              "l": "強い",
+              "g": "is strong",
+              "r": "つよい"
+            },
+            "。"
+          ],
+          "en": "In none of the past four lockouts were regular-season games cut, and the previous one in 2021-22 lasted 99 days but all 162 games were played. This time, however, there is no sign of either side compromising, and many see a prolonged standoff as unavoidable."
+        },
+        {
+          "tokens": [
+            {
+              "w": "そうした",
+              "l": "そうした",
+              "g": "such"
+            },
+            {
+              "w": "中",
+              "l": "中",
+              "g": "amid",
+              "r": "なか"
+            },
+            "、",
+            {
+              "w": "大谷翔平",
+              "l": "大谷翔平",
+              "g": "Ohtani Shohei",
+              "r": "おおたにしょうへい"
+            },
+            {
+              "w": "選手",
+              "l": "選手",
+              "g": "player",
+              "r": "せんしゅ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            "（",
+            {
+              "w": "米国時間",
+              "l": "米国時間",
+              "g": "US time",
+              "r": "べいこくじかん"
+            },
+            "）",
+            "、",
+            {
+              "w": "自身",
+              "l": "自身",
+              "g": "his own",
+              "r": "じしん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "SNS",
+              "l": "SNS",
+              "g": "social media"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(on)"
+            },
+            {
+              "w": "日本",
+              "l": "日本",
+              "g": "Japan",
+              "r": "にほん"
+            },
+            {
+              "w": "限定",
+              "l": "限定",
+              "g": "limited",
+              "r": "げんてい"
+            },
+            {
+              "w": "1700個",
+              "l": "1700個",
+              "g": "1,700 pieces",
+              "r": "せんななひゃっこ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "セイコー",
+              "l": "セイコー",
+              "g": "Seiko"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "腕時計",
+              "l": "腕時計",
+              "g": "wristwatch",
+              "r": "うでどけい"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "紹介した",
+              "l": "紹介する",
+              "g": "showed",
+              "r": "しょうかいした"
+            },
+            "。",
+            {
+              "w": "ドジャース",
+              "l": "ドジャース",
+              "g": "Dodgers"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(of)"
+            },
+            {
+              "w": "青",
+              "l": "青",
+              "g": "blue",
+              "r": "あお"
+            },
+            "、",
+            {
+              "w": "白",
+              "l": "白",
+              "g": "white",
+              "r": "しろ"
+            },
+            "、",
+            {
+              "w": "赤",
+              "l": "赤",
+              "g": "red",
+              "r": "あか"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "あしらい",
+              "l": "あしらう",
+              "g": "incorporating"
+            },
+            "、",
+            {
+              "w": "背番号",
+              "l": "背番号",
+              "g": "uniform number",
+              "r": "せばんごう"
+            },
+            {
+              "w": "17",
+              "l": "17",
+              "g": "17"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "入れた",
+              "l": "入れる",
+              "g": "included",
+              "r": "いれた"
+            },
+            {
+              "w": "特別",
+              "l": "特別",
+              "g": "special",
+              "r": "とくべつ"
+            },
+            {
+              "w": "モデル",
+              "l": "モデル",
+              "g": "model"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is; connective)"
+            },
+            "、",
+            {
+              "w": "税込み",
+              "l": "税込み",
+              "g": "tax included",
+              "r": "ぜいこみ"
+            },
+            {
+              "w": "44万円",
+              "l": "44万円",
+              "g": "440,000 yen",
+              "r": "よんじゅうよんまんえん"
+            },
+            {
+              "w": "だという",
+              "l": "だという",
+              "g": "(reportedly)"
+            },
+            "。"
+          ],
+          "en": "Amid this, on the 2nd (US time), Ohtani showed on his own social media a Seiko wristwatch limited to 1,700 pieces in Japan. It is a special model that incorporates the Dodgers' blue, white and red and includes his uniform number 17, reportedly 440,000 yen including tax."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "今回のロックアウトについて、正しいものはどれですか。",
+          "q_en": "Which is correct about this lockout?",
+          "options": [
+            "史上初めてのロックアウトである",
+            "5年ぶり、史上5度目である",
+            "過去に試合が削られたことがある"
+          ],
+          "options_en": [
+            "It is the first lockout in history",
+            "It is the first in five years and the fifth in history",
+            "Games have been cut in past lockouts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "球団側が主張しているのはどれですか。",
+          "q_en": "What are the owners insisting on?",
+          "options": [
+            "2028年からのサラリーキャップ導入",
+            "最低年俸の廃止",
+            "試合数の増加"
+          ],
+          "options_en": [
+            "Introducing a salary cap from 2028",
+            "Abolishing the minimum salary",
+            "Increasing the number of games"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "ロックアウト中に起きることはどれですか。",
+          "q_en": "What happens during the lockout?",
+          "options": [
+            "全試合が中止される",
+            "選手が球団の医療を受けられなくなる",
+            "大谷選手が引退する"
+          ],
+          "options_en": [
+            "All games are cancelled",
+            "Players can no longer receive the team's medical care",
+            "Ohtani retires"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "大谷翔平選手が紹介した腕時計の特徴はどれですか。",
+          "q_en": "Which is a feature of the watch Ohtani showed?",
+          "options": [
+            "背番号17が入った、日本限定1700個のモデル",
+            "世界中で買える安いモデル",
+            "緑と黄色のモデル"
+          ],
+          "options_en": [
+            "A model limited to 1,700 in Japan with his number 17",
+            "A cheap model available worldwide",
+            "A green and yellow model"
+          ],
+          "answer": 0
+        }
+      ],
+      "title": {
+        "tokens": [
+          {
+            "w": "米大リーグ",
+            "l": "米大リーグ",
+            "g": "US major leagues",
+            "r": "べいだいりーぐ"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "ロックアウト",
+            "l": "ロックアウト",
+            "g": "lockout"
+          },
+          {
+            "w": "に",
+            "l": "に",
+            "g": "(into)"
+          },
+          {
+            "w": "突入",
+            "l": "突入",
+            "g": "plunge",
+            "r": "とつにゅう"
+          },
+          "、",
+          {
+            "w": "サラリーキャップ",
+            "l": "サラリーキャップ",
+            "g": "salary cap"
+          },
+          {
+            "w": "巡り",
+            "l": "巡り",
+            "g": "over",
+            "r": "めぐり"
+          },
+          {
+            "w": "労使",
+            "l": "労使",
+            "g": "labor and management",
+            "r": "ろうし"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "対立",
+            "l": "対立",
+            "g": "confront each other",
+            "r": "たいりつ"
+          }
+        ],
+        "en": "US major leagues enter lockout as labor and management clash over salary cap"
+      }
+    }
+  }
+}

@@ -1,0 +1,3215 @@
+{
+  "id": "de-supermarket-cooling-hacks",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Hackers sabotage supermarket cooling systems across Europe",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html"
+    },
+    {
+      "name": "inFranken.de (dpa)",
+      "url": "https://www.infranken.de/deutschland/kuehlregale-die-ploetzlich-heizen-fragen-und-antworten-zum-hackerangriff-art-6408480"
+    },
+    {
+      "name": "Logistik Heute (dpa)",
+      "url": "https://logistik-heute.de/news/cyberangriffe-hacker-manipulieren-kuehlanlagen-hunderten-supermaerkten-291830.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Hacker",
+            "l": "der Hacker",
+            "g": "hackers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "machen",
+            "l": "machen",
+            "g": "make"
+          },
+          " ",
+          {
+            "w": "Kühlschränke",
+            "l": "der Kühlschrank",
+            "g": "fridges",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Supermärkten",
+            "l": "der Supermarkt",
+            "g": "supermarkets",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "heiß",
+            "l": "heiß",
+            "g": "hot"
+          }
+        ],
+        "en": "Hackers make fridges in supermarkets hot"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Hacker",
+              "l": "der Hacker",
+              "g": "hackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Supermärkte",
+              "l": "der Supermarkt",
+              "g": "supermarkets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            " ",
+            {
+              "w": "angegriffen",
+              "l": "angreifen",
+              "g": "attacked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kühlgeräte",
+              "l": "das Kühlgerät",
+              "g": "cooling units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heiß",
+              "l": "heiß",
+              "g": "hot"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "passiert",
+              "l": "passieren",
+              "g": "happened"
+            },
+            "."
+          ],
+          "en": "Hackers have attacked supermarkets in Europe. They made the cooling units hot. That happened via the internet."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "got"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Grad",
+              "l": "das Grad",
+              "g": "degrees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heiß",
+              "l": "heiß",
+              "g": "hot"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Essen",
+              "l": "das Essen",
+              "g": "food"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "schlecht",
+              "l": "schlecht",
+              "g": "bad"
+            },
+            " ",
+            {
+              "w": "geworden",
+              "l": "werden",
+              "g": "become"
+            },
+            ".",
+            " ",
+            {
+              "w": "Fleisch",
+              "l": "das Fleisch",
+              "g": "meat"
+            },
+            ",",
+            " ",
+            {
+              "w": "Milchprodukte",
+              "l": "das Milchprodukt",
+              "g": "dairy products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Tiefkühlkost",
+              "l": "die Tiefkühlkost",
+              "g": "frozen food"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "weg",
+              "l": "weg",
+              "g": "away"
+            },
+            "."
+          ],
+          "en": "It got up to 50 degrees. The food went bad. Meat, dairy products and frozen food had to go."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Frankreich",
+              "l": "Frankreich",
+              "g": "France"
+            },
+            " ",
+            {
+              "w": "angefangen",
+              "l": "anfangen",
+              "g": "started"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "dazukommen",
+              "g": "were added"
+            },
+            " ",
+            {
+              "w": "Belgien",
+              "l": "Belgien",
+              "g": "Belgium"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Niederlande",
+              "l": "die Niederlande",
+              "g": "the Netherlands"
+            },
+            ",",
+            " ",
+            {
+              "w": "Schweden",
+              "l": "Schweden",
+              "g": "Sweden"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazukommen",
+              "g": "(part of dazukommen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "dahintersteckt",
+              "l": "dahinterstecken",
+              "g": "is behind it"
+            },
+            ",",
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "sicher",
+              "l": "sicher",
+              "g": "certain"
+            },
+            "."
+          ],
+          "en": "It started in France. Then Belgium, the Netherlands, Sweden and also Germany were added. Who is behind it is not yet certain."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Innenminister",
+              "l": "der Innenminister",
+              "g": "interior minister"
+            },
+            " ",
+            {
+              "w": "Alexander",
+              "l": "Alexander",
+              "g": "Alexander"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "anderer",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "dahinterstecken",
+              "l": "dahinterstecken",
+              "g": "be behind it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "BSI",
+              "g": "BSI (federal cyber security office)"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "(dürfen nicht = must not)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "openly"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "Interior Minister Alexander Dobrindt says: another state could also be behind it. The agency BSI says: the devices must not be openly on the internet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was haben die Hacker gemacht?",
+          "q_en": "What did the hackers do?",
+          "options": [
+            "Sie haben Geld gestohlen.",
+            "Sie haben Kühlgeräte heiß gemacht.",
+            "Sie haben Kassen ausgeschaltet."
+          ],
+          "options_en": [
+            "They stole money.",
+            "They made cooling units hot.",
+            "They switched off tills."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo hat es angefangen?",
+          "q_en": "Where did it start?",
+          "options": [
+            "In Frankreich",
+            "In Schweden",
+            "In Deutschland"
+          ],
+          "options_en": [
+            "In France",
+            "In Sweden",
+            "In Germany"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt das BSI über die Geräte?",
+          "q_en": "What does the BSI say about the devices?",
+          "options": [
+            "Man soll sie verkaufen.",
+            "Man soll sie immer ausschalten.",
+            "Sie dürfen nicht offen im Internet sein."
+          ],
+          "options_en": [
+            "They should be sold.",
+            "They should always be switched off.",
+            "They must not be openly on the internet."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Hackerangriffe",
+            "l": "der Hackerangriff",
+            "g": "hacker attacks",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "Supermärkte",
+            "l": "der Supermarkt",
+            "g": "supermarkets",
+            "n": "plural"
+          },
+          ":",
+          " ",
+          {
+            "w": "Dobrindt",
+            "l": "Dobrindt",
+            "g": "Dobrindt"
+          },
+          " ",
+          {
+            "w": "schließt",
+            "l": "ausschließen",
+            "g": "rules out"
+          },
+          " ",
+          {
+            "w": "staatliche",
+            "l": "staatlich",
+            "g": "state"
+          },
+          " ",
+          {
+            "w": "Täter",
+            "l": "der Täter",
+            "g": "perpetrators",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "nicht",
+            "l": "nicht",
+            "g": "not"
+          },
+          " ",
+          {
+            "w": "aus",
+            "l": "ausschließen",
+            "g": "(part of ausschließen)"
+          }
+        ],
+        "en": "Hacker attacks on supermarkets: Dobrindt does not rule out state perpetrators"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "past"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Unbekannte",
+              "l": "der Unbekannte",
+              "g": "unknown people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "mehreren",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "europäischen",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kühlanlagen",
+              "l": "die Kühlanlage",
+              "g": "cooling systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Supermärkten",
+              "l": "der Supermarkt",
+              "g": "supermarkets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "manipuliert",
+              "l": "manipulieren",
+              "g": "manipulated"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schalteten",
+              "l": "schalten",
+              "g": "switched"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ferne",
+              "l": "die Ferne",
+              "g": "distance"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Abtauen",
+              "l": "das Abtauen",
+              "g": "defrosting"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Heizen",
+              "l": "das Heizen",
+              "g": "heating"
+            },
+            ",",
+            " ",
+            {
+              "w": "sodass",
+              "l": "sodass",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regalen",
+              "l": "das Regal",
+              "g": "shelves",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Grad",
+              "l": "das Grad",
+              "g": "degrees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heiß",
+              "l": "heiß",
+              "g": "hot"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "got"
+            },
+            "."
+          ],
+          "en": "In recent weeks, unknown people in several European countries, including Germany, manipulated the cooling systems of supermarkets. The attackers remotely switched the devices to defrosting or heating, so that it got up to 50 degrees in the shelves."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "begannen",
+              "l": "beginnen",
+              "g": "began"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem) above all"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Frankreich",
+              "l": "Frankreich",
+              "g": "France"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erreichten",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "spät",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "Belgien",
+              "l": "Belgien",
+              "g": "Belgium"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Niederlande",
+              "l": "die Niederlande",
+              "g": "the Netherlands"
+            },
+            ",",
+            " ",
+            {
+              "w": "Schweden",
+              "l": "Schweden",
+              "g": "Sweden"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            ".",
+            " ",
+            {
+              "w": "Viel",
+              "l": "viel",
+              "g": "a lot of"
+            },
+            " ",
+            {
+              "w": "Fleisch",
+              "l": "das Fleisch",
+              "g": "meat"
+            },
+            ",",
+            " ",
+            {
+              "w": "Milchprodukte",
+              "l": "das Milchprodukt",
+              "g": "dairy products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Tiefkühlware",
+              "l": "die Tiefkühlware",
+              "g": "frozen goods"
+            },
+            " ",
+            {
+              "w": "verdarben",
+              "l": "verderben",
+              "g": "spoiled"
+            },
+            ";",
+            " ",
+            {
+              "w": "manche",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überhitzten",
+              "l": "überhitzen",
+              "g": "overheated"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "(so … dass = so … that)"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "badly"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu … kommen = occur)"
+            },
+            " ",
+            {
+              "w": "Schwelbränden",
+              "l": "der Schwelbrand",
+              "g": "smouldering fires",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "kommen",
+              "g": "(zu … kommen = occur)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hinweise",
+              "l": "der Hinweis",
+              "g": "indications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(Hinweise darauf = indications)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "verdorbene",
+              "l": "verdorben",
+              "g": "spoiled"
+            },
+            " ",
+            {
+              "w": "Ware",
+              "l": "die Ware",
+              "g": "goods"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sold"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "(passive) was"
+            },
+            ",",
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "The attacks began mainly in France and later reached Belgium, the Netherlands, Sweden and Germany. A lot of meat, dairy products and frozen goods spoiled; some devices overheated so badly that smouldering fires occurred. There are no indications that spoiled goods were sold."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Steuerungen",
+              "l": "die Steuerung",
+              "g": "control units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "ungeschützt",
+              "l": "ungeschützt",
+              "g": "unprotected"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "erreichbar",
+              "l": "erreichbar",
+              "g": "reachable"
+            },
+            ",",
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "veraltete",
+              "l": "veraltet",
+              "g": "outdated"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "unveränderte",
+              "l": "unverändert",
+              "g": "unchanged"
+            },
+            " ",
+            {
+              "w": "Standardpasswörter",
+              "l": "das Standardpasswort",
+              "g": "default passwords",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "normale",
+              "l": "normal",
+              "g": "normal"
+            },
+            " ",
+            {
+              "w": "Wartung",
+              "l": "die Wartung",
+              "g": "maintenance"
+            },
+            " ",
+            {
+              "w": "wertete",
+              "l": "werten",
+              "g": "treated"
+            },
+            ",",
+            " ",
+            {
+              "w": "löste",
+              "l": "auslösen",
+              "g": "triggered"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Alarm",
+              "l": "der Alarm",
+              "g": "alarm"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "auslösen",
+              "g": "(part of auslösen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Meist",
+              "l": "meist",
+              "g": "mostly"
+            },
+            " ",
+            {
+              "w": "fanden",
+              "l": "stattfinden",
+              "g": "took place"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nachts",
+              "l": "nachts",
+              "g": "at night"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "stattfinden",
+              "g": "(part of stattfinden)"
+            },
+            "."
+          ],
+          "en": "The control units were often reachable on the internet without protection, and some had outdated software or unchanged default passwords. Because the software treated the command as normal maintenance, it triggered no alarm. The attacks mostly took place at night."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Innenminister",
+              "l": "der Innenminister",
+              "g": "interior minister"
+            },
+            " ",
+            {
+              "w": "Alexander",
+              "l": "Alexander",
+              "g": "Alexander"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rheinischen",
+              "l": "rheinisch",
+              "g": "Rhenish"
+            },
+            " ",
+            {
+              "w": "Post",
+              "l": "die Post",
+              "g": "Post (newspaper)"
+            },
+            ",",
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "schließe",
+              "l": "ausschließen",
+              "g": "rules out (reported speech)"
+            },
+            " ",
+            {
+              "w": "staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Akteure",
+              "l": "der Akteur",
+              "g": "actors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausschließen",
+              "g": "(part of ausschließen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Frankreich",
+              "l": "Frankreich",
+              "g": "France"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "holds"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "iranischen",
+              "l": "iranisch",
+              "g": "Iranian"
+            },
+            " ",
+            {
+              "w": "Revolutionsgarden",
+              "l": "die Revolutionsgarden",
+              "g": "Revolutionary Guards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verantwortlich",
+              "l": "verantwortlich",
+              "g": "responsible"
+            },
+            ",",
+            " ",
+            {
+              "w": "Iran",
+              "l": "Iran",
+              "g": "Iran"
+            },
+            " ",
+            {
+              "w": "weist",
+              "l": "zurückweisen",
+              "g": "rejects"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "BSI",
+              "g": "BSI (federal cyber security office)"
+            },
+            " ",
+            {
+              "w": "rät",
+              "l": "raten",
+              "g": "advises"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "offenen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu + infinitive)"
+            },
+            " ",
+            {
+              "w": "trennen",
+              "l": "trennen",
+              "g": "disconnect"
+            },
+            "."
+          ],
+          "en": "Interior Minister Alexander Dobrindt told the Rheinische Post that he does not rule out state actors. France holds Iran’s Revolutionary Guards responsible; Iran rejects this. The BSI advises disconnecting the devices from the open internet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was machten die Angreifer mit den Kühlgeräten?",
+          "q_en": "What did the attackers do with the cooling units?",
+          "options": [
+            "Sie schalteten sie ab.",
+            "Sie stellten sie auf Abtauen oder Heizen.",
+            "Sie stahlen sie."
+          ],
+          "options_en": [
+            "They switched them off.",
+            "They set them to defrosting or heating.",
+            "They stole them."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum gab es keinen Alarm?",
+          "q_en": "Why was there no alarm?",
+          "options": [
+            "Die Software wertete den Befehl als normale Wartung.",
+            "Der Strom war ausgefallen.",
+            "Die Märkte waren geöffnet."
+          ],
+          "options_en": [
+            "The software treated the command as normal maintenance.",
+            "The power had failed.",
+            "The shops were open."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wen macht Frankreich verantwortlich?",
+          "q_en": "Whom does France hold responsible?",
+          "options": [
+            "Russische Hacker",
+            "Eine Supermarktkette",
+            "Die iranischen Revolutionsgarden"
+          ],
+          "options_en": [
+            "Russian hackers",
+            "A supermarket chain",
+            "Iran’s Revolutionary Guards"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Angriffe",
+            "l": "der Angriff",
+            "g": "attacks",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "Supermarkt-Kühlanlagen",
+            "l": "die Kühlanlage",
+            "g": "cooling systems",
+            "n": "plural"
+          },
+          ":",
+          " ",
+          {
+            "w": "Dobrindt",
+            "l": "Dobrindt",
+            "g": "Dobrindt"
+          },
+          " ",
+          {
+            "w": "spricht",
+            "l": "sprechen",
+            "g": "speaks"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "einer",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          "„",
+          {
+            "w": "Schattenfront",
+            "l": "die Schattenfront",
+            "g": "shadow front"
+          },
+          "“"
+        ],
+        "en": "Attacks on supermarket cooling systems: Dobrindt speaks of a “shadow front”"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hackerangriffen",
+              "l": "der Hackerangriff",
+              "g": "hacker attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Kühlanlagen",
+              "l": "die Kühlanlage",
+              "g": "cooling systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Supermärkten",
+              "l": "der Supermarkt",
+              "g": "supermarkets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehrerer",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "europäischer",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Länder",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Bundesinnenminister",
+              "l": "der Bundesinnenminister",
+              "g": "federal interior minister"
+            },
+            " ",
+            {
+              "w": "Alexander",
+              "l": "Alexander",
+              "g": "Alexander"
+            },
+            " ",
+            {
+              "w": "Dobrindt",
+              "l": "Dobrindt",
+              "g": "Dobrindt"
+            },
+            " ",
+            "(",
+            {
+              "w": "CSU",
+              "l": "die CSU",
+              "g": "Christian Social Union"
+            },
+            ")",
+            " ",
+            {
+              "w": "staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Urheber",
+              "l": "der Urheber",
+              "g": "originators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ausgeschlossen",
+              "l": "ausschließen",
+              "g": "ruled out"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gegenüber",
+              "l": "gegenüber",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rheinischen",
+              "l": "rheinisch",
+              "g": "Rhenish"
+            },
+            " ",
+            {
+              "w": "Post",
+              "l": "die Post",
+              "g": "Post (newspaper)"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gegner",
+              "l": "der Gegner",
+              "g": "adversary"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            "„",
+            {
+              "w": "Schattenfront",
+              "l": "die Schattenfront",
+              "g": "shadow front"
+            },
+            "“,",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            " ",
+            {
+              "w": "ziehe",
+              "l": "ziehen",
+              "g": "runs (reported speech)"
+            },
+            ",",
+            " ",
+            {
+              "w": "wobei",
+              "l": "wobei",
+              "g": "although"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Krieg",
+              "l": "der Krieg",
+              "g": "war"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            "."
+          ],
+          "en": "After the hacker attacks on cooling systems in supermarkets in several European countries, Federal Interior Minister Alexander Dobrindt (CSU) has not ruled out state originators. He told the Rheinische Post that there was more than one adversary and spoke of a “shadow front” running through Germany and Europe, although Germany is not at war."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bedrohungsbildes",
+              "l": "das Bedrohungsbild",
+              "g": "threat picture"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "ander",
+              "g": "other things"
+            },
+            " ",
+            {
+              "w": "Drohnenangriffe",
+              "l": "der Drohnenangriff",
+              "g": "drone attacks",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Cyberattacken",
+              "l": "die Cyberattacke",
+              "g": "cyberattacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Supermärkte",
+              "l": "der Supermarkt",
+              "g": "supermarkets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Blutbanken",
+              "l": "die Blutbank",
+              "g": "blood banks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "Attentatspläne",
+              "l": "der Attentatsplan",
+              "g": "assassination plans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausländischer",
+              "l": "ausländisch",
+              "g": "foreign"
+            },
+            " ",
+            {
+              "w": "Geheimdienste",
+              "l": "der Geheimdienst",
+              "g": "intelligence services",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "As part of the threat picture he named, among other things, drone attacks, cyberattacks on supermarkets and blood banks, and assassination plans by foreign intelligence services."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "offenbar",
+              "l": "offenbar",
+              "g": "apparently"
+            },
+            " ",
+            {
+              "w": "leicht",
+              "l": "leicht",
+              "g": "easy"
+            },
+            ":",
+            " ",
+            {
+              "w": "Vernetzte",
+              "l": "vernetzt",
+              "g": "networked"
+            },
+            " ",
+            {
+              "w": "Steuermodule",
+              "l": "das Steuermodul",
+              "g": "control modules",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem) above all"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Herstellers",
+              "l": "der Hersteller",
+              "g": "manufacturer"
+            },
+            " ",
+            {
+              "w": "Danfoss",
+              "l": "Danfoss",
+              "g": "Danfoss"
+            },
+            ",",
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "Firmennetzwerke",
+              "l": "das Firmennetzwerk",
+              "g": "company networks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "erreichbar",
+              "l": "erreichbar",
+              "g": "reachable"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "automatischen",
+              "l": "automatisch",
+              "g": "automatic"
+            },
+            " ",
+            {
+              "w": "Scannern",
+              "l": "der Scanner",
+              "g": "scanners",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fanden",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "bekannten",
+              "l": "bekannt",
+              "g": "known"
+            },
+            " ",
+            {
+              "w": "Sicherheitslücken",
+              "l": "die Sicherheitslücke",
+              "g": "security flaws",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "unveränderten",
+              "l": "unverändert",
+              "g": "unchanged"
+            },
+            " ",
+            {
+              "w": "Standardpasswörtern",
+              "l": "das Standardpasswort",
+              "g": "default passwords",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "stellten",
+              "l": "stellen",
+              "g": "set"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kühlung",
+              "l": "die Kühlung",
+              "g": "cooling"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Abtauen",
+              "l": "das Abtauen",
+              "g": "defrosting"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Heizen",
+              "l": "das Heizen",
+              "g": "heating"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Regalen",
+              "l": "das Regal",
+              "g": "shelves",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Truhen",
+              "l": "die Truhe",
+              "g": "freezer chests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Temperaturen",
+              "l": "die Temperatur",
+              "g": "temperatures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Grad",
+              "l": "das Grad",
+              "g": "degrees",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The access was apparently easy: networked control modules, according to reports mainly from the manufacturer Danfoss, were reachable from the internet directly or via company networks. With automatic scanners the attackers found devices with known security flaws or unchanged default passwords and set the cooling to defrosting or heating. In shelves and freezer chests temperatures rose to up to 50 degrees."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Steuerungen",
+              "l": "die Steuerung",
+              "g": "control units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "manuelle",
+              "l": "manuell",
+              "g": "manual"
+            },
+            " ",
+            {
+              "w": "Wartung",
+              "l": "die Wartung",
+              "g": "maintenance"
+            },
+            " ",
+            {
+              "w": "protokollierten",
+              "l": "protokollieren",
+              "g": "logged"
+            },
+            ",",
+            " ",
+            {
+              "w": "meldeten",
+              "l": "melden",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "fault"
+            },
+            ";",
+            " ",
+            {
+              "w": "Warnungen",
+              "l": "die Warnung",
+              "g": "warnings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "externe",
+              "l": "extern",
+              "g": "external"
+            },
+            " ",
+            {
+              "w": "Bereitschaftsdienste",
+              "l": "der Bereitschaftsdienst",
+              "g": "on-call services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "spät",
+              "l": "spät",
+              "g": "late"
+            },
+            ".",
+            " ",
+            {
+              "w": "Fleisch",
+              "l": "das Fleisch",
+              "g": "meat"
+            },
+            ",",
+            " ",
+            {
+              "w": "Milchprodukte",
+              "l": "das Milchprodukt",
+              "g": "dairy products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Tiefkühlware",
+              "l": "die Tiefkühlware",
+              "g": "frozen goods"
+            },
+            " ",
+            {
+              "w": "verdarben",
+              "l": "verderben",
+              "g": "spoiled"
+            },
+            ",",
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Geräte",
+              "l": "das Gerät",
+              "g": "devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überhitzten",
+              "l": "überhitzen",
+              "g": "overheated"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zum = up to)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(bis zum = up to)"
+            },
+            " ",
+            {
+              "w": "Schwelbrand",
+              "l": "der Schwelbrand",
+              "g": "smouldering fire"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hinweise",
+              "l": "der Hinweis",
+              "g": "indications",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "verdorbene",
+              "l": "verdorben",
+              "g": "spoiled"
+            },
+            " ",
+            {
+              "w": "Ware",
+              "l": "die Ware",
+              "g": "goods"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sold"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "(passive) was"
+            },
+            ",",
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wahrscheinlich",
+              "l": "wahrscheinlich",
+              "g": "probably"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Edeka-Filiale",
+              "l": "die Filiale",
+              "g": "branch"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "betroffen",
+              "l": "betroffen",
+              "g": "affected"
+            },
+            "."
+          ],
+          "en": "Because the control units logged the command as manual maintenance, they reported no fault; warnings to external on-call services often came too late. Meat, dairy products and frozen goods spoiled, and some devices overheated to the point of a smouldering fire. There are no indications that spoiled goods were sold. An Edeka branch in Bavaria was probably also affected."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "dahintersteckt",
+              "l": "dahinterstecken",
+              "g": "is behind it"
+            },
+            ",",
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ":",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "weder",
+              "l": "weder",
+              "g": "neither"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bekennerschreiben",
+              "l": "das Bekennerschreiben",
+              "g": "letter claiming responsibility"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "nor"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lösegeldforderung",
+              "l": "die Lösegeldforderung",
+              "g": "ransom demand"
+            },
+            ".",
+            " ",
+            {
+              "w": "Frankreich",
+              "l": "Frankreich",
+              "g": "France"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "holds"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "iranischen",
+              "l": "iranisch",
+              "g": "Iranian"
+            },
+            " ",
+            {
+              "w": "Revolutionsgarden",
+              "l": "die Revolutionsgarden",
+              "g": "Revolutionary Guards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verantwortlich",
+              "l": "verantwortlich",
+              "g": "responsible"
+            },
+            ",",
+            " ",
+            {
+              "w": "Iran",
+              "l": "Iran",
+              "g": "Iran"
+            },
+            " ",
+            {
+              "w": "weist",
+              "l": "zurückweisen",
+              "g": "rejects"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorwurf",
+              "l": "der Vorwurf",
+              "g": "accusation"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            ";",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "plant",
+              "l": "planen",
+              "g": "plans"
+            },
+            " ",
+            {
+              "w": "Sanktionen",
+              "l": "die Sanktion",
+              "g": "sanctions",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "BSI",
+              "l": "BSI",
+              "g": "BSI (federal cyber security office)"
+            },
+            " ",
+            {
+              "w": "empfiehlt",
+              "l": "empfehlen",
+              "g": "recommends"
+            },
+            ",",
+            " ",
+            {
+              "w": "Steuergeräte",
+              "l": "das Steuergerät",
+              "g": "control devices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sofort",
+              "l": "sofort",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "öffentlichen",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu + infinitive)"
+            },
+            " ",
+            {
+              "w": "trennen",
+              "l": "trennen",
+              "g": "disconnect"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Fernwartung",
+              "l": "die Fernwartung",
+              "g": "remote maintenance"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "per",
+              "l": "per",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "VPN",
+              "l": "das VPN",
+              "g": "VPN (virtual private network)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Zwei-Faktor-Authentifizierung",
+              "l": "die Zwei-Faktor-Authentifizierung",
+              "g": "two-factor authentication"
+            },
+            " ",
+            {
+              "w": "zuzulassen",
+              "l": "zulassen",
+              "g": "to allow"
+            },
+            "."
+          ],
+          "en": "Who is behind it is open: there is neither a letter claiming responsibility nor a ransom demand. France holds Iran’s Revolutionary Guards responsible, Iran rejects the accusation; the EU is planning sanctions. The BSI recommends immediately disconnecting control devices from the public internet and allowing remote maintenance only via a VPN with two-factor authentication."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was sagte Dobrindt über mögliche Täter?",
+          "q_en": "What did Dobrindt say about possible perpetrators?",
+          "options": [
+            "Er schloss staatliche Akteure nicht aus.",
+            "Er sah nur Einzeltäter.",
+            "Er nannte Edeka als Täter."
+          ],
+          "options_en": [
+            "He did not rule out state actors.",
+            "He saw only lone perpetrators.",
+            "He named Edeka as the perpetrator."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie gelangten die Angreifer an die Steuerungen?",
+          "q_en": "How did the attackers get at the control units?",
+          "options": [
+            "Über gestohlene Schlüssel",
+            "Über offen erreichbare Geräte mit Schwachstellen",
+            "Über Mitarbeiter in den Märkten"
+          ],
+          "options_en": [
+            "Via stolen keys",
+            "Via openly reachable devices with weak points",
+            "Via employees in the shops"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Maßnahme empfiehlt das BSI?",
+          "q_en": "Which measure does the BSI recommend?",
+          "options": [
+            "Alle Geräte verkaufen",
+            "Neue Passwörter erst im Jahr 2027",
+            "Fernwartung nur per VPN mit Zwei-Faktor-Authentifizierung"
+          ],
+          "options_en": [
+            "Sell all devices",
+            "New passwords only in 2027",
+            "Remote maintenance only via VPN with two-factor authentication"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist laut Text über die Täter bekannt?",
+          "q_en": "According to the text, what is known about the perpetrators?",
+          "options": [
+            "Sie forderten Lösegeld.",
+            "Es gibt weder ein Bekennerschreiben noch eine Lösegeldforderung.",
+            "Sie haben sich bei der Polizei gemeldet."
+          ],
+          "options_en": [
+            "They demanded ransom.",
+            "There is neither a letter claiming responsibility nor a ransom demand.",
+            "They reported to the police."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

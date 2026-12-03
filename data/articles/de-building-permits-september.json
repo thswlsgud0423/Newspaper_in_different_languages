@@ -1,0 +1,3443 @@
+{
+  "id": "de-building-permits-september",
+  "lang": "de",
+  "date": "2026-11-18",
+  "topic": "economy",
+  "title_en": "Housing permits fall in September, but remain up for the year",
+  "sources": [
+    {
+      "name": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_402_3111.html"
+    },
+    {
+      "name": "Stuttgarter Zeitung (dpa)",
+      "url": "https://www.stuttgarter-zeitung.de/wirtschaft/folgen-des-iran-kriegs-baugenehmigungen-brechen-nach-starkem-anstieg-ein-79715144.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Weniger",
+            "l": "wenig",
+            "g": "fewer"
+          },
+          " ",
+          {
+            "w": "neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Wohnungen",
+            "l": "die Wohnung",
+            "g": "homes",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "genehmigt",
+            "l": "genehmigen",
+            "g": "approved"
+          }
+        ],
+        "en": "Fewer new homes approved"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genehmigt",
+              "l": "genehmigen",
+              "g": "approved"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "20.800",
+              "l": "20.800",
+              "g": "20,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "In September Germany approved fewer new homes. It was 20,800 homes. That is almost 15 percent fewer than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "aussehen",
+              "g": "looks"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(part of aussehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "190.200",
+              "l": "190.200",
+              "g": "190,200"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "8",
+              "l": "8",
+              "g": "8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gleichen",
+              "l": "gleich",
+              "g": "same"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            "."
+          ],
+          "en": "But the whole year looks better. From January to September there were permits for 190,200 homes. That is 8 percent more than in the same period in 2025."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bauen",
+              "l": "das Bauen",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Moment",
+              "l": "der Moment",
+              "g": "(im Moment = at the moment)"
+            },
+            " ",
+            {
+              "w": "schwierig",
+              "l": "schwierig",
+              "g": "difficult"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zinsen",
+              "l": "der Zins",
+              "g": "interest rates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kredite",
+              "l": "der Kredit",
+              "g": "loans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "hoch",
+              "l": "hoch",
+              "g": "high"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Material",
+              "l": "das Material",
+              "g": "material"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Energie",
+              "l": "die Energie",
+              "g": "energy"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "teuer",
+              "l": "teuer",
+              "g": "expensive"
+            },
+            "."
+          ],
+          "en": "Building is difficult at the moment. Interest rates for loans are high. Materials and energy are also expensive."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Schätzungen",
+              "l": "die Schätzung",
+              "g": "estimates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bauministerin",
+              "l": "die Bauministerin",
+              "g": "building minister"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Bauen",
+              "l": "das Bauen",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "billiger",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            "."
+          ],
+          "en": "According to estimates, more than a million homes are missing in Germany. The building minister says: building must become cheaper."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Wohnungen wurden im September genehmigt?",
+          "q_en": "How many homes were approved in September?",
+          "options": [
+            "190.200",
+            "20.800",
+            "Eine Million"
+          ],
+          "options_en": [
+            "190,200",
+            "20,800",
+            "One million"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was zeigt die Zahl von Januar bis September?",
+          "q_en": "What does the figure from January to September show?",
+          "options": [
+            "Es gab keine Genehmigungen.",
+            "Es gab weniger Genehmigungen als 2025.",
+            "Es gab mehr Genehmigungen als 2025."
+          ],
+          "options_en": [
+            "There were no permits.",
+            "There were fewer permits than in 2025.",
+            "There were more permits than in 2025."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt die Bauministerin?",
+          "q_en": "What does the building minister say?",
+          "options": [
+            "Bauen muss billiger werden.",
+            "Es gibt genug Wohnungen.",
+            "Die Zinsen sind zu niedrig."
+          ],
+          "options_en": [
+            "Building must become cheaper.",
+            "There are enough homes.",
+            "Interest rates are too low."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Baugenehmigungen",
+            "l": "die Baugenehmigung",
+            "g": "building permits",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Wohnungen",
+            "l": "die Wohnung",
+            "g": "homes",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "sinken",
+            "l": "sinken",
+            "g": "fall"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "September",
+            "l": "der September",
+            "g": "September"
+          }
+        ],
+        "en": "Housing permits fall in September"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "20.800",
+              "l": "20.800",
+              "g": "20,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genehmigt",
+              "l": "genehmigen",
+              "g": "approved"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Statistische",
+              "l": "statistisch",
+              "g": "statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "federal office"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Mittwoch",
+              "l": "der Mittwoch",
+              "g": "Wednesday"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(part of mitteilen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Vorjahres",
+              "l": "das Vorjahr",
+              "g": "previous year",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "14,8",
+              "l": "14,8",
+              "g": "14.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "In September the authorities in Germany approved the construction of 20,800 homes. The Federal Statistical Office announced this on Wednesday. Compared with September of the previous year, that is a decline of 14.8 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Neubauten",
+              "l": "der Neubau",
+              "g": "new buildings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Minus",
+              "l": "das Minus",
+              "g": "drop"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "größer",
+              "l": "groß",
+              "g": "bigger"
+            },
+            ":",
+            " ",
+            {
+              "w": "Hier",
+              "l": "hier",
+              "g": "here"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "16.800",
+              "l": "16.800",
+              "g": "16,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genehmigt",
+              "l": "genehmigen",
+              "g": "approved"
+            },
+            ",",
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dagegen",
+              "l": "dagegen",
+              "g": "by contrast"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "bestehenden",
+              "l": "bestehend",
+              "g": "existing"
+            },
+            " ",
+            {
+              "w": "Gebäuden",
+              "l": "das Gebäude",
+              "g": "buildings",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "15,8",
+              "l": "15,8",
+              "g": "15.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "4.000",
+              "l": "4.000",
+              "g": "4,000"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Statistiker",
+              "l": "der Statistiker",
+              "g": "statisticians",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "weisen",
+              "l": "hinweisen",
+              "g": "point"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(hinweisen darauf = point out)"
+            },
+            " ",
+            {
+              "w": "hin",
+              "l": "hin",
+              "g": "(part of hinweisen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahresmonat",
+              "l": "der Vorjahresmonat",
+              "g": "same month last year"
+            },
+            " ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erteilt",
+              "l": "erteilen",
+              "g": "issued"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were",
+              "n": "passive"
+            },
+            "."
+          ],
+          "en": "For new buildings the drop was even bigger: only 16,800 homes were approved here, almost 20 percent fewer. By contrast, the number of homes in existing buildings rose by 15.8 percent to 4,000. The statisticians point out that particularly many permits were issued in the same month last year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "gesehen",
+              "l": "sehen",
+              "g": "seen"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "picture"
+            },
+            " ",
+            {
+              "w": "positiv",
+              "l": "positiv",
+              "g": "positive"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartalen",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "190.200",
+              "l": "190.200",
+              "g": "190,200"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genehmigt",
+              "l": "genehmigen",
+              "g": "approved"
+            },
+            ",",
+            " ",
+            {
+              "w": "8,4",
+              "l": "8,4",
+              "g": "8.4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "gleichen",
+              "l": "gleich",
+              "g": "same"
+            },
+            " ",
+            {
+              "w": "Zeitraum",
+              "l": "der Zeitraum",
+              "g": "period"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ".",
+            " ",
+            {
+              "w": "Trotzdem",
+              "l": "trotzdem",
+              "g": "even so"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Schätzungen",
+              "l": "die Schätzung",
+              "g": "estimates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Seen over the whole year, the picture remains positive. In the first three quarters 190,200 homes were approved, 8.4 percent more than in the same period of 2025. Even so, according to estimates more than a million homes are missing."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Branche",
+              "l": "die Branche",
+              "g": "industry"
+            },
+            " ",
+            {
+              "w": "leidet",
+              "l": "leiden",
+              "g": "suffers"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(leiden unter = suffer from)"
+            },
+            " ",
+            {
+              "w": "hohen",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Zinsen",
+              "l": "der Zins",
+              "g": "interest rates",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Kredite",
+              "l": "der Kredit",
+              "g": "loans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kosten",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "inzwischen",
+              "l": "inzwischen",
+              "g": "by now"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bauministerin",
+              "l": "die Bauministerin",
+              "g": "building minister"
+            },
+            " ",
+            {
+              "w": "Verena",
+              "l": "Verena",
+              "g": "Verena"
+            },
+            " ",
+            {
+              "w": "Hubertz",
+              "l": "Hubertz",
+              "g": "Hubertz"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "Social Democratic Party"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Baukosten",
+              "l": "die Baukosten",
+              "g": "construction costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssten",
+              "l": "müssen",
+              "g": "must",
+              "n": "reported speech"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "setzt",
+              "l": "setzen",
+              "g": "(setzen auf = rely on)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regierung",
+              "l": "die Regierung",
+              "g": "government"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(setzen auf = rely on)"
+            },
+            " ",
+            {
+              "w": "schnellere",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "einfacheres",
+              "l": "einfach",
+              "g": "simpler"
+            },
+            " ",
+            {
+              "w": "Bauen",
+              "l": "das Bauen",
+              "g": "building"
+            },
+            "."
+          ],
+          "en": "The industry suffers from high interest rates: ten-year loans now cost more than four percent. Building Minister Verena Hubertz of the SPD said construction costs must fall. To achieve this, the government is relying on faster permits and simpler building."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viel Prozent sank die Zahl der Genehmigungen im September?",
+          "q_en": "By how many percent did the number of permits fall in September?",
+          "options": [
+            "8,4 Prozent",
+            "14,8 Prozent",
+            "19,9 Prozent"
+          ],
+          "options_en": [
+            "8.4 percent",
+            "14.8 percent",
+            "19.9 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was stieg im September?",
+          "q_en": "What rose in September?",
+          "options": [
+            "Der Neubau",
+            "Die Zahl der Einfamilienhäuser",
+            "Die Zahl der Wohnungen in bestehenden Gebäuden"
+          ],
+          "options_en": [
+            "New construction",
+            "The number of single-family homes",
+            "The number of homes in existing buildings"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Worauf weisen die Statistiker hin?",
+          "q_en": "What do the statisticians point out?",
+          "options": [
+            "Im Vorjahresmonat gab es besonders viele Genehmigungen.",
+            "Die Behörden haben zu wenig gearbeitet.",
+            "Die Zahlen sind falsch."
+          ],
+          "options_en": [
+            "Particularly many permits were issued in the same month last year.",
+            "The authorities worked too little.",
+            "The figures are wrong."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will die Regierung tun?",
+          "q_en": "What does the government want to do?",
+          "options": [
+            "Die Zinsen senken",
+            "Weniger Wohnungen bauen",
+            "Schnellere Genehmigungen und einfacheres Bauen ermöglichen"
+          ],
+          "options_en": [
+            "Lower interest rates",
+            "Build fewer homes",
+            "Enable faster permits and simpler building"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Baugenehmigungen",
+            "l": "die Baugenehmigung",
+            "g": "building permits",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "brechen",
+            "l": "einbrechen",
+            "g": "slump"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "September",
+            "l": "der September",
+            "g": "September"
+          },
+          " ",
+          {
+            "w": "ein",
+            "l": "ein",
+            "g": "(part of einbrechen)"
+          },
+          " ",
+          "–",
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "Jahresverlauf",
+            "l": "der Jahresverlauf",
+            "g": "course of the year"
+          },
+          " ",
+          {
+            "w": "aber",
+            "l": "aber",
+            "g": "but"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "Plus",
+            "l": "das Plus",
+            "g": "plus"
+          }
+        ],
+        "en": "Building permits slump in September – but remain up over the year"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "genehmigten",
+              "l": "genehmigt",
+              "g": "approved"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Statistische",
+              "l": "statistisch",
+              "g": "statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "federal office"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Mittwoch",
+              "l": "der Mittwoch",
+              "g": "Wednesday"
+            },
+            " ",
+            {
+              "w": "mitteilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "erteilten",
+              "l": "erteilen",
+              "g": "granted"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bauämter",
+              "l": "das Bauamt",
+              "g": "building authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "20.800",
+              "l": "20.800",
+              "g": "20,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            "–",
+            " ",
+            {
+              "w": "14,8",
+              "l": "14,8",
+              "g": "14.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "3.600",
+              "l": "3.600",
+              "g": "3,600"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "earlier"
+            },
+            "."
+          ],
+          "en": "The number of approved homes fell sharply in September. As the Federal Statistical Office announced on Wednesday, the building authorities granted permits for 20,800 homes – 14.8 percent or 3,600 fewer than a year earlier."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "fiel",
+              "l": "ausfallen",
+              "g": "was (fiel ... aus = turned out)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Neubau",
+              "l": "der Neubau",
+              "g": "new construction"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(part of ausfallen)"
+            },
+            ":",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "At"
+            },
+            " ",
+            {
+              "w": "16.800",
+              "l": "16.800",
+              "g": "16,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "19,9",
+              "l": "19,9",
+              "g": "19.9"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "below"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahreswert",
+              "l": "der Vorjahreswert",
+              "g": "previous year's figure"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umbau",
+              "l": "der Umbau",
+              "g": "conversion"
+            },
+            " ",
+            {
+              "w": "bestehender",
+              "l": "bestehend",
+              "g": "existing",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "Gebäude",
+              "l": "das Gebäude",
+              "g": "buildings",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "legte",
+              "l": "zulegen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "hingegen",
+              "l": "hingegen",
+              "g": "on the other hand"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "15,8",
+              "l": "15,8",
+              "g": "15.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "4.000",
+              "l": "4.000",
+              "g": "4,000"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of zulegen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "agency"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "zurückführen",
+              "g": "attributes"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Minus",
+              "l": "das Minus",
+              "g": "drop"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(zurückführen auf = attribute to)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ungewöhnlich",
+              "l": "ungewöhnlich",
+              "g": "unusually"
+            },
+            " ",
+            {
+              "w": "hohe",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurück",
+              "g": "(part of zurückführen)"
+            },
+            ";",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "einzelner",
+              "l": "einzeln",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            " ",
+            {
+              "w": "sage",
+              "l": "aussagen",
+              "g": "says",
+              "n": "reported speech"
+            },
+            " ",
+            {
+              "w": "daher",
+              "l": "daher",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "wenig",
+              "l": "wenig",
+              "g": "little"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Richtung",
+              "l": "die Richtung",
+              "g": "direction"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Wohnungsbaus",
+              "l": "der Wohnungsbau",
+              "g": "housing construction",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(part of aussagen)"
+            },
+            "."
+          ],
+          "en": "The decline was particularly steep in new construction: at 16,800 homes it was 19.9 percent below the previous year's figure. The conversion of existing buildings, on the other hand, rose by 15.8 percent to 4,000 homes. The agency attributes the drop partly to the unusually high number of permits in September 2025; a single month therefore says little about the direction of housing construction."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Über",
+              "l": "über",
+              "g": "(Über ... betrachtet = looking at)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartale",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betrachtet",
+              "l": "betrachten",
+              "g": "looked at"
+            },
+            " ",
+            {
+              "w": "fällt",
+              "l": "ausfallen",
+              "g": "turns out"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bilanz",
+              "l": "die Bilanz",
+              "g": "balance"
+            },
+            " ",
+            {
+              "w": "positiv",
+              "l": "positiv",
+              "g": "positive"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(part of ausfallen)"
+            },
+            ":",
+            " ",
+            {
+              "w": "Insgesamt",
+              "l": "insgesamt",
+              "g": "in total"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were",
+              "n": "passive"
+            },
+            " ",
+            {
+              "w": "190.200",
+              "l": "190.200",
+              "g": "190,200"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genehmigt",
+              "l": "genehmigen",
+              "g": "approved"
+            },
+            ",",
+            " ",
+            {
+              "w": "8,4",
+              "l": "8,4",
+              "g": "8.4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahreszeitraum",
+              "l": "der Vorjahreszeitraum",
+              "g": "same period last year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mehrfamilienhäuser",
+              "l": "das Mehrfamilienhaus",
+              "g": "apartment buildings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "legten",
+              "l": "zulegen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "9,3",
+              "l": "9,3",
+              "g": "9.3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "101.800",
+              "l": "101.800",
+              "g": "101,800"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of zulegen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zweifamilienhäusern",
+              "l": "das Zweifamilienhaus",
+              "g": "two-family houses",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "betrug",
+              "l": "betragen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "17,7",
+              "l": "17,7",
+              "g": "17.7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Looking at the first three quarters, the balance is positive: in total 190,200 homes were approved, 8.4 percent more than in the same period last year. Apartment buildings rose by 9.3 percent to 101,800 homes, and for two-family houses the increase was even 17.7 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Gründe",
+              "l": "der Grund",
+              "g": "reasons",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zurückhaltung",
+              "l": "die Zurückhaltung",
+              "g": "restraint"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "are cited (as)"
+            },
+            " ",
+            {
+              "w": "hohe",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Zinsen",
+              "l": "der Zins",
+              "g": "interest rates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "teure",
+              "l": "teuer",
+              "g": "expensive"
+            },
+            " ",
+            {
+              "w": "Baustoffe",
+              "l": "der Baustoff",
+              "g": "building materials",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Renditen",
+              "l": "die Rendite",
+              "g": "yields",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zehnjähriger",
+              "l": "zehnjährig",
+              "g": "ten-year",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "Immobilienkredite",
+              "l": "der Immobilienkredit",
+              "g": "property loans",
+              "n": "genitive plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Iran-Kriegs",
+              "l": "der Iran-Krieg",
+              "g": "Iran war",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Energie",
+              "l": "die Energie",
+              "g": "energy"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Material",
+              "l": "das Material",
+              "g": "material"
+            },
+            " ",
+            {
+              "w": "verteuert",
+              "l": "sich verteuern",
+              "g": "become more expensive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dabei",
+              "l": "dabei",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "becomes"
+            },
+            " ",
+            {
+              "w": "Wohnraum",
+              "l": "der Wohnraum",
+              "g": "housing"
+            },
+            " ",
+            {
+              "w": "dringend",
+              "l": "dringend",
+              "g": "urgently"
+            },
+            " ",
+            {
+              "w": "gebraucht",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are said to"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesinstitut",
+              "l": "das Bundesinstitut",
+              "g": "federal institute"
+            },
+            " ",
+            {
+              "w": "BBSR",
+              "l": "das BBSR",
+              "g": "BBSR (federal building research institute)"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "halten",
+              "g": "considers"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "jährlich",
+              "l": "jährlich",
+              "g": "annually"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "320.000",
+              "l": "320.000",
+              "g": "320,000"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "halten",
+              "g": "(halten für = consider)"
+            },
+            " ",
+            {
+              "w": "nötig",
+              "l": "nötig",
+              "g": "necessary"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ifo-Institut",
+              "l": "das ifo-Institut",
+              "g": "ifo Institute"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "jeweils",
+              "l": "jeweils",
+              "g": "in each case"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "200.000",
+              "l": "200.000",
+              "g": "200,000"
+            },
+            " ",
+            {
+              "w": "Wohnungen",
+              "l": "die Wohnung",
+              "g": "homes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fertig",
+              "l": "fertig werden",
+              "g": "(fertig werden = be completed)"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "(fertig werden = be completed)"
+            },
+            "."
+          ],
+          "en": "High interest rates and expensive building materials are cited as reasons for the restraint: yields on ten-year property loans have risen above four percent, and because of the Iran war energy and materials have become more expensive. Yet housing is urgently needed. More than a million homes are said to be missing, and the federal institute BBSR considers around 320,000 new homes a year necessary until 2030. The ifo Institute expects fewer than 200,000 homes to be completed in each of the years 2027 and 2028."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bauministerin",
+              "l": "die Bauministerin",
+              "g": "building minister"
+            },
+            " ",
+            {
+              "w": "Verena",
+              "l": "Verena",
+              "g": "Verena"
+            },
+            " ",
+            {
+              "w": "Hubertz",
+              "l": "Hubertz",
+              "g": "Hubertz"
+            },
+            " ",
+            "(",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "Social Democratic Party"
+            },
+            ")",
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "Day"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wohnungswirtschaft",
+              "l": "die Wohnungswirtschaft",
+              "g": "housing industry"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Berlin",
+              "l": "Berlin",
+              "g": "Berlin"
+            },
+            ",",
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "has to",
+              "n": "reported speech"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Baukosten",
+              "l": "die Baukosten",
+              "g": "construction costs",
+              "n": "plural"
+            },
+            " ",
+            "„",
+            {
+              "w": "runterbekommen",
+              "l": "runterbekommen",
+              "g": "bring down"
+            },
+            "“;",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will",
+              "n": "reported speech"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "kommenden",
+              "l": "kommend",
+              "g": "coming"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Mittelpunkt",
+              "l": "der Mittelpunkt",
+              "g": "(im Mittelpunkt stehen = be the focus)"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "(im Mittelpunkt stehen = be the focus)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "Bau-Turbo",
+              "l": "der Bau-Turbo",
+              "g": "building turbo (law to speed up construction)"
+            },
+            "“,",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beschleunigen",
+              "l": "beschleunigen",
+              "g": "speed up"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            "„",
+            {
+              "w": "Gebäudetyp",
+              "l": "der Gebäudetyp",
+              "g": "building type"
+            },
+            " ",
+            {
+              "w": "E",
+              "l": "E",
+              "g": "E"
+            },
+            "“,",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which",
+              "n": "relative pronoun"
+            },
+            " ",
+            {
+              "w": "einfacheres",
+              "l": "einfach",
+              "g": "simpler"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "billigeres",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Bauen",
+              "l": "das Bauen",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "ermöglichen",
+              "l": "ermöglichen",
+              "g": "enable"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            "."
+          ],
+          "en": "Building Minister Verena Hubertz (SPD) said at the Housing Industry Day in Berlin that construction costs have to be brought down; this will be the focus in the coming year. The \"Bau-Turbo\", which is meant to speed up permits, and the \"Gebäudetyp E\", which is meant to allow simpler and cheaper building, are supposed to help."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viel Prozent lag der Neubau im September unter dem Vorjahreswert?",
+          "q_en": "By how many percent was new construction below the previous year's figure in September?",
+          "options": [
+            "14,8 Prozent",
+            "19,9 Prozent",
+            "8,4 Prozent"
+          ],
+          "options_en": [
+            "14.8 percent",
+            "19.9 percent",
+            "8.4 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Womit erklärt das Statistische Bundesamt den Rückgang auch?",
+          "q_en": "How does the Federal Statistical Office also explain the decline?",
+          "options": [
+            "Mit einem Streik am Bau",
+            "Mit neuen Umweltregeln",
+            "Mit der ungewöhnlich hohen Zahl an Genehmigungen im Vorjahresmonat"
+          ],
+          "options_en": [
+            "With a strike in construction",
+            "With new environmental rules",
+            "With the unusually high number of permits in the same month last year"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was erwartet das ifo-Institut für 2027 und 2028?",
+          "q_en": "What does the ifo Institute expect for 2027 and 2028?",
+          "options": [
+            "Weniger als 200.000 fertige Wohnungen pro Jahr",
+            "Mehr als 320.000 fertige Wohnungen pro Jahr",
+            "Keine Veränderung gegenüber 2026"
+          ],
+          "options_en": [
+            "Fewer than 200,000 completed homes per year",
+            "More than 320,000 completed homes per year",
+            "No change compared with 2026"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll der „Bau-Turbo“ bewirken?",
+          "q_en": "What is the \"Bau-Turbo\" meant to achieve?",
+          "options": [
+            "Zinsen senken",
+            "Baumaterial verbilligen",
+            "Genehmigungen beschleunigen"
+          ],
+          "options_en": [
+            "Lower interest rates",
+            "Make building material cheaper",
+            "Speed up permits"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

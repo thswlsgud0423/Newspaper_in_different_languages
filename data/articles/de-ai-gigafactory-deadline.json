@@ -1,0 +1,3767 @@
+{
+  "id": "de-ai-gigafactory-deadline",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "EU delays AI gigafactory tender deadline again; Telekom still undecided",
+  "sources": [
+    {
+      "name": "datacenter-insider.de",
+      "url": "https://www.datacenter-insider.de/eu-ki-gigafactories-angebotsfrist-verlaengert-2026-a-a497422daa6e295186fea7f2208aedb9/"
+    },
+    {
+      "name": "Börsen-Zeitung",
+      "url": "https://www.boersen-zeitung.de/unternehmen-branchen/telekom-bastelt-an-ausbau-der-ki-rechenkapazitaet"
+    },
+    {
+      "name": "borncity.com",
+      "url": "https://borncity.com/news/telekom-ki-fabrik-tucherpark-verdoppelt-auf-20-megawatt/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          " ",
+          {
+            "w": "wartet",
+            "l": "warten",
+            "g": "is waiting"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "(warten auf = wait for)"
+          },
+          " ",
+          {
+            "w": "Angebote",
+            "l": "das Angebot",
+            "g": "bids",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "KI-Fabriken",
+            "l": "die KI-Fabrik",
+            "g": "AI factories",
+            "n": "plural"
+          }
+        ],
+        "en": "The EU is waiting for bids for AI factories"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Computer-Fabriken",
+              "l": "die Computer-Fabrik",
+              "g": "computer factories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "bauen",
+              "l": "bauen",
+              "g": "build"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "(man nennt = they are called)"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "KI-Gigafactorys",
+              "l": "die KI-Gigafactory",
+              "g": "AI gigafactories",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3rd"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ". ",
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30th"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            "."
+          ],
+          "en": "The EU wants to build big computer factories for artificial intelligence. They are called AI gigafactories. Companies can make bids. The deadline was 3 December. Now it is 30 December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "technischen",
+              "l": "technisch",
+              "g": "technical"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "error"
+            },
+            ". ",
+            {
+              "w": "Alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "weg",
+              "l": "weg",
+              "g": "gone"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "anew"
+            },
+            " ",
+            {
+              "w": "schicken",
+              "l": "schicken",
+              "g": "send"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "moreover"
+            },
+            " ",
+            {
+              "w": "brauchen",
+              "l": "brauchen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            "."
+          ],
+          "en": "At the beginning of November there was a technical error. All bids were gone. The companies had to send them again. Also, the companies need more time."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "überlegt",
+              "l": "überlegen",
+              "g": "is thinking it over"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            ". ",
+            {
+              "w": "Ihr",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "Tim",
+              "l": "Tim",
+              "g": "Tim"
+            },
+            " ",
+            {
+              "w": "Höttges",
+              "l": "Höttges",
+              "g": "Höttges"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "entscheiden",
+              "l": "entscheiden",
+              "g": "decide"
+            },
+            " ",
+            {
+              "w": "wir",
+              "l": "wir",
+              "g": "we"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "schwierig",
+              "l": "schwierig",
+              "g": "difficult"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rechner",
+              "l": "der Rechner",
+              "g": "computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "frei",
+              "l": "frei",
+              "g": "free"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "halten",
+              "g": "keep"
+            },
+            "."
+          ],
+          "en": "The Telekom is also still thinking. Its boss Tim Höttges says: we will decide in December. The rules are difficult for the Telekom. It is supposed to keep 60 percent of the computers free for the state."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie ist die neue Frist?",
+          "q_en": "What is the new deadline?",
+          "options": [
+            "3. Dezember",
+            "30. Dezember",
+            "4. Februar"
+          ],
+          "options_en": [
+            "3 December",
+            "30 December",
+            "4 February"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was passierte Anfang November?",
+          "q_en": "What happened at the beginning of November?",
+          "options": [
+            "Ein Streik",
+            "Ein Brand",
+            "Ein technischer Fehler"
+          ],
+          "options_en": [
+            "A strike",
+            "A fire",
+            "A technical error"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wann entscheidet die Telekom?",
+          "q_en": "When does the Telekom decide?",
+          "options": [
+            "Im Dezember",
+            "Im Februar",
+            "Gar nicht"
+          ],
+          "options_en": [
+            "In December",
+            "In February",
+            "Not at all"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "KI-Gigafactorys",
+            "l": "die KI-Gigafactory",
+            "g": "AI gigafactories",
+            "n": "plural"
+          },
+          ": ",
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          " ",
+          {
+            "w": "verschiebt",
+            "l": "verschieben",
+            "g": "postpones"
+          },
+          " ",
+          {
+            "w": "Frist",
+            "l": "die Frist",
+            "g": "deadline"
+          },
+          " ",
+          {
+            "w": "erneut",
+            "l": "erneut",
+            "g": "again"
+          },
+          ", ",
+          {
+            "w": "Telekom",
+            "l": "die Telekom",
+            "g": "Telekom (Deutsche Telekom)"
+          },
+          " ",
+          {
+            "w": "zögert",
+            "l": "zögern",
+            "g": "hesitates"
+          }
+        ],
+        "en": "AI gigafactories: EU postpones deadline again, Telekom hesitates"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Einrichtung",
+              "l": "die EU-Einrichtung",
+              "g": "EU body"
+            },
+            " ",
+            {
+              "w": "EuroHPC",
+              "l": "EuroHPC",
+              "g": "EuroHPC (EU supercomputing body)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "KI-Gigafactorys",
+              "l": "die KI-Gigafactory",
+              "g": "AI gigafactories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erneut",
+              "l": "erneut",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "verlängert",
+              "l": "verlängern",
+              "g": "extended"
+            },
+            ". ",
+            {
+              "w": "Statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3rd"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30th"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "abgeben",
+              "l": "abgeben",
+              "g": "submit"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "dritte",
+              "l": "dritt",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Verschiebung",
+              "l": "die Verschiebung",
+              "g": "postponement"
+            },
+            "; ",
+            {
+              "w": "ursprünglich",
+              "l": "ursprünglich",
+              "g": "originally"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "enden",
+              "l": "enden",
+              "g": "end"
+            },
+            "."
+          ],
+          "en": "The EU body EuroHPC has extended the deadline for bids for the large AI gigafactories again. Instead of 3 December, companies can now submit their bids until 30 December. It is already the third postponement; originally the deadline was to end on 12 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "facilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "in total"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "Auftragsvolumen",
+              "l": "das Auftragsvolumen",
+              "g": "contract volume"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "mittelgroßen",
+              "l": "mittelgroß",
+              "g": "medium-sized"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "facilities",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ", ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4th"
+            },
+            ". ",
+            {
+              "w": "Februar",
+              "l": "der Februar",
+              "g": "February"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Phase",
+              "l": "die Phase",
+              "g": "phase"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "200",
+              "l": "200",
+              "g": "200"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "beisteuern",
+              "l": "beisteuern",
+              "g": "contribute"
+            },
+            "."
+          ],
+          "en": "Up to three large facilities with a contract volume of around six billion euros in total are planned. For the medium-sized facilities, up to four with four billion euros, 4 February 2027 still applies. In the first phase the EU wants to contribute up to 200 million euros per project."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "technischer",
+              "l": "technisch",
+              "g": "technical"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "error"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Einreichungssystem",
+              "l": "das Einreichungssystem",
+              "g": "submission system"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "(dafür sorgen = see to it)"
+            },
+            " ",
+            {
+              "w": "gesorgt",
+              "l": "sorgen",
+              "g": "(dafür sorgen = cause)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ungültig",
+              "l": "ungültig",
+              "g": "invalid"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "became"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Links",
+              "l": "der Link",
+              "g": "links",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(noch einmal = once again)"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "(part of noch einmal)"
+            },
+            " ",
+            {
+              "w": "hochladen",
+              "l": "hochladen",
+              "g": "upload"
+            },
+            "."
+          ],
+          "en": "At the beginning of November a technical error in the submission system had caused all bids to become invalid. The bidders had to upload them again via new links."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Deutsche",
+              "l": "Deutsche",
+              "g": "Deutsche (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "entschieden",
+              "l": "entscheiden",
+              "g": "decided"
+            },
+            ". ",
+            {
+              "w": "Konzernchef",
+              "l": "der Konzernchef",
+              "g": "group CEO"
+            },
+            " ",
+            {
+              "w": "Tim",
+              "l": "Tim",
+              "g": "Tim"
+            },
+            " ",
+            {
+              "w": "Höttges",
+              "l": "Höttges",
+              "g": "Höttges"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "9",
+              "l": "9",
+              "g": "9th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "München",
+              "l": "München",
+              "g": "Munich"
+            },
+            ", ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "falle",
+              "l": "fallen",
+              "g": "falls (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entscheidung",
+              "l": "die Entscheidung",
+              "g": "decision"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Auslastung",
+              "l": "die Auslastung",
+              "g": "utilisation"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "sicher",
+              "l": "sicher",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "öffentlichen",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Sektor",
+              "l": "der Sektor",
+              "g": "sector"
+            },
+            " ",
+            {
+              "w": "reserviert",
+              "l": "reservieren",
+              "g": "reserved"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are meant to"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "gerade",
+              "l": "gerade",
+              "g": "just"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "KI-Fabrik",
+              "l": "die KI-Fabrik",
+              "g": "AI factory"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "München",
+              "l": "München",
+              "g": "Munich"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ausgebaut",
+              "l": "ausbauen",
+              "g": "expanded"
+            },
+            "."
+          ],
+          "en": "Deutsche Telekom has not yet decided either. Group CEO Tim Höttges said in Munich on 9 November that the decision would be made in December. He criticises that only a utilisation of 10 to 15 percent is certain and that 60 percent of the capacity is to be reserved for the public sector. Telekom has just expanded its AI factory in Munich for just under 250 million euros."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bis wann können Firmen Angebote für die großen Anlagen abgeben?",
+          "q_en": "Until when can companies submit bids for the large facilities?",
+          "options": [
+            "Bis zum 3. Dezember",
+            "Bis zum 30. Dezember",
+            "Bis zum 4. Februar 2027"
+          ],
+          "options_en": [
+            "Until 3 December",
+            "Until 30 December",
+            "Until 4 February 2027"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele große Anlagen sind geplant?",
+          "q_en": "How many large facilities are planned?",
+          "options": [
+            "Bis zu drei",
+            "Bis zu vier",
+            "Bis zu sieben"
+          ],
+          "options_en": [
+            "Up to three",
+            "Up to four",
+            "Up to seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was geschah Anfang November?",
+          "q_en": "What happened at the beginning of November?",
+          "options": [
+            "Die Telekom zog ihr Angebot zurück.",
+            "Die EU erhöhte das Budget.",
+            "Ein technischer Fehler machte alle Angebote ungültig."
+          ],
+          "options_en": [
+            "Telekom withdrew its bid.",
+            "The EU increased the budget.",
+            "A technical error made all bids invalid."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was kritisiert Tim Höttges?",
+          "q_en": "What does Tim Höttges criticise?",
+          "options": [
+            "Die Preise für Strom",
+            "Die Vorgaben, etwa die Reservierung von 60 Prozent für den öffentlichen Sektor",
+            "Die Standorte in Bayern"
+          ],
+          "options_en": [
+            "The electricity prices",
+            "The requirements, such as reserving 60 percent for the public sector",
+            "The locations in Bavaria"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Dritte",
+            "l": "dritt",
+            "g": "Third"
+          },
+          " ",
+          {
+            "w": "Fristverlängerung",
+            "l": "die Fristverlängerung",
+            "g": "deadline extension"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "KI-Gigafactorys",
+            "l": "die KI-Gigafactory",
+            "g": "AI gigafactories",
+            "n": "plural"
+          },
+          ": ",
+          {
+            "w": "Telekom",
+            "l": "die Telekom",
+            "g": "Telekom (Deutsche Telekom)"
+          },
+          " ",
+          {
+            "w": "ringt",
+            "l": "ringen",
+            "g": "wrestles"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "den",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Vorgaben",
+            "l": "die Vorgabe",
+            "g": "requirements",
+            "n": "plural"
+          }
+        ],
+        "en": "Third deadline extension for AI gigafactories: Telekom wrestles with the requirements"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Initiative",
+              "l": "die EU-Initiative",
+              "g": "EU initiative"
+            },
+            " ",
+            {
+              "w": "EuroHPC",
+              "l": "EuroHPC",
+              "g": "EuroHPC (EU supercomputing body)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "KI-Gigafactorys",
+              "l": "die KI-Gigafactory",
+              "g": "AI gigafactories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3rd"
+            },
+            ". ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30th"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ", ",
+            {
+              "w": "17",
+              "l": "17",
+              "g": "17"
+            },
+            " ",
+            {
+              "w": "Uhr",
+              "l": "die Uhr",
+              "g": "o'clock"
+            },
+            ", ",
+            {
+              "w": "verschoben",
+              "l": "verschieben",
+              "g": "postponed"
+            },
+            ". ",
+            {
+              "w": "Begründet",
+              "l": "begründen",
+              "g": "justified"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "by this"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Rückfragen",
+              "l": "die Rückfrage",
+              "g": "queries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benötigen",
+              "l": "benötigen",
+              "g": "need"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "dritte",
+              "l": "dritt",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Verschiebung",
+              "l": "die Verschiebung",
+              "g": "postponement"
+            },
+            ": ",
+            {
+              "w": "Ursprünglich",
+              "l": "ursprünglich",
+              "g": "Originally"
+            },
+            " ",
+            {
+              "w": "sollten",
+              "l": "sollen",
+              "g": "were supposed to"
+            },
+            " ",
+            {
+              "w": "beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Lose",
+              "l": "das Los",
+              "g": "lots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            "."
+          ],
+          "en": "On 25 November the EU initiative EuroHPC postponed the deadline for bids for the large AI gigafactories from 3 to 30 December, 5 p.m. The reason given was that bidders need more time for bids and queries. It is already the third postponement: originally both lots were to close on 12 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Los",
+              "l": "das Los",
+              "g": "lot"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Großanlagen",
+              "l": "die Großanlage",
+              "g": "large facilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "umfasst",
+              "l": "umfassen",
+              "g": "comprises"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "facilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vertragsvolumen",
+              "l": "das Vertragsvolumen",
+              "g": "contract volume"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Phase",
+              "l": "die Phase",
+              "g": "phase"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "200",
+              "l": "200",
+              "g": "200"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "je",
+              "l": "je",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "beisteuern",
+              "l": "beisteuern",
+              "g": "contribute"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "zweiten",
+              "l": "zweit",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "Phase",
+              "l": "die Phase",
+              "g": "phase"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "800",
+              "l": "800",
+              "g": "800"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            ", ",
+            {
+              "w": "abhängig",
+              "l": "abhängig",
+              "g": "depending"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "(abhängig von = dependent on)"
+            },
+            " ",
+            {
+              "w": "nächsten",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "EU-Haushalt",
+              "l": "der EU-Haushalt",
+              "g": "EU budget"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Los",
+              "l": "das Los",
+              "g": "lot"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zu = up to)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "mittelgroßen",
+              "l": "mittelgroß",
+              "g": "medium-sized"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "facilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4th"
+            },
+            ". ",
+            {
+              "w": "Februar",
+              "l": "der Februar",
+              "g": "February"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "maßgeblich",
+              "l": "maßgeblich",
+              "g": "decisive"
+            },
+            "."
+          ],
+          "en": "The lot for the large facilities comprises up to three facilities with a contract volume of about six billion euros. In the first phase the EU wants to contribute up to 200 million euros per project, in a second phase up to 800 million, depending on the next EU budget from 2028. For the lot with up to four medium-sized facilities and four billion euros, 4 February 2027 remains decisive."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "(für ... sorgen = cause)"
+            },
+            " ",
+            {
+              "w": "Verwirrung",
+              "l": "die Verwirrung",
+              "g": "confusion"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "technischer",
+              "l": "technisch",
+              "g": "technical"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "error"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Einreichungssystem",
+              "l": "das Einreichungssystem",
+              "g": "submission system"
+            },
+            " ",
+            {
+              "w": "gesorgt",
+              "l": "sorgen",
+              "g": "caused"
+            },
+            ": ",
+            {
+              "w": "Sämtliche",
+              "l": "sämtlich",
+              "g": "All"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "eingereichten",
+              "l": "einreichen",
+              "g": "submitted"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Entwürfe",
+              "l": "der Entwurf",
+              "g": "drafts",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "ungültig",
+              "l": "ungültig",
+              "g": "invalid"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Links",
+              "l": "der Link",
+              "g": "links",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Förderportal",
+              "l": "das Förderportal",
+              "g": "funding portal"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "erneut",
+              "l": "erneut",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "hochgeladen",
+              "l": "hochladen",
+              "g": "uploaded"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ". ",
+            {
+              "w": "Unterdessen",
+              "l": "unterdessen",
+              "g": "meanwhile"
+            },
+            " ",
+            {
+              "w": "formieren",
+              "l": "formieren",
+              "g": "are forming"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Konsortien",
+              "l": "das Konsortium",
+              "g": "consortia",
+              "n": "plural"
+            },
+            "; ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "gründeten",
+              "l": "gründen",
+              "g": "founded"
+            },
+            " ",
+            {
+              "w": "Nokia",
+              "l": "Nokia",
+              "g": "Nokia"
+            },
+            ", ",
+            {
+              "w": "Nscale",
+              "l": "Nscale",
+              "g": "Nscale"
+            },
+            ", ",
+            {
+              "w": "Skeleton",
+              "l": "Skeleton",
+              "g": "Skeleton"
+            },
+            " ",
+            {
+              "w": "Technologies",
+              "l": "Technologies",
+              "g": "Technologies"
+            },
+            ", ",
+            {
+              "w": "Telia",
+              "l": "Telia",
+              "g": "Telia"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Verda",
+              "l": "Verda",
+              "g": "Verda"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " „",
+            {
+              "w": "AI",
+              "l": "die AI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "Gigafactory",
+              "l": "die Gigafactory",
+              "g": "gigafactory"
+            },
+            " ",
+            {
+              "w": "Northern",
+              "l": "Northern",
+              "g": "Northern"
+            },
+            "“ ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "möglichen",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "Standorten",
+              "l": "der Standort",
+              "g": "sites",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Finnland",
+              "l": "Finnland",
+              "g": "Finland"
+            },
+            ", ",
+            {
+              "w": "Estland",
+              "l": "Estland",
+              "g": "Estonia"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Lettland",
+              "l": "Lettland",
+              "g": "Latvia"
+            },
+            "."
+          ],
+          "en": "At the beginning of November a technical error in the submission system had caused confusion: all bids already submitted, including drafts, became invalid and had to be uploaded again via new links in the EU funding portal. Meanwhile consortia are forming; for example, Nokia, Nscale, Skeleton Technologies, Telia and Verda founded the “AI Gigafactory Northern” on 16 November, with possible sites in Finland, Estonia and Latvia."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "galten",
+              "l": "gelten",
+              "g": "were considered"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Deutsche",
+              "l": "Deutsche",
+              "g": "Deutsche (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            ", ",
+            {
+              "w": "Schwarz",
+              "l": "Schwarz",
+              "g": "Schwarz"
+            },
+            " ",
+            {
+              "w": "Digits",
+              "l": "Digits",
+              "g": "Digits"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "Ionos",
+              "l": "Ionos",
+              "g": "Ionos"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Hochtief",
+              "l": "Hochtief",
+              "g": "Hochtief"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "mögliche",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidders",
+              "n": "plural"
+            },
+            "; ",
+            {
+              "w": "wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "tatsächlich",
+              "l": "tatsächlich",
+              "g": "actually"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "bid"
+            },
+            " ",
+            {
+              "w": "abgibt",
+              "l": "abgeben",
+              "g": "submits"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "öffentlich",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            ". ",
+            {
+              "w": "Telekom-Chef",
+              "l": "der Telekom-Chef",
+              "g": "Telekom boss"
+            },
+            " ",
+            {
+              "w": "Tim",
+              "l": "Tim",
+              "g": "Tim"
+            },
+            " ",
+            {
+              "w": "Höttges",
+              "l": "Höttges",
+              "g": "Höttges"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "9",
+              "l": "9",
+              "g": "9th"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "München",
+              "l": "München",
+              "g": "Munich"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entscheidung",
+              "l": "die Entscheidung",
+              "g": "decision"
+            },
+            " ",
+            {
+              "w": "falle",
+              "l": "fallen",
+              "g": "would be made (reported speech)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "monierte",
+              "l": "monieren",
+              "g": "complained"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "öffentlichen",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Sektor",
+              "l": "der Sektor",
+              "g": "sector"
+            },
+            " ",
+            {
+              "w": "reserviert",
+              "l": "reservieren",
+              "g": "reserved"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "garantierte",
+              "l": "garantiert",
+              "g": "guaranteed"
+            },
+            " ",
+            {
+              "w": "Abnahme",
+              "l": "die Abnahme",
+              "g": "purchase"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "ihm",
+              "l": "er",
+              "g": "him"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "Auslastung",
+              "l": "die Auslastung",
+              "g": "utilisation"
+            },
+            " ",
+            {
+              "w": "sichere",
+              "l": "sichern",
+              "g": "secures (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "erschwere",
+              "l": "erschweren",
+              "g": "makes harder (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Finanzierung",
+              "l": "die Finanzierung",
+              "g": "financing"
+            },
+            "."
+          ],
+          "en": "From Germany, Deutsche Telekom, Schwarz Digits and Ionos with Hochtief were considered possible bidders in August; who actually submits a bid is not public. Telekom boss Tim Höttges said in Munich on 9 November that the decision would be made in December. He complained that 60 percent of the capacity must be reserved for the public sector and that the guaranteed purchase secures, according to him, only 10 to 15 percent utilisation. This makes financing harder."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Telekom",
+              "l": "die Telekom",
+              "g": "Telekom (Deutsche Telekom)"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            " ",
+            {
+              "w": "brauche",
+              "l": "brauchen",
+              "g": "needs (reported speech)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Gigafactory",
+              "l": "die Gigafactory",
+              "g": "gigafactory"
+            },
+            " ",
+            {
+              "w": "zwingend",
+              "l": "zwingend",
+              "g": "necessarily"
+            },
+            ", ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "indeed"
+            },
+            ", ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "says"
+            },
+            " ",
+            {
+              "w": "Höttges",
+              "l": "Höttges",
+              "g": "Höttges"
+            },
+            "; ",
+            {
+              "w": "käme",
+              "l": "kommen",
+              "g": "came (subjunctive)"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            ", ",
+            {
+              "w": "würde",
+              "l": "werden",
+              "g": "would"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "gebaut",
+              "l": "bauen",
+              "g": "built"
+            },
+            ". ",
+            {
+              "w": "Zuvor",
+              "l": "zuvor",
+              "g": "Previously"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "KI-Fabrik",
+              "l": "die KI-Fabrik",
+              "g": "AI factory"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Münchner",
+              "l": "Münchner",
+              "g": "Munich"
+            },
+            " ",
+            {
+              "w": "Tucherpark",
+              "l": "der Tucherpark",
+              "g": "Tucherpark (Munich site)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "verdoppelt",
+              "l": "verdoppeln",
+              "g": "doubled"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach Angaben = according to)"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Digitalminister",
+              "l": "der Digitalminister",
+              "g": "digital minister"
+            },
+            " ",
+            {
+              "w": "Karsten",
+              "l": "Karsten",
+              "g": "Karsten"
+            },
+            " ",
+            {
+              "w": "Wildberger",
+              "l": "Wildberger",
+              "g": "Wildberger"
+            },
+            " ",
+            {
+              "w": "nahezu",
+              "l": "nahezu",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "ausgebucht",
+              "l": "ausgebucht",
+              "g": "fully booked"
+            },
+            "."
+          ],
+          "en": "Telekom itself does not necessarily need a gigafactory, but Germany does, said Höttges; if it came, it would be built in Bavaria. Previously the group had doubled its AI factory in Munich’s Tucherpark to 20 megawatts with just under 250 million euros. According to Digital Minister Karsten Wildberger it is almost fully booked."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Auf welches Datum wurde die Frist für die Großanlagen verschoben?",
+          "q_en": "To what date was the deadline for the large facilities postponed?",
+          "options": [
+            "Auf den 4. Februar 2027",
+            "Auf den 30. Dezember",
+            "Auf den 12. November"
+          ],
+          "options_en": [
+            "To 4 February 2027",
+            "To 30 December",
+            "To 12 November"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viel will die EU in der ersten Phase je Projekt beisteuern?",
+          "q_en": "How much does the EU want to contribute per project in the first phase?",
+          "options": [
+            "Bis zu 800 Millionen Euro",
+            "Bis zu sechs Milliarden Euro",
+            "Bis zu 200 Millionen Euro"
+          ],
+          "options_en": [
+            "Up to 800 million euros",
+            "Up to six billion euros",
+            "Up to 200 million euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was geschah Anfang November im Einreichungssystem?",
+          "q_en": "What happened in the submission system at the beginning of November?",
+          "options": [
+            "Alle Angebote wurden wegen eines technischen Fehlers ungültig.",
+            "Die EU strich die mittelgroßen Anlagen.",
+            "Die Telekom zog sich zurück."
+          ],
+          "options_en": [
+            "All bids became invalid because of a technical error.",
+            "The EU scrapped the medium-sized facilities.",
+            "Telekom withdrew."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum zögert die Telekom laut Höttges?",
+          "q_en": "According to Höttges, why is Telekom hesitating?",
+          "options": [
+            "Weil sie in Bayern keinen Strom findet",
+            "Weil die Vorgaben die Finanzierung erschweren",
+            "Weil der Digitalminister abgelehnt hat"
+          ],
+          "options_en": [
+            "Because it cannot find electricity in Bavaria",
+            "Because the requirements make financing harder",
+            "Because the digital minister said no"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,11 +1,61 @@
 [
  {
+  "id": "de-supermarket-cooling-hacks",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Hackers sabotage supermarket cooling systems across Europe",
+  "sources": [
+   "heise online",
+   "inFranken.de (dpa)",
+   "Logistik Heute (dpa)"
+  ],
+  "titles": {
+   "A2": "Hacker machen Kühlschränke in Supermärkten heiß",
+   "B1": "Hackerangriffe auf Supermärkte: Dobrindt schließt staatliche Täter nicht aus",
+   "B2": "Angriffe auf Supermarkt-Kühlanlagen: Dobrindt spricht von einer „Schattenfront“"
+  },
+  "teaser": "Hacker haben Supermärkte in Europa angegriffen. Sie haben die Kühlgeräte heiß gemacht. Das ist über das Internet passiert.",
+  "size": {
+   "A2": 80,
+   "B1": 151,
+   "B2": 215
+  }
+ },
+ {
+  "id": "ja-gasoline-subsidy-cut",
+  "lang": "ja",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "Government starts phasing out the gasoline subsidy",
+  "sources": [
+   "NHK",
+   "共同通信",
+   "nippon.com"
+  ],
+  "titles": {
+   "A2": "ガソリンの補助が少なくなります",
+   "B1": "ガソリン補助金の縮小が始まる",
+   "B2": "ガソリン補助金の縮小が始まる、12月中に基準価格175円へ"
+  },
+  "teaser": "国は、ガソリンの値段を安くするために、お金を出しています。12月3日から、このお金が少なくなります。",
+  "size": {
+   "A2": 192,
+   "B1": 331,
+   "B2": 459
+  }
+ },
+ {
   "id": "ja-soai-nobel-chemistry",
   "lang": "ja",
   "date": "2026-12-03",
   "topic": "science",
   "title_en": "Nobel chemistry laureate Soai leaves for the prize ceremony in Sweden",
-  "source": "NHK News Web",
+  "sources": [
+   "NHK News Web",
+   "共同通信 (Yahoo!ニュース)",
+   "テレビ朝日系(ANN)"
+  ],
   "titles": {
    "A2": "硤合さん、ノーベル賞のためスウェーデンへ",
    "B1": "ノーベル化学賞の硤合さん、授賞式のためスウェーデンへ出発",
@@ -24,7 +74,11 @@
   "date": "2026-12-03",
   "topic": "science",
   "title_en": "Korean aurora camera ROKITS shows its first year of space images",
-  "source": "Daum News (aurora observation report)",
+  "sources": [
+   "Herald Business (via Daum)",
+   "Newsis",
+   "iNews24"
+  ],
   "titles": {
    "A2": "우주에서 찍은 오로라 사진",
    "B1": "한국 오로라 카메라 1년 관측 결과 공개",
@@ -38,12 +92,39 @@
   }
  },
  {
+  "id": "ko-babymonster-tour-expand",
+  "lang": "ko",
+  "date": "2026-12-03",
+  "topic": "culture",
+  "title_en": "Babymonster expands its world tour to Latin America and Europe for the first time",
+  "sources": [
+   "The Korea Herald",
+   "Korea JoongAng Daily",
+   "Sports Kyunghyang"
+  ],
+  "titles": {
+   "A2": "베이비몬스터가 유럽에서도 공연합니다",
+   "B1": "베이비몬스터, 월드투어에 유럽과 라틴아메리카 추가",
+   "B2": "베이비몬스터, 월드투어 26개 도시로 확대, 유럽·중남미 첫 단독 공연"
+  },
+  "teaser": "베이비몬스터는 한국의 걸그룹입니다. 멤버는 일곱 명입니다. 지금 두 번째 월드투어를 하고 있습니다.",
+  "size": {
+   "A2": 41,
+   "B1": 94,
+   "B2": 104
+  }
+ },
+ {
   "id": "ko-climate-ministry-budget",
   "lang": "ko",
   "date": "2026-12-03",
   "topic": "environment",
   "title_en": "Climate ministry budget for next year is set, with more electric-vehicle subsidies",
-  "source": "Yonhap News via Daum",
+  "sources": [
+   "Yonhap News (via Daum)",
+   "Bridge Economy",
+   "Money Today"
+  ],
   "titles": {
    "A2": "전기차를 더 많이 지원합니다",
    "B1": "기후부 내년 예산 25조원 확정",
@@ -62,7 +143,11 @@
   "date": "2026-12-03",
   "topic": "economy",
   "title_en": "New rules tighten oversight of cross-border crypto transfers",
-  "source": "The Korea Herald",
+  "sources": [
+   "The Korea Herald",
+   "Newsis",
+   "Herald Business"
+  ],
   "titles": {
    "A2": "가상자산 해외 송금 더 엄격해져요",
    "B1": "해외 가상자산 송금 감시 강화",
@@ -81,7 +166,11 @@
   "date": "2026-12-03",
   "topic": "world",
   "title_en": "Kim Jong-un heads home after first state visit to China",
-  "source": "The Korea Herald",
+  "sources": [
+   "The Korea Herald",
+   "Maeil Business (via Daum)",
+   "SBS (via Daum)"
+  ],
   "titles": {
    "A2": "김정은이 중국을 방문했어요",
    "B1": "김정은 위원장 중국 국빈 방문",
@@ -95,12 +184,39 @@
   }
  },
  {
+  "id": "de-buffett-dies",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "Investor legend Warren Buffett dies aged 96",
+  "sources": [
+   "ZDFheute",
+   "SRF",
+   "ORF"
+  ],
+  "titles": {
+   "A2": "Warren Buffett ist tot",
+   "B1": "Investorenlegende Warren Buffett mit 96 Jahren gestorben",
+   "B2": "Das Orakel von Omaha ist tot: Warren Buffett stirbt mit 96"
+  },
+  "teaser": "Warren Buffett ist gestorben. Er war 96 Jahre alt. Das hat seine Firma Berkshire Hathaway mitgeteilt.",
+  "size": {
+   "A2": 80,
+   "B1": 155,
+   "B2": 236
+  }
+ },
+ {
   "id": "de-eu-nudifier-ban",
   "lang": "de",
   "date": "2026-12-02",
   "topic": "politics",
   "title_en": "EU bans AI apps that create fake nude images",
-  "source": "zdfheute.de",
+  "sources": [
+   "zdfheute.de",
+   "European Commission",
+   "heise online"
+  ],
   "titles": {
    "A2": "Die EU verbietet Nacktbild-Apps",
    "B1": "EU verbietet KI-Programme für Nacktbilder",
@@ -114,12 +230,59 @@
   }
  },
  {
+  "id": "de-exchange-servers-bsi",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "BSI: about 60 percent of self-hosted Exchange servers in Germany are insecure",
+  "sources": [
+   "heise online",
+   "BornCity"
+  ],
+  "titles": {
+   "A2": "Viele Mail-Server sind unsicher",
+   "B1": "BSI: Viele Exchange-Server in Deutschland sind unsicher",
+   "B2": "BSI: Rund 60 Prozent der selbst betriebenen Exchange-Server gelten als unsicher"
+  },
+  "teaser": "Viele Firmen in Deutschland nutzen alte E-Mail-Server von Microsoft. Die Server heißen Exchange. Das BSI hat nun neue Zahlen genannt. Das BSI ist die Behörde für IT-Sicherheit.",
+  "size": {
+   "A2": 97,
+   "B1": 151,
+   "B2": 233
+  }
+ },
+ {
+  "id": "de-frankfurt-dortmund-cup",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "sport",
+  "title_en": "Frankfurt knock league leaders Dortmund out of the cup with 5-2",
+  "sources": [
+   "t-online",
+   "ORF Sport"
+  ],
+  "titles": {
+   "A2": "Frankfurt schlägt Dortmund fünf zu zwei",
+   "B1": "Frankfurt wirft Tabellenführer Dortmund aus dem Pokal",
+   "B2": "Pokal-Spektakel in Frankfurt: Eintracht schickt Tabellenführer Dortmund nach Hause"
+  },
+  "teaser": "Am Mittwochabend hat Eintracht Frankfurt gegen Borussia Dortmund gespielt. Es war ein Spiel im DFB-Pokal. Frankfurt hat hoch gewonnen: fünf zu zwei.",
+  "size": {
+   "A2": 86,
+   "B1": 143,
+   "B2": 209
+  }
+ },
+ {
   "id": "de-fuel-price-cap",
   "lang": "de",
   "date": "2026-12-02",
   "topic": "politics",
   "title_en": "German cabinet approves fuel price cap",
-  "source": "zdfheute.de",
+  "sources": [
+   "zdfheute.de",
+   "t-online"
+  ],
   "titles": {
    "A2": "Der Spritpreisdeckel kommt",
    "B1": "Bundesregierung beschließt Spritpreisdeckel",
@@ -127,9 +290,9 @@
   },
   "teaser": "Die Regierung hat am Mittwoch einen Beschluss gefasst. Benzin und Diesel dürfen bald nicht mehr zu teuer sein. Das nennt man Spritpreisdeckel.",
   "size": {
-   "A2": 84,
-   "B1": 165,
-   "B2": 207
+   "A2": 86,
+   "B1": 167,
+   "B2": 210
   }
  },
  {
@@ -138,7 +301,11 @@
   "date": "2026-12-02",
   "topic": "world",
   "title_en": "Russian drone crashes near German embassy in Kyiv",
-  "source": "zdfheute.de",
+  "sources": [
+   "zdfheute.de",
+   "Ukrinform",
+   "RTÉ"
+  ],
   "titles": {
    "A2": "Russische Drohne nahe deutscher Botschaft in Kiew",
    "B1": "Drohne stürzt nahe deutscher Botschaft in Kiew ab",
@@ -157,7 +324,11 @@
   "date": "2026-12-02",
   "topic": "sport",
   "title_en": "Leipzig win nine-goal cup thriller in Leverkusen",
-  "source": "ZDFheute",
+  "sources": [
+   "ZDFheute",
+   "Bundesliga.com",
+   "beIN SPORTS"
+  ],
   "titles": {
    "A2": "Leipzig gewinnt ein verrücktes Spiel",
    "B1": "Neun Tore: Leipzig setzt sich in Leverkusen durch",
@@ -171,12 +342,83 @@
   }
  },
  {
+  "id": "de-openai-dots-germany",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "OpenAI launches personal AI agents \"dots\" in Germany",
+  "sources": [
+   "heise online",
+   "i6eal",
+   "Trending Topics"
+  ],
+  "titles": {
+   "A2": "Neue KI-Helfer für ChatGPT-Nutzer",
+   "B1": "OpenAI startet persönliche KI-Agenten in Deutschland",
+   "B2": "OpenAI bringt „dots“ nach Deutschland: KI-Agenten, die dauerhaft für ihre Nutzer arbeiten"
+  },
+  "teaser": "Die Firma OpenAI hat neue Helfer für ChatGPT. Sie heißen „dots“. Ein Dot ist ein persönlicher KI-Agent. Er arbeitet im Internet für seinen Nutzer, auch wenn der Nutzer nicht da ist.",
+  "size": {
+   "A2": 113,
+   "B1": 167,
+   "B2": 299
+  }
+ },
+ {
+  "id": "de-saxony-anhalt-siegmund-vote",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "politics",
+  "title_en": "AfD's Siegmund seeks to become Saxony-Anhalt premier, three votes short",
+  "sources": [
+   "t-online",
+   "ZDFheute"
+  ],
+  "titles": {
+   "A2": "Ein AfD-Politiker will Ministerpräsident werden",
+   "B1": "Siegmund will erster AfD-Ministerpräsident werden – es fehlen drei Stimmen",
+   "B2": "Erster AfD-Regierungschef? Siegmund stellt sich in Magdeburg zur Wahl"
+  },
+  "teaser": "Im September war in Sachsen-Anhalt eine Wahl. Die AfD hat sie gewonnen. Das ist eine große Neuigkeit.",
+  "size": {
+   "A2": 90,
+   "B1": 151,
+   "B2": 193
+  }
+ },
+ {
+  "id": "de-swiss-corona-wave",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "society",
+  "title_en": "Swiss Covid wave tops last season's peak as flu wave looms",
+  "sources": [
+   "SRF",
+   "nau.ch (Keystone-SDA)"
+  ],
+  "titles": {
+   "A2": "Mehr Corona-Fälle in der Schweiz",
+   "B1": "Corona-Welle in der Schweiz übertrifft den Höchststand des Vorjahres",
+   "B2": "Corona-Welle übertrifft Vorjahreshöhepunkt, Grippewelle steht bevor"
+  },
+  "teaser": "In der Schweiz gibt es im Moment viele Corona-Fälle. Es sind mehr als in der schlimmsten Woche des letzten Winters. Das hat das Bundesamt für Gesundheit mitgeteilt.",
+  "size": {
+   "A2": 82,
+   "B1": 143,
+   "B2": 233
+  }
+ },
+ {
   "id": "ja-childbirth-free-draft",
   "lang": "ja",
   "date": "2026-12-02",
   "topic": "society",
   "title_en": "Health ministry panel drafts issues for free childbirth, with a uniform national base price",
-  "source": "NHK",
+  "sources": [
+   "NHK",
+   "日本経済新聞",
+   "東京新聞(こどもとおとな)"
+  ],
   "titles": {
    "A2": "出産の費用を無料にする話",
    "B1": "出産無償化へ論点素案、基本単価は全国一律で",
@@ -190,12 +432,39 @@
   }
  },
  {
+  "id": "ja-fns-kayosai",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "culture",
+  "title_en": "FNS Kayosai: a comedian crashes JO1's stage and Chiikawa appears",
+  "sources": [
+   "スポニチアネックス",
+   "ENCOUNT",
+   "ENCOUNT"
+  ],
+  "titles": {
+   "A2": "FNS歌謡祭にちいかわも登場",
+   "B1": "FNS歌謡祭、お笑い芸人の飛び入りで盛り上がる",
+   "B2": "FNS歌謡祭、岡村隆史さんの飛び入りとちいかわの登場が話題に"
+  },
+  "teaser": "12月2日の夜、フジテレビで「FNS歌謡祭」の第1夜がありました。司会は相葉雅紀さんです。たくさんの歌手が歌いました。",
+  "size": {
+   "A2": 241,
+   "B1": 400,
+   "B2": 531
+  }
+ },
+ {
   "id": "ja-kim-visits-china",
   "lang": "ja",
   "date": "2026-12-02",
   "topic": "world",
   "title_en": "North Korea's Kim visits China as state guest and confirms unity with Xi",
-  "source": "NHK",
+  "sources": [
+   "NHK",
+   "東京新聞(共同通信)",
+   "時事通信"
+  ],
   "titles": {
    "A2": "キム総書記が中国へ",
    "B1": "キム総書記が国賓として訪中、習主席と会談",
@@ -209,12 +478,61 @@
   }
  },
  {
+  "id": "ja-luffy-death-penalty-sought",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "society",
+  "title_en": "Prosecutors seek the death penalty for the leader in the \"Luffy\" robbery case",
+  "sources": [
+   "NHK",
+   "TBS NEWS DIG"
+  ],
+  "titles": {
+   "A2": "「ルフィ」事件の裁判で死刑が求められました",
+   "B1": "「ルフィ」事件、リーダー格の被告に死刑を求刑",
+   "B2": "「ルフィ」広域強盗事件、リーダー格の被告に検察が死刑を求刑"
+  },
+  "teaser": "12月2日、東京の裁判所で裁判がありました。「ルフィ」と名乗る人たちの強盗事件の裁判です。",
+  "size": {
+   "A2": 176,
+   "B1": 330,
+   "B2": 507
+  }
+ },
+ {
+  "id": "ja-mlb-lockout",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "sport",
+  "title_en": "MLB begins a lockout over a salary cap; Ohtani shows a limited-edition watch",
+  "sources": [
+   "サンケイスポーツ",
+   "産経新聞",
+   "Full-Count"
+  ],
+  "titles": {
+   "A2": "大リーグでロックアウトが始まる",
+   "B1": "米大リーグ、ロックアウトに突入",
+   "B2": "米大リーグがロックアウトに突入、サラリーキャップ巡り労使が対立"
+  },
+  "teaser": "アメリカの大リーグで、「ロックアウト」が始まりました。12月2日のことです。選手と球団が、お金についての新しい約束を決められなかったからです。",
+  "size": {
+   "A2": 190,
+   "B1": 327,
+   "B2": 573
+  }
+ },
+ {
   "id": "ja-rengo-wage-demand",
   "lang": "ja",
   "date": "2026-12-02",
   "topic": "economy",
   "title_en": "Rengo to demand raises of 5% or more in next spring's wage talks",
-  "source": "NHK",
+  "sources": [
+   "NHK",
+   "時事通信 (nippon.com)",
+   "共同通信 (Yahoo!ニュース)"
+  ],
   "titles": {
    "A2": "連合の賃上げ方針",
    "B1": "連合、来年の春闘で「6%を中心に5%以上」の賃上げを求める",
@@ -228,12 +546,39 @@
   }
  },
  {
+  "id": "ja-shibetsu-scallops-butter",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "society",
+  "title_en": "Hokkaido town gives free scallops and butter to every household",
+  "sources": [
+   "NHK",
+   "HBCニュース北海道",
+   "MediaDogs"
+  ],
+  "titles": {
+   "A2": "町の全部の家にホタテとバター",
+   "B1": "標津町、全世帯にホタテとバターを無料で配付",
+   "B2": "物価高の中、北海道・標津町が全世帯にホタテとバターを無料配付"
+  },
+  "teaser": "北海道の標津町で、12月2日に、うれしい配りものがありました。町の全部の家に、ホタテとバターが無料で配られました。",
+  "size": {
+   "A2": 185,
+   "B1": 275,
+   "B2": 394
+  }
+ },
+ {
   "id": "ja-tsunoda-jiro-dies",
   "lang": "ja",
   "date": "2026-12-02",
   "topic": "culture",
   "title_en": "Horror manga pioneer Jiro Tsunoda dies at 90",
-  "source": "NHK News Web",
+  "sources": [
+   "NHK News Web",
+   "共同通信 (47NEWS)",
+   "東京スポーツ"
+  ],
   "titles": {
    "A2": "漫画家のつのだじろうさん、亡くなる",
    "B1": "漫画家のつのだじろうさんが、90歳で死去",
@@ -252,7 +597,12 @@
   "date": "2026-12-02",
   "topic": "politics",
   "title_en": "Rival parties agree on 2027 budget with new Future Fund",
-  "source": "The Korea Times",
+  "sources": [
+   "The Korea Times",
+   "Hankook Ilbo (via Daum)",
+   "The Kyunghyang Shinmun (via Daum)",
+   "Chosun Ilbo (via Daum)"
+  ],
   "titles": {
    "A2": "여야가 내년 예산에 합의했어요",
    "B1": "여야 내년 예산안 극적 합의",
@@ -260,9 +610,9 @@
   },
   "teaser": "2일 여야가 내년 예산안에 합의했습니다. 법이 정한 마감 몇 시간 전이었습니다.",
   "size": {
-   "A2": 43,
-   "B1": 88,
-   "B2": 106
+   "A2": 45,
+   "B1": 90,
+   "B2": 119
   }
  },
  {
@@ -271,7 +621,11 @@
   "date": "2026-12-02",
   "topic": "culture",
   "title_en": "Hanji, Korean traditional paper, is added to the UNESCO intangible heritage list",
-  "source": "Yonhap News via Daum",
+  "sources": [
+   "Yonhap News (via Daum)",
+   "MBN",
+   "Gyeongsang Ilbo"
+  ],
   "titles": {
    "A2": "한지가 유네스코에 올랐습니다",
    "B1": "한국의 전통 종이 한지 유네스코 유산에 올라",
@@ -285,12 +639,62 @@
   }
  },
  {
+  "id": "ko-jongbuse-resident-deduction",
+  "lang": "ko",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "National Assembly raises property holding tax deduction for owner-occupied single homes to 1.4 billion won",
+  "sources": [
+   "파이낸셜뉴스",
+   "미디어펜",
+   "시사매거진"
+  ],
+  "titles": {
+   "A2": "종부세 법이 바뀌었어요",
+   "B1": "종부세 개정안 국회 통과, 실거주 1주택 공제 14억으로",
+   "B2": "실거주 1주택 종부세 공제 14억으로 상향, 국회 본회의 통과"
+  },
+  "teaser": "12월 2일에 국회가 종부세 법을 바꿨습니다. 종부세는 비싼 집을 가진 사람이 내는 세금입니다. 집이 한 채여도 아주 비싸면 세금을 냅니다.",
+  "size": {
+   "A2": 81,
+   "B1": 159,
+   "B2": 221
+  }
+ },
+ {
+  "id": "ko-ku-ja-wook-fa-lockout",
+  "lang": "ko",
+  "date": "2026-12-02",
+  "topic": "sport",
+  "title_en": "Samsung stars Koo Ja-wook and Won Tae-in likely to stay in Korea after MLB lockout",
+  "sources": [
+   "머니투데이",
+   "엑스포츠뉴스",
+   "스타뉴스"
+  ],
+  "titles": {
+   "A2": "구자욱과 원태인, 한국에 남아요",
+   "B1": "삼성의 두 스타, 미국행 막히자 한국 잔류 가능성 커졌다",
+   "B2": "직장폐쇄에 미국행 막힌 구자욱과 원태인, 국내 FA 쟁탈전 예고"
+  },
+  "teaser": "구자욱 선수와 원태인 선수는 삼성 라이온즈의 스타입니다. 두 선수는 올해 팀의 우승을 도왔습니다. 지금 두 사람은 FA입니다. FA는 어느 팀과도 계약할 수 있는 선수입니다.",
+  "size": {
+   "A2": 92,
+   "B1": 160,
+   "B2": 220
+  }
+ },
+ {
   "id": "de-berlinale-dafoe-jury",
   "lang": "de",
   "date": "2026-12-01",
   "topic": "culture",
   "title_en": "Willem Dafoe to chair the Berlinale 2027 jury",
-  "source": "ZDFheute",
+  "sources": [
+   "ZDFheute",
+   "Berlinale (press release)",
+   "Yahoo Entertainment"
+  ],
   "titles": {
    "A2": "Willem Dafoe kommt zur Berlinale",
    "B1": "Willem Dafoe leitet 2027 die Jury der Berlinale",
@@ -309,7 +713,10 @@
   "date": "2026-12-01",
   "topic": "society",
   "title_en": "Survey: children from poorer families are lonelier more often",
-  "source": "ZDFheute (dpa)",
+  "sources": [
+   "ZDFheute (dpa)",
+   "Rhein-Zeitung (dpa)"
+  ],
   "titles": {
    "A2": "Arme Kinder sind öfter einsam",
    "B1": "Umfrage: Kinder aus armen Familien sind öfter einsam",
@@ -328,7 +735,11 @@
   "date": "2026-12-01",
   "topic": "economy",
   "title_en": "Ford to end car production in Cologne by mid-2028",
-  "source": "zdfheute.de",
+  "sources": [
+   "zdfheute.de",
+   "t-online",
+   "Der Standard"
+  ],
   "titles": {
    "A2": "Ford schließt die Autofabrik in Köln",
    "B1": "Ford beendet Autoproduktion in Köln",
@@ -347,7 +758,11 @@
   "date": "2026-12-01",
   "topic": "sport",
   "title_en": "An Se-young heads to the season-ending World Tour Finals with a 71-1 record",
-  "source": "Star News Korea",
+  "sources": [
+   "Star News Korea",
+   "Xports News",
+   "The Kyunghyang Shinmun"
+  ],
   "titles": {
    "A2": "안세영의 마지막 대회",
    "B1": "안세영 시즌 마지막 대회에서 12승째 도전",
@@ -361,12 +776,81 @@
   }
  },
  {
+  "id": "de-bequem-schuh-insolvency",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "Thuringian shoe chain Bequem-Schuh enters insolvency proceedings",
+  "sources": [
+   "t-online",
+   "Hersfelder Zeitung"
+  ],
+  "titles": {
+   "A2": "Schuhkette Bequem-Schuh ist pleite",
+   "B1": "Schuhkette Bequem-Schuh: Insolvenzverfahren eröffnet",
+   "B2": "Insolvenzverfahren bei Bequem-Schuh eröffnet: Stationärer Schuhhandel unter Druck"
+  },
+  "teaser": "Eine Schuhkette aus Thüringen ist pleite. Sie heißt Bequem-Schuh. Das Gericht hat am 27. November das Verfahren eröffnet.",
+  "size": {
+   "A2": 89,
+   "B1": 150,
+   "B2": 190
+  }
+ },
+ {
+  "id": "de-dax-november-slump",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "DAX ends November lower after mid-month record",
+  "sources": [
+   "t-online (dpa-AFX)",
+   "web.de"
+  ],
+  "titles": {
+   "A2": "Der Dax wird im November schwächer",
+   "B1": "Dax beendet November mit Verlust",
+   "B2": "Dax verabschiedet sich schwach aus dem November"
+  },
+  "teaser": "Der Dax ist der wichtigste Aktienindex in Deutschland. Im November ging er erst hoch und dann wieder runter. Mitte des Monats war er so hoch wie noch nie. Er lag bei etwa 27.000 Punkten.",
+  "size": {
+   "A2": 113,
+   "B1": 175,
+   "B2": 230
+  }
+ },
+ {
+  "id": "de-digital-omnibus-letter",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Coalition warns against weakening data protection in the EU Digital Omnibus",
+  "sources": [
+   "heise online",
+   "netzpolitik.org"
+  ],
+  "titles": {
+   "A2": "Streit um Datenschutz und KI in Europa",
+   "B1": "Bündnis warnt vor Abbau von Datenschutz im Digitalen Omnibus",
+   "B2": "Digitaler Omnibus: Breites Bündnis warnt vor Aufweichung des Datenschutzes"
+  },
+  "teaser": "Die EU will einige Regeln einfacher machen. Das Paket heißt „Digitaler Omnibus“. Es geht auch um den Datenschutz und um künstliche Intelligenz (KI).",
+  "size": {
+   "A2": 89,
+   "B1": 162,
+   "B2": 260
+  }
+ },
+ {
   "id": "de-inflation-november",
   "lang": "de",
   "date": "2026-11-30",
   "topic": "economy",
   "title_en": "German inflation falls to 2.6 percent in November",
-  "source": "zdfheute.de",
+  "sources": [
+   "zdfheute.de",
+   "Statistisches Bundesamt (Destatis)"
+  ],
   "titles": {
    "A2": "Die Preise steigen langsamer",
    "B1": "Inflation sinkt im November auf 2,6 Prozent",
@@ -380,12 +864,38 @@
   }
  },
  {
+  "id": "de-supplier-job-cuts",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "Car suppliers cut jobs and move investment abroad, VDA survey finds",
+  "sources": [
+   "aktiencheck.de",
+   "produktion.de"
+  ],
+  "titles": {
+   "A2": "Autozulieferer streichen Stellen",
+   "B1": "Autozulieferer: Mehr als jede zweite Firma baut Stellen ab",
+   "B2": "VDA-Umfrage: Zulieferer bauen Stellen ab und verlagern Investitionen"
+  },
+  "teaser": "Die Autoindustrie hat Probleme. Der Verband VDA hat 125 Firmen gefragt. Mehr als die Hälfte der Firmen baut Stellen in Deutschland ab.",
+  "size": {
+   "A2": 79,
+   "B1": 173,
+   "B2": 239
+  }
+ },
+ {
   "id": "ko-csat-cheating-ban",
   "lang": "ko",
   "date": "2026-11-30",
   "topic": "society",
   "title_en": "Assembly panel backs 10-year exam ban for CSAT cheaters",
-  "source": "The Korea Times (Yonhap)",
+  "sources": [
+   "The Korea Times (Yonhap)",
+   "Chosun Biz",
+   "Gyeongsang Ilbo"
+  ],
   "titles": {
    "A2": "수능 부정행위 10년 응시 금지",
    "B1": "수능 부정행위자 응시 제한 10년으로 늘린다",
@@ -399,12 +909,287 @@
   }
  },
  {
+  "id": "de-heino-erika",
+  "lang": "de",
+  "date": "2026-11-29",
+  "topic": "culture",
+  "title_en": "Heino's new \"Erika\" song: YouTube blocks the video, the song tops the charts",
+  "sources": [
+   "Promiflash",
+   "Berliner Kurier",
+   "t-online"
+  ],
+  "titles": {
+   "A2": "Heino und das Lied „Erika“",
+   "B1": "Heinos „Erika“: YouTube sperrt das Video – das Lied stürmt die Charts",
+   "B2": "Streit um Heinos „Erika“: YouTube sperrt das Video – das Lied erobert die iTunes-Charts"
+  },
+  "teaser": "Der Sänger Heino ist 87 Jahre alt. Er ist in Deutschland sehr bekannt. Er hat ein altes Lied neu gesungen. Es heißt „Erika“.",
+  "size": {
+   "A2": 85,
+   "B1": 141,
+   "B2": 232
+  }
+ },
+ {
+  "id": "de-labour-market-november",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "economy",
+  "title_en": "German unemployment falls slightly in November, but no revival",
+  "sources": [
+   "zdfheute.de",
+   "t-online",
+   "Bundesagentur für Arbeit"
+  ],
+  "titles": {
+   "A2": "Weniger Arbeitslose, aber keine Besserung",
+   "B1": "Arbeitsmarkt: Herbstbelebung ohne neuen Schwung",
+   "B2": "Arbeitsmarkt bleibt trotz leichter Konjunkturerholung schwach"
+  },
+  "teaser": "Im November waren in Deutschland 2,936 Millionen Menschen arbeitslos. Das sind 19.000 weniger als im Oktober. Das hat die Bundesagentur für Arbeit am Freitag mitgeteilt.",
+  "size": {
+   "A2": 89,
+   "B1": 137,
+   "B2": 186
+  }
+ },
+ {
+  "id": "de-sap-github-incident",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "SAP investigates IT incident on GitHub",
+  "sources": [
+   "heise online",
+   "Handelsblatt"
+  ],
+  "titles": {
+   "A2": "SAP meldet einen IT-Vorfall",
+   "B1": "SAP meldet Sicherheitsvorfall bei Entwicklerplattform GitHub",
+   "B2": "Verdächtige Aktivitäten auf GitHub: SAP untersucht IT-Vorfall"
+  },
+  "teaser": "SAP ist eine große deutsche Software-Firma. Sie sitzt in Walldorf. Die Firma hat einen IT-Vorfall gemeldet.",
+  "size": {
+   "A2": 72,
+   "B1": 147,
+   "B2": 183
+  }
+ },
+ {
+  "id": "ko-longshot-billboard-200",
+  "lang": "ko",
+  "date": "2026-11-26",
+  "topic": "culture",
+  "title_en": "Rookie group Longshot enters the Billboard 200, first result of a Kakao Entertainment and AMG project",
+  "sources": [
+   "Hankyung",
+   "Sports Kyunghyang",
+   "Xportsnews"
+  ],
+  "titles": {
+   "A2": "롱샷이 미국 차트에 올랐습니다",
+   "B1": "데뷔 1년도 안 된 롱샷, 빌보드 200 진입",
+   "B2": "데뷔 1년 안 된 롱샷, 빌보드 200 진입, 카카오엔터·AMG 협업 첫 성과"
+  },
+  "teaser": "롱샷은 한국의 남자 아이돌 그룹입니다. 멤버는 네 명입니다. 올해 1월에 데뷔했습니다.",
+  "size": {
+   "A2": 48,
+   "B1": 99,
+   "B2": 134
+  }
+ },
+ {
+  "id": "de-ai-gigafactory-deadline",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "EU delays AI gigafactory tender deadline again; Telekom still undecided",
+  "sources": [
+   "datacenter-insider.de",
+   "Börsen-Zeitung",
+   "borncity.com"
+  ],
+  "titles": {
+   "A2": "Die EU wartet auf Angebote für KI-Fabriken",
+   "B1": "KI-Gigafactorys: EU verschiebt Frist erneut, Telekom zögert",
+   "B2": "Dritte Fristverlängerung für KI-Gigafactorys: Telekom ringt mit den Vorgaben"
+  },
+  "teaser": "Die EU will große Computer-Fabriken für Künstliche Intelligenz bauen. Man nennt sie KI-Gigafactorys. Firmen können Angebote machen. Die Frist war der 3. Dezember. Jetzt ist sie der 30. Dezember.",
+  "size": {
+   "A2": 84,
+   "B1": 175,
+   "B2": 293
+  }
+ },
+ {
+  "id": "de-gdp-third-quarter",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "German economy grows only 0.1 percent in the third quarter",
+  "sources": [
+   "Statistisches Bundesamt (Destatis)",
+   "Börsen-Zeitung",
+   "DATEV"
+  ],
+  "titles": {
+   "A2": "Die Wirtschaft wächst kaum",
+   "B1": "Deutsche Wirtschaft wächst im Sommer nur um 0,1 Prozent",
+   "B2": "Wirtschaftswachstum verliert im Sommer an Dynamik: Exporte und Investitionen schwächeln"
+  },
+  "teaser": "Die deutsche Wirtschaft wächst nur noch ein bisschen. Von Juli bis September stieg die Wirtschaftsleistung um 0,1 Prozent. Das ist sehr wenig.",
+  "size": {
+   "A2": 83,
+   "B1": 161,
+   "B2": 250
+  }
+ },
+ {
+  "id": "de-us-tariff-proposal",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "US proposes new tariffs on EU goods, Brussels protests",
+  "sources": [
+   "Handelsblatt (dpa)",
+   "Euronews"
+  ],
+  "titles": {
+   "A2": "USA planen neue Zölle für Europa",
+   "B1": "USA wollen neue Zölle auf EU-Waren",
+   "B2": "Zollstreit: USA drohen der EU mit zusätzlichen Abgaben"
+  },
+  "teaser": "Die USA wollen neue Zölle auf Waren aus Europa. Ein Zoll ist eine Steuer auf Waren aus dem Ausland. Die US-Regierung nennt eine Zahl: 15 Prozent. Heute zahlen die meisten Waren aus der EU 10 Prozent.",
+  "size": {
+   "A2": 113,
+   "B1": 170,
+   "B2": 247
+  }
+ },
+ {
+  "id": "de-anker-philips-charger-ban",
+  "lang": "de",
+  "date": "2026-11-24",
+  "topic": "science",
+  "title_en": "Court bans sale of many Anker wireless chargers after Philips patent win",
+  "sources": [
+   "heise online",
+   "appgefahren.de"
+  ],
+  "titles": {
+   "A2": "Anker darf Ladegeräte nicht mehr verkaufen",
+   "B1": "Patentstreit: Anker darf viele kabellose Ladegeräte nicht mehr verkaufen",
+   "B2": "UPC-Urteil im Philips-Streit: Verkaufsverbot für kabellose Anker-Ladegeräte"
+  },
+  "teaser": "Ein Gericht in München hat entschieden: Die Firma Anker darf viele kabellose Ladegeräte nicht mehr verkaufen. Das Verbot gilt auch in Deutschland.",
+  "size": {
+   "A2": 96,
+   "B1": 165,
+   "B2": 239
+  }
+ },
+ {
+  "id": "de-ifo-business-climate",
+  "lang": "de",
+  "date": "2026-11-24",
+  "topic": "economy",
+  "title_en": "Ifo business climate rises to highest level since spring 2023",
+  "sources": [
+   "Handelsblatt",
+   "t-online"
+  ],
+  "titles": {
+   "A2": "Die Stimmung in den Firmen wird besser",
+   "B1": "Ifo-Geschäftsklima steigt auf höchsten Stand seit 2023",
+   "B2": "Ifo-Index erreicht Höchststand seit Frühjahr 2023, Industrie bremst"
+  },
+  "teaser": "Das Ifo-Institut fragt jeden Monat etwa 9.000 Firmen. Es will wissen: Wie läuft das Geschäft? Am Dienstag gab es neue Zahlen.",
+  "size": {
+   "A2": 80,
+   "B1": 163,
+   "B2": 260
+  }
+ },
+ {
+  "id": "de-vw-wage-talks",
+  "lang": "de",
+  "date": "2026-11-24",
+  "topic": "economy",
+  "title_en": "Volkswagen wage talks open with hard demands",
+  "sources": [
+   "Börsen-Zeitung",
+   "WEB.DE (auto motor und sport)"
+  ],
+  "titles": {
+   "A2": "Streit bei VW um Geld und Arbeitszeit",
+   "B1": "VW-Tarifrunde beginnt mit harten Forderungen",
+   "B2": "Auftakt der VW-Tarifrunde: Konzern fordert Nullrunden, IG Metall fünf Prozent"
+  },
+  "teaser": "Bei Volkswagen gibt es Streit. Die Firma will Geld sparen. Die Gewerkschaft IG Metall will mehr Lohn. Am 24. November haben beide Seiten in Emden gesprochen.",
+  "size": {
+   "A2": 96,
+   "B1": 136,
+   "B2": 206
+  }
+ },
+ {
+  "id": "ko-txt-perfect-storm",
+  "lang": "ko",
+  "date": "2026-11-24",
+  "topic": "culture",
+  "title_en": "TXT's mini album Perfect Storm sells over 1.7 million copies in its first week",
+  "sources": [
+   "Star News Korea",
+   "The Kyunghyang Shinmun",
+   "The Korea Daily"
+  ],
+  "titles": {
+   "A2": "투모로우바이투게더의 새 앨범이 많이 팔렸습니다",
+   "B1": "투모로우바이투게더, 퍼펙트 스톰으로 첫 주 172만 장",
+   "B2": "투모로우바이투게더, 8개 앨범 연속 첫 주 밀리언셀러 달성"
+  },
+  "teaser": "투모로우바이투게더는 한국의 남자 그룹입니다. 이 그룹은 11월 16일에 새 앨범을 냈습니다. 앨범 이름은 퍼펙트 스톰입니다. 제목곡은 엔젤 바이트입니다.",
+  "size": {
+   "A2": 62,
+   "B1": 92,
+   "B2": 124
+  }
+ },
+ {
+  "id": "ko-ateez-billboard-no1",
+  "lang": "ko",
+  "date": "2026-11-23",
+  "topic": "culture",
+  "title_en": "ATEEZ tops the Billboard 200 for the fourth time",
+  "sources": [
+   "The Herald Business (Herald Corp)",
+   "Soompi",
+   "The Kyunghyang Shinmun"
+  ],
+  "titles": {
+   "A2": "에이티즈, 미국 앨범 차트 1위",
+   "B1": "에이티즈, 빌보드 200에서 네 번째 1위",
+   "B2": "에이티즈, 빌보드 200 통산 네 번째 1위, 올해만 두 번째"
+  },
+  "teaser": "에이티즈는 한국의 남자 아이돌 그룹입니다. 이 그룹이 새 앨범을 냈습니다. 앨범 이름은 골든 아워 파트 6입니다.",
+  "size": {
+   "A2": 72,
+   "B1": 110,
+   "B2": 151
+  }
+ },
+ {
   "id": "ja-sumo-onosato-kyushu",
   "lang": "ja",
   "date": "2026-11-22",
   "topic": "sport",
   "title_en": "Yokozuna Onosato wins the Kyushu sumo tournament in a playoff",
-  "source": "NHK News Web",
+  "sources": [
+   "NHK News Web",
+   "北國新聞",
+   "中日スポーツ"
+  ],
   "titles": {
    "A2": "九州場所、横綱の大の里が優勝",
    "B1": "横綱の大の里、優勝決定戦を制して九州場所V",
@@ -418,12 +1203,128 @@
   }
  },
  {
+  "id": "de-eu-digital-levy",
+  "lang": "de",
+  "date": "2026-11-21",
+  "topic": "science",
+  "title_en": "EU Council president proposes 3 percent digital levy on big tech",
+  "sources": [
+   "netzpolitik.org",
+   "echo24.de"
+  ],
+  "titles": {
+   "A2": "Die EU plant eine Steuer für Internet-Firmen",
+   "B1": "EU-Ratspräsident schlägt Digitalsteuer für Tech-Konzerne vor",
+   "B2": "Costas Kompromiss: Eine EU-Digitalabgabe soll den Haushalt mitfinanzieren"
+  },
+  "teaser": "Die EU braucht Geld für ihren Haushalt. Ein Politiker hat eine Idee: Große Internet-Firmen sollen eine neue Steuer zahlen. Der Politiker heißt António Costa und leitet die Treffen der EU-Staaten.",
+  "size": {
+   "A2": 88,
+   "B1": 169,
+   "B2": 258
+  }
+ },
+ {
+  "id": "ko-mama-awards-osaka",
+  "lang": "ko",
+  "date": "2026-11-21",
+  "topic": "culture",
+  "title_en": "BTS wins two grand prizes at the 2026 MAMA Awards in Osaka",
+  "sources": [
+   "The Herald Business (Herald Corp)",
+   "Bandwagon Asia",
+   "TenAsia (Korea)"
+  ],
+  "titles": {
+   "A2": "방탄소년단, 마마 시상식에서 큰 상",
+   "B1": "마마 어워즈, 방탄소년단 대상 두 개 차지",
+   "B2": "마마 대상 2개 품은 방탄소년단, 엔하이픈은 팬스 초이스"
+  },
+  "teaser": "마마 어워즈는 한국 가수들의 큰 시상식입니다. 올해는 일본 오사카에서 열렸습니다. 11월 20일과 21일, 이틀 동안 했습니다.",
+  "size": {
+   "A2": 63,
+   "B1": 96,
+   "B2": 124
+  }
+ },
+ {
+  "id": "de-d-you-wallet",
+  "lang": "de",
+  "date": "2026-11-20",
+  "topic": "science",
+  "title_en": "Germany's digital ID wallet \"D-You\" to launch on 2 January",
+  "sources": [
+   "heise online",
+   "Handelsblatt",
+   "netzpolitik.org"
+  ],
+  "titles": {
+   "A2": "Der digitale Ausweis kommt im Januar",
+   "B1": "Digitale Brieftasche „D-You“ soll am 2. Januar starten",
+   "B2": "Digitale Identität: „D-You“-Wallet soll am 2. Januar starten"
+  },
+  "teaser": "Bald gibt es eine neue App für das Handy. Sie heißt D-You. In der App kann man seinen Ausweis speichern. So kann man sich im Internet leicht ausweisen.",
+  "size": {
+   "A2": 97,
+   "B1": 176,
+   "B2": 227
+  }
+ },
+ {
+  "id": "de-bsi-cyber-report",
+  "lang": "de",
+  "date": "2026-11-19",
+  "topic": "science",
+  "title_en": "BSI warns: cyber threat level \"tense to critical\" because of AI",
+  "sources": [
+   "zdfheute.de",
+   "web.de"
+  ],
+  "titles": {
+   "A2": "Das Internet wird gefährlicher",
+   "B1": "BSI: Cyber-Lage in Deutschland „angespannt bis kritisch“",
+   "B2": "Lagebericht: BSI stuft Cyber-Bedrohung wegen KI hoch"
+  },
+  "teaser": "Das BSI ist eine Behörde in Deutschland. Sie schützt Computer und Netze. Am 19. November hat sie einen Bericht gezeigt. Die Lage ist jetzt „angespannt bis kritisch“. Das ist schlechter als im Jahr davor.",
+  "size": {
+   "A2": 115,
+   "B1": 177,
+   "B2": 241
+  }
+ },
+ {
+  "id": "de-building-permits-september",
+  "lang": "de",
+  "date": "2026-11-18",
+  "topic": "economy",
+  "title_en": "Housing permits fall in September, but remain up for the year",
+  "sources": [
+   "Statistisches Bundesamt (Destatis)",
+   "Stuttgarter Zeitung (dpa)"
+  ],
+  "titles": {
+   "A2": "Weniger neue Wohnungen genehmigt",
+   "B1": "Baugenehmigungen für Wohnungen sinken im September",
+   "B2": "Baugenehmigungen brechen im September ein – im Jahresverlauf aber im Plus"
+  },
+  "teaser": "Im September hat Deutschland weniger neue Wohnungen genehmigt. Es waren 20.800 Wohnungen. Das sind fast 15 Prozent weniger als vor einem Jahr.",
+  "size": {
+   "A2": 86,
+   "B1": 150,
+   "B2": 251
+  }
+ },
+ {
   "id": "ja-japan-climate-initiative-cop31",
   "lang": "ja",
   "date": "2026-11-17",
   "topic": "environment",
   "title_en": "Japan unveils its 2026 climate initiative at COP31",
-  "source": "Ministry of the Environment (Japan)",
+  "sources": [
+   "Ministry of the Environment (Japan)",
+   "ESG Journal",
+   "Sustainable Japan"
+  ],
   "titles": {
    "A2": "日本の気候変動、新しい計画",
    "B1": "環境省、COP31で気候変動対策の新しい計画を発表",
@@ -442,7 +1343,11 @@
   "date": "2026-11-15",
   "topic": "environment",
   "title_en": "Coral study: El Niño has become much stronger",
-  "source": "ZDFheute",
+  "sources": [
+   "ZDFheute",
+   "SRF Meteo",
+   "Scientific American"
+  ],
   "titles": {
    "A2": "El Niño wird stärker",
    "B1": "Studie: Der Klimawandel macht El Niño stärker",
@@ -461,7 +1366,11 @@
   "date": "2026-11-13",
   "topic": "politics",
   "title_en": "Government to provide 52 billion yen for Kumamoto quake reconstruction fund",
-  "source": "NHK",
+  "sources": [
+   "NHK",
+   "熊本日日新聞",
+   "首相官邸"
+  ],
   "titles": {
    "A2": "熊本の復興にお金",
    "B1": "熊本地震の復興基金、国が520億円を措置方針",
@@ -472,6 +1381,28 @@
    "A2": 151,
    "B1": 244,
    "B2": 380
+  }
+ },
+ {
+  "id": "de-grid-fee-subsidy",
+  "lang": "de",
+  "date": "2026-11-12",
+  "topic": "economy",
+  "title_en": "Bundestag cuts federal subsidy for power grid fees for 2027 to 2029",
+  "sources": [
+   "NWB Experten-Blog",
+   "netz-trends.de"
+  ],
+  "titles": {
+   "A2": "Weniger Staatsgeld für die Stromleitungen",
+   "B1": "Weniger Staatsgeld für die Stromnetze: Netzentgelte steigen 2027",
+   "B2": "Netzzuschuss sinkt um 15 Prozent: Übertragungsentgelte steigen 2027 trotz Bundeshilfe"
+  },
+  "teaser": "Strom braucht große Leitungen. Die Leitungen kosten viel Geld. Der Staat hilft mit Geld, damit Strom nicht zu teuer wird.",
+  "size": {
+   "A2": 77,
+   "B1": 183,
+   "B2": 238
   }
  }
 ]
