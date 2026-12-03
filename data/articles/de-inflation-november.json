@@ -1,2907 +1,2913 @@
 {
- "id": "de-inflation-november",
- "lang": "de",
- "date": "2026-11-30",
- "topic": "economy",
- "title_en": "German inflation falls to 2.6 percent in November",
- "source": {
-  "name": "zdfheute.de",
-  "url": "https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Die",
-      "l": "die",
-      "g": "the"
-     },
-     " ",
-     {
-      "w": "Preise",
-      "l": "der Preis",
-      "g": "prices",
-      "n": "plural"
-     },
-     " ",
-     {
-      "w": "steigen",
-      "l": "steigen",
-      "g": "rise"
-     },
-     " ",
-     {
-      "w": "langsamer",
-      "l": "langsam",
-      "g": "more slowly"
-     }
-    ],
-    "en": "Prices are rising more slowly"
-   },
-   "paragraphs": [
+  "id": "de-inflation-november",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "German inflation falls to 2.6 percent in November",
+  "sources": [
     {
-     "tokens": [
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Preise",
-       "l": "der Preis",
-       "g": "prices",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "steigen",
-       "l": "steigen",
-       "g": "rise"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "still"
-      },
-      ",",
-      " ",
-      {
-       "w": "aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "langsamer",
-       "l": "langsam",
-       "g": "more slowly"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "November",
-       "l": "der November",
-       "g": "November"
-      },
-      " ",
-      {
-       "w": "waren",
-       "l": "sein",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "2,6",
-       "l": "2,6",
-       "g": "2.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "höher",
-       "l": "hoch",
-       "g": "higher"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "ago"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      " ",
-      {
-       "w": "waren",
-       "l": "sein",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "2,8",
-       "l": "2,8",
-       "g": "2.8"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      "."
-     ],
-     "en": "Prices in Germany are still rising, but more slowly. In November they were 2.6 percent higher than a year ago. In October it was 2.8 percent."
+      "name": "zdfheute.de",
+      "url": "https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html"
     },
     {
-     "tokens": [
-      {
-       "w": "Energie",
-       "l": "die Energie",
-       "g": "energy"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "weiterhin",
-       "l": "weiterhin",
-       "g": "still"
-      },
-      " ",
-      {
-       "w": "viel",
-       "l": "viel",
-       "g": "a lot"
-      },
-      " ",
-      {
-       "w": "teurer",
-       "l": "teuer",
-       "g": "more expensive"
-      },
-      ".",
-      " ",
-      {
-       "w": "Aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "Benzin",
-       "l": "das Benzin",
-       "g": "petrol"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Diesel",
-       "l": "der Diesel",
-       "g": "diesel"
-      },
-      " ",
-      {
-       "w": "sind",
-       "l": "sein",
-       "g": "are"
-      },
-      " ",
-      {
-       "w": "etwas",
-       "l": "etwas",
-       "g": "somewhat"
-      },
-      " ",
-      {
-       "w": "billiger",
-       "l": "billig",
-       "g": "cheaper"
-      },
-      " ",
-      {
-       "w": "geworden",
-       "l": "werden",
-       "g": "become"
-      },
-      ".",
-      " ",
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Tankrabatt",
-       "l": "der Tankrabatt",
-       "g": "fuel tax discount"
-      },
-      " ",
-      {
-       "w": "hilft",
-       "l": "helfen",
-       "g": "helps"
-      },
-      " ",
-      {
-       "w": "dabei",
-       "l": "dabei",
-       "g": "with that"
-      },
-      "."
-     ],
-     "en": "Energy is still much more expensive. But petrol and diesel have become somewhat cheaper. The fuel tax discount helps with that."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Essen",
-       "l": "das Essen",
-       "g": "food"
-      },
-      " ",
-      {
-       "w": "wird",
-       "l": "werden",
-       "g": "is getting"
-      },
-      " ",
-      {
-       "w": "dagegen",
-       "l": "dagegen",
-       "g": "on the other hand"
-      },
-      " ",
-      {
-       "w": "etwas",
-       "l": "etwas",
-       "g": "somewhat"
-      },
-      " ",
-      {
-       "w": "teurer",
-       "l": "teuer",
-       "g": "more expensive"
-      },
-      ".",
-      " ",
-      {
-       "w": "Kartoffeln",
-       "l": "die Kartoffel",
-       "g": "potatoes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "kosten",
-       "l": "kosten",
-       "g": "cost"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      ",",
-      " ",
-      {
-       "w": "denn",
-       "l": "denn",
-       "g": "because"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "gab",
-       "l": "geben",
-       "g": "(es gab) there was"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "kleine",
-       "l": "klein",
-       "g": "small"
-      },
-      " ",
-      {
-       "w": "Ernte",
-       "l": "die Ernte",
-       "g": "harvest"
-      },
-      ".",
-      " ",
-      {
-       "w": "Es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "lange",
-       "l": "lange",
-       "g": "for a long time"
-      },
-      " ",
-      {
-       "w": "trocken",
-       "l": "trocken",
-       "g": "dry"
-      },
-      "."
-     ],
-     "en": "Food, on the other hand, is getting somewhat more expensive. Potatoes cost more because there was a small harvest. It was dry for a long time."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Experten",
-       "l": "der Experte",
-       "g": "experts",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "sagen",
-       "l": "sagen",
-       "g": "say"
-      },
-      ":",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Preise",
-       "l": "der Preis",
-       "g": "prices",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "sinken",
-       "l": "sinken",
-       "g": "fall"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "schnell",
-       "l": "schnell",
-       "g": "quickly"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Januar",
-       "l": "der Januar",
-       "g": "January"
-      },
-      " ",
-      {
-       "w": "kann",
-       "l": "können",
-       "g": "can"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "(es gibt = there are)"
-      },
-      " ",
-      {
-       "w": "neue",
-       "l": "neu",
-       "g": "new"
-      },
-      " ",
-      {
-       "w": "Preissteigerungen",
-       "l": "die Preissteigerung",
-       "g": "price increases",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "geben",
-       "l": "geben",
-       "g": "(es gibt = there are)"
-      },
-      ",",
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "(zum Beispiel = for example)"
-      },
-      " ",
-      {
-       "w": "Beispiel",
-       "l": "das Beispiel",
-       "g": "(zum Beispiel = for example)"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Tabak",
-       "l": "der Tabak",
-       "g": "tobacco"
-      },
-      "."
-     ],
-     "en": "Experts say prices will not fall quickly. In January there may be new price increases, for example for tobacco."
+      "name": "Statistisches Bundesamt (Destatis)",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
     }
-   ],
-   "quiz": [
-    {
-     "q": "Wie hoch war die Inflation im November?",
-     "q_en": "How high was inflation in November?",
-     "options": [
-      "2,6 Prozent",
-      "2,8 Prozent",
-      "3,3 Prozent"
-     ],
-     "options_en": [
-      "2.6 percent",
-      "2.8 percent",
-      "3.3 percent"
-     ],
-     "answer": 0
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Preise",
+            "l": "der Preis",
+            "g": "prices",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "langsamer",
+            "l": "langsam",
+            "g": "more slowly"
+          }
+        ],
+        "en": "Prices are rising more slowly"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            ",",
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "langsamer",
+              "l": "langsam",
+              "g": "more slowly"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "2,8",
+              "l": "2,8",
+              "g": "2.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Prices in Germany are still rising, but more slowly. In November they were 2.6 percent higher than a year ago. In October it was 2.8 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Energie",
+              "l": "die Energie",
+              "g": "energy"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "Benzin",
+              "l": "das Benzin",
+              "g": "petrol"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Diesel",
+              "l": "der Diesel",
+              "g": "diesel"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "somewhat"
+            },
+            " ",
+            {
+              "w": "billiger",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "geworden",
+              "l": "werden",
+              "g": "become"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tankrabatt",
+              "l": "der Tankrabatt",
+              "g": "fuel tax discount"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "dabei",
+              "l": "dabei",
+              "g": "with that"
+            },
+            "."
+          ],
+          "en": "Energy is still much more expensive. But petrol and diesel have become somewhat cheaper. The fuel tax discount helps with that."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Essen",
+              "l": "das Essen",
+              "g": "food"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is getting"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "on the other hand"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "somewhat"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kartoffeln",
+              "l": "die Kartoffel",
+              "g": "potatoes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kosten",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ",",
+            " ",
+            {
+              "w": "denn",
+              "l": "denn",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab) there was"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "Ernte",
+              "l": "die Ernte",
+              "g": "harvest"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "lange",
+              "l": "lange",
+              "g": "for a long time"
+            },
+            " ",
+            {
+              "w": "trocken",
+              "l": "trocken",
+              "g": "dry"
+            },
+            "."
+          ],
+          "en": "Food, on the other hand, is getting somewhat more expensive. Potatoes cost more because there was a small harvest. It was dry for a long time."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Experten",
+              "l": "der Experte",
+              "g": "experts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "schnell",
+              "l": "schnell",
+              "g": "quickly"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there are)"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Preissteigerungen",
+              "l": "die Preissteigerung",
+              "g": "price increases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there are)"
+            },
+            ",",
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "(zum Beispiel = for example)"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Tabak",
+              "l": "der Tabak",
+              "g": "tobacco"
+            },
+            "."
+          ],
+          "en": "Experts say prices will not fall quickly. In January there may be new price increases, for example for tobacco."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch war die Inflation im November?",
+          "q_en": "How high was inflation in November?",
+          "options": [
+            "2,6 Prozent",
+            "2,8 Prozent",
+            "3,3 Prozent"
+          ],
+          "options_en": [
+            "2.6 percent",
+            "2.8 percent",
+            "3.3 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist etwas billiger geworden?",
+          "q_en": "What has become somewhat cheaper?",
+          "options": [
+            "Kartoffeln",
+            "Benzin und Diesel",
+            "Tabak"
+          ],
+          "options_en": [
+            "Potatoes",
+            "Petrol and diesel",
+            "Tobacco"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum kosten Kartoffeln mehr?",
+          "q_en": "Why do potatoes cost more?",
+          "options": [
+            "Es gab zu viele.",
+            "Sie kommen aus dem Ausland.",
+            "Es gab eine kleine Ernte."
+          ],
+          "options_en": [
+            "There were too many.",
+            "They come from abroad.",
+            "There was a small harvest."
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "Was ist etwas billiger geworden?",
-     "q_en": "What has become somewhat cheaper?",
-     "options": [
-      "Kartoffeln",
-      "Benzin und Diesel",
-      "Tabak"
-     ],
-     "options_en": [
-      "Potatoes",
-      "Petrol and diesel",
-      "Tobacco"
-     ],
-     "answer": 1
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Inflation",
+            "l": "die Inflation",
+            "g": "inflation"
+          },
+          " ",
+          {
+            "w": "sinkt",
+            "l": "sinken",
+            "g": "falls"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "November",
+            "l": "der November",
+            "g": "November"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "2,6",
+            "l": "2,6",
+            "g": "2.6"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          }
+        ],
+        "en": "Inflation falls to 2.6 percent in November"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "gewesen",
+              "l": "sein",
+              "g": "been"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahresmonat",
+              "l": "der Vorjahresmonat",
+              "g": "same month last year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Statistische",
+              "l": "statistisch",
+              "g": "statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "federal office"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Schätzung",
+              "l": "die Schätzung",
+              "g": "estimate"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mitteilen",
+              "g": "(part of mitteilen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inflationsrate",
+              "l": "die Inflationsrate",
+              "g": "inflation rate"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "2,8",
+              "l": "2,8",
+              "g": "2.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gelegen",
+              "l": "liegen",
+              "g": "stood"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "3,3",
+              "l": "3,3",
+              "g": "3.3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "In November prices in Germany were 2.6 percent higher than in the same month a year earlier. The Federal Statistical Office announced this on the basis of a first estimate. In October the inflation rate had still been 2.8 percent, in September 3.3 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Energie",
+              "l": "die Energie",
+              "g": "energy"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "wichtigste",
+              "l": "wichtig",
+              "g": "most important"
+            },
+            " ",
+            {
+              "w": "Preistreiber",
+              "l": "der Preistreiber",
+              "g": "price driver"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anstieg",
+              "l": "der Anstieg",
+              "g": "increase"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "schwächer",
+              "l": "schwach",
+              "g": "weaker"
+            },
+            ":",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sank",
+              "l": "sinken",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "12,7",
+              "l": "12,7",
+              "g": "12.7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "9,6",
+              "l": "9,6",
+              "g": "9.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Vor",
+              "l": "vor",
+              "g": "(vor allem) mainly"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "Kraftstoffe",
+              "l": "der Kraftstoff",
+              "g": "fuels",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "günstiger",
+              "l": "günstig",
+              "g": "cheaper"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tankrabatt",
+              "l": "der Tankrabatt",
+              "g": "fuel tax discount"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erklärung",
+              "l": "die Erklärung",
+              "g": "explanation"
+            },
+            "."
+          ],
+          "en": "Energy remains the most important price driver, but the increase became weaker: it fell from 12.7 percent in October to 9.6 percent. Fuels in particular became cheaper. The federal government's fuel tax discount is part of the explanation."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Lebensmittel",
+              "l": "das Lebensmittel",
+              "g": "food products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verteuerten",
+              "l": "verteuern",
+              "g": "became more expensive"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "on the other hand"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "more strongly"
+            },
+            ",",
+            " ",
+            {
+              "w": "nämlich",
+              "l": "nämlich",
+              "g": "namely"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,8",
+              "l": "0,8",
+              "g": "0.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "0,4",
+              "l": "0,4",
+              "g": "0.4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kartoffeln",
+              "l": "die Kartoffel",
+              "g": "potatoes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kosten",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ernte",
+              "l": "die Ernte",
+              "g": "harvest"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "Trockenheit",
+              "l": "die Trockenheit",
+              "g": "dryness"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "Anbaufläche",
+              "l": "die Anbaufläche",
+              "g": "planted area"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "kleiner",
+              "l": "klein",
+              "g": "smaller"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            "."
+          ],
+          "en": "Food, on the other hand, became more expensive faster, namely by 0.8 percent after 0.4 percent in October. Potatoes cost more because this year's harvest was almost a quarter smaller due to dry weather and less planted area."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Experten",
+              "l": "der Experte",
+              "g": "experts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erwarten",
+              "l": "erwarten",
+              "g": "expect"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "schnellen",
+              "l": "schnell",
+              "g": "quick"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tabaksteuer",
+              "l": "die Tabaksteuer",
+              "g": "tobacco tax"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuzahlungen",
+              "l": "die Zuzahlung",
+              "g": "co-payments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Gesundheitswesen",
+              "l": "das Gesundheitswesen",
+              "g": "healthcare"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ökonomin",
+              "l": "die Ökonomin",
+              "g": "economist"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KfW",
+              "l": "die KfW",
+              "g": "KfW development bank"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inflation",
+              "l": "die Inflation",
+              "g": "inflation"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Spielball",
+              "l": "der Spielball",
+              "g": "plaything"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energiepreise",
+              "l": "der Energiepreis",
+              "g": "energy prices",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Experts do not expect a quick decline. In January the tobacco tax and healthcare co-payments will rise. An economist at the KfW called inflation a plaything of energy prices."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch war die Inflationsrate im Oktober?",
+          "q_en": "How high was the inflation rate in October?",
+          "options": [
+            "2,6 Prozent",
+            "3,3 Prozent",
+            "2,8 Prozent"
+          ],
+          "options_en": [
+            "2.6 percent",
+            "3.3 percent",
+            "2.8 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was war der wichtigste Preistreiber?",
+          "q_en": "What was the most important price driver?",
+          "options": [
+            "Energie",
+            "Lebensmittel",
+            "Tabak"
+          ],
+          "options_en": [
+            "Energy",
+            "Food",
+            "Tobacco"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum kosten Kartoffeln mehr?",
+          "q_en": "Why do potatoes cost more?",
+          "options": [
+            "Wegen höherer Löhne",
+            "Wegen einer kleineren Ernte",
+            "Wegen des Tankrabatts"
+          ],
+          "options_en": [
+            "Because of higher wages",
+            "Because of a smaller harvest",
+            "Because of the fuel tax discount"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was passiert im Januar?",
+          "q_en": "What happens in January?",
+          "options": [
+            "Der Tankrabatt beginnt.",
+            "Die Kartoffeln werden billiger.",
+            "Die Tabaksteuer steigt."
+          ],
+          "options_en": [
+            "The fuel tax discount starts.",
+            "Potatoes become cheaper.",
+            "The tobacco tax rises."
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "Warum kosten Kartoffeln mehr?",
-     "q_en": "Why do potatoes cost more?",
-     "options": [
-      "Es gab zu viele.",
-      "Sie kommen aus dem Ausland.",
-      "Es gab eine kleine Ernte."
-     ],
-     "options_en": [
-      "There were too many.",
-      "They come from abroad.",
-      "There was a small harvest."
-     ],
-     "answer": 2
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Inflationsrate",
+            "l": "die Inflationsrate",
+            "g": "inflation rate"
+          },
+          " ",
+          {
+            "w": "sinkt",
+            "l": "sinken",
+            "g": "falls"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "2,6",
+            "l": "2,6",
+            "g": "2.6"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          },
+          " ",
+          "–",
+          " ",
+          {
+            "w": "Energie",
+            "l": "die Energie",
+            "g": "energy"
+          },
+          " ",
+          {
+            "w": "bleibt",
+            "l": "bleiben",
+            "g": "remains"
+          },
+          " ",
+          {
+            "w": "Preistreiber",
+            "l": "der Preistreiber",
+            "g": "price driver"
+          }
+        ],
+        "en": "Inflation rate falls to 2.6 percent – energy remains price driver"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inflationsrate",
+              "l": "die Inflationsrate",
+              "g": "inflation rate"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Schätzung",
+              "l": "die Schätzung",
+              "g": "estimate"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Statistischen",
+              "l": "statistisch",
+              "g": "Statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamts",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherpreise",
+              "l": "der Verbraucherpreis",
+              "g": "consumer prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,2",
+              "l": "0,2",
+              "g": "0.2"
+            },
+            " ",
+            {
+              "w": "Prozentpunkte",
+              "l": "der Prozentpunkt",
+              "g": "percentage points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "niedriger",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            ",",
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "2,8",
+              "l": "2,8",
+              "g": "2.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gemessen",
+              "l": "messen",
+              "g": "measured"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "been"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rate",
+              "l": "die Rate",
+              "g": "rate"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "3,3",
+              "l": "3,3",
+              "g": "3.3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "betragen",
+              "l": "betragen",
+              "g": "amount to"
+            },
+            "."
+          ],
+          "en": "The inflation rate in Germany fell to 2.6 percent in November. According to a first estimate by the Federal Statistical Office, consumer prices were thus 0.2 percentage points lower than in October, when 2.8 percent had been measured. In September the rate had still been 3.3 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Hauptursache",
+              "l": "die Hauptursache",
+              "g": "main cause"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abschwächung",
+              "l": "die Abschwächung",
+              "g": "slowdown"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energiepreise",
+              "l": "der Energiepreis",
+              "g": "energy prices",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "zwar",
+              "l": "zwar",
+              "g": "admittedly"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "immer",
+              "l": "immer",
+              "g": "(noch immer = still)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "9,6",
+              "l": "9,6",
+              "g": "9.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahresniveau",
+              "l": "das Vorjahresniveau",
+              "g": "level of a year earlier"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "12,7",
+              "l": "12,7",
+              "g": "12.7"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "der September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "15,1",
+              "l": "15,1",
+              "g": "15.1"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Vor",
+              "l": "vor",
+              "g": "(vor allem) mainly"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "(part of vor allem)"
+            },
+            " ",
+            {
+              "w": "Kraftstoffe",
+              "l": "der Kraftstoff",
+              "g": "fuels",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "billiger",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            ";",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Tankrabatt",
+              "l": "der Tankrabatt",
+              "g": "fuel tax discount"
+            },
+            " ",
+            {
+              "w": "trug",
+              "l": "tragen",
+              "g": "contributed"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "to that"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "beitragen",
+              "g": "(part of beitragen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dienstleistungen",
+              "l": "die Dienstleistung",
+              "g": "services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verteuerten",
+              "l": "verteuern",
+              "g": "became more expensive"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Schnitt",
+              "l": "der Schnitt",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2.6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "The main cause of the slowdown was energy prices. They were admittedly still 9.6 percent above the level of a year earlier, but in October it was 12.7 and in September even 15.1 percent. Fuels in particular became cheaper; the state fuel tax discount also contributed. Services became more expensive by 2.6 percent on average."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gegenläufig",
+              "l": "gegenläufig",
+              "g": "in the opposite direction"
+            },
+            " ",
+            {
+              "w": "entwickelten",
+              "l": "entwickeln",
+              "g": "developed"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lebensmittelpreise",
+              "l": "der Lebensmittelpreis",
+              "g": "food prices",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "0,8",
+              "l": "0,8",
+              "g": "0.8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "somewhat"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            " ",
+            "(",
+            {
+              "w": "0,4",
+              "l": "0,4",
+              "g": "0.4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ").",
+            " ",
+            {
+              "w": "Kartoffeln",
+              "l": "die Kartoffel",
+              "g": "potatoes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "scarce"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ernte",
+              "l": "die Ernte",
+              "g": "harvest"
+            },
+            " ",
+            {
+              "w": "fiel",
+              "l": "fallen",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just under"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "10,4",
+              "l": "10,4",
+              "g": "10.4"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Tonnen",
+              "l": "die Tonne",
+              "g": "tonnes",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "Fläche",
+              "l": "die Fläche",
+              "g": "area"
+            },
+            " ",
+            {
+              "w": "bestellt",
+              "l": "bestellen",
+              "g": "cultivated"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dürre",
+              "l": "die Dürre",
+              "g": "drought"
+            },
+            " ",
+            {
+              "w": "herrschte",
+              "l": "herrschen",
+              "g": "prevailed"
+            },
+            "."
+          ],
+          "en": "Food prices moved in the opposite direction, rising somewhat faster at 0.8 percent than before (0.4 percent). Potatoes became scarce and therefore more expensive: this year the harvest fell by just under a quarter to 10.4 million tonnes because less area was cultivated and a drought prevailed."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ökonomen",
+              "l": "der Ökonom",
+              "g": "economists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "rechnen",
+              "l": "rechnen",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "raschen",
+              "l": "rasch",
+              "g": "rapid"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "decline"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Jahresbeginn",
+              "l": "der Jahresbeginn",
+              "g": "start of the year"
+            },
+            " ",
+            {
+              "w": "dürften",
+              "l": "dürfen",
+              "g": "are likely to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "höhere",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "Tabaksteuer",
+              "l": "die Tabaksteuer",
+              "g": "tobacco tax"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "steigende",
+              "l": "steigend",
+              "g": "rising"
+            },
+            " ",
+            {
+              "w": "Zuzahlungen",
+              "l": "die Zuzahlung",
+              "g": "co-payments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Arzneimittel",
+              "l": "das Arzneimittel",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gesundheitsleistungen",
+              "l": "die Gesundheitsleistung",
+              "g": "health services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "spürbar",
+              "l": "spürbar",
+              "g": "noticeably"
+            },
+            " ",
+            {
+              "w": "erhöhen",
+              "l": "erhöhen",
+              "g": "raise"
+            },
+            ".",
+            " ",
+            {
+              "w": "Silke",
+              "l": "Silke",
+              "g": "Silke"
+            },
+            " ",
+            {
+              "w": "Tober",
+              "l": "Tober",
+              "g": "Tober"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "gewerkschaftsnahen",
+              "l": "gewerkschaftsnah",
+              "g": "close to the trade unions"
+            },
+            " ",
+            {
+              "w": "IMK",
+              "l": "das IMK",
+              "g": "IMK economic institute"
+            },
+            " ",
+            {
+              "w": "verwies",
+              "l": "verweisen",
+              "g": "pointed out"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "to the fact"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Marktentwicklung",
+              "l": "die Marktentwicklung",
+              "g": "market trend"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Entlastung",
+              "l": "die Entlastung",
+              "g": "relief"
+            },
+            " ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "dieselbe",
+              "l": "derselbe",
+              "g": "the same"
+            },
+            " ",
+            {
+              "w": "Richtung",
+              "l": "die Richtung",
+              "g": "direction"
+            },
+            " ",
+            {
+              "w": "wirkten",
+              "l": "wirken",
+              "g": "worked (reported speech)"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "sinkende",
+              "l": "sinkend",
+              "g": "falling"
+            },
+            " ",
+            {
+              "w": "Rohölpreise",
+              "l": "der Rohölpreis",
+              "g": "crude oil prices",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Stephanie",
+              "l": "Stephanie",
+              "g": "Stephanie"
+            },
+            " ",
+            {
+              "w": "Schoenwald",
+              "l": "Schoenwald",
+              "g": "Schoenwald"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KfW",
+              "l": "die KfW",
+              "g": "KfW development bank"
+            },
+            " ",
+            {
+              "w": "bezeichnete",
+              "l": "bezeichnen",
+              "g": "described"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inflation",
+              "l": "die Inflation",
+              "g": "inflation"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Spielball",
+              "l": "der Spielball",
+              "g": "plaything"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energiepreise",
+              "l": "der Energiepreis",
+              "g": "energy prices",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Economists do not expect a rapid decline. At the start of the year, the higher tobacco tax and rising co-payments for medicines and health services are likely to raise prices noticeably. Silke Tober of the union-affiliated IMK pointed out that market trends and state relief are currently moving in the same direction, for example through falling crude oil prices. Stephanie Schoenwald of the KfW described inflation as a plaything of energy prices."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viele Prozentpunkte sank die Inflation gegenüber Oktober?",
+          "q_en": "By how many percentage points did inflation fall compared with October?",
+          "options": [
+            "0,2",
+            "0,8",
+            "2,6"
+          ],
+          "options_en": [
+            "0.2",
+            "0.8",
+            "2.6"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hoch war der Anstieg der Energiepreise im November?",
+          "q_en": "How large was the rise in energy prices in November?",
+          "options": [
+            "15,1 Prozent",
+            "9,6 Prozent",
+            "12,7 Prozent"
+          ],
+          "options_en": [
+            "15.1 percent",
+            "9.6 percent",
+            "12.7 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum fiel die Kartoffelernte kleiner aus?",
+          "q_en": "Why was the potato harvest smaller?",
+          "options": [
+            "Wegen eines Streiks",
+            "Wegen zu hoher Preise",
+            "Wegen weniger Anbaufläche und einer Dürre"
+          ],
+          "options_en": [
+            "Because of a strike",
+            "Because of prices that were too high",
+            "Because of less planted area and a drought"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was erwarten Ökonomen für den Jahresbeginn?",
+          "q_en": "What do economists expect for the start of the year?",
+          "options": [
+            "Deutlich sinkende Preise",
+            "Spürbar steigende Preise durch höhere Steuern und Zuzahlungen",
+            "Ein Ende der Inflation"
+          ],
+          "options_en": [
+            "Clearly falling prices",
+            "Noticeably rising prices due to higher taxes and co-payments",
+            "An end to inflation"
+          ],
+          "answer": 1
+        }
+      ]
     }
-   ]
-  },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Inflation",
-      "l": "die Inflation",
-      "g": "inflation"
-     },
-     " ",
-     {
-      "w": "sinkt",
-      "l": "sinken",
-      "g": "falls"
-     },
-     " ",
-     {
-      "w": "im",
-      "l": "in",
-      "g": "in the"
-     },
-     " ",
-     {
-      "w": "November",
-      "l": "der November",
-      "g": "November"
-     },
-     " ",
-     {
-      "w": "auf",
-      "l": "auf",
-      "g": "to"
-     },
-     " ",
-     {
-      "w": "2,6",
-      "l": "2,6",
-      "g": "2.6"
-     },
-     " ",
-     {
-      "w": "Prozent",
-      "l": "das Prozent",
-      "g": "percent"
-     }
-    ],
-    "en": "Inflation falls to 2.6 percent in November"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Preise",
-       "l": "der Preis",
-       "g": "prices",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "sind",
-       "l": "sein",
-       "g": "are"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "November",
-       "l": "der November",
-       "g": "November"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "2,6",
-       "l": "2,6",
-       "g": "2.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "höher",
-       "l": "hoch",
-       "g": "higher"
-      },
-      " ",
-      {
-       "w": "gewesen",
-       "l": "sein",
-       "g": "been"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Vorjahresmonat",
-       "l": "der Vorjahresmonat",
-       "g": "same month last year"
-      },
-      ".",
-      " ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "teilte",
-       "l": "mitteilen",
-       "g": "announced"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Statistische",
-       "l": "statistisch",
-       "g": "statistical"
-      },
-      " ",
-      {
-       "w": "Bundesamt",
-       "l": "das Bundesamt",
-       "g": "federal office"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "according to"
-      },
-      " ",
-      {
-       "w": "einer",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "ersten",
-       "l": "erste",
-       "g": "first"
-      },
-      " ",
-      {
-       "w": "Schätzung",
-       "l": "die Schätzung",
-       "g": "estimate"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mitteilen",
-       "g": "(part of mitteilen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      " ",
-      {
-       "w": "hatte",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Inflationsrate",
-       "l": "die Inflationsrate",
-       "g": "inflation rate"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "still"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "2,8",
-       "l": "2,8",
-       "g": "2.8"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "gelegen",
-       "l": "liegen",
-       "g": "stood"
-      },
-      ",",
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "September",
-       "l": "der September",
-       "g": "September"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "3,3",
-       "l": "3,3",
-       "g": "3.3"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      "."
-     ],
-     "en": "In November prices in Germany were 2.6 percent higher than in the same month a year earlier. The Federal Statistical Office announced this on the basis of a first estimate. In October the inflation rate had still been 2.8 percent, in September 3.3 percent."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Energie",
-       "l": "die Energie",
-       "g": "energy"
-      },
-      " ",
-      {
-       "w": "bleibt",
-       "l": "bleiben",
-       "g": "remains"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "wichtigste",
-       "l": "wichtig",
-       "g": "most important"
-      },
-      " ",
-      {
-       "w": "Preistreiber",
-       "l": "der Preistreiber",
-       "g": "price driver"
-      },
-      ",",
-      " ",
-      {
-       "w": "doch",
-       "l": "doch",
-       "g": "however"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Anstieg",
-       "l": "der Anstieg",
-       "g": "increase"
-      },
-      " ",
-      {
-       "w": "wurde",
-       "l": "werden",
-       "g": "became"
-      },
-      " ",
-      {
-       "w": "schwächer",
-       "l": "schwach",
-       "g": "weaker"
-      },
-      ":",
-      " ",
-      {
-       "w": "Er",
-       "l": "er",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "sank",
-       "l": "sinken",
-       "g": "fell"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "12,7",
-       "l": "12,7",
-       "g": "12.7"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "9,6",
-       "l": "9,6",
-       "g": "9.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      ".",
-      " ",
-      {
-       "w": "Vor",
-       "l": "vor",
-       "g": "(vor allem) mainly"
-      },
-      " ",
-      {
-       "w": "allem",
-       "l": "alle",
-       "g": "(part of vor allem)"
-      },
-      " ",
-      {
-       "w": "Kraftstoffe",
-       "l": "der Kraftstoff",
-       "g": "fuels",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "wurden",
-       "l": "werden",
-       "g": "became"
-      },
-      " ",
-      {
-       "w": "günstiger",
-       "l": "günstig",
-       "g": "cheaper"
-      },
-      ".",
-      " ",
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Tankrabatt",
-       "l": "der Tankrabatt",
-       "g": "fuel tax discount"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Bundesregierung",
-       "l": "die Bundesregierung",
-       "g": "federal government"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Teil",
-       "l": "der Teil",
-       "g": "part"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Erklärung",
-       "l": "die Erklärung",
-       "g": "explanation"
-      },
-      "."
-     ],
-     "en": "Energy remains the most important price driver, but the increase became weaker: it fell from 12.7 percent in October to 9.6 percent. Fuels in particular became cheaper. The federal government's fuel tax discount is part of the explanation."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Lebensmittel",
-       "l": "das Lebensmittel",
-       "g": "food products",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "verteuerten",
-       "l": "verteuern",
-       "g": "became more expensive"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive)"
-      },
-      " ",
-      {
-       "w": "dagegen",
-       "l": "dagegen",
-       "g": "on the other hand"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "more strongly"
-      },
-      ",",
-      " ",
-      {
-       "w": "nämlich",
-       "l": "nämlich",
-       "g": "namely"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "0,8",
-       "l": "0,8",
-       "g": "0.8"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "0,4",
-       "l": "0,4",
-       "g": "0.4"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      ".",
-      " ",
-      {
-       "w": "Kartoffeln",
-       "l": "die Kartoffel",
-       "g": "potatoes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "kosten",
-       "l": "kosten",
-       "g": "cost"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      ",",
-      " ",
-      {
-       "w": "weil",
-       "l": "weil",
-       "g": "because"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ernte",
-       "l": "die Ernte",
-       "g": "harvest"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "diesem",
-       "l": "dieser",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      " ",
-      {
-       "w": "wegen",
-       "l": "wegen",
-       "g": "because of"
-      },
-      " ",
-      {
-       "w": "Trockenheit",
-       "l": "die Trockenheit",
-       "g": "dryness"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "weniger",
-       "l": "wenig",
-       "g": "less"
-      },
-      " ",
-      {
-       "w": "Anbaufläche",
-       "l": "die Anbaufläche",
-       "g": "planted area"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "fast",
-       "l": "fast",
-       "g": "almost"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Viertel",
-       "l": "das Viertel",
-       "g": "quarter"
-      },
-      " ",
-      {
-       "w": "kleiner",
-       "l": "klein",
-       "g": "smaller"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      "."
-     ],
-     "en": "Food, on the other hand, became more expensive faster, namely by 0.8 percent after 0.4 percent in October. Potatoes cost more because this year's harvest was almost a quarter smaller due to dry weather and less planted area."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Experten",
-       "l": "der Experte",
-       "g": "experts",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "erwarten",
-       "l": "erwarten",
-       "g": "expect"
-      },
-      " ",
-      {
-       "w": "keinen",
-       "l": "kein",
-       "g": "no"
-      },
-      " ",
-      {
-       "w": "schnellen",
-       "l": "schnell",
-       "g": "quick"
-      },
-      " ",
-      {
-       "w": "Rückgang",
-       "l": "der Rückgang",
-       "g": "decline"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Januar",
-       "l": "der Januar",
-       "g": "January"
-      },
-      " ",
-      {
-       "w": "steigen",
-       "l": "steigen",
-       "g": "rise"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Tabaksteuer",
-       "l": "die Tabaksteuer",
-       "g": "tobacco tax"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Zuzahlungen",
-       "l": "die Zuzahlung",
-       "g": "co-payments",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Gesundheitswesen",
-       "l": "das Gesundheitswesen",
-       "g": "healthcare"
-      },
-      ".",
-      " ",
-      {
-       "w": "Eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Ökonomin",
-       "l": "die Ökonomin",
-       "g": "economist"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "KfW",
-       "l": "die KfW",
-       "g": "KfW development bank"
-      },
-      " ",
-      {
-       "w": "nannte",
-       "l": "nennen",
-       "g": "called"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Inflation",
-       "l": "die Inflation",
-       "g": "inflation"
-      },
-      " ",
-      {
-       "w": "einen",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Spielball",
-       "l": "der Spielball",
-       "g": "plaything"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Energiepreise",
-       "l": "der Energiepreis",
-       "g": "energy prices",
-       "n": "plural"
-      },
-      "."
-     ],
-     "en": "Experts do not expect a quick decline. In January the tobacco tax and healthcare co-payments will rise. An economist at the KfW called inflation a plaything of energy prices."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Wie hoch war die Inflationsrate im Oktober?",
-     "q_en": "How high was the inflation rate in October?",
-     "options": [
-      "2,6 Prozent",
-      "3,3 Prozent",
-      "2,8 Prozent"
-     ],
-     "options_en": [
-      "2.6 percent",
-      "3.3 percent",
-      "2.8 percent"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was war der wichtigste Preistreiber?",
-     "q_en": "What was the most important price driver?",
-     "options": [
-      "Energie",
-      "Lebensmittel",
-      "Tabak"
-     ],
-     "options_en": [
-      "Energy",
-      "Food",
-      "Tobacco"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Warum kosten Kartoffeln mehr?",
-     "q_en": "Why do potatoes cost more?",
-     "options": [
-      "Wegen höherer Löhne",
-      "Wegen einer kleineren Ernte",
-      "Wegen des Tankrabatts"
-     ],
-     "options_en": [
-      "Because of higher wages",
-      "Because of a smaller harvest",
-      "Because of the fuel tax discount"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Was passiert im Januar?",
-     "q_en": "What happens in January?",
-     "options": [
-      "Der Tankrabatt beginnt.",
-      "Die Kartoffeln werden billiger.",
-      "Die Tabaksteuer steigt."
-     ],
-     "options_en": [
-      "The fuel tax discount starts.",
-      "Potatoes become cheaper.",
-      "The tobacco tax rises."
-     ],
-     "answer": 2
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Inflationsrate",
-      "l": "die Inflationsrate",
-      "g": "inflation rate"
-     },
-     " ",
-     {
-      "w": "sinkt",
-      "l": "sinken",
-      "g": "falls"
-     },
-     " ",
-     {
-      "w": "auf",
-      "l": "auf",
-      "g": "to"
-     },
-     " ",
-     {
-      "w": "2,6",
-      "l": "2,6",
-      "g": "2.6"
-     },
-     " ",
-     {
-      "w": "Prozent",
-      "l": "das Prozent",
-      "g": "percent"
-     },
-     " ",
-     "–",
-     " ",
-     {
-      "w": "Energie",
-      "l": "die Energie",
-      "g": "energy"
-     },
-     " ",
-     {
-      "w": "bleibt",
-      "l": "bleiben",
-      "g": "remains"
-     },
-     " ",
-     {
-      "w": "Preistreiber",
-      "l": "der Preistreiber",
-      "g": "price driver"
-     }
-    ],
-    "en": "Inflation rate falls to 2.6 percent – energy remains price driver"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Inflationsrate",
-       "l": "die Inflationsrate",
-       "g": "inflation rate"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "November",
-       "l": "der November",
-       "g": "November"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "2,6",
-       "l": "2,6",
-       "g": "2.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "gesunken",
-       "l": "sinken",
-       "g": "fallen"
-      },
-      ".",
-      " ",
-      {
-       "w": "Nach",
-       "l": "nach",
-       "g": "according to"
-      },
-      " ",
-      {
-       "w": "einer",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "ersten",
-       "l": "erste",
-       "g": "first"
-      },
-      " ",
-      {
-       "w": "Schätzung",
-       "l": "die Schätzung",
-       "g": "estimate"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Statistischen",
-       "l": "statistisch",
-       "g": "Statistical"
-      },
-      " ",
-      {
-       "w": "Bundesamts",
-       "l": "das Bundesamt",
-       "g": "Federal Office"
-      },
-      " ",
-      {
-       "w": "lagen",
-       "l": "liegen",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Verbraucherpreise",
-       "l": "der Verbraucherpreis",
-       "g": "consumer prices",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "damit",
-       "l": "damit",
-       "g": "thus"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "0,2",
-       "l": "0,2",
-       "g": "0.2"
-      },
-      " ",
-      {
-       "w": "Prozentpunkte",
-       "l": "der Prozentpunkt",
-       "g": "percentage points",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "niedriger",
-       "l": "niedrig",
-       "g": "lower"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      ",",
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "when"
-      },
-      " ",
-      {
-       "w": "2,8",
-       "l": "2,8",
-       "g": "2.8"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "gemessen",
-       "l": "messen",
-       "g": "measured"
-      },
-      " ",
-      {
-       "w": "worden",
-       "l": "werden",
-       "g": "been"
-      },
-      " ",
-      {
-       "w": "waren",
-       "l": "sein",
-       "g": "were"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "September",
-       "l": "der September",
-       "g": "September"
-      },
-      " ",
-      {
-       "w": "hatte",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Rate",
-       "l": "die Rate",
-       "g": "rate"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "still"
-      },
-      " ",
-      {
-       "w": "3,3",
-       "l": "3,3",
-       "g": "3.3"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "betragen",
-       "l": "betragen",
-       "g": "amount to"
-      },
-      "."
-     ],
-     "en": "The inflation rate in Germany fell to 2.6 percent in November. According to a first estimate by the Federal Statistical Office, consumer prices were thus 0.2 percentage points lower than in October, when 2.8 percent had been measured. In September the rate had still been 3.3 percent."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Hauptursache",
-       "l": "die Hauptursache",
-       "g": "main cause"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Abschwächung",
-       "l": "die Abschwächung",
-       "g": "slowdown"
-      },
-      " ",
-      {
-       "w": "waren",
-       "l": "sein",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Energiepreise",
-       "l": "der Energiepreis",
-       "g": "energy prices",
-       "n": "plural"
-      },
-      ".",
-      " ",
-      {
-       "w": "Sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "lagen",
-       "l": "liegen",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "zwar",
-       "l": "zwar",
-       "g": "admittedly"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "still"
-      },
-      " ",
-      {
-       "w": "immer",
-       "l": "immer",
-       "g": "(noch immer = still)"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "9,6",
-       "l": "9,6",
-       "g": "9.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "above"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Vorjahresniveau",
-       "l": "das Vorjahresniveau",
-       "g": "level of a year earlier"
-      },
-      ",",
-      " ",
-      {
-       "w": "doch",
-       "l": "doch",
-       "g": "however"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Oktober",
-       "l": "der Oktober",
-       "g": "October"
-      },
-      " ",
-      {
-       "w": "waren",
-       "l": "sein",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "12,7",
-       "l": "12,7",
-       "g": "12.7"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "September",
-       "l": "der September",
-       "g": "September"
-      },
-      " ",
-      {
-       "w": "sogar",
-       "l": "sogar",
-       "g": "even"
-      },
-      " ",
-      {
-       "w": "15,1",
-       "l": "15,1",
-       "g": "15.1"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      ".",
-      " ",
-      {
-       "w": "Vor",
-       "l": "vor",
-       "g": "(vor allem) mainly"
-      },
-      " ",
-      {
-       "w": "allem",
-       "l": "alle",
-       "g": "(part of vor allem)"
-      },
-      " ",
-      {
-       "w": "Kraftstoffe",
-       "l": "der Kraftstoff",
-       "g": "fuels",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "wurden",
-       "l": "werden",
-       "g": "became"
-      },
-      " ",
-      {
-       "w": "billiger",
-       "l": "billig",
-       "g": "cheaper"
-      },
-      ";",
-      " ",
-      {
-       "w": "auch",
-       "l": "auch",
-       "g": "also"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "staatliche",
-       "l": "staatlich",
-       "g": "state"
-      },
-      " ",
-      {
-       "w": "Tankrabatt",
-       "l": "der Tankrabatt",
-       "g": "fuel tax discount"
-      },
-      " ",
-      {
-       "w": "trug",
-       "l": "tragen",
-       "g": "contributed"
-      },
-      " ",
-      {
-       "w": "dazu",
-       "l": "dazu",
-       "g": "to that"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "beitragen",
-       "g": "(part of beitragen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Dienstleistungen",
-       "l": "die Dienstleistung",
-       "g": "services",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "verteuerten",
-       "l": "verteuern",
-       "g": "became more expensive"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive)"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Schnitt",
-       "l": "der Schnitt",
-       "g": "average"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "2,6",
-       "l": "2,6",
-       "g": "2.6"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      "."
-     ],
-     "en": "The main cause of the slowdown was energy prices. They were admittedly still 9.6 percent above the level of a year earlier, but in October it was 12.7 and in September even 15.1 percent. Fuels in particular became cheaper; the state fuel tax discount also contributed. Services became more expensive by 2.6 percent on average."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Gegenläufig",
-       "l": "gegenläufig",
-       "g": "in the opposite direction"
-      },
-      " ",
-      {
-       "w": "entwickelten",
-       "l": "entwickeln",
-       "g": "developed"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Lebensmittelpreise",
-       "l": "der Lebensmittelpreis",
-       "g": "food prices",
-       "n": "plural"
-      },
-      ",",
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "which"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "0,8",
-       "l": "0,8",
-       "g": "0.8"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "etwas",
-       "l": "etwas",
-       "g": "somewhat"
-      },
-      " ",
-      {
-       "w": "schneller",
-       "l": "schnell",
-       "g": "faster"
-      },
-      " ",
-      {
-       "w": "stiegen",
-       "l": "steigen",
-       "g": "rose"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "zuvor",
-       "l": "zuvor",
-       "g": "before"
-      },
-      " ",
-      "(",
-      {
-       "w": "0,4",
-       "l": "0,4",
-       "g": "0.4"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      ").",
-      " ",
-      {
-       "w": "Kartoffeln",
-       "l": "die Kartoffel",
-       "g": "potatoes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "wurden",
-       "l": "werden",
-       "g": "became"
-      },
-      " ",
-      {
-       "w": "knapp",
-       "l": "knapp",
-       "g": "scarce"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "damit",
-       "l": "damit",
-       "g": "therefore"
-      },
-      " ",
-      {
-       "w": "teurer",
-       "l": "teuer",
-       "g": "more expensive"
-      },
-      ":",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ernte",
-       "l": "die Ernte",
-       "g": "harvest"
-      },
-      " ",
-      {
-       "w": "fiel",
-       "l": "fallen",
-       "g": "fell"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "diesem",
-       "l": "dieser",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "knapp",
-       "l": "knapp",
-       "g": "just under"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Viertel",
-       "l": "das Viertel",
-       "g": "quarter"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "10,4",
-       "l": "10,4",
-       "g": "10.4"
-      },
-      " ",
-      {
-       "w": "Millionen",
-       "l": "die Million",
-       "g": "million"
-      },
-      " ",
-      {
-       "w": "Tonnen",
-       "l": "die Tonne",
-       "g": "tonnes",
-       "n": "plural"
-      },
-      ",",
-      " ",
-      {
-       "w": "weil",
-       "l": "weil",
-       "g": "because"
-      },
-      " ",
-      {
-       "w": "weniger",
-       "l": "wenig",
-       "g": "less"
-      },
-      " ",
-      {
-       "w": "Fläche",
-       "l": "die Fläche",
-       "g": "area"
-      },
-      " ",
-      {
-       "w": "bestellt",
-       "l": "bestellen",
-       "g": "cultivated"
-      },
-      " ",
-      {
-       "w": "wurde",
-       "l": "werden",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Dürre",
-       "l": "die Dürre",
-       "g": "drought"
-      },
-      " ",
-      {
-       "w": "herrschte",
-       "l": "herrschen",
-       "g": "prevailed"
-      },
-      "."
-     ],
-     "en": "Food prices moved in the opposite direction, rising somewhat faster at 0.8 percent than before (0.4 percent). Potatoes became scarce and therefore more expensive: this year the harvest fell by just under a quarter to 10.4 million tonnes because less area was cultivated and a drought prevailed."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Ökonomen",
-       "l": "der Ökonom",
-       "g": "economists",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "rechnen",
-       "l": "rechnen",
-       "g": "(rechnen mit = expect)"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "(rechnen mit = expect)"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "raschen",
-       "l": "rasch",
-       "g": "rapid"
-      },
-      " ",
-      {
-       "w": "Rückgang",
-       "l": "der Rückgang",
-       "g": "decline"
-      },
-      ".",
-      " ",
-      {
-       "w": "Zum",
-       "l": "zu",
-       "g": "at the"
-      },
-      " ",
-      {
-       "w": "Jahresbeginn",
-       "l": "der Jahresbeginn",
-       "g": "start of the year"
-      },
-      " ",
-      {
-       "w": "dürften",
-       "l": "dürfen",
-       "g": "are likely to"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "höhere",
-       "l": "hoch",
-       "g": "higher"
-      },
-      " ",
-      {
-       "w": "Tabaksteuer",
-       "l": "die Tabaksteuer",
-       "g": "tobacco tax"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "steigende",
-       "l": "steigend",
-       "g": "rising"
-      },
-      " ",
-      {
-       "w": "Zuzahlungen",
-       "l": "die Zuzahlung",
-       "g": "co-payments",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Arzneimittel",
-       "l": "das Arzneimittel",
-       "g": "medicines",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Gesundheitsleistungen",
-       "l": "die Gesundheitsleistung",
-       "g": "health services",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Preise",
-       "l": "der Preis",
-       "g": "prices",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "spürbar",
-       "l": "spürbar",
-       "g": "noticeably"
-      },
-      " ",
-      {
-       "w": "erhöhen",
-       "l": "erhöhen",
-       "g": "raise"
-      },
-      ".",
-      " ",
-      {
-       "w": "Silke",
-       "l": "Silke",
-       "g": "Silke"
-      },
-      " ",
-      {
-       "w": "Tober",
-       "l": "Tober",
-       "g": "Tober"
-      },
-      " ",
-      {
-       "w": "vom",
-       "l": "von",
-       "g": "from the"
-      },
-      " ",
-      {
-       "w": "gewerkschaftsnahen",
-       "l": "gewerkschaftsnah",
-       "g": "close to the trade unions"
-      },
-      " ",
-      {
-       "w": "IMK",
-       "l": "das IMK",
-       "g": "IMK economic institute"
-      },
-      " ",
-      {
-       "w": "verwies",
-       "l": "verweisen",
-       "g": "pointed out"
-      },
-      " ",
-      {
-       "w": "darauf",
-       "l": "darauf",
-       "g": "to the fact"
-      },
-      ",",
-      " ",
-      {
-       "w": "dass",
-       "l": "dass",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "Marktentwicklung",
-       "l": "die Marktentwicklung",
-       "g": "market trend"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "staatliche",
-       "l": "staatlich",
-       "g": "state"
-      },
-      " ",
-      {
-       "w": "Entlastung",
-       "l": "die Entlastung",
-       "g": "relief"
-      },
-      " ",
-      {
-       "w": "derzeit",
-       "l": "derzeit",
-       "g": "currently"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "dieselbe",
-       "l": "derselbe",
-       "g": "the same"
-      },
-      " ",
-      {
-       "w": "Richtung",
-       "l": "die Richtung",
-       "g": "direction"
-      },
-      " ",
-      {
-       "w": "wirkten",
-       "l": "wirken",
-       "g": "worked (reported speech)"
-      },
-      ",",
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "for example"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "through"
-      },
-      " ",
-      {
-       "w": "sinkende",
-       "l": "sinkend",
-       "g": "falling"
-      },
-      " ",
-      {
-       "w": "Rohölpreise",
-       "l": "der Rohölpreis",
-       "g": "crude oil prices",
-       "n": "plural"
-      },
-      ".",
-      " ",
-      {
-       "w": "Stephanie",
-       "l": "Stephanie",
-       "g": "Stephanie"
-      },
-      " ",
-      {
-       "w": "Schoenwald",
-       "l": "Schoenwald",
-       "g": "Schoenwald"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "KfW",
-       "l": "die KfW",
-       "g": "KfW development bank"
-      },
-      " ",
-      {
-       "w": "bezeichnete",
-       "l": "bezeichnen",
-       "g": "described"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Inflation",
-       "l": "die Inflation",
-       "g": "inflation"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "as"
-      },
-      " ",
-      {
-       "w": "Spielball",
-       "l": "der Spielball",
-       "g": "plaything"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Energiepreise",
-       "l": "der Energiepreis",
-       "g": "energy prices",
-       "n": "plural"
-      },
-      "."
-     ],
-     "en": "Economists do not expect a rapid decline. At the start of the year, the higher tobacco tax and rising co-payments for medicines and health services are likely to raise prices noticeably. Silke Tober of the union-affiliated IMK pointed out that market trends and state relief are currently moving in the same direction, for example through falling crude oil prices. Stephanie Schoenwald of the KfW described inflation as a plaything of energy prices."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Um wie viele Prozentpunkte sank die Inflation gegenüber Oktober?",
-     "q_en": "By how many percentage points did inflation fall compared with October?",
-     "options": [
-      "0,2",
-      "0,8",
-      "2,6"
-     ],
-     "options_en": [
-      "0.2",
-      "0.8",
-      "2.6"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Wie hoch war der Anstieg der Energiepreise im November?",
-     "q_en": "How large was the rise in energy prices in November?",
-     "options": [
-      "15,1 Prozent",
-      "9,6 Prozent",
-      "12,7 Prozent"
-     ],
-     "options_en": [
-      "15.1 percent",
-      "9.6 percent",
-      "12.7 percent"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Warum fiel die Kartoffelernte kleiner aus?",
-     "q_en": "Why was the potato harvest smaller?",
-     "options": [
-      "Wegen eines Streiks",
-      "Wegen zu hoher Preise",
-      "Wegen weniger Anbaufläche und einer Dürre"
-     ],
-     "options_en": [
-      "Because of a strike",
-      "Because of prices that were too high",
-      "Because of less planted area and a drought"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was erwarten Ökonomen für den Jahresbeginn?",
-     "q_en": "What do economists expect for the start of the year?",
-     "options": [
-      "Deutlich sinkende Preise",
-      "Spürbar steigende Preise durch höhere Steuern und Zuzahlungen",
-      "Ein Ende der Inflation"
-     ],
-     "options_en": [
-      "Clearly falling prices",
-      "Noticeably rising prices due to higher taxes and co-payments",
-      "An end to inflation"
-     ],
-     "answer": 1
-    }
-   ]
   }
- }
 }

@@ -4,10 +4,20 @@
   "date": "2026-12-02",
   "topic": "economy",
   "title_en": "Rengo to demand raises of 5% or more in next spring's wage talks",
-  "source": {
-    "name": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261202de85307"
-  },
+  "sources": [
+    {
+      "name": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85307"
+    },
+    {
+      "name": "時事通信 (nippon.com)",
+      "url": "https://www.nippon.com/ja/articles/-/58299"
+    },
+    {
+      "name": "共同通信 (Yahoo!ニュース)",
+      "url": "https://news.yahoo.co.jp/articles/0964a189929513dc996534a897360cf72822341c"
+    }
+  ],
   "levels": {
     "A2": {
       "title": {

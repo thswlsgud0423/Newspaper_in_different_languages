@@ -4,10 +4,20 @@
   "date": "2026-12-02",
   "topic": "society",
   "title_en": "Health ministry panel drafts issues for free childbirth, with a uniform national base price",
-  "source": {
-    "name": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261202de85272"
-  },
+  "sources": [
+    {
+      "name": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85272"
+    },
+    {
+      "name": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA03BDD0T01C25A2000000/"
+    },
+    {
+      "name": "東京新聞(こどもとおとな)",
+      "url": "https://sukusuku.tokyo-np.co.jp/birth/115451/"
+    }
+  ],
   "levels": {
     "A2": {
       "title": {

@@ -4,10 +4,20 @@
   "date": "2026-12-02",
   "topic": "world",
   "title_en": "North Korea's Kim visits China as state guest and confirms unity with Xi",
-  "source": {
-    "name": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373"
-  },
+  "sources": [
+    {
+      "name": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373"
+    },
+    {
+      "name": "東京新聞(共同通信)",
+      "url": "https://www.tokyo-np.co.jp/article/532339"
+    },
+    {
+      "name": "時事通信",
+      "url": "https://www.jiji.com/jc/article?k=2026120300160&g=int&m=rss"
+    }
+  ],
   "levels": {
     "A2": {
       "title": {

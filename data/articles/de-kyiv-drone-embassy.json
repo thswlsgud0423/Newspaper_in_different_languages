@@ -1,3092 +1,3102 @@
 {
- "id": "de-kyiv-drone-embassy",
- "lang": "de",
- "date": "2026-12-02",
- "topic": "world",
- "title_en": "Russian drone crashes near German embassy in Kyiv",
- "source": {
-  "name": "zdfheute.de",
-  "url": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Russische",
-      "l": "russisch",
-      "g": "Russian"
-     },
-     " ",
-     {
-      "w": "Drohne",
-      "l": "die Drohne",
-      "g": "drone"
-     },
-     " ",
-     {
-      "w": "nahe",
-      "l": "nahe",
-      "g": "near"
-     },
-     " ",
-     {
-      "w": "deutscher",
-      "l": "deutsch",
-      "g": "German"
-     },
-     " ",
-     {
-      "w": "Botschaft",
-      "l": "die Botschaft",
-      "g": "embassy"
-     },
-     " ",
-     {
-      "w": "in",
-      "l": "in",
-      "g": "in"
-     },
-     " ",
-     {
-      "w": "Kiew",
-      "l": "(das) Kiew",
-      "g": "Kyiv"
-     }
-    ],
-    "en": "Russian drone near German embassy in Kyiv"
-   },
-   "paragraphs": [
+  "id": "de-kyiv-drone-embassy",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "world",
+  "title_en": "Russian drone crashes near German embassy in Kyiv",
+  "sources": [
     {
-     "tokens": [
-      {
-       "w": "Russland",
-       "l": "(das) Russland",
-       "g": "Russia"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "wieder",
-       "l": "wieder",
-       "g": "again"
-      },
-      " ",
-      {
-       "w": "angegriffen",
-       "l": "angreifen",
-       "g": "attacked"
-      },
-      ".",
-      " ",
-      {
-       "w": "Eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "nahe",
-       "l": "nahe",
-       "g": "near"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "deutschen",
-       "l": "deutsch",
-       "g": "German"
-      },
-      " ",
-      {
-       "w": "Botschaft",
-       "l": "die Botschaft",
-       "g": "embassy"
-      },
-      " ",
-      {
-       "w": "abgestürzt",
-       "l": "abstürzen",
-       "g": "crashed"
-      },
-      ".",
-      " ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "nur",
-       "l": "nur",
-       "g": "only"
-      },
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "30",
-       "l": "30",
-       "g": "30"
-      },
-      " ",
-      {
-       "w": "Meter",
-       "l": "der Meter",
-       "g": "metres"
-      },
-      " ",
-      {
-       "w": "entfernt",
-       "l": "entfernt",
-       "g": "away"
-      },
-      "."
-     ],
-     "en": "Russia has attacked Kyiv again. A drone crashed near the German embassy. That was only about 30 metres away."
+      "name": "zdfheute.de",
+      "url": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
     },
     {
-     "tokens": [
-      {
-       "w": "Fenster",
-       "l": "das Fenster",
-       "g": "windows",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "sind",
-       "l": "sein",
-       "g": "are"
-      },
-      " ",
-      {
-       "w": "kaputt",
-       "l": "kaputt",
-       "g": "(kaputtgehen = break)"
-      },
-      " ",
-      {
-       "w": "gegangen",
-       "l": "gehen",
-       "g": "(kaputtgehen = break)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Fassade",
-       "l": "die Fassade",
-       "g": "facade"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "einen",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Schaden",
-       "l": "der Schaden",
-       "g": "damage"
-      },
-      ".",
-      " ",
-      {
-       "w": "Es",
-       "l": "es",
-       "g": "It"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "gebrannt",
-       "l": "brennen",
-       "g": "burned"
-      },
-      ".",
-      " ",
-      {
-       "w": "Den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Mitarbeitern",
-       "l": "der Mitarbeiter",
-       "g": "staff",
-       "n": "dative plural"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "nichts",
-       "l": "nichts",
-       "g": "nothing"
-      },
-      " ",
-      {
-       "w": "passiert",
-       "l": "passieren",
-       "g": "happened"
-      },
-      "."
-     ],
-     "en": "Windows broke. The facade has damage. There was a fire. Nothing happened to the staff."
+      "name": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html"
     },
     {
-     "tokens": [
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "The"
-      },
-      " ",
-      {
-       "w": "deutsche",
-       "l": "deutsch",
-       "g": "German"
-      },
-      " ",
-      {
-       "w": "Außenminister",
-       "l": "der Außenminister",
-       "g": "foreign minister"
-      },
-      " ",
-      {
-       "w": "Johann",
-       "l": "Johann",
-       "g": "Johann"
-      },
-      " ",
-      {
-       "w": "Wadephul",
-       "l": "Wadephul",
-       "g": "Wadephul"
-      },
-      " ",
-      {
-       "w": "sagt",
-       "l": "sagen",
-       "g": "says"
-      },
-      ":",
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "hilft",
-       "l": "helfen",
-       "g": "helps"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ukraine",
-       "l": "die Ukraine",
-       "g": "Ukraine"
-      },
-      " ",
-      {
-       "w": "weiter",
-       "l": "weiter",
-       "g": "on (weiterhelfen = keep helping)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "The"
-      },
-      " ",
-      {
-       "w": "ukrainische",
-       "l": "ukrainisch",
-       "g": "Ukrainian"
-      },
-      " ",
-      {
-       "w": "Präsident",
-       "l": "der Präsident",
-       "g": "president"
-      },
-      " ",
-      {
-       "w": "Selenskyj",
-       "l": "Selenskyj",
-       "g": "Zelensky"
-      },
-      " ",
-      {
-       "w": "nennt",
-       "l": "nennen",
-       "g": "calls"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Angriff",
-       "l": "der Angriff",
-       "g": "attack"
-      },
-      " ",
-      {
-       "w": "Terror",
-       "l": "der Terror",
-       "g": "terror"
-      },
-      "."
-     ],
-     "en": "German Foreign Minister Johann Wadephul says: Germany will keep helping Ukraine. Ukrainian President Zelensky calls the attack terror."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Schon",
-       "l": "schon",
-       "g": "Already"
-      },
-      " ",
-      {
-       "w": "vorher",
-       "l": "vorher",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "haben",
-       "l": "haben",
-       "g": "have"
-      },
-      " ",
-      {
-       "w": "Drohnen",
-       "l": "die Drohne",
-       "g": "drones",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "andere",
-       "l": "andere",
-       "g": "other"
-      },
-      " ",
-      {
-       "w": "Botschaften",
-       "l": "die Botschaft",
-       "g": "embassies",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "beschädigt",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      ".",
-      " ",
-      {
-       "w": "Russland",
-       "l": "(das) Russland",
-       "g": "Russia"
-      },
-      " ",
-      {
-       "w": "führt",
-       "l": "führen",
-       "g": "wages"
-      },
-      " ",
-      {
-       "w": "seit",
-       "l": "seit",
-       "g": "since"
-      },
-      " ",
-      {
-       "w": "2022",
-       "l": "2022",
-       "g": "2022"
-      },
-      " ",
-      {
-       "w": "Krieg",
-       "l": "der Krieg",
-       "g": "war"
-      },
-      " ",
-      {
-       "w": "gegen",
-       "l": "gegen",
-       "g": "against"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ukraine",
-       "l": "die Ukraine",
-       "g": "Ukraine"
-      },
-      "."
-     ],
-     "en": "Even before this, drones had damaged other embassies in Kyiv. Russia has been waging war against Ukraine since 2022."
+      "name": "RTÉ",
+      "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
     }
-   ],
-   "quiz": [
-    {
-     "q": "Wo ist die Drohne abgestürzt?",
-     "q_en": "Where did the drone crash?",
-     "options": [
-      "Nahe der deutschen Botschaft",
-      "Nahe einer Schule",
-      "Nahe einem Bahnhof"
-     ],
-     "options_en": [
-      "Near the German embassy",
-      "Near a school",
-      "Near a railway station"
-     ],
-     "answer": 0
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Russische",
+            "l": "russisch",
+            "g": "Russian"
+          },
+          " ",
+          {
+            "w": "Drohne",
+            "l": "die Drohne",
+            "g": "drone"
+          },
+          " ",
+          {
+            "w": "nahe",
+            "l": "nahe",
+            "g": "near"
+          },
+          " ",
+          {
+            "w": "deutscher",
+            "l": "deutsch",
+            "g": "German"
+          },
+          " ",
+          {
+            "w": "Botschaft",
+            "l": "die Botschaft",
+            "g": "embassy"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Kiew",
+            "l": "(das) Kiew",
+            "g": "Kyiv"
+          }
+        ],
+        "en": "Russian drone near German embassy in Kyiv"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Russland",
+              "l": "(das) Russland",
+              "g": "Russia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "angegriffen",
+              "l": "angreifen",
+              "g": "attacked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nahe",
+              "l": "nahe",
+              "g": "near"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Botschaft",
+              "l": "die Botschaft",
+              "g": "embassy"
+            },
+            " ",
+            {
+              "w": "abgestürzt",
+              "l": "abstürzen",
+              "g": "crashed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "Meter",
+              "l": "der Meter",
+              "g": "metres"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernt",
+              "g": "away"
+            },
+            "."
+          ],
+          "en": "Russia has attacked Kyiv again. A drone crashed near the German embassy. That was only about 30 metres away."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Fenster",
+              "l": "das Fenster",
+              "g": "windows",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "kaputt",
+              "l": "kaputt",
+              "g": "(kaputtgehen = break)"
+            },
+            " ",
+            {
+              "w": "gegangen",
+              "l": "gehen",
+              "g": "(kaputtgehen = break)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fassade",
+              "l": "die Fassade",
+              "g": "facade"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schaden",
+              "l": "der Schaden",
+              "g": "damage"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "gebrannt",
+              "l": "brennen",
+              "g": "burned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mitarbeitern",
+              "l": "der Mitarbeiter",
+              "g": "staff",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "passiert",
+              "l": "passieren",
+              "g": "happened"
+            },
+            "."
+          ],
+          "en": "Windows broke. The facade has damage. There was a fire. Nothing happened to the staff."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "The"
+            },
+            " ",
+            {
+              "w": "deutsche",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Außenminister",
+              "l": "der Außenminister",
+              "g": "foreign minister"
+            },
+            " ",
+            {
+              "w": "Johann",
+              "l": "Johann",
+              "g": "Johann"
+            },
+            " ",
+            {
+              "w": "Wadephul",
+              "l": "Wadephul",
+              "g": "Wadephul"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ukraine",
+              "l": "die Ukraine",
+              "g": "Ukraine"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "on (weiterhelfen = keep helping)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "The"
+            },
+            " ",
+            {
+              "w": "ukrainische",
+              "l": "ukrainisch",
+              "g": "Ukrainian"
+            },
+            " ",
+            {
+              "w": "Präsident",
+              "l": "der Präsident",
+              "g": "president"
+            },
+            " ",
+            {
+              "w": "Selenskyj",
+              "l": "Selenskyj",
+              "g": "Zelensky"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "Terror",
+              "l": "der Terror",
+              "g": "terror"
+            },
+            "."
+          ],
+          "en": "German Foreign Minister Johann Wadephul says: Germany will keep helping Ukraine. Ukrainian President Zelensky calls the attack terror."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Schon",
+              "l": "schon",
+              "g": "Already"
+            },
+            " ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Drohnen",
+              "l": "die Drohne",
+              "g": "drones",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "andere",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Botschaften",
+              "l": "die Botschaft",
+              "g": "embassies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "beschädigt",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            ".",
+            " ",
+            {
+              "w": "Russland",
+              "l": "(das) Russland",
+              "g": "Russia"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "führen",
+              "g": "wages"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "2022",
+              "l": "2022",
+              "g": "2022"
+            },
+            " ",
+            {
+              "w": "Krieg",
+              "l": "der Krieg",
+              "g": "war"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ukraine",
+              "l": "die Ukraine",
+              "g": "Ukraine"
+            },
+            "."
+          ],
+          "en": "Even before this, drones had damaged other embassies in Kyiv. Russia has been waging war against Ukraine since 2022."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo ist die Drohne abgestürzt?",
+          "q_en": "Where did the drone crash?",
+          "options": [
+            "Nahe der deutschen Botschaft",
+            "Nahe einer Schule",
+            "Nahe einem Bahnhof"
+          ],
+          "options_en": [
+            "Near the German embassy",
+            "Near a school",
+            "Near a railway station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist mit den Mitarbeitern passiert?",
+          "q_en": "What happened to the staff?",
+          "options": [
+            "Sie sind verletzt.",
+            "Nichts.",
+            "Sie sind abgereist."
+          ],
+          "options_en": [
+            "They are injured.",
+            "Nothing.",
+            "They left."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer sagt: Deutschland hilft der Ukraine weiter?",
+          "q_en": "Who says Germany will keep helping Ukraine?",
+          "options": [
+            "Selenskyj",
+            "Putin",
+            "Wadephul"
+          ],
+          "options_en": [
+            "Zelensky",
+            "Putin",
+            "Wadephul"
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "Was ist mit den Mitarbeitern passiert?",
-     "q_en": "What happened to the staff?",
-     "options": [
-      "Sie sind verletzt.",
-      "Nichts.",
-      "Sie sind abgereist."
-     ],
-     "options_en": [
-      "They are injured.",
-      "Nothing.",
-      "They left."
-     ],
-     "answer": 1
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Drohne",
+            "l": "die Drohne",
+            "g": "drone"
+          },
+          " ",
+          {
+            "w": "stürzt",
+            "l": "abstürzen",
+            "g": "crashes"
+          },
+          " ",
+          {
+            "w": "nahe",
+            "l": "nahe",
+            "g": "near"
+          },
+          " ",
+          {
+            "w": "deutscher",
+            "l": "deutsch",
+            "g": "German"
+          },
+          " ",
+          {
+            "w": "Botschaft",
+            "l": "die Botschaft",
+            "g": "embassy"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Kiew",
+            "l": "(das) Kiew",
+            "g": "Kyiv"
+          },
+          " ",
+          {
+            "w": "ab",
+            "l": "abstürzen",
+            "g": "(part of abstürzen)"
+          }
+        ],
+        "en": "Drone crashes near German embassy in Kyiv"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "During"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "russischen",
+              "l": "russisch",
+              "g": "Russian"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Mittwoch",
+              "l": "der Mittwoch",
+              "g": "Wednesday"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "Meter",
+              "l": "der Meter",
+              "g": "metres"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Botschaft",
+              "l": "die Botschaft",
+              "g": "embassy"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernt",
+              "g": "away"
+            },
+            " ",
+            {
+              "w": "abgestürzt",
+              "l": "abstürzen",
+              "g": "crashed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auswärtige",
+              "l": "auswärtig",
+              "g": "Foreign"
+            },
+            " ",
+            {
+              "w": "Amt",
+              "l": "das Amt",
+              "g": "Office"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mitteilen",
+              "g": "(part of mitteilen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Fenster",
+              "l": "das Fenster",
+              "g": "windows",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "kaputt",
+              "l": "kaputt",
+              "g": "broken"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fassade",
+              "l": "die Fassade",
+              "g": "facade"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "beschädigt",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "in front of"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebäude",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "brach",
+              "l": "ausbrechen",
+              "g": "broke"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Feuer",
+              "l": "das Feuer",
+              "g": "fire"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausbrechen",
+              "g": "(part of ausbrechen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Verletzt",
+              "l": "verletzen",
+              "g": "Injured"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Botschaftsmitarbeiter",
+              "l": "der Botschaftsmitarbeiter",
+              "g": "embassy employee"
+            },
+            "."
+          ],
+          "en": "During a Russian attack on Kyiv on Wednesday, a drone crashed about 30 metres from the German embassy. The Foreign Office announced this. Several windows broke, the facade was damaged, and a fire broke out in front of the building. No embassy employee was injured."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außenminister",
+              "l": "der Außenminister",
+              "g": "foreign minister"
+            },
+            " ",
+            {
+              "w": "Johann",
+              "l": "Johann",
+              "g": "Johann"
+            },
+            " ",
+            {
+              "w": "Wadephul",
+              "l": "Wadephul",
+              "g": "Wadephul"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "schweren",
+              "l": "schwer",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Sachschäden",
+              "l": "der Sachschaden",
+              "g": "property damage",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Skrupellosigkeit",
+              "l": "die Skrupellosigkeit",
+              "g": "ruthlessness"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "russischen",
+              "l": "russisch",
+              "g": "Russian"
+            },
+            " ",
+            {
+              "w": "Vorgehens",
+              "l": "das Vorgehen",
+              "g": "approach"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ukraine",
+              "l": "die Ukraine",
+              "g": "Ukraine"
+            },
+            " ",
+            {
+              "w": "trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gefahr",
+              "l": "die Gefahr",
+              "g": "danger"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "keep, continue"
+            },
+            " ",
+            {
+              "w": "unterstützen",
+              "l": "unterstützen",
+              "g": "support"
+            },
+            ".",
+            " ",
+            {
+              "w": "Präsident",
+              "l": "der Präsident",
+              "g": "president"
+            },
+            " ",
+            {
+              "w": "Selenskyj",
+              "l": "Selenskyj",
+              "g": "Zelensky"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "Terror",
+              "l": "der Terror",
+              "g": "terror"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "forderte",
+              "l": "fordern",
+              "g": "called for"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Luftabwehr",
+              "l": "die Luftabwehr",
+              "g": "air defence"
+            },
+            "."
+          ],
+          "en": "Foreign Minister Johann Wadephul spoke of serious property damage and of the ruthlessness of the Russian approach. Germany must keep supporting Ukraine despite the danger. President Zelensky called the attack terror and called for more air defence."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Vorfall",
+              "l": "der Vorfall",
+              "g": "incident"
+            },
+            ".",
+            " ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "beschädigten",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            " ",
+            {
+              "w": "Trümmer",
+              "l": "die Trümmer",
+              "g": "debris",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Residenz",
+              "l": "die Residenz",
+              "g": "residence"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "britischen",
+              "l": "britisch",
+              "g": "British"
+            },
+            " ",
+            {
+              "w": "Botschafters",
+              "l": "der Botschafter",
+              "g": "ambassador"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "beschädigte",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "abgeschossene",
+              "l": "abgeschossen",
+              "g": "shot-down"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "österreichische",
+              "l": "österreichisch",
+              "g": "Austrian"
+            },
+            " ",
+            {
+              "w": "Botschaft",
+              "l": "die Botschaft",
+              "g": "embassy"
+            },
+            "."
+          ],
+          "en": "It was not the first incident. The day before, debris damaged the residence of the British ambassador, and in November a shot-down drone damaged the Austrian embassy."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Russland",
+              "l": "(das) Russland",
+              "g": "Russia"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "has (reported speech)"
+            },
+            " ",
+            {
+              "w": "ausländische",
+              "l": "ausländisch",
+              "g": "foreign"
+            },
+            " ",
+            {
+              "w": "Staaten",
+              "l": "der Staat",
+              "g": "states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehrfach",
+              "l": "mehrfach",
+              "g": "repeatedly"
+            },
+            " ",
+            {
+              "w": "aufgefordert",
+              "l": "auffordern",
+              "g": "urged"
+            },
+            ",",
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Diplomaten",
+              "l": "der Diplomat",
+              "g": "diplomats",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "abzuziehen",
+              "l": "abziehen",
+              "g": "to withdraw"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "NATO-Außenminister",
+              "l": "der NATO-Außenminister",
+              "g": "NATO foreign ministers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "berieten",
+              "l": "beraten",
+              "g": "discussed"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Brüssel",
+              "l": "(das) Brüssel",
+              "g": "Brussels"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Luftabwehr",
+              "l": "die Luftabwehr",
+              "g": "air defence"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            "."
+          ],
+          "en": "Russia says it has repeatedly urged foreign states to withdraw their diplomats from Kyiv. The NATO foreign ministers discussed more air defence for Kyiv in Brussels."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie weit entfernt stürzte die Drohne ab?",
+          "q_en": "How far away did the drone crash?",
+          "options": [
+            "Etwa 30 Meter",
+            "Etwa 3 Kilometer",
+            "Direkt im Gebäude"
+          ],
+          "options_en": [
+            "About 30 metres",
+            "About 3 kilometres",
+            "Directly inside the building"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passierte mit den Botschaftsmitarbeitern?",
+          "q_en": "What happened to the embassy employees?",
+          "options": [
+            "Zwei wurden verletzt.",
+            "Keiner wurde verletzt.",
+            "Alle wurden evakuiert."
+          ],
+          "options_en": [
+            "Two were injured.",
+            "None was injured.",
+            "All were evacuated."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was beschädigte am Vortag Trümmer?",
+          "q_en": "What did debris damage the day before?",
+          "options": [
+            "Die deutsche Botschaft",
+            "Die österreichische Botschaft",
+            "Die Residenz des britischen Botschafters"
+          ],
+          "options_en": [
+            "The German embassy",
+            "The Austrian embassy",
+            "The residence of the British ambassador"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Worüber berieten die NATO-Außenminister?",
+          "q_en": "What did the NATO foreign ministers discuss?",
+          "options": [
+            "Mehr Luftabwehr für Kiew",
+            "Ein Ende der NATO",
+            "Neue Botschaften"
+          ],
+          "options_en": [
+            "More air defence for Kyiv",
+            "An end to NATO",
+            "New embassies"
+          ],
+          "answer": 0
+        }
+      ]
     },
-    {
-     "q": "Wer sagt: Deutschland hilft der Ukraine weiter?",
-     "q_en": "Who says Germany will keep helping Ukraine?",
-     "options": [
-      "Selenskyj",
-      "Putin",
-      "Wadephul"
-     ],
-     "options_en": [
-      "Zelensky",
-      "Putin",
-      "Wadephul"
-     ],
-     "answer": 2
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Russische",
+            "l": "russisch",
+            "g": "Russian"
+          },
+          " ",
+          {
+            "w": "Drohne",
+            "l": "die Drohne",
+            "g": "drone"
+          },
+          " ",
+          {
+            "w": "stürzt",
+            "l": "abstürzen",
+            "g": "crashes"
+          },
+          " ",
+          {
+            "w": "nahe",
+            "l": "nahe",
+            "g": "near"
+          },
+          " ",
+          {
+            "w": "deutscher",
+            "l": "deutsch",
+            "g": "German"
+          },
+          " ",
+          {
+            "w": "Botschaft",
+            "l": "die Botschaft",
+            "g": "embassy"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Kiew",
+            "l": "(das) Kiew",
+            "g": "Kyiv"
+          },
+          " ",
+          {
+            "w": "ab",
+            "l": "abstürzen",
+            "g": "(part of abstürzen)"
+          }
+        ],
+        "en": "Russian drone crashes near German embassy in Kyiv"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "During"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "russischen",
+              "l": "russisch",
+              "g": "Russian"
+            },
+            " ",
+            {
+              "w": "Luftangriff",
+              "l": "der Luftangriff",
+              "g": "air strike"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ukrainische",
+              "l": "ukrainisch",
+              "g": "Ukrainian"
+            },
+            " ",
+            {
+              "w": "Hauptstadt",
+              "l": "die Hauptstadt",
+              "g": "capital"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Mittwochabend",
+              "l": "der Mittwochabend",
+              "g": "Wednesday evening"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "nahe",
+              "l": "nahe",
+              "g": "near"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Botschaft",
+              "l": "die Botschaft",
+              "g": "embassy"
+            },
+            " ",
+            {
+              "w": "abgestürzt",
+              "l": "abstürzen",
+              "g": "crashed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auswärtige",
+              "l": "auswärtig",
+              "g": "Foreign"
+            },
+            " ",
+            {
+              "w": "Amt",
+              "l": "das Amt",
+              "g": "Office"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "Metern",
+              "l": "der Meter",
+              "g": "metres",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "Entfernung",
+              "l": "die Entfernung",
+              "g": "distance"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ukrainische",
+              "l": "ukrainisch",
+              "g": "Ukrainian"
+            },
+            " ",
+            {
+              "w": "Verteidigungsministerium",
+              "l": "das Verteidigungsministerium",
+              "g": "defence ministry"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Einschlag",
+              "l": "der Einschlag",
+              "g": "impact"
+            },
+            " ",
+            {
+              "w": "unmittelbar",
+              "l": "unmittelbar",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Eingang",
+              "l": "der Eingang",
+              "g": "entrance"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Druckwelle",
+              "l": "die Druckwelle",
+              "g": "blast wave"
+            },
+            " ",
+            {
+              "w": "ließ",
+              "l": "lassen",
+              "g": "caused to"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Scheiben",
+              "l": "die Scheibe",
+              "g": "window panes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bersten",
+              "l": "bersten",
+              "g": "shatter"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "beschädigte",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fassade",
+              "l": "die Fassade",
+              "g": "facade"
+            },
+            ";",
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "in front of"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebäude",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "brach",
+              "l": "ausbrechen",
+              "g": "broke"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Feuer",
+              "l": "das Feuer",
+              "g": "fire"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausbrechen",
+              "g": "(part of ausbrechen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Botschaftsmitarbeiter",
+              "l": "der Botschaftsmitarbeiter",
+              "g": "embassy employee"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "verletzt",
+              "l": "verletzen",
+              "g": "injured"
+            },
+            ".",
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "(ums Leben kommen = die)"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriffen",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Innenstadt",
+              "l": "die Innenstadt",
+              "g": "city centre"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ums",
+              "l": "um",
+              "g": "(ums Leben kommen = die)"
+            },
+            " ",
+            {
+              "w": "Leben",
+              "l": "das Leben",
+              "g": "(ums Leben kommen = die)"
+            },
+            "."
+          ],
+          "en": "During a Russian air strike on the Ukrainian capital on Wednesday evening, a drone crashed near the German embassy. The Foreign Office spoke of a distance of around 30 metres, the Ukrainian defence ministry of an impact directly at the entrance. The blast wave shattered several windows and damaged the facade; a fire broke out in front of the building. Embassy staff were not injured. According to reports, at least eight people died in the attacks on the city centre."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außenminister",
+              "l": "der Außenminister",
+              "g": "foreign minister"
+            },
+            " ",
+            {
+              "w": "Johann",
+              "l": "Johann",
+              "g": "Johann"
+            },
+            " ",
+            {
+              "w": "Wadephul",
+              "l": "Wadephul",
+              "g": "Wadephul"
+            },
+            " ",
+            "(",
+            {
+              "w": "CDU",
+              "l": "die CDU",
+              "g": "Christian Democratic Union"
+            },
+            ")",
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "schweren",
+              "l": "schwer",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Sachschäden",
+              "l": "der Sachschaden",
+              "g": "property damage",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Skrupellosigkeit",
+              "l": "die Skrupellosigkeit",
+              "g": "ruthlessness"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Vorgehens",
+              "l": "das Vorgehen",
+              "g": "approach"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Präsident",
+              "l": "der Präsident",
+              "g": "president"
+            },
+            " ",
+            {
+              "w": "Putin",
+              "l": "Putin",
+              "g": "Putin"
+            },
+            ".",
+            " ",
+            {
+              "w": "Russland",
+              "l": "(das) Russland",
+              "g": "Russia"
+            },
+            " ",
+            {
+              "w": "wolle",
+              "l": "wollen",
+              "g": "wants (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unabhängigkeit",
+              "l": "die Unabhängigkeit",
+              "g": "independence"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ukraine",
+              "l": "die Ukraine",
+              "g": "Ukraine"
+            },
+            " ",
+            {
+              "w": "auslöschen",
+              "l": "auslöschen",
+              "g": "wipe out"
+            },
+            ",",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "(das) Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will (reported speech)"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gefahr",
+              "l": "die Gefahr",
+              "g": "danger"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "keep, continue"
+            },
+            " ",
+            {
+              "w": "unterstützen",
+              "l": "unterstützen",
+              "g": "support"
+            },
+            ".",
+            " ",
+            {
+              "w": "Präsident",
+              "l": "der Präsident",
+              "g": "president"
+            },
+            " ",
+            {
+              "w": "Selenskyj",
+              "l": "Selenskyj",
+              "g": "Zelensky"
+            },
+            " ",
+            {
+              "w": "bezeichnete",
+              "l": "bezeichnen",
+              "g": "described"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angriff",
+              "l": "der Angriff",
+              "g": "attack"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "gezielten",
+              "l": "gezielt",
+              "g": "deliberate"
+            },
+            " ",
+            {
+              "w": "Terror",
+              "l": "der Terror",
+              "g": "terror"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "forderte",
+              "l": "fordern",
+              "g": "called for"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Luftabwehr",
+              "l": "die Luftabwehr",
+              "g": "air defence"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "schnellere",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Produktion",
+              "l": "die Produktion",
+              "g": "production"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Abfangraketen",
+              "l": "die Abfangrakete",
+              "g": "interceptor missiles",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Foreign Minister Johann Wadephul (CDU) spoke of serious property damage and called the attack an example of the ruthlessness of President Putin's approach. Russia wants to wipe out Ukraine's independence, he said; Germany will keep supporting Kyiv despite the danger. President Zelensky described the attack as deliberate terror and called for more air defence as well as faster production of interceptor missiles."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Zwischenfall",
+              "l": "der Zwischenfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "dieser",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Art",
+              "l": "die Art",
+              "g": "kind"
+            },
+            ".",
+            " ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Vortag",
+              "l": "der Vortag",
+              "g": "previous day"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Trümmerteile",
+              "l": "das Trümmerteil",
+              "g": "debris",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Residenz",
+              "l": "die Residenz",
+              "g": "residence"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "britischen",
+              "l": "britisch",
+              "g": "British"
+            },
+            " ",
+            {
+              "w": "Botschafters",
+              "l": "der Botschafter",
+              "g": "ambassador"
+            },
+            " ",
+            {
+              "w": "beschädigt",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            ",",
+            " ",
+            {
+              "w": "worauf",
+              "l": "worauf",
+              "g": "whereupon"
+            },
+            " ",
+            {
+              "w": "London",
+              "l": "(das) London",
+              "g": "London"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "russischen",
+              "l": "russisch",
+              "g": "Russian"
+            },
+            " ",
+            {
+              "w": "Geschäftsträger",
+              "l": "der Geschäftsträger",
+              "g": "chargé d'affaires"
+            },
+            " ",
+            {
+              "w": "einbestellte",
+              "l": "einbestellen",
+              "g": "summoned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "abgeschossene",
+              "l": "abgeschossen",
+              "g": "shot-down"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebäude",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "österreichischen",
+              "l": "österreichisch",
+              "g": "Austrian"
+            },
+            " ",
+            {
+              "w": "Botschaft",
+              "l": "die Botschaft",
+              "g": "embassy"
+            },
+            " ",
+            {
+              "w": "beschädigt",
+              "l": "beschädigen",
+              "g": "damaged"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "been"
+            },
+            ";",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nähe",
+              "l": "die Nähe",
+              "g": "vicinity"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "niederländischen",
+              "l": "niederländisch",
+              "g": "Dutch"
+            },
+            " ",
+            {
+              "w": "Vertretung",
+              "l": "die Vertretung",
+              "g": "mission"
+            },
+            " ",
+            {
+              "w": "schlug",
+              "l": "einschlagen",
+              "g": "struck"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "eine",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einschlagen",
+              "g": "(part of einschlagen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ",",
+            " ",
+            {
+              "w": "Österreich",
+              "l": "(das) Österreich",
+              "g": "Austria"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Niederlande",
+              "l": "die Niederlande",
+              "g": "Netherlands"
+            },
+            " ",
+            {
+              "w": "bestellten",
+              "l": "einbestellen",
+              "g": "summoned"
+            },
+            " ",
+            {
+              "w": "ebenfalls",
+              "l": "ebenfalls",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "russische",
+              "l": "russisch",
+              "g": "Russian"
+            },
+            " ",
+            {
+              "w": "Vertreter",
+              "l": "der Vertreter",
+              "g": "representatives",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einbestellen",
+              "g": "(part of einbestellen)"
+            },
+            "."
+          ],
+          "en": "It is not the first incident of this kind. The day before, debris had damaged the residence of the British ambassador, whereupon London summoned the Russian chargé d'affaires. In November, the building of the Austrian embassy had been damaged by a shot-down drone; a drone also struck near the Dutch mission. The EU, Austria and the Netherlands also summoned Russian representatives."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Moskau",
+              "l": "(das) Moskau",
+              "g": "Moscow"
+            },
+            " ",
+            {
+              "w": "erklärt",
+              "l": "erklären",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "has (reported speech)"
+            },
+            " ",
+            {
+              "w": "ausländische",
+              "l": "ausländisch",
+              "g": "foreign"
+            },
+            " ",
+            {
+              "w": "Staaten",
+              "l": "der Staat",
+              "g": "states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wiederholt",
+              "l": "wiederholt",
+              "g": "repeatedly"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "offizielle",
+              "l": "offiziell",
+              "g": "official"
+            },
+            " ",
+            {
+              "w": "Kanäle",
+              "l": "der Kanal",
+              "g": "channels",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufgefordert",
+              "l": "auffordern",
+              "g": "urged"
+            },
+            ",",
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Diplomaten",
+              "l": "der Diplomat",
+              "g": "diplomats",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "abzuziehen",
+              "l": "abziehen",
+              "g": "to withdraw"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sprecherin",
+              "l": "die Sprecherin",
+              "g": "spokeswoman"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Außenministeriums",
+              "l": "das Außenministerium",
+              "g": "foreign ministry"
+            },
+            ",",
+            " ",
+            {
+              "w": "Maria",
+              "l": "Maria",
+              "g": "Maria"
+            },
+            " ",
+            {
+              "w": "Sacharowa",
+              "l": "Sacharowa",
+              "g": "Zakharova"
+            },
+            ",",
+            " ",
+            {
+              "w": "warf",
+              "l": "vorwerfen",
+              "g": "accused"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Westen",
+              "l": "der Westen",
+              "g": "West"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorwerfen",
+              "g": "(part of vorwerfen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Ausflüchten",
+              "l": "die Ausflucht",
+              "g": "excuses",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sarkasmus",
+              "l": "der Sarkasmus",
+              "g": "sarcasm"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "reagieren",
+              "l": "reagieren",
+              "g": "respond"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "NATO-Außenminister",
+              "l": "der NATO-Außenminister",
+              "g": "NATO foreign ministers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "berieten",
+              "l": "beraten",
+              "g": "discussed"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Brüssel",
+              "l": "(das) Brüssel",
+              "g": "Brussels"
+            },
+            " ",
+            {
+              "w": "unterdessen",
+              "l": "unterdessen",
+              "g": "meanwhile"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "zusätzliche",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Luftabwehr",
+              "l": "die Luftabwehr",
+              "g": "air defence"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kiew",
+              "l": "(das) Kiew",
+              "g": "Kyiv"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Antworten",
+              "l": "die Antwort",
+              "g": "responses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "hybride",
+              "l": "hybrid",
+              "g": "hybrid"
+            },
+            " ",
+            {
+              "w": "Angriffe",
+              "l": "der Angriff",
+              "g": "attacks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Russlands",
+              "l": "(das) Russland",
+              "g": "Russia's"
+            },
+            "."
+          ],
+          "en": "Moscow says it has repeatedly urged foreign states via official channels to withdraw their diplomats from Kyiv. Foreign ministry spokeswoman Maria Zakharova accused the West of responding with excuses and sarcasm. Meanwhile the NATO foreign ministers discussed additional air defence for Kyiv in Brussels and responses to Russian hybrid attacks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was sagte das ukrainische Verteidigungsministerium?",
+          "q_en": "What did the Ukrainian defence ministry say?",
+          "options": [
+            "Die Drohne sei am Eingang der Botschaft eingeschlagen.",
+            "Die Drohne sei abgeschossen worden.",
+            "Die Botschaft sei zerstört."
+          ],
+          "options_en": [
+            "The drone struck right at the embassy entrance.",
+            "The drone was shot down.",
+            "The embassy was destroyed."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagte Wadephul über Deutschlands Haltung?",
+          "q_en": "What did Wadephul say about Germany's stance?",
+          "options": [
+            "Deutschland ziehe seine Diplomaten ab.",
+            "Deutschland werde Kiew weiter unterstützen.",
+            "Deutschland verhandle mit Moskau."
+          ],
+          "options_en": [
+            "Germany is withdrawing its diplomats.",
+            "Germany will keep supporting Kyiv.",
+            "Germany is negotiating with Moscow."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was geschah im November mit der österreichischen Botschaft?",
+          "q_en": "What happened to the Austrian embassy in November?",
+          "options": [
+            "Sie wurde geschlossen.",
+            "Sie wurde umgezogen.",
+            "Sie wurde durch eine abgeschossene Drohne beschädigt."
+          ],
+          "options_en": [
+            "It was closed.",
+            "It was relocated.",
+            "It was damaged by a shot-down drone."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was behauptet Moskau?",
+          "q_en": "What does Moscow claim?",
+          "options": [
+            "Es habe Staaten aufgefordert, Diplomaten abzuziehen.",
+            "Es habe nichts mit den Angriffen zu tun.",
+            "Es habe die Botschaften geschützt."
+          ],
+          "options_en": [
+            "It had urged states to withdraw diplomats.",
+            "It had nothing to do with the attacks.",
+            "It had protected the embassies."
+          ],
+          "answer": 0
+        }
+      ]
     }
-   ]
-  },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Drohne",
-      "l": "die Drohne",
-      "g": "drone"
-     },
-     " ",
-     {
-      "w": "stürzt",
-      "l": "abstürzen",
-      "g": "crashes"
-     },
-     " ",
-     {
-      "w": "nahe",
-      "l": "nahe",
-      "g": "near"
-     },
-     " ",
-     {
-      "w": "deutscher",
-      "l": "deutsch",
-      "g": "German"
-     },
-     " ",
-     {
-      "w": "Botschaft",
-      "l": "die Botschaft",
-      "g": "embassy"
-     },
-     " ",
-     {
-      "w": "in",
-      "l": "in",
-      "g": "in"
-     },
-     " ",
-     {
-      "w": "Kiew",
-      "l": "(das) Kiew",
-      "g": "Kyiv"
-     },
-     " ",
-     {
-      "w": "ab",
-      "l": "abstürzen",
-      "g": "(part of abstürzen)"
-     }
-    ],
-    "en": "Drone crashes near German embassy in Kyiv"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Bei",
-       "l": "bei",
-       "g": "During"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "russischen",
-       "l": "russisch",
-       "g": "Russian"
-      },
-      " ",
-      {
-       "w": "Angriff",
-       "l": "der Angriff",
-       "g": "attack"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "am",
-       "l": "an",
-       "g": "on the"
-      },
-      " ",
-      {
-       "w": "Mittwoch",
-       "l": "der Mittwoch",
-       "g": "Wednesday"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "30",
-       "l": "30",
-       "g": "30"
-      },
-      " ",
-      {
-       "w": "Meter",
-       "l": "der Meter",
-       "g": "metres"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "deutschen",
-       "l": "deutsch",
-       "g": "German"
-      },
-      " ",
-      {
-       "w": "Botschaft",
-       "l": "die Botschaft",
-       "g": "embassy"
-      },
-      " ",
-      {
-       "w": "entfernt",
-       "l": "entfernt",
-       "g": "away"
-      },
-      " ",
-      {
-       "w": "abgestürzt",
-       "l": "abstürzen",
-       "g": "crashed"
-      },
-      ".",
-      " ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "teilte",
-       "l": "mitteilen",
-       "g": "announced"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Auswärtige",
-       "l": "auswärtig",
-       "g": "Foreign"
-      },
-      " ",
-      {
-       "w": "Amt",
-       "l": "das Amt",
-       "g": "Office"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mitteilen",
-       "g": "(part of mitteilen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Mehrere",
-       "l": "mehrere",
-       "g": "several"
-      },
-      " ",
-      {
-       "w": "Fenster",
-       "l": "das Fenster",
-       "g": "windows",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "gingen",
-       "l": "gehen",
-       "g": "went"
-      },
-      " ",
-      {
-       "w": "kaputt",
-       "l": "kaputt",
-       "g": "broken"
-      },
-      ",",
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Fassade",
-       "l": "die Fassade",
-       "g": "facade"
-      },
-      " ",
-      {
-       "w": "wurde",
-       "l": "werden",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "beschädigt",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      ",",
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "in front of"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gebäude",
-       "l": "das Gebäude",
-       "g": "building"
-      },
-      " ",
-      {
-       "w": "brach",
-       "l": "ausbrechen",
-       "g": "broke"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Feuer",
-       "l": "das Feuer",
-       "g": "fire"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausbrechen",
-       "g": "(part of ausbrechen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Verletzt",
-       "l": "verletzen",
-       "g": "Injured"
-      },
-      " ",
-      {
-       "w": "wurde",
-       "l": "werden",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "kein",
-       "l": "kein",
-       "g": "no"
-      },
-      " ",
-      {
-       "w": "Botschaftsmitarbeiter",
-       "l": "der Botschaftsmitarbeiter",
-       "g": "embassy employee"
-      },
-      "."
-     ],
-     "en": "During a Russian attack on Kyiv on Wednesday, a drone crashed about 30 metres from the German embassy. The Foreign Office announced this. Several windows broke, the facade was damaged, and a fire broke out in front of the building. No embassy employee was injured."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Außenminister",
-       "l": "der Außenminister",
-       "g": "foreign minister"
-      },
-      " ",
-      {
-       "w": "Johann",
-       "l": "Johann",
-       "g": "Johann"
-      },
-      " ",
-      {
-       "w": "Wadephul",
-       "l": "Wadephul",
-       "g": "Wadephul"
-      },
-      " ",
-      {
-       "w": "sprach",
-       "l": "sprechen",
-       "g": "spoke"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "schweren",
-       "l": "schwer",
-       "g": "serious"
-      },
-      " ",
-      {
-       "w": "Sachschäden",
-       "l": "der Sachschaden",
-       "g": "property damage",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Skrupellosigkeit",
-       "l": "die Skrupellosigkeit",
-       "g": "ruthlessness"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "russischen",
-       "l": "russisch",
-       "g": "Russian"
-      },
-      " ",
-      {
-       "w": "Vorgehens",
-       "l": "das Vorgehen",
-       "g": "approach"
-      },
-      ".",
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "müsse",
-       "l": "müssen",
-       "g": "must (reported speech)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ukraine",
-       "l": "die Ukraine",
-       "g": "Ukraine"
-      },
-      " ",
-      {
-       "w": "trotz",
-       "l": "trotz",
-       "g": "despite"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gefahr",
-       "l": "die Gefahr",
-       "g": "danger"
-      },
-      " ",
-      {
-       "w": "weiter",
-       "l": "weiter",
-       "g": "keep, continue"
-      },
-      " ",
-      {
-       "w": "unterstützen",
-       "l": "unterstützen",
-       "g": "support"
-      },
-      ".",
-      " ",
-      {
-       "w": "Präsident",
-       "l": "der Präsident",
-       "g": "president"
-      },
-      " ",
-      {
-       "w": "Selenskyj",
-       "l": "Selenskyj",
-       "g": "Zelensky"
-      },
-      " ",
-      {
-       "w": "nannte",
-       "l": "nennen",
-       "g": "called"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Angriff",
-       "l": "der Angriff",
-       "g": "attack"
-      },
-      " ",
-      {
-       "w": "Terror",
-       "l": "der Terror",
-       "g": "terror"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "forderte",
-       "l": "fordern",
-       "g": "called for"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "Luftabwehr",
-       "l": "die Luftabwehr",
-       "g": "air defence"
-      },
-      "."
-     ],
-     "en": "Foreign Minister Johann Wadephul spoke of serious property damage and of the ruthlessness of the Russian approach. Germany must keep supporting Ukraine despite the danger. President Zelensky called the attack terror and called for more air defence."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Es",
-       "l": "es",
-       "g": "It"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "erste",
-       "l": "erste",
-       "g": "first"
-      },
-      " ",
-      {
-       "w": "Vorfall",
-       "l": "der Vorfall",
-       "g": "incident"
-      },
-      ".",
-      " ",
-      {
-       "w": "Am",
-       "l": "an",
-       "g": "on the"
-      },
-      " ",
-      {
-       "w": "Tag",
-       "l": "der Tag",
-       "g": "day"
-      },
-      " ",
-      {
-       "w": "zuvor",
-       "l": "zuvor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "beschädigten",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      " ",
-      {
-       "w": "Trümmer",
-       "l": "die Trümmer",
-       "g": "debris",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Residenz",
-       "l": "die Residenz",
-       "g": "residence"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "britischen",
-       "l": "britisch",
-       "g": "British"
-      },
-      " ",
-      {
-       "w": "Botschafters",
-       "l": "der Botschafter",
-       "g": "ambassador"
-      },
-      ",",
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "November",
-       "l": "der November",
-       "g": "November"
-      },
-      " ",
-      {
-       "w": "beschädigte",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "abgeschossene",
-       "l": "abgeschossen",
-       "g": "shot-down"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "österreichische",
-       "l": "österreichisch",
-       "g": "Austrian"
-      },
-      " ",
-      {
-       "w": "Botschaft",
-       "l": "die Botschaft",
-       "g": "embassy"
-      },
-      "."
-     ],
-     "en": "It was not the first incident. The day before, debris damaged the residence of the British ambassador, and in November a shot-down drone damaged the Austrian embassy."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Russland",
-       "l": "(das) Russland",
-       "g": "Russia"
-      },
-      " ",
-      {
-       "w": "sagt",
-       "l": "sagen",
-       "g": "says"
-      },
-      ",",
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "habe",
-       "l": "haben",
-       "g": "has (reported speech)"
-      },
-      " ",
-      {
-       "w": "ausländische",
-       "l": "ausländisch",
-       "g": "foreign"
-      },
-      " ",
-      {
-       "w": "Staaten",
-       "l": "der Staat",
-       "g": "states",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "mehrfach",
-       "l": "mehrfach",
-       "g": "repeatedly"
-      },
-      " ",
-      {
-       "w": "aufgefordert",
-       "l": "auffordern",
-       "g": "urged"
-      },
-      ",",
-      " ",
-      {
-       "w": "ihre",
-       "l": "ihr",
-       "g": "their"
-      },
-      " ",
-      {
-       "w": "Diplomaten",
-       "l": "der Diplomat",
-       "g": "diplomats",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "aus",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "abzuziehen",
-       "l": "abziehen",
-       "g": "to withdraw"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "NATO-Außenminister",
-       "l": "der NATO-Außenminister",
-       "g": "NATO foreign ministers",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "berieten",
-       "l": "beraten",
-       "g": "discussed"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Brüssel",
-       "l": "(das) Brüssel",
-       "g": "Brussels"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "Luftabwehr",
-       "l": "die Luftabwehr",
-       "g": "air defence"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      "."
-     ],
-     "en": "Russia says it has repeatedly urged foreign states to withdraw their diplomats from Kyiv. The NATO foreign ministers discussed more air defence for Kyiv in Brussels."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Wie weit entfernt stürzte die Drohne ab?",
-     "q_en": "How far away did the drone crash?",
-     "options": [
-      "Etwa 30 Meter",
-      "Etwa 3 Kilometer",
-      "Direkt im Gebäude"
-     ],
-     "options_en": [
-      "About 30 metres",
-      "About 3 kilometres",
-      "Directly inside the building"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Was passierte mit den Botschaftsmitarbeitern?",
-     "q_en": "What happened to the embassy employees?",
-     "options": [
-      "Zwei wurden verletzt.",
-      "Keiner wurde verletzt.",
-      "Alle wurden evakuiert."
-     ],
-     "options_en": [
-      "Two were injured.",
-      "None was injured.",
-      "All were evacuated."
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Was beschädigte am Vortag Trümmer?",
-     "q_en": "What did debris damage the day before?",
-     "options": [
-      "Die deutsche Botschaft",
-      "Die österreichische Botschaft",
-      "Die Residenz des britischen Botschafters"
-     ],
-     "options_en": [
-      "The German embassy",
-      "The Austrian embassy",
-      "The residence of the British ambassador"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Worüber berieten die NATO-Außenminister?",
-     "q_en": "What did the NATO foreign ministers discuss?",
-     "options": [
-      "Mehr Luftabwehr für Kiew",
-      "Ein Ende der NATO",
-      "Neue Botschaften"
-     ],
-     "options_en": [
-      "More air defence for Kyiv",
-      "An end to NATO",
-      "New embassies"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Russische",
-      "l": "russisch",
-      "g": "Russian"
-     },
-     " ",
-     {
-      "w": "Drohne",
-      "l": "die Drohne",
-      "g": "drone"
-     },
-     " ",
-     {
-      "w": "stürzt",
-      "l": "abstürzen",
-      "g": "crashes"
-     },
-     " ",
-     {
-      "w": "nahe",
-      "l": "nahe",
-      "g": "near"
-     },
-     " ",
-     {
-      "w": "deutscher",
-      "l": "deutsch",
-      "g": "German"
-     },
-     " ",
-     {
-      "w": "Botschaft",
-      "l": "die Botschaft",
-      "g": "embassy"
-     },
-     " ",
-     {
-      "w": "in",
-      "l": "in",
-      "g": "in"
-     },
-     " ",
-     {
-      "w": "Kiew",
-      "l": "(das) Kiew",
-      "g": "Kyiv"
-     },
-     " ",
-     {
-      "w": "ab",
-      "l": "abstürzen",
-      "g": "(part of abstürzen)"
-     }
-    ],
-    "en": "Russian drone crashes near German embassy in Kyiv"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Bei",
-       "l": "bei",
-       "g": "During"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "russischen",
-       "l": "russisch",
-       "g": "Russian"
-      },
-      " ",
-      {
-       "w": "Luftangriff",
-       "l": "der Luftangriff",
-       "g": "air strike"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "ukrainische",
-       "l": "ukrainisch",
-       "g": "Ukrainian"
-      },
-      " ",
-      {
-       "w": "Hauptstadt",
-       "l": "die Hauptstadt",
-       "g": "capital"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "am",
-       "l": "an",
-       "g": "on the"
-      },
-      " ",
-      {
-       "w": "Mittwochabend",
-       "l": "der Mittwochabend",
-       "g": "Wednesday evening"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "nahe",
-       "l": "nahe",
-       "g": "near"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "deutschen",
-       "l": "deutsch",
-       "g": "German"
-      },
-      " ",
-      {
-       "w": "Botschaft",
-       "l": "die Botschaft",
-       "g": "embassy"
-      },
-      " ",
-      {
-       "w": "abgestürzt",
-       "l": "abstürzen",
-       "g": "crashed"
-      },
-      ".",
-      " ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Auswärtige",
-       "l": "auswärtig",
-       "g": "Foreign"
-      },
-      " ",
-      {
-       "w": "Amt",
-       "l": "das Amt",
-       "g": "Office"
-      },
-      " ",
-      {
-       "w": "sprach",
-       "l": "sprechen",
-       "g": "spoke"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "rund",
-       "l": "rund",
-       "g": "around"
-      },
-      " ",
-      {
-       "w": "30",
-       "l": "30",
-       "g": "30"
-      },
-      " ",
-      {
-       "w": "Metern",
-       "l": "der Meter",
-       "g": "metres",
-       "n": "dative plural"
-      },
-      " ",
-      {
-       "w": "Entfernung",
-       "l": "die Entfernung",
-       "g": "distance"
-      },
-      ",",
-      " ",
-      {
-       "w": "das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "ukrainische",
-       "l": "ukrainisch",
-       "g": "Ukrainian"
-      },
-      " ",
-      {
-       "w": "Verteidigungsministerium",
-       "l": "das Verteidigungsministerium",
-       "g": "defence ministry"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Einschlag",
-       "l": "der Einschlag",
-       "g": "impact"
-      },
-      " ",
-      {
-       "w": "unmittelbar",
-       "l": "unmittelbar",
-       "g": "directly"
-      },
-      " ",
-      {
-       "w": "am",
-       "l": "an",
-       "g": "at the"
-      },
-      " ",
-      {
-       "w": "Eingang",
-       "l": "der Eingang",
-       "g": "entrance"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Druckwelle",
-       "l": "die Druckwelle",
-       "g": "blast wave"
-      },
-      " ",
-      {
-       "w": "ließ",
-       "l": "lassen",
-       "g": "caused to"
-      },
-      " ",
-      {
-       "w": "mehrere",
-       "l": "mehrere",
-       "g": "several"
-      },
-      " ",
-      {
-       "w": "Scheiben",
-       "l": "die Scheibe",
-       "g": "window panes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "bersten",
-       "l": "bersten",
-       "g": "shatter"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "beschädigte",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Fassade",
-       "l": "die Fassade",
-       "g": "facade"
-      },
-      ";",
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "in front of"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gebäude",
-       "l": "das Gebäude",
-       "g": "building"
-      },
-      " ",
-      {
-       "w": "brach",
-       "l": "ausbrechen",
-       "g": "broke"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Feuer",
-       "l": "das Feuer",
-       "g": "fire"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausbrechen",
-       "g": "(part of ausbrechen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Botschaftsmitarbeiter",
-       "l": "der Botschaftsmitarbeiter",
-       "g": "embassy employee"
-      },
-      " ",
-      {
-       "w": "wurden",
-       "l": "werden",
-       "g": "were"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "verletzt",
-       "l": "verletzen",
-       "g": "injured"
-      },
-      ".",
-      " ",
-      {
-       "w": "Berichten",
-       "l": "der Bericht",
-       "g": "reports",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "zufolge",
-       "l": "zufolge",
-       "g": "according to"
-      },
-      " ",
-      {
-       "w": "kamen",
-       "l": "kommen",
-       "g": "(ums Leben kommen = die)"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Angriffen",
-       "l": "der Angriff",
-       "g": "attacks",
-       "n": "dative plural"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Innenstadt",
-       "l": "die Innenstadt",
-       "g": "city centre"
-      },
-      " ",
-      {
-       "w": "mindestens",
-       "l": "mindestens",
-       "g": "at least"
-      },
-      " ",
-      {
-       "w": "acht",
-       "l": "acht",
-       "g": "eight"
-      },
-      " ",
-      {
-       "w": "Menschen",
-       "l": "der Mensch",
-       "g": "people",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "ums",
-       "l": "um",
-       "g": "(ums Leben kommen = die)"
-      },
-      " ",
-      {
-       "w": "Leben",
-       "l": "das Leben",
-       "g": "(ums Leben kommen = die)"
-      },
-      "."
-     ],
-     "en": "During a Russian air strike on the Ukrainian capital on Wednesday evening, a drone crashed near the German embassy. The Foreign Office spoke of a distance of around 30 metres, the Ukrainian defence ministry of an impact directly at the entrance. The blast wave shattered several windows and damaged the facade; a fire broke out in front of the building. Embassy staff were not injured. According to reports, at least eight people died in the attacks on the city centre."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Außenminister",
-       "l": "der Außenminister",
-       "g": "foreign minister"
-      },
-      " ",
-      {
-       "w": "Johann",
-       "l": "Johann",
-       "g": "Johann"
-      },
-      " ",
-      {
-       "w": "Wadephul",
-       "l": "Wadephul",
-       "g": "Wadephul"
-      },
-      " ",
-      "(",
-      {
-       "w": "CDU",
-       "l": "die CDU",
-       "g": "Christian Democratic Union"
-      },
-      ")",
-      " ",
-      {
-       "w": "sprach",
-       "l": "sprechen",
-       "g": "spoke"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "schweren",
-       "l": "schwer",
-       "g": "serious"
-      },
-      " ",
-      {
-       "w": "Sachschäden",
-       "l": "der Sachschaden",
-       "g": "property damage",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "nannte",
-       "l": "nennen",
-       "g": "called"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Angriff",
-       "l": "der Angriff",
-       "g": "attack"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Beispiel",
-       "l": "das Beispiel",
-       "g": "example"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Skrupellosigkeit",
-       "l": "die Skrupellosigkeit",
-       "g": "ruthlessness"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Vorgehens",
-       "l": "das Vorgehen",
-       "g": "approach"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "Präsident",
-       "l": "der Präsident",
-       "g": "president"
-      },
-      " ",
-      {
-       "w": "Putin",
-       "l": "Putin",
-       "g": "Putin"
-      },
-      ".",
-      " ",
-      {
-       "w": "Russland",
-       "l": "(das) Russland",
-       "g": "Russia"
-      },
-      " ",
-      {
-       "w": "wolle",
-       "l": "wollen",
-       "g": "wants (reported speech)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Unabhängigkeit",
-       "l": "die Unabhängigkeit",
-       "g": "independence"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ukraine",
-       "l": "die Ukraine",
-       "g": "Ukraine"
-      },
-      " ",
-      {
-       "w": "auslöschen",
-       "l": "auslöschen",
-       "g": "wipe out"
-      },
-      ",",
-      " ",
-      {
-       "w": "Deutschland",
-       "l": "(das) Deutschland",
-       "g": "Germany"
-      },
-      " ",
-      {
-       "w": "werde",
-       "l": "werden",
-       "g": "will (reported speech)"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "trotz",
-       "l": "trotz",
-       "g": "despite"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gefahr",
-       "l": "die Gefahr",
-       "g": "danger"
-      },
-      " ",
-      {
-       "w": "weiter",
-       "l": "weiter",
-       "g": "keep, continue"
-      },
-      " ",
-      {
-       "w": "unterstützen",
-       "l": "unterstützen",
-       "g": "support"
-      },
-      ".",
-      " ",
-      {
-       "w": "Präsident",
-       "l": "der Präsident",
-       "g": "president"
-      },
-      " ",
-      {
-       "w": "Selenskyj",
-       "l": "Selenskyj",
-       "g": "Zelensky"
-      },
-      " ",
-      {
-       "w": "bezeichnete",
-       "l": "bezeichnen",
-       "g": "described"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Angriff",
-       "l": "der Angriff",
-       "g": "attack"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "as"
-      },
-      " ",
-      {
-       "w": "gezielten",
-       "l": "gezielt",
-       "g": "deliberate"
-      },
-      " ",
-      {
-       "w": "Terror",
-       "l": "der Terror",
-       "g": "terror"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "forderte",
-       "l": "fordern",
-       "g": "called for"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "Luftabwehr",
-       "l": "die Luftabwehr",
-       "g": "air defence"
-      },
-      " ",
-      {
-       "w": "sowie",
-       "l": "sowie",
-       "g": "as well as"
-      },
-      " ",
-      {
-       "w": "schnellere",
-       "l": "schnell",
-       "g": "faster"
-      },
-      " ",
-      {
-       "w": "Produktion",
-       "l": "die Produktion",
-       "g": "production"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "Abfangraketen",
-       "l": "die Abfangrakete",
-       "g": "interceptor missiles",
-       "n": "plural"
-      },
-      "."
-     ],
-     "en": "Foreign Minister Johann Wadephul (CDU) spoke of serious property damage and called the attack an example of the ruthlessness of President Putin's approach. Russia wants to wipe out Ukraine's independence, he said; Germany will keep supporting Kyiv despite the danger. President Zelensky described the attack as deliberate terror and called for more air defence as well as faster production of interceptor missiles."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Es",
-       "l": "es",
-       "g": "It"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "erste",
-       "l": "erste",
-       "g": "first"
-      },
-      " ",
-      {
-       "w": "Zwischenfall",
-       "l": "der Zwischenfall",
-       "g": "incident"
-      },
-      " ",
-      {
-       "w": "dieser",
-       "l": "dieser",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "Art",
-       "l": "die Art",
-       "g": "kind"
-      },
-      ".",
-      " ",
-      {
-       "w": "Am",
-       "l": "an",
-       "g": "on the"
-      },
-      " ",
-      {
-       "w": "Vortag",
-       "l": "der Vortag",
-       "g": "previous day"
-      },
-      " ",
-      {
-       "w": "hatten",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "Trümmerteile",
-       "l": "das Trümmerteil",
-       "g": "debris",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Residenz",
-       "l": "die Residenz",
-       "g": "residence"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "britischen",
-       "l": "britisch",
-       "g": "British"
-      },
-      " ",
-      {
-       "w": "Botschafters",
-       "l": "der Botschafter",
-       "g": "ambassador"
-      },
-      " ",
-      {
-       "w": "beschädigt",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      ",",
-      " ",
-      {
-       "w": "worauf",
-       "l": "worauf",
-       "g": "whereupon"
-      },
-      " ",
-      {
-       "w": "London",
-       "l": "(das) London",
-       "g": "London"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "russischen",
-       "l": "russisch",
-       "g": "Russian"
-      },
-      " ",
-      {
-       "w": "Geschäftsträger",
-       "l": "der Geschäftsträger",
-       "g": "chargé d'affaires"
-      },
-      " ",
-      {
-       "w": "einbestellte",
-       "l": "einbestellen",
-       "g": "summoned"
-      },
-      ".",
-      " ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "November",
-       "l": "der November",
-       "g": "November"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "durch",
-       "l": "durch",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "abgeschossene",
-       "l": "abgeschossen",
-       "g": "shot-down"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "das",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gebäude",
-       "l": "das Gebäude",
-       "g": "building"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "österreichischen",
-       "l": "österreichisch",
-       "g": "Austrian"
-      },
-      " ",
-      {
-       "w": "Botschaft",
-       "l": "die Botschaft",
-       "g": "embassy"
-      },
-      " ",
-      {
-       "w": "beschädigt",
-       "l": "beschädigen",
-       "g": "damaged"
-      },
-      " ",
-      {
-       "w": "worden",
-       "l": "werden",
-       "g": "been"
-      },
-      ";",
-      " ",
-      {
-       "w": "auch",
-       "l": "auch",
-       "g": "also"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Nähe",
-       "l": "die Nähe",
-       "g": "vicinity"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "niederländischen",
-       "l": "niederländisch",
-       "g": "Dutch"
-      },
-      " ",
-      {
-       "w": "Vertretung",
-       "l": "die Vertretung",
-       "g": "mission"
-      },
-      " ",
-      {
-       "w": "schlug",
-       "l": "einschlagen",
-       "g": "struck"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "eine",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drohne",
-       "l": "die Drohne",
-       "g": "drone"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "einschlagen",
-       "g": "(part of einschlagen)"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "EU",
-       "l": "die EU",
-       "g": "EU"
-      },
-      ",",
-      " ",
-      {
-       "w": "Österreich",
-       "l": "(das) Österreich",
-       "g": "Austria"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Niederlande",
-       "l": "die Niederlande",
-       "g": "Netherlands"
-      },
-      " ",
-      {
-       "w": "bestellten",
-       "l": "einbestellen",
-       "g": "summoned"
-      },
-      " ",
-      {
-       "w": "ebenfalls",
-       "l": "ebenfalls",
-       "g": "also"
-      },
-      " ",
-      {
-       "w": "russische",
-       "l": "russisch",
-       "g": "Russian"
-      },
-      " ",
-      {
-       "w": "Vertreter",
-       "l": "der Vertreter",
-       "g": "representatives",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "einbestellen",
-       "g": "(part of einbestellen)"
-      },
-      "."
-     ],
-     "en": "It is not the first incident of this kind. The day before, debris had damaged the residence of the British ambassador, whereupon London summoned the Russian chargé d'affaires. In November, the building of the Austrian embassy had been damaged by a shot-down drone; a drone also struck near the Dutch mission. The EU, Austria and the Netherlands also summoned Russian representatives."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Moskau",
-       "l": "(das) Moskau",
-       "g": "Moscow"
-      },
-      " ",
-      {
-       "w": "erklärt",
-       "l": "erklären",
-       "g": "says"
-      },
-      ",",
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "habe",
-       "l": "haben",
-       "g": "has (reported speech)"
-      },
-      " ",
-      {
-       "w": "ausländische",
-       "l": "ausländisch",
-       "g": "foreign"
-      },
-      " ",
-      {
-       "w": "Staaten",
-       "l": "der Staat",
-       "g": "states",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "wiederholt",
-       "l": "wiederholt",
-       "g": "repeatedly"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "via"
-      },
-      " ",
-      {
-       "w": "offizielle",
-       "l": "offiziell",
-       "g": "official"
-      },
-      " ",
-      {
-       "w": "Kanäle",
-       "l": "der Kanal",
-       "g": "channels",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "aufgefordert",
-       "l": "auffordern",
-       "g": "urged"
-      },
-      ",",
-      " ",
-      {
-       "w": "ihre",
-       "l": "ihr",
-       "g": "their"
-      },
-      " ",
-      {
-       "w": "Diplomaten",
-       "l": "der Diplomat",
-       "g": "diplomats",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "aus",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "abzuziehen",
-       "l": "abziehen",
-       "g": "to withdraw"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Sprecherin",
-       "l": "die Sprecherin",
-       "g": "spokeswoman"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Außenministeriums",
-       "l": "das Außenministerium",
-       "g": "foreign ministry"
-      },
-      ",",
-      " ",
-      {
-       "w": "Maria",
-       "l": "Maria",
-       "g": "Maria"
-      },
-      " ",
-      {
-       "w": "Sacharowa",
-       "l": "Sacharowa",
-       "g": "Zakharova"
-      },
-      ",",
-      " ",
-      {
-       "w": "warf",
-       "l": "vorwerfen",
-       "g": "accused"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Westen",
-       "l": "der Westen",
-       "g": "West"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vorwerfen",
-       "g": "(part of vorwerfen)"
-      },
-      ",",
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "Ausflüchten",
-       "l": "die Ausflucht",
-       "g": "excuses",
-       "n": "dative plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Sarkasmus",
-       "l": "der Sarkasmus",
-       "g": "sarcasm"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "reagieren",
-       "l": "reagieren",
-       "g": "respond"
-      },
-      ".",
-      " ",
-      {
-       "w": "Die",
-       "l": "die",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "NATO-Außenminister",
-       "l": "der NATO-Außenminister",
-       "g": "NATO foreign ministers",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "berieten",
-       "l": "beraten",
-       "g": "discussed"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Brüssel",
-       "l": "(das) Brüssel",
-       "g": "Brussels"
-      },
-      " ",
-      {
-       "w": "unterdessen",
-       "l": "unterdessen",
-       "g": "meanwhile"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "zusätzliche",
-       "l": "zusätzlich",
-       "g": "additional"
-      },
-      " ",
-      {
-       "w": "Luftabwehr",
-       "l": "die Luftabwehr",
-       "g": "air defence"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Kiew",
-       "l": "(das) Kiew",
-       "g": "Kyiv"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Antworten",
-       "l": "die Antwort",
-       "g": "responses",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "hybride",
-       "l": "hybrid",
-       "g": "hybrid"
-      },
-      " ",
-      {
-       "w": "Angriffe",
-       "l": "der Angriff",
-       "g": "attacks",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "Russlands",
-       "l": "(das) Russland",
-       "g": "Russia's"
-      },
-      "."
-     ],
-     "en": "Moscow says it has repeatedly urged foreign states via official channels to withdraw their diplomats from Kyiv. Foreign ministry spokeswoman Maria Zakharova accused the West of responding with excuses and sarcasm. Meanwhile the NATO foreign ministers discussed additional air defence for Kyiv in Brussels and responses to Russian hybrid attacks."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Was sagte das ukrainische Verteidigungsministerium?",
-     "q_en": "What did the Ukrainian defence ministry say?",
-     "options": [
-      "Die Drohne sei am Eingang der Botschaft eingeschlagen.",
-      "Die Drohne sei abgeschossen worden.",
-      "Die Botschaft sei zerstört."
-     ],
-     "options_en": [
-      "The drone struck right at the embassy entrance.",
-      "The drone was shot down.",
-      "The embassy was destroyed."
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Was sagte Wadephul über Deutschlands Haltung?",
-     "q_en": "What did Wadephul say about Germany's stance?",
-     "options": [
-      "Deutschland ziehe seine Diplomaten ab.",
-      "Deutschland werde Kiew weiter unterstützen.",
-      "Deutschland verhandle mit Moskau."
-     ],
-     "options_en": [
-      "Germany is withdrawing its diplomats.",
-      "Germany will keep supporting Kyiv.",
-      "Germany is negotiating with Moscow."
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Was geschah im November mit der österreichischen Botschaft?",
-     "q_en": "What happened to the Austrian embassy in November?",
-     "options": [
-      "Sie wurde geschlossen.",
-      "Sie wurde umgezogen.",
-      "Sie wurde durch eine abgeschossene Drohne beschädigt."
-     ],
-     "options_en": [
-      "It was closed.",
-      "It was relocated.",
-      "It was damaged by a shot-down drone."
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was behauptet Moskau?",
-     "q_en": "What does Moscow claim?",
-     "options": [
-      "Es habe Staaten aufgefordert, Diplomaten abzuziehen.",
-      "Es habe nichts mit den Angriffen zu tun.",
-      "Es habe die Botschaften geschützt."
-     ],
-     "options_en": [
-      "It had urged states to withdraw diplomats.",
-      "It had nothing to do with the attacks.",
-      "It had protected the embassies."
-     ],
-     "answer": 0
-    }
-   ]
   }
- }
 }

@@ -1,2988 +1,2998 @@
 {
- "id": "de-leipzig-leverkusen-cup",
- "lang": "de",
- "date": "2026-12-02",
- "topic": "sport",
- "title_en": "Leipzig win nine-goal cup thriller in Leverkusen",
- "source": {
-  "name": "ZDFheute",
-  "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Leipzig",
-      "l": "Leipzig",
-      "g": "Leipzig"
-     },
-     " ",
-     {
-      "w": "gewinnt",
-      "l": "gewinnen",
-      "g": "wins"
-     },
-     " ",
-     {
-      "w": "ein",
-      "l": "ein",
-      "g": "a"
-     },
-     " ",
-     {
-      "w": "verrücktes",
-      "l": "verrückt",
-      "g": "crazy"
-     },
-     " ",
-     {
-      "w": "Spiel",
-      "l": "das Spiel",
-      "g": "match, game"
-     }
-    ],
-    "en": "Leipzig win a crazy match"
-   },
-   "paragraphs": [
+  "id": "de-leipzig-leverkusen-cup",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "sport",
+  "title_en": "Leipzig win nine-goal cup thriller in Leverkusen",
+  "sources": [
     {
-     "tokens": [
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Pokal",
-       "l": "der Pokal",
-       "g": "cup"
-      },
-      " ",
-      {
-       "w": "haben",
-       "l": "haben",
-       "g": "have"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "gespielt",
-       "l": "spielen",
-       "g": "played"
-      },
-      ". ",
-      {
-       "w": "Es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Achtelfinale",
-       "l": "das Achtelfinale",
-       "g": "round of 16"
-      },
-      ". ",
-      {
-       "w": "Das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Spiel",
-       "l": "das Spiel",
-       "g": "match, game"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      " ",
-      {
-       "w": "sehr",
-       "l": "sehr",
-       "g": "very"
-      },
-      " ",
-      {
-       "w": "spannend",
-       "l": "spannend",
-       "g": "exciting"
-      },
-      "."
-     ],
-     "en": "Leverkusen and Leipzig played in the cup. It was the round of 16. The match was very exciting."
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-bayer-leverkusen-rb-leipzig-spielbericht-100.html"
     },
     {
-     "tokens": [
-      {
-       "w": "Nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "90",
-       "l": "90",
-       "g": "90"
-      },
-      " ",
-      {
-       "w": "Minuten",
-       "l": "die Minute",
-       "g": "minutes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "stand",
-       "l": "stehen",
-       "g": "stood (score was)"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "drei",
-       "l": "drei",
-       "g": "three"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "drei",
-       "l": "drei",
-       "g": "three"
-      },
-      ". ",
-      {
-       "w": "Darum",
-       "l": "darum",
-       "g": "so, for that reason"
-      },
-      " ",
-      {
-       "w": "gab",
-       "l": "geben",
-       "g": "gave (es gab = there was)"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      ". ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "heißt",
-       "l": "heißen",
-       "g": "means"
-      },
-      ": ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Spieler",
-       "l": "der Spieler",
-       "g": "players",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "müssen",
-       "l": "müssen",
-       "g": "have to"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "another"
-      },
-      " ",
-      {
-       "w": "einmal",
-       "l": "einmal",
-       "g": "(noch einmal = once more)"
-      },
-      " ",
-      {
-       "w": "30",
-       "l": "30",
-       "g": "30"
-      },
-      " ",
-      {
-       "w": "Minuten",
-       "l": "die Minute",
-       "g": "minutes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "spielen",
-       "l": "spielen",
-       "g": "play"
-      },
-      "."
-     ],
-     "en": "After 90 minutes it was three all. So there was extra time. That means: the players have to play another 30 minutes."
+      "name": "Bundesliga.com",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/bayer-leverkusen-4-5-rb-leipzig-nkunku-dfb-cup-classic-40255"
     },
     {
-     "tokens": [
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      " ",
-      {
-       "w": "schoss",
-       "l": "schießen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "zwei",
-       "l": "zwei",
-       "g": "two"
-      },
-      " ",
-      {
-       "w": "Tore",
-       "l": "das Tor",
-       "g": "goals",
-       "n": "plural"
-      },
-      ". ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "schoss",
-       "l": "schießen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "nur",
-       "l": "nur",
-       "g": "only"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Tor",
-       "l": "das Tor",
-       "g": "goal"
-      },
-      ". ",
-      {
-       "w": "Am",
-       "l": "an",
-       "g": "at the, on the"
-      },
-      " ",
-      {
-       "w": "Ende",
-       "l": "das Ende",
-       "g": "end"
-      },
-      " ",
-      {
-       "w": "hieß",
-       "l": "heißen",
-       "g": "was (the score was)"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "fünf",
-       "l": "fünf",
-       "g": "five"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      ". ",
-      {
-       "w": "Das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "letzte",
-       "l": "letzt",
-       "g": "last"
-      },
-      " ",
-      {
-       "w": "Tor",
-       "l": "das Tor",
-       "g": "goal"
-      },
-      " ",
-      {
-       "w": "schoss",
-       "l": "schießen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "Christopher",
-       "l": "Christopher",
-       "g": "Christopher (first name)"
-      },
-      " ",
-      {
-       "w": "Nkunku",
-       "l": "Nkunku",
-       "g": "Nkunku (surname)"
-      },
-      " ",
-      {
-       "w": "kurz",
-       "l": "kurz",
-       "g": "shortly"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ende",
-       "l": "das Ende",
-       "g": "end"
-      },
-      "."
-     ],
-     "en": "In extra time Leipzig scored two goals. Leverkusen scored only one goal. In the end it was five to four for Leipzig. Christopher Nkunku scored the last goal shortly before the end."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "jetzt",
-       "l": "jetzt",
-       "g": "now"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Viertelfinale",
-       "l": "das Viertelfinale",
-       "g": "quarterfinal"
-      },
-      ". ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "ausgeschieden",
-       "l": "ausscheiden",
-       "g": "knocked out"
-      },
-      ". ",
-      {
-       "w": "Am",
-       "l": "an",
-       "g": "at the, on the"
-      },
-      " ",
-      {
-       "w": "Ende",
-       "l": "das Ende",
-       "g": "end"
-      },
-      " ",
-      {
-       "w": "bekamen",
-       "l": "bekommen",
-       "g": "got"
-      },
-      " ",
-      {
-       "w": "zwei",
-       "l": "zwei",
-       "g": "two"
-      },
-      " ",
-      {
-       "w": "Spieler",
-       "l": "der Spieler",
-       "g": "players",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "also"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Rote",
-       "l": "rot",
-       "g": "red"
-      },
-      " ",
-      {
-       "w": "Karte",
-       "l": "die Karte",
-       "g": "card"
-      },
-      "."
-     ],
-     "en": "Leipzig are now in the quarterfinal. Leverkusen are out. At the end, two players also got a red card."
+      "name": "beIN SPORTS",
+      "url": "https://www.beinsports.com/en-us/soccer/dfb-pokal/articles/bayer-leverkusen-4-5-rb-leipzig-nkunku-settles-nine-goal-pokal-classic-in-extra-time-2026-12-02"
     }
-   ],
-   "quiz": [
-    {
-     "q": "Welche Mannschaften haben gespielt?",
-     "q_en": "Which teams played?",
-     "options": [
-      "Bayern und Dortmund",
-      "Leverkusen und Leipzig",
-      "Köln und Kiel"
-     ],
-     "options_en": [
-      "Bayern and Dortmund",
-      "Leverkusen and Leipzig",
-      "Cologne and Kiel"
-     ],
-     "answer": 1
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Leipzig",
+            "l": "Leipzig",
+            "g": "Leipzig"
+          },
+          " ",
+          {
+            "w": "gewinnt",
+            "l": "gewinnen",
+            "g": "wins"
+          },
+          " ",
+          {
+            "w": "ein",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "verrücktes",
+            "l": "verrückt",
+            "g": "crazy"
+          },
+          " ",
+          {
+            "w": "Spiel",
+            "l": "das Spiel",
+            "g": "match, game"
+          }
+        ],
+        "en": "Leipzig win a crazy match"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Pokal",
+              "l": "der Pokal",
+              "g": "cup"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "gespielt",
+              "l": "spielen",
+              "g": "played"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Achtelfinale",
+              "l": "das Achtelfinale",
+              "g": "round of 16"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spiel",
+              "l": "das Spiel",
+              "g": "match, game"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "spannend",
+              "l": "spannend",
+              "g": "exciting"
+            },
+            "."
+          ],
+          "en": "Leverkusen and Leipzig played in the cup. It was the round of 16. The match was very exciting."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Minuten",
+              "l": "die Minute",
+              "g": "minutes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stand",
+              "l": "stehen",
+              "g": "stood (score was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            ". ",
+            {
+              "w": "Darum",
+              "l": "darum",
+              "g": "so, for that reason"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "gave (es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "means"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spieler",
+              "l": "der Spieler",
+              "g": "players",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "another"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "(noch einmal = once more)"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "Minuten",
+              "l": "die Minute",
+              "g": "minutes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "spielen",
+              "l": "spielen",
+              "g": "play"
+            },
+            "."
+          ],
+          "en": "After 90 minutes it was three all. So there was extra time. That means: the players have to play another 30 minutes."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            " ",
+            {
+              "w": "schoss",
+              "l": "schießen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Tore",
+              "l": "das Tor",
+              "g": "goals",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "schoss",
+              "l": "schießen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Tor",
+              "l": "das Tor",
+              "g": "goal"
+            },
+            ". ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "at the, on the"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "hieß",
+              "l": "heißen",
+              "g": "was (the score was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "letzte",
+              "l": "letzt",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Tor",
+              "l": "das Tor",
+              "g": "goal"
+            },
+            " ",
+            {
+              "w": "schoss",
+              "l": "schießen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "Christopher",
+              "l": "Christopher",
+              "g": "Christopher (first name)"
+            },
+            " ",
+            {
+              "w": "Nkunku",
+              "l": "Nkunku",
+              "g": "Nkunku (surname)"
+            },
+            " ",
+            {
+              "w": "kurz",
+              "l": "kurz",
+              "g": "shortly"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            "."
+          ],
+          "en": "In extra time Leipzig scored two goals. Leverkusen scored only one goal. In the end it was five to four for Leipzig. Christopher Nkunku scored the last goal shortly before the end."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Viertelfinale",
+              "l": "das Viertelfinale",
+              "g": "quarterfinal"
+            },
+            ". ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ausgeschieden",
+              "l": "ausscheiden",
+              "g": "knocked out"
+            },
+            ". ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "at the, on the"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "bekamen",
+              "l": "bekommen",
+              "g": "got"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Spieler",
+              "l": "der Spieler",
+              "g": "players",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rote",
+              "l": "rot",
+              "g": "red"
+            },
+            " ",
+            {
+              "w": "Karte",
+              "l": "die Karte",
+              "g": "card"
+            },
+            "."
+          ],
+          "en": "Leipzig are now in the quarterfinal. Leverkusen are out. At the end, two players also got a red card."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Mannschaften haben gespielt?",
+          "q_en": "Which teams played?",
+          "options": [
+            "Bayern und Dortmund",
+            "Leverkusen und Leipzig",
+            "Köln und Kiel"
+          ],
+          "options_en": [
+            "Bayern and Dortmund",
+            "Leverkusen and Leipzig",
+            "Cologne and Kiel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie stand es nach 90 Minuten?",
+          "q_en": "What was the score after 90 minutes?",
+          "options": [
+            "Drei zu drei",
+            "Eins zu null",
+            "Fünf zu vier"
+          ],
+          "options_en": [
+            "Three all",
+            "One to nil",
+            "Five to four"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ist im Viertelfinale?",
+          "q_en": "Who is in the quarterfinal?",
+          "options": [
+            "Leverkusen",
+            "Keiner",
+            "Leipzig"
+          ],
+          "options_en": [
+            "Leverkusen",
+            "Nobody",
+            "Leipzig"
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "Wie stand es nach 90 Minuten?",
-     "q_en": "What was the score after 90 minutes?",
-     "options": [
-      "Drei zu drei",
-      "Eins zu null",
-      "Fünf zu vier"
-     ],
-     "options_en": [
-      "Three all",
-      "One to nil",
-      "Five to four"
-     ],
-     "answer": 0
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Neun",
+            "l": "neun",
+            "g": "nine"
+          },
+          " ",
+          {
+            "w": "Tore",
+            "l": "das Tor",
+            "g": "goals",
+            "n": "plural"
+          },
+          ": ",
+          {
+            "w": "Leipzig",
+            "l": "Leipzig",
+            "g": "Leipzig"
+          },
+          " ",
+          {
+            "w": "setzt",
+            "l": "durchsetzen",
+            "g": "prevails"
+          },
+          " ",
+          {
+            "w": "sich",
+            "l": "sich",
+            "g": "(reflexive: itself)"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Leverkusen",
+            "l": "Leverkusen",
+            "g": "Leverkusen"
+          },
+          " ",
+          {
+            "w": "durch",
+            "l": "durchsetzen",
+            "g": "(part of durchsetzen)"
+          }
+        ],
+        "en": "Nine goals: Leipzig prevail in Leverkusen"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Achtelfinale",
+              "l": "das Achtelfinale",
+              "g": "round of 16"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "DFB-Pokals",
+              "l": "der DFB-Pokal",
+              "g": "of the DFB-Pokal (German cup competition)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "RB",
+              "l": "RB",
+              "g": "RB (club name)"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "at the, on the"
+            },
+            " ",
+            {
+              "w": "Mittwochabend",
+              "l": "der Mittwochabend",
+              "g": "Wednesday evening"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Bayer",
+              "l": "Bayer",
+              "g": "Bayer (club name)"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "gewonnen",
+              "l": "gewinnen",
+              "g": "won, gained"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Minuten",
+              "l": "die Minute",
+              "g": "minutes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "gestanden",
+              "l": "stehen",
+              "g": "stood (the score had been)"
+            },
+            "."
+          ],
+          "en": "In the round of 16 of the DFB-Pokal, RB Leipzig won 5-4 after extra time at Bayer Leverkusen on Wednesday evening. After 90 minutes it had been 3-3."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "went (in Führung gehen = take the lead)"
+            },
+            " ",
+            {
+              "w": "früh",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Patrik",
+              "l": "Patrik",
+              "g": "Patrik (first name)"
+            },
+            " ",
+            {
+              "w": "Schick",
+              "l": "Schick",
+              "g": "Schick (surname)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Führung",
+              "l": "die Führung",
+              "g": "lead"
+            },
+            ", ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "Antonio",
+              "l": "Antonio",
+              "g": "Antonio (first name)"
+            },
+            " ",
+            {
+              "w": "Nusa",
+              "l": "Nusa",
+              "g": "Nusa (surname)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Ezechiel",
+              "l": "Ezechiel",
+              "g": "Ezechiel (first name)"
+            },
+            " ",
+            {
+              "w": "Banzuzi",
+              "l": "Banzuzi",
+              "g": "Banzuzi (surname)"
+            },
+            " ",
+            {
+              "w": "drehten",
+              "l": "drehen",
+              "g": "turned"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spiel",
+              "l": "das Spiel",
+              "g": "match, game"
+            },
+            " ",
+            {
+              "w": "innerhalb",
+              "l": "innerhalb",
+              "g": "within"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "75",
+              "l": "75",
+              "g": "75"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pause",
+              "l": "die Pause",
+              "g": "break, half-time"
+            },
+            " ",
+            {
+              "w": "glich",
+              "l": "ausgleichen",
+              "g": "equalized"
+            },
+            " ",
+            {
+              "w": "Jarell",
+              "l": "Jarell",
+              "g": "Jarell (first name)"
+            },
+            " ",
+            {
+              "w": "Quansah",
+              "l": "Quansah",
+              "g": "Quansah (surname)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgleichen",
+              "g": "(part of ausgleichen)"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Ibrahim",
+              "l": "Ibrahim",
+              "g": "Ibrahim (first name)"
+            },
+            " ",
+            {
+              "w": "Maza",
+              "l": "Maza",
+              "g": "Maza (surname)"
+            },
+            " ",
+            {
+              "w": "brachte",
+              "l": "bringen",
+              "g": "brought"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach vorn = ahead)"
+            },
+            " ",
+            {
+              "w": "vorn",
+              "l": "vorn",
+              "g": "ahead"
+            },
+            ". ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "erzielte",
+              "l": "erzielen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "Rocco",
+              "l": "Rocco",
+              "g": "Rocco (first name)"
+            },
+            " ",
+            {
+              "w": "Reitz",
+              "l": "Reitz",
+              "g": "Reitz (surname)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "abgefälschten",
+              "l": "abgefälscht",
+              "g": "deflected"
+            },
+            " ",
+            {
+              "w": "Schuss",
+              "l": "der Schuss",
+              "g": "shot"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ":",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            "."
+          ],
+          "en": "Leverkusen took an early lead through Patrik Schick, but Antonio Nusa and Ezechiel Banzuzi turned the game around within 75 seconds. After the break Jarell Quansah equalized, and Ibrahim Maza put Leverkusen ahead again. Then Rocco Reitz scored the 3-3 with a deflected shot."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            " ",
+            {
+              "w": "traf",
+              "l": "treffen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "Benjamin",
+              "l": "Benjamin",
+              "g": "Benjamin (first name)"
+            },
+            " ",
+            {
+              "w": "Henrichs",
+              "l": "Henrichs",
+              "g": "Henrichs (surname)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to make it"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            ":",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            ". ",
+            {
+              "w": "Christian",
+              "l": "Christian",
+              "g": "Christian (first name)"
+            },
+            " ",
+            {
+              "w": "Kofane",
+              "l": "Kofane",
+              "g": "Kofane (surname)"
+            },
+            " ",
+            {
+              "w": "glich",
+              "l": "ausgleichen",
+              "g": "equalized"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "once"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgleichen",
+              "g": "(part of ausgleichen)"
+            },
+            ", ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "kurz",
+              "l": "kurz",
+              "g": "shortly"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "köpfte",
+              "l": "köpfen",
+              "g": "headed"
+            },
+            " ",
+            {
+              "w": "Christopher",
+              "l": "Christopher",
+              "g": "Christopher (first name)"
+            },
+            " ",
+            {
+              "w": "Nkunku",
+              "l": "Nkunku",
+              "g": "Nkunku (surname)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ball",
+              "l": "der Ball",
+              "g": "ball"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the, for the"
+            },
+            " ",
+            {
+              "w": "Siegtor",
+              "l": "das Siegtor",
+              "g": "winning goal"
+            },
+            " ",
+            {
+              "w": "ins",
+              "l": "in",
+              "g": "into the"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "net"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachspielzeit",
+              "l": "die Nachspielzeit",
+              "g": "stoppage time"
+            },
+            " ",
+            {
+              "w": "sahen",
+              "l": "sehen",
+              "g": "saw (were shown)"
+            },
+            " ",
+            {
+              "w": "Facundo",
+              "l": "Facundo",
+              "g": "Facundo (first name)"
+            },
+            " ",
+            {
+              "w": "Medina",
+              "l": "Medina",
+              "g": "Medina (surname)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Brajan",
+              "l": "Brajan",
+              "g": "Brajan (first name)"
+            },
+            " ",
+            {
+              "w": "Gruda",
+              "l": "Gruda",
+              "g": "Gruda (surname)"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "Tätlichkeiten",
+              "l": "die Tätlichkeit",
+              "g": "violent conduct",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rote",
+              "l": "rot",
+              "g": "red"
+            },
+            " ",
+            {
+              "w": "Karte",
+              "l": "die Karte",
+              "g": "card"
+            },
+            "."
+          ],
+          "en": "In extra time Benjamin Henrichs scored to make it 4-3 for Leipzig. Christian Kofane equalized once more, but shortly before the end Christopher Nkunku headed the ball into the net for the winning goal. In stoppage time Facundo Medina and Brajan Gruda were shown red cards for violent conduct."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "stands, is"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the, for the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritter",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "row (in Folge = in a row)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Viertelfinale",
+              "l": "das Viertelfinale",
+              "g": "quarterfinal"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klub",
+              "l": "der Klub",
+              "g": "club"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pokal",
+              "l": "der Pokal",
+              "g": "cup"
+            },
+            " ",
+            {
+              "w": "2022",
+              "l": "2022",
+              "g": "2022"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "2023",
+              "l": "2023",
+              "g": "2023"
+            },
+            " ",
+            {
+              "w": "gewonnen",
+              "l": "gewinnen",
+              "g": "won, gained"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erster",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Aus",
+              "l": "das Aus",
+              "g": "exit"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Halbfinale",
+              "l": "das Halbfinale",
+              "g": "semifinal"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "for, since"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural (dative)"
+            },
+            "."
+          ],
+          "en": "Leipzig are thus in the quarterfinal for the third time in a row. The club won the cup in 2022 and 2023. For Leverkusen it is the first exit before the semifinal in four years."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie endete das Spiel?",
+          "q_en": "How did the match end?",
+          "options": [
+            "Vier zu fünf für Leverkusen",
+            "Fünf zu vier für Leipzig nach Verlängerung",
+            "Drei zu drei nach 90 Minuten"
+          ],
+          "options_en": [
+            "4-5 for Leverkusen",
+            "5-4 for Leipzig after extra time",
+            "3-3 after 90 minutes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer schoss das Siegtor?",
+          "q_en": "Who scored the winning goal?",
+          "options": [
+            "Christopher Nkunku",
+            "Patrik Schick",
+            "Ibrahim Maza"
+          ],
+          "options_en": [
+            "Christopher Nkunku",
+            "Patrik Schick",
+            "Ibrahim Maza"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sahen zwei Spieler die Rote Karte?",
+          "q_en": "Why were two players shown a red card?",
+          "options": [
+            "Wegen Zeitspiels",
+            "Wegen Tätlichkeiten",
+            "Wegen eines Handspiels"
+          ],
+          "options_en": [
+            "For time wasting",
+            "For violent conduct",
+            "For a handball"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie oft in Folge steht Leipzig im Viertelfinale?",
+          "q_en": "How many times in a row are Leipzig in the quarterfinal?",
+          "options": [
+            "Zum zweiten Mal",
+            "Zum vierten Mal",
+            "Zum dritten Mal"
+          ],
+          "options_en": [
+            "For the second time",
+            "For the fourth time",
+            "For the third time"
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "Wer ist im Viertelfinale?",
-     "q_en": "Who is in the quarterfinal?",
-     "options": [
-      "Leverkusen",
-      "Keiner",
-      "Leipzig"
-     ],
-     "options_en": [
-      "Leverkusen",
-      "Nobody",
-      "Leipzig"
-     ],
-     "answer": 2
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Pokalkrimi",
+            "l": "der Pokalkrimi",
+            "g": "cup thriller"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Leverkusen",
+            "l": "Leverkusen",
+            "g": "Leverkusen"
+          },
+          ": ",
+          {
+            "w": "Leipzig",
+            "l": "Leipzig",
+            "g": "Leipzig"
+          },
+          " ",
+          {
+            "w": "siegt",
+            "l": "siegen",
+            "g": "wins"
+          },
+          " ",
+          {
+            "w": "nach",
+            "l": "nach",
+            "g": "after"
+          },
+          " ",
+          {
+            "w": "Verlängerung",
+            "l": "die Verlängerung",
+            "g": "extra time"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "5",
+            "l": "5",
+            "g": "5"
+          },
+          ":",
+          {
+            "w": "4",
+            "l": "4",
+            "g": "4"
+          }
+        ],
+        "en": "Cup thriller in Leverkusen: Leipzig win 5-4 after extra time"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "RB",
+              "l": "RB",
+              "g": "RB (club name)"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive: itself)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "wendungsreichen",
+              "l": "wendungsreich",
+              "g": "eventful"
+            },
+            " ",
+            {
+              "w": "Achtelfinale",
+              "l": "das Achtelfinale",
+              "g": "round of 16"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "DFB-Pokals",
+              "l": "der DFB-Pokal",
+              "g": "of the DFB-Pokal (German cup competition)"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Bayer",
+              "l": "Bayer",
+              "g": "Bayer (club name)"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            ":",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "durchgesetzt",
+              "l": "durchsetzen",
+              "g": "prevailed"
+            },
+            ". ",
+            {
+              "w": "Damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "erreichten",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sachsen",
+              "l": "Sachsen",
+              "g": "Saxony (the Saxon side)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the, for the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritter",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "nacheinander",
+              "l": "nacheinander",
+              "g": "in a row"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Viertelfinale",
+              "l": "das Viertelfinale",
+              "g": "quarterfinal"
+            },
+            "; ",
+            {
+              "w": "2022",
+              "l": "2022",
+              "g": "2022"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "2023",
+              "l": "2023",
+              "g": "2023"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerb",
+              "l": "der Wettbewerb",
+              "g": "competition"
+            },
+            " ",
+            {
+              "w": "gewonnen",
+              "l": "gewinnen",
+              "g": "won, gained"
+            },
+            "."
+          ],
+          "en": "RB Leipzig prevailed 5-4 after extra time in an eventful round of 16 of the DFB-Pokal at Bayer Leverkusen. The Saxons thus reached the quarterfinal for the third time in a row; they had won the competition in 2022 and 2023."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gastgeber",
+              "l": "der Gastgeber",
+              "g": "hosts"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went (in Führung gehen = take the lead)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "17",
+              "l": "17",
+              "g": "17"
+            },
+            ". ",
+            {
+              "w": "Minute",
+              "l": "die Minute",
+              "g": "minute"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Patrik",
+              "l": "Patrik",
+              "g": "Patrik (first name)"
+            },
+            " ",
+            {
+              "w": "Schick",
+              "l": "Schick",
+              "g": "Schick (surname)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Führung",
+              "l": "die Führung",
+              "g": "lead"
+            },
+            ". ",
+            {
+              "w": "Innerhalb",
+              "l": "innerhalb",
+              "g": "within"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "75",
+              "l": "75",
+              "g": "75"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pause",
+              "l": "die Pause",
+              "g": "break, half-time"
+            },
+            " ",
+            {
+              "w": "drehten",
+              "l": "drehen",
+              "g": "turned"
+            },
+            " ",
+            {
+              "w": "Antonio",
+              "l": "Antonio",
+              "g": "Antonio (first name)"
+            },
+            " ",
+            {
+              "w": "Nusa",
+              "l": "Nusa",
+              "g": "Nusa (surname)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Ezechiel",
+              "l": "Ezechiel",
+              "g": "Ezechiel (first name)"
+            },
+            " ",
+            {
+              "w": "Banzuzi",
+              "l": "Banzuzi",
+              "g": "Banzuzi (surname)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Partie",
+              "l": "die Partie",
+              "g": "match"
+            },
+            ". ",
+            {
+              "w": "Jarell",
+              "l": "Jarell",
+              "g": "Jarell (first name)"
+            },
+            " ",
+            {
+              "w": "Quansah",
+              "l": "Quansah",
+              "g": "Quansah (surname)"
+            },
+            " ",
+            {
+              "w": "glich",
+              "l": "ausgleichen",
+              "g": "equalized"
+            },
+            " ",
+            {
+              "w": "per",
+              "l": "per",
+              "g": "with, via"
+            },
+            " ",
+            {
+              "w": "Kopf",
+              "l": "der Kopf",
+              "g": "head"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ecke",
+              "l": "die Ecke",
+              "g": "corner"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgleichen",
+              "g": "(part of ausgleichen)"
+            },
+            ", ",
+            {
+              "w": "Ibrahim",
+              "l": "Ibrahim",
+              "g": "Ibrahim (first name)"
+            },
+            " ",
+            {
+              "w": "Maza",
+              "l": "Maza",
+              "g": "Maza (surname)"
+            },
+            " ",
+            {
+              "w": "traf",
+              "l": "treffen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "per",
+              "l": "per",
+              "g": "with, via"
+            },
+            " ",
+            {
+              "w": "Heber",
+              "l": "der Heber",
+              "g": "lob"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the, for the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ":",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ", ",
+            {
+              "w": "ehe",
+              "l": "ehe",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Rocco",
+              "l": "Rocco",
+              "g": "Rocco (first name)"
+            },
+            " ",
+            {
+              "w": "Reitz",
+              "l": "Reitz",
+              "g": "Reitz (surname)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "abgefälschten",
+              "l": "abgefälscht",
+              "g": "deflected"
+            },
+            " ",
+            {
+              "w": "Fernschuss",
+              "l": "der Fernschuss",
+              "g": "long-range shot"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ":",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            " ",
+            {
+              "w": "erzielte",
+              "l": "erzielen",
+              "g": "scored"
+            },
+            "."
+          ],
+          "en": "The hosts took the lead through Patrik Schick in the 17th minute. Within 75 seconds before the break, Antonio Nusa and Ezechiel Banzuzi turned the match around. Jarell Quansah equalized with a header from a corner, Ibrahim Maza scored with a lob to make it 3-2, before Rocco Reitz scored the 3-3 with a deflected long-range shot."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pause",
+              "l": "die Pause",
+              "g": "break, half-time"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Handspiel",
+              "l": "das Handspiel",
+              "g": "handball"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Willi",
+              "l": "Willi",
+              "g": "Willi (first name)"
+            },
+            " ",
+            {
+              "w": "Orban",
+              "l": "Orban",
+              "g": "Orban (surname)"
+            },
+            " ",
+            {
+              "w": "reklamiert",
+              "l": "reklamieren",
+              "g": "claimed, appealed for"
+            },
+            ". ",
+            {
+              "w": "Schiedsrichter",
+              "l": "der Schiedsrichter",
+              "g": "referee"
+            },
+            " ",
+            {
+              "w": "Matthias",
+              "l": "Matthias",
+              "g": "Matthias (first name)"
+            },
+            " ",
+            {
+              "w": "Jöllenbeck",
+              "l": "Jöllenbeck",
+              "g": "Jöllenbeck (surname)"
+            },
+            " ",
+            {
+              "w": "prüfte",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "footage, pictures",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "entschied",
+              "l": "entscheiden",
+              "g": "decided"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for (entscheiden auf = award)"
+            },
+            " ",
+            {
+              "w": "Elfmeter",
+              "l": "der Elfmeter",
+              "g": "penalty"
+            },
+            "."
+          ],
+          "en": "Before the break Leverkusen had claimed a handball by Willi Orban. Referee Matthias Jöllenbeck checked the footage but did not award a penalty."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verlängerung",
+              "l": "die Verlängerung",
+              "g": "extra time"
+            },
+            " ",
+            {
+              "w": "erzielte",
+              "l": "erzielen",
+              "g": "scored"
+            },
+            " ",
+            {
+              "w": "Benjamin",
+              "l": "Benjamin",
+              "g": "Benjamin (first name)"
+            },
+            " ",
+            {
+              "w": "Henrichs",
+              "l": "Henrichs",
+              "g": "Henrichs (surname)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "flachen",
+              "l": "flach",
+              "g": "low, flat"
+            },
+            " ",
+            {
+              "w": "Schuss",
+              "l": "der Schuss",
+              "g": "shot"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            ":",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Leipzig",
+              "l": "Leipzig",
+              "g": "Leipzig"
+            },
+            ". ",
+            {
+              "w": "Christian",
+              "l": "Christian",
+              "g": "Christian (first name)"
+            },
+            " ",
+            {
+              "w": "Kofane",
+              "l": "Kofane",
+              "g": "Kofane (surname)"
+            },
+            " ",
+            {
+              "w": "glich",
+              "l": "ausgleichen",
+              "g": "equalized"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "spitzem",
+              "l": "spitz",
+              "g": "tight, sharp"
+            },
+            " ",
+            {
+              "w": "Winkel",
+              "l": "der Winkel",
+              "g": "angle"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "once"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgleichen",
+              "g": "(part of ausgleichen)"
+            },
+            ", ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "119",
+              "l": "119",
+              "g": "119"
+            },
+            ". ",
+            {
+              "w": "Minute",
+              "l": "die Minute",
+              "g": "minute"
+            },
+            " ",
+            {
+              "w": "köpfte",
+              "l": "köpfen",
+              "g": "headed"
+            },
+            " ",
+            {
+              "w": "Christopher",
+              "l": "Christopher",
+              "g": "Christopher (first name)"
+            },
+            " ",
+            {
+              "w": "Nkunku",
+              "l": "Nkunku",
+              "g": "Nkunku (surname)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gäste",
+              "l": "der Gast",
+              "g": "visitors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ins",
+              "l": "in",
+              "g": "into the"
+            },
+            " ",
+            {
+              "w": "Viertelfinale",
+              "l": "das Viertelfinale",
+              "g": "quarterfinal"
+            },
+            "."
+          ],
+          "en": "In extra time Benjamin Henrichs scored a low shot to make it 4-3 for Leipzig. Christian Kofane equalized once more from a tight angle, but in the 119th minute Christopher Nkunku headed the visitors into the quarterfinal."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Leverkusen",
+              "l": "Leverkusen",
+              "g": "Leverkusen"
+            },
+            " ",
+            {
+              "w": "verpasste",
+              "l": "verpassen",
+              "g": "missed"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "fünften",
+              "l": "fünfter",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "Pflichtspielsieg",
+              "l": "der Pflichtspielsieg",
+              "g": "competitive win"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Folge",
+              "l": "die Folge",
+              "g": "row (in Folge = in a row)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "schied",
+              "l": "ausscheiden",
+              "g": "was eliminated"
+            },
+            " ",
+            {
+              "w": "erstmals",
+              "l": "erstmals",
+              "g": "for the first time"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "for, since"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Halbfinale",
+              "l": "das Halbfinale",
+              "g": "semifinal"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausscheiden",
+              "g": "(part of ausscheiden)"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachspielzeit",
+              "l": "die Nachspielzeit",
+              "g": "stoppage time"
+            },
+            " ",
+            {
+              "w": "sahen",
+              "l": "sehen",
+              "g": "saw (were shown)"
+            },
+            " ",
+            {
+              "w": "Facundo",
+              "l": "Facundo",
+              "g": "Facundo (first name)"
+            },
+            " ",
+            {
+              "w": "Medina",
+              "l": "Medina",
+              "g": "Medina (surname)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Brajan",
+              "l": "Brajan",
+              "g": "Brajan (first name)"
+            },
+            " ",
+            {
+              "w": "Gruda",
+              "l": "Gruda",
+              "g": "Gruda (surname)"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "Tätlichkeiten",
+              "l": "die Tätlichkeit",
+              "g": "violent conduct",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rote",
+              "l": "rot",
+              "g": "red"
+            },
+            " ",
+            {
+              "w": "Karte",
+              "l": "die Karte",
+              "g": "card"
+            },
+            ". ",
+            {
+              "w": "Leipzigs",
+              "l": "Leipzig",
+              "g": "Leipzig's"
+            },
+            " ",
+            {
+              "w": "Rocco",
+              "l": "Rocco",
+              "g": "Rocco (first name)"
+            },
+            " ",
+            {
+              "w": "Reitz",
+              "l": "Reitz",
+              "g": "Reitz (surname)"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geschehen",
+              "l": "das Geschehen",
+              "g": "events"
+            },
+            " „",
+            {
+              "w": "Wahnsinn",
+              "l": "der Wahnsinn",
+              "g": "madness"
+            },
+            "“."
+          ],
+          "en": "Leverkusen missed out on a fifth competitive win in a row and were knocked out before the semifinal for the first time in four years. In stoppage time Facundo Medina and Brajan Gruda were sent off for violent conduct. Leipzig's Rocco Reitz called what happened \"madness\"."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie fiel das 3:3 nach 90 Minuten?",
+          "q_en": "How did the 3-3 come about after 90 minutes?",
+          "options": [
+            "Durch einen Elfmeter",
+            "Durch einen abgefälschten Schuss von Rocco Reitz",
+            "Durch ein Eigentor"
+          ],
+          "options_en": [
+            "Through a penalty",
+            "Through a deflected shot by Rocco Reitz",
+            "Through an own goal"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum gab es vor der Pause keinen Elfmeter?",
+          "q_en": "Why was there no penalty before the break?",
+          "options": [
+            "Der Schiedsrichter prüfte die Bilder und entschied dagegen.",
+            "Das Spiel wurde unterbrochen.",
+            "Niemand hatte reklamiert."
+          ],
+          "options_en": [
+            "The referee checked the footage and decided against it.",
+            "The match was interrupted.",
+            "Nobody had complained."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann fiel das Siegtor?",
+          "q_en": "When was the winning goal scored?",
+          "options": [
+            "In der 17. Minute",
+            "In der 66. Minute",
+            "In der 119. Minute"
+          ],
+          "options_en": [
+            "In the 17th minute",
+            "In the 66th minute",
+            "In the 119th minute"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was gilt für Leverkusen nach dem Spiel?",
+          "q_en": "What applies to Leverkusen after the match?",
+          "options": [
+            "Sie schieden erstmals seit vier Jahren vor dem Halbfinale aus.",
+            "Sie gewannen den Pokal.",
+            "Sie spielten zum ersten Mal gegen Leipzig."
+          ],
+          "options_en": [
+            "They were knocked out before the semifinal for the first time in four years.",
+            "They won the cup.",
+            "They played Leipzig for the first time."
+          ],
+          "answer": 0
+        }
+      ]
     }
-   ]
-  },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Neun",
-      "l": "neun",
-      "g": "nine"
-     },
-     " ",
-     {
-      "w": "Tore",
-      "l": "das Tor",
-      "g": "goals",
-      "n": "plural"
-     },
-     ": ",
-     {
-      "w": "Leipzig",
-      "l": "Leipzig",
-      "g": "Leipzig"
-     },
-     " ",
-     {
-      "w": "setzt",
-      "l": "durchsetzen",
-      "g": "prevails"
-     },
-     " ",
-     {
-      "w": "sich",
-      "l": "sich",
-      "g": "(reflexive: itself)"
-     },
-     " ",
-     {
-      "w": "in",
-      "l": "in",
-      "g": "in"
-     },
-     " ",
-     {
-      "w": "Leverkusen",
-      "l": "Leverkusen",
-      "g": "Leverkusen"
-     },
-     " ",
-     {
-      "w": "durch",
-      "l": "durchsetzen",
-      "g": "(part of durchsetzen)"
-     }
-    ],
-    "en": "Nine goals: Leipzig prevail in Leverkusen"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Achtelfinale",
-       "l": "das Achtelfinale",
-       "g": "round of 16"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "DFB-Pokals",
-       "l": "der DFB-Pokal",
-       "g": "of the DFB-Pokal (German cup competition)"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "RB",
-       "l": "RB",
-       "g": "RB (club name)"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "am",
-       "l": "an",
-       "g": "at the, on the"
-      },
-      " ",
-      {
-       "w": "Mittwochabend",
-       "l": "der Mittwochabend",
-       "g": "Wednesday evening"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "Bayer",
-       "l": "Bayer",
-       "g": "Bayer (club name)"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "fünf",
-       "l": "fünf",
-       "g": "five"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "gewonnen",
-       "l": "gewinnen",
-       "g": "won, gained"
-      },
-      ". ",
-      {
-       "w": "Nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "90",
-       "l": "90",
-       "g": "90"
-      },
-      " ",
-      {
-       "w": "Minuten",
-       "l": "die Minute",
-       "g": "minutes",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "hatte",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "drei",
-       "l": "drei",
-       "g": "three"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "drei",
-       "l": "drei",
-       "g": "three"
-      },
-      " ",
-      {
-       "w": "gestanden",
-       "l": "stehen",
-       "g": "stood (the score had been)"
-      },
-      "."
-     ],
-     "en": "In the round of 16 of the DFB-Pokal, RB Leipzig won 5-4 after extra time at Bayer Leverkusen on Wednesday evening. After 90 minutes it had been 3-3."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "ging",
-       "l": "gehen",
-       "g": "went (in Führung gehen = take the lead)"
-      },
-      " ",
-      {
-       "w": "früh",
-       "l": "früh",
-       "g": "early"
-      },
-      " ",
-      {
-       "w": "durch",
-       "l": "durch",
-       "g": "through"
-      },
-      " ",
-      {
-       "w": "Patrik",
-       "l": "Patrik",
-       "g": "Patrik (first name)"
-      },
-      " ",
-      {
-       "w": "Schick",
-       "l": "Schick",
-       "g": "Schick (surname)"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Führung",
-       "l": "die Führung",
-       "g": "lead"
-      },
-      ", ",
-      {
-       "w": "doch",
-       "l": "doch",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "Antonio",
-       "l": "Antonio",
-       "g": "Antonio (first name)"
-      },
-      " ",
-      {
-       "w": "Nusa",
-       "l": "Nusa",
-       "g": "Nusa (surname)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Ezechiel",
-       "l": "Ezechiel",
-       "g": "Ezechiel (first name)"
-      },
-      " ",
-      {
-       "w": "Banzuzi",
-       "l": "Banzuzi",
-       "g": "Banzuzi (surname)"
-      },
-      " ",
-      {
-       "w": "drehten",
-       "l": "drehen",
-       "g": "turned"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Spiel",
-       "l": "das Spiel",
-       "g": "match, game"
-      },
-      " ",
-      {
-       "w": "innerhalb",
-       "l": "innerhalb",
-       "g": "within"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "75",
-       "l": "75",
-       "g": "75"
-      },
-      " ",
-      {
-       "w": "Sekunden",
-       "l": "die Sekunde",
-       "g": "seconds",
-       "n": "plural"
-      },
-      ". ",
-      {
-       "w": "Nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Pause",
-       "l": "die Pause",
-       "g": "break, half-time"
-      },
-      " ",
-      {
-       "w": "glich",
-       "l": "ausgleichen",
-       "g": "equalized"
-      },
-      " ",
-      {
-       "w": "Jarell",
-       "l": "Jarell",
-       "g": "Jarell (first name)"
-      },
-      " ",
-      {
-       "w": "Quansah",
-       "l": "Quansah",
-       "g": "Quansah (surname)"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausgleichen",
-       "g": "(part of ausgleichen)"
-      },
-      ", ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Ibrahim",
-       "l": "Ibrahim",
-       "g": "Ibrahim (first name)"
-      },
-      " ",
-      {
-       "w": "Maza",
-       "l": "Maza",
-       "g": "Maza (surname)"
-      },
-      " ",
-      {
-       "w": "brachte",
-       "l": "bringen",
-       "g": "brought"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "wieder",
-       "l": "wieder",
-       "g": "again"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "(nach vorn = ahead)"
-      },
-      " ",
-      {
-       "w": "vorn",
-       "l": "vorn",
-       "g": "ahead"
-      },
-      ". ",
-      {
-       "w": "Dann",
-       "l": "dann",
-       "g": "then"
-      },
-      " ",
-      {
-       "w": "erzielte",
-       "l": "erzielen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "Rocco",
-       "l": "Rocco",
-       "g": "Rocco (first name)"
-      },
-      " ",
-      {
-       "w": "Reitz",
-       "l": "Reitz",
-       "g": "Reitz (surname)"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "abgefälschten",
-       "l": "abgefälscht",
-       "g": "deflected"
-      },
-      " ",
-      {
-       "w": "Schuss",
-       "l": "der Schuss",
-       "g": "shot"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      ":",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      "."
-     ],
-     "en": "Leverkusen took an early lead through Patrik Schick, but Antonio Nusa and Ezechiel Banzuzi turned the game around within 75 seconds. After the break Jarell Quansah equalized, and Ibrahim Maza put Leverkusen ahead again. Then Rocco Reitz scored the 3-3 with a deflected shot."
-    },
-    {
-     "tokens": [
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      " ",
-      {
-       "w": "traf",
-       "l": "treffen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "Benjamin",
-       "l": "Benjamin",
-       "g": "Benjamin (first name)"
-      },
-      " ",
-      {
-       "w": "Henrichs",
-       "l": "Henrichs",
-       "g": "Henrichs (surname)"
-      },
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "to make it"
-      },
-      " ",
-      {
-       "w": "4",
-       "l": "4",
-       "g": "4"
-      },
-      ":",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      ". ",
-      {
-       "w": "Christian",
-       "l": "Christian",
-       "g": "Christian (first name)"
-      },
-      " ",
-      {
-       "w": "Kofane",
-       "l": "Kofane",
-       "g": "Kofane (surname)"
-      },
-      " ",
-      {
-       "w": "glich",
-       "l": "ausgleichen",
-       "g": "equalized"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "once"
-      },
-      " ",
-      {
-       "w": "einmal",
-       "l": "einmal",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausgleichen",
-       "g": "(part of ausgleichen)"
-      },
-      ", ",
-      {
-       "w": "aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "kurz",
-       "l": "kurz",
-       "g": "shortly"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ende",
-       "l": "das Ende",
-       "g": "end"
-      },
-      " ",
-      {
-       "w": "köpfte",
-       "l": "köpfen",
-       "g": "headed"
-      },
-      " ",
-      {
-       "w": "Christopher",
-       "l": "Christopher",
-       "g": "Christopher (first name)"
-      },
-      " ",
-      {
-       "w": "Nkunku",
-       "l": "Nkunku",
-       "g": "Nkunku (surname)"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ball",
-       "l": "der Ball",
-       "g": "ball"
-      },
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "to the, for the"
-      },
-      " ",
-      {
-       "w": "Siegtor",
-       "l": "das Siegtor",
-       "g": "winning goal"
-      },
-      " ",
-      {
-       "w": "ins",
-       "l": "in",
-       "g": "into the"
-      },
-      " ",
-      {
-       "w": "Netz",
-       "l": "das Netz",
-       "g": "net"
-      },
-      ". ",
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Nachspielzeit",
-       "l": "die Nachspielzeit",
-       "g": "stoppage time"
-      },
-      " ",
-      {
-       "w": "sahen",
-       "l": "sehen",
-       "g": "saw (were shown)"
-      },
-      " ",
-      {
-       "w": "Facundo",
-       "l": "Facundo",
-       "g": "Facundo (first name)"
-      },
-      " ",
-      {
-       "w": "Medina",
-       "l": "Medina",
-       "g": "Medina (surname)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Brajan",
-       "l": "Brajan",
-       "g": "Brajan (first name)"
-      },
-      " ",
-      {
-       "w": "Gruda",
-       "l": "Gruda",
-       "g": "Gruda (surname)"
-      },
-      " ",
-      {
-       "w": "wegen",
-       "l": "wegen",
-       "g": "because of"
-      },
-      " ",
-      {
-       "w": "Tätlichkeiten",
-       "l": "die Tätlichkeit",
-       "g": "violent conduct",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Rote",
-       "l": "rot",
-       "g": "red"
-      },
-      " ",
-      {
-       "w": "Karte",
-       "l": "die Karte",
-       "g": "card"
-      },
-      "."
-     ],
-     "en": "In extra time Benjamin Henrichs scored to make it 4-3 for Leipzig. Christian Kofane equalized once more, but shortly before the end Christopher Nkunku headed the ball into the net for the winning goal. In stoppage time Facundo Medina and Brajan Gruda were shown red cards for violent conduct."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "steht",
-       "l": "stehen",
-       "g": "stands, is"
-      },
-      " ",
-      {
-       "w": "damit",
-       "l": "damit",
-       "g": "thus"
-      },
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "to the, for the"
-      },
-      " ",
-      {
-       "w": "dritten",
-       "l": "dritter",
-       "g": "third"
-      },
-      " ",
-      {
-       "w": "Mal",
-       "l": "das Mal",
-       "g": "time"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Folge",
-       "l": "die Folge",
-       "g": "row (in Folge = in a row)"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Viertelfinale",
-       "l": "das Viertelfinale",
-       "g": "quarterfinal"
-      },
-      ". ",
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Klub",
-       "l": "der Klub",
-       "g": "club"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Pokal",
-       "l": "der Pokal",
-       "g": "cup"
-      },
-      " ",
-      {
-       "w": "2022",
-       "l": "2022",
-       "g": "2022"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "2023",
-       "l": "2023",
-       "g": "2023"
-      },
-      " ",
-      {
-       "w": "gewonnen",
-       "l": "gewinnen",
-       "g": "won, gained"
-      },
-      ". ",
-      {
-       "w": "Für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "erste",
-       "l": "erster",
-       "g": "first"
-      },
-      " ",
-      {
-       "w": "Aus",
-       "l": "das Aus",
-       "g": "exit"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Halbfinale",
-       "l": "das Halbfinale",
-       "g": "semifinal"
-      },
-      " ",
-      {
-       "w": "seit",
-       "l": "seit",
-       "g": "for, since"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "Jahren",
-       "l": "das Jahr",
-       "g": "years",
-       "n": "plural (dative)"
-      },
-      "."
-     ],
-     "en": "Leipzig are thus in the quarterfinal for the third time in a row. The club won the cup in 2022 and 2023. For Leverkusen it is the first exit before the semifinal in four years."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Wie endete das Spiel?",
-     "q_en": "How did the match end?",
-     "options": [
-      "Vier zu fünf für Leverkusen",
-      "Fünf zu vier für Leipzig nach Verlängerung",
-      "Drei zu drei nach 90 Minuten"
-     ],
-     "options_en": [
-      "4-5 for Leverkusen",
-      "5-4 for Leipzig after extra time",
-      "3-3 after 90 minutes"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Wer schoss das Siegtor?",
-     "q_en": "Who scored the winning goal?",
-     "options": [
-      "Christopher Nkunku",
-      "Patrik Schick",
-      "Ibrahim Maza"
-     ],
-     "options_en": [
-      "Christopher Nkunku",
-      "Patrik Schick",
-      "Ibrahim Maza"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Warum sahen zwei Spieler die Rote Karte?",
-     "q_en": "Why were two players shown a red card?",
-     "options": [
-      "Wegen Zeitspiels",
-      "Wegen Tätlichkeiten",
-      "Wegen eines Handspiels"
-     ],
-     "options_en": [
-      "For time wasting",
-      "For violent conduct",
-      "For a handball"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Wie oft in Folge steht Leipzig im Viertelfinale?",
-     "q_en": "How many times in a row are Leipzig in the quarterfinal?",
-     "options": [
-      "Zum zweiten Mal",
-      "Zum vierten Mal",
-      "Zum dritten Mal"
-     ],
-     "options_en": [
-      "For the second time",
-      "For the fourth time",
-      "For the third time"
-     ],
-     "answer": 2
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Pokalkrimi",
-      "l": "der Pokalkrimi",
-      "g": "cup thriller"
-     },
-     " ",
-     {
-      "w": "in",
-      "l": "in",
-      "g": "in"
-     },
-     " ",
-     {
-      "w": "Leverkusen",
-      "l": "Leverkusen",
-      "g": "Leverkusen"
-     },
-     ": ",
-     {
-      "w": "Leipzig",
-      "l": "Leipzig",
-      "g": "Leipzig"
-     },
-     " ",
-     {
-      "w": "siegt",
-      "l": "siegen",
-      "g": "wins"
-     },
-     " ",
-     {
-      "w": "nach",
-      "l": "nach",
-      "g": "after"
-     },
-     " ",
-     {
-      "w": "Verlängerung",
-      "l": "die Verlängerung",
-      "g": "extra time"
-     },
-     " ",
-     {
-      "w": "mit",
-      "l": "mit",
-      "g": "with"
-     },
-     " ",
-     {
-      "w": "5",
-      "l": "5",
-      "g": "5"
-     },
-     ":",
-     {
-      "w": "4",
-      "l": "4",
-      "g": "4"
-     }
-    ],
-    "en": "Cup thriller in Leverkusen: Leipzig win 5-4 after extra time"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "RB",
-       "l": "RB",
-       "g": "RB (club name)"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive: itself)"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "wendungsreichen",
-       "l": "wendungsreich",
-       "g": "eventful"
-      },
-      " ",
-      {
-       "w": "Achtelfinale",
-       "l": "das Achtelfinale",
-       "g": "round of 16"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "DFB-Pokals",
-       "l": "der DFB-Pokal",
-       "g": "of the DFB-Pokal (German cup competition)"
-      },
-      " ",
-      {
-       "w": "bei",
-       "l": "bei",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "Bayer",
-       "l": "Bayer",
-       "g": "Bayer (club name)"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "5",
-       "l": "5",
-       "g": "5"
-      },
-      ":",
-      {
-       "w": "4",
-       "l": "4",
-       "g": "4"
-      },
-      " ",
-      {
-       "w": "durchgesetzt",
-       "l": "durchsetzen",
-       "g": "prevailed"
-      },
-      ". ",
-      {
-       "w": "Damit",
-       "l": "damit",
-       "g": "thus"
-      },
-      " ",
-      {
-       "w": "erreichten",
-       "l": "erreichen",
-       "g": "reached"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Sachsen",
-       "l": "Sachsen",
-       "g": "Saxony (the Saxon side)"
-      },
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "to the, for the"
-      },
-      " ",
-      {
-       "w": "dritten",
-       "l": "dritter",
-       "g": "third"
-      },
-      " ",
-      {
-       "w": "Mal",
-       "l": "das Mal",
-       "g": "time"
-      },
-      " ",
-      {
-       "w": "nacheinander",
-       "l": "nacheinander",
-       "g": "in a row"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Viertelfinale",
-       "l": "das Viertelfinale",
-       "g": "quarterfinal"
-      },
-      "; ",
-      {
-       "w": "2022",
-       "l": "2022",
-       "g": "2022"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "2023",
-       "l": "2023",
-       "g": "2023"
-      },
-      " ",
-      {
-       "w": "hatten",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Wettbewerb",
-       "l": "der Wettbewerb",
-       "g": "competition"
-      },
-      " ",
-      {
-       "w": "gewonnen",
-       "l": "gewinnen",
-       "g": "won, gained"
-      },
-      "."
-     ],
-     "en": "RB Leipzig prevailed 5-4 after extra time in an eventful round of 16 of the DFB-Pokal at Bayer Leverkusen. The Saxons thus reached the quarterfinal for the third time in a row; they had won the competition in 2022 and 2023."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gastgeber",
-       "l": "der Gastgeber",
-       "g": "hosts"
-      },
-      " ",
-      {
-       "w": "gingen",
-       "l": "gehen",
-       "g": "went (in Führung gehen = take the lead)"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "17",
-       "l": "17",
-       "g": "17"
-      },
-      ". ",
-      {
-       "w": "Minute",
-       "l": "die Minute",
-       "g": "minute"
-      },
-      " ",
-      {
-       "w": "durch",
-       "l": "durch",
-       "g": "through"
-      },
-      " ",
-      {
-       "w": "Patrik",
-       "l": "Patrik",
-       "g": "Patrik (first name)"
-      },
-      " ",
-      {
-       "w": "Schick",
-       "l": "Schick",
-       "g": "Schick (surname)"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Führung",
-       "l": "die Führung",
-       "g": "lead"
-      },
-      ". ",
-      {
-       "w": "Innerhalb",
-       "l": "innerhalb",
-       "g": "within"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "75",
-       "l": "75",
-       "g": "75"
-      },
-      " ",
-      {
-       "w": "Sekunden",
-       "l": "die Sekunde",
-       "g": "seconds",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Pause",
-       "l": "die Pause",
-       "g": "break, half-time"
-      },
-      " ",
-      {
-       "w": "drehten",
-       "l": "drehen",
-       "g": "turned"
-      },
-      " ",
-      {
-       "w": "Antonio",
-       "l": "Antonio",
-       "g": "Antonio (first name)"
-      },
-      " ",
-      {
-       "w": "Nusa",
-       "l": "Nusa",
-       "g": "Nusa (surname)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Ezechiel",
-       "l": "Ezechiel",
-       "g": "Ezechiel (first name)"
-      },
-      " ",
-      {
-       "w": "Banzuzi",
-       "l": "Banzuzi",
-       "g": "Banzuzi (surname)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Partie",
-       "l": "die Partie",
-       "g": "match"
-      },
-      ". ",
-      {
-       "w": "Jarell",
-       "l": "Jarell",
-       "g": "Jarell (first name)"
-      },
-      " ",
-      {
-       "w": "Quansah",
-       "l": "Quansah",
-       "g": "Quansah (surname)"
-      },
-      " ",
-      {
-       "w": "glich",
-       "l": "ausgleichen",
-       "g": "equalized"
-      },
-      " ",
-      {
-       "w": "per",
-       "l": "per",
-       "g": "with, via"
-      },
-      " ",
-      {
-       "w": "Kopf",
-       "l": "der Kopf",
-       "g": "head"
-      },
-      " ",
-      {
-       "w": "nach",
-       "l": "nach",
-       "g": "after"
-      },
-      " ",
-      {
-       "w": "einer",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Ecke",
-       "l": "die Ecke",
-       "g": "corner"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausgleichen",
-       "g": "(part of ausgleichen)"
-      },
-      ", ",
-      {
-       "w": "Ibrahim",
-       "l": "Ibrahim",
-       "g": "Ibrahim (first name)"
-      },
-      " ",
-      {
-       "w": "Maza",
-       "l": "Maza",
-       "g": "Maza (surname)"
-      },
-      " ",
-      {
-       "w": "traf",
-       "l": "treffen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "per",
-       "l": "per",
-       "g": "with, via"
-      },
-      " ",
-      {
-       "w": "Heber",
-       "l": "der Heber",
-       "g": "lob"
-      },
-      " ",
-      {
-       "w": "zum",
-       "l": "zu",
-       "g": "to the, for the"
-      },
-      " ",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      ":",
-      {
-       "w": "2",
-       "l": "2",
-       "g": "2"
-      },
-      ", ",
-      {
-       "w": "ehe",
-       "l": "ehe",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "Rocco",
-       "l": "Rocco",
-       "g": "Rocco (first name)"
-      },
-      " ",
-      {
-       "w": "Reitz",
-       "l": "Reitz",
-       "g": "Reitz (surname)"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "abgefälschten",
-       "l": "abgefälscht",
-       "g": "deflected"
-      },
-      " ",
-      {
-       "w": "Fernschuss",
-       "l": "der Fernschuss",
-       "g": "long-range shot"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      ":",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      " ",
-      {
-       "w": "erzielte",
-       "l": "erzielen",
-       "g": "scored"
-      },
-      "."
-     ],
-     "en": "The hosts took the lead through Patrik Schick in the 17th minute. Within 75 seconds before the break, Antonio Nusa and Ezechiel Banzuzi turned the match around. Jarell Quansah equalized with a header from a corner, Ibrahim Maza scored with a lob to make it 3-2, before Rocco Reitz scored the 3-3 with a deflected long-range shot."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Pause",
-       "l": "die Pause",
-       "g": "break, half-time"
-      },
-      " ",
-      {
-       "w": "hatte",
-       "l": "haben",
-       "g": "had"
-      },
-      " ",
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Handspiel",
-       "l": "das Handspiel",
-       "g": "handball"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "by"
-      },
-      " ",
-      {
-       "w": "Willi",
-       "l": "Willi",
-       "g": "Willi (first name)"
-      },
-      " ",
-      {
-       "w": "Orban",
-       "l": "Orban",
-       "g": "Orban (surname)"
-      },
-      " ",
-      {
-       "w": "reklamiert",
-       "l": "reklamieren",
-       "g": "claimed, appealed for"
-      },
-      ". ",
-      {
-       "w": "Schiedsrichter",
-       "l": "der Schiedsrichter",
-       "g": "referee"
-      },
-      " ",
-      {
-       "w": "Matthias",
-       "l": "Matthias",
-       "g": "Matthias (first name)"
-      },
-      " ",
-      {
-       "w": "Jöllenbeck",
-       "l": "Jöllenbeck",
-       "g": "Jöllenbeck (surname)"
-      },
-      " ",
-      {
-       "w": "prüfte",
-       "l": "prüfen",
-       "g": "checked"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Bilder",
-       "l": "das Bild",
-       "g": "footage, pictures",
-       "n": "plural"
-      },
-      ", ",
-      {
-       "w": "entschied",
-       "l": "entscheiden",
-       "g": "decided"
-      },
-      " ",
-      {
-       "w": "aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "for (entscheiden auf = award)"
-      },
-      " ",
-      {
-       "w": "Elfmeter",
-       "l": "der Elfmeter",
-       "g": "penalty"
-      },
-      "."
-     ],
-     "en": "Before the break Leverkusen had claimed a handball by Willi Orban. Referee Matthias Jöllenbeck checked the footage but did not award a penalty."
-    },
-    {
-     "tokens": [
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Verlängerung",
-       "l": "die Verlängerung",
-       "g": "extra time"
-      },
-      " ",
-      {
-       "w": "erzielte",
-       "l": "erzielen",
-       "g": "scored"
-      },
-      " ",
-      {
-       "w": "Benjamin",
-       "l": "Benjamin",
-       "g": "Benjamin (first name)"
-      },
-      " ",
-      {
-       "w": "Henrichs",
-       "l": "Henrichs",
-       "g": "Henrichs (surname)"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "flachen",
-       "l": "flach",
-       "g": "low, flat"
-      },
-      " ",
-      {
-       "w": "Schuss",
-       "l": "der Schuss",
-       "g": "shot"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "4",
-       "l": "4",
-       "g": "4"
-      },
-      ":",
-      {
-       "w": "3",
-       "l": "3",
-       "g": "3"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Leipzig",
-       "l": "Leipzig",
-       "g": "Leipzig"
-      },
-      ". ",
-      {
-       "w": "Christian",
-       "l": "Christian",
-       "g": "Christian (first name)"
-      },
-      " ",
-      {
-       "w": "Kofane",
-       "l": "Kofane",
-       "g": "Kofane (surname)"
-      },
-      " ",
-      {
-       "w": "glich",
-       "l": "ausgleichen",
-       "g": "equalized"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "aus",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "spitzem",
-       "l": "spitz",
-       "g": "tight, sharp"
-      },
-      " ",
-      {
-       "w": "Winkel",
-       "l": "der Winkel",
-       "g": "angle"
-      },
-      " ",
-      {
-       "w": "noch",
-       "l": "noch",
-       "g": "once"
-      },
-      " ",
-      {
-       "w": "einmal",
-       "l": "einmal",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausgleichen",
-       "g": "(part of ausgleichen)"
-      },
-      ", ",
-      {
-       "w": "doch",
-       "l": "doch",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "119",
-       "l": "119",
-       "g": "119"
-      },
-      ". ",
-      {
-       "w": "Minute",
-       "l": "die Minute",
-       "g": "minute"
-      },
-      " ",
-      {
-       "w": "köpfte",
-       "l": "köpfen",
-       "g": "headed"
-      },
-      " ",
-      {
-       "w": "Christopher",
-       "l": "Christopher",
-       "g": "Christopher (first name)"
-      },
-      " ",
-      {
-       "w": "Nkunku",
-       "l": "Nkunku",
-       "g": "Nkunku (surname)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gäste",
-       "l": "der Gast",
-       "g": "visitors",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "ins",
-       "l": "in",
-       "g": "into the"
-      },
-      " ",
-      {
-       "w": "Viertelfinale",
-       "l": "das Viertelfinale",
-       "g": "quarterfinal"
-      },
-      "."
-     ],
-     "en": "In extra time Benjamin Henrichs scored a low shot to make it 4-3 for Leipzig. Christian Kofane equalized once more from a tight angle, but in the 119th minute Christopher Nkunku headed the visitors into the quarterfinal."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Leverkusen",
-       "l": "Leverkusen",
-       "g": "Leverkusen"
-      },
-      " ",
-      {
-       "w": "verpasste",
-       "l": "verpassen",
-       "g": "missed"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "fünften",
-       "l": "fünfter",
-       "g": "fifth"
-      },
-      " ",
-      {
-       "w": "Pflichtspielsieg",
-       "l": "der Pflichtspielsieg",
-       "g": "competitive win"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Folge",
-       "l": "die Folge",
-       "g": "row (in Folge = in a row)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "schied",
-       "l": "ausscheiden",
-       "g": "was eliminated"
-      },
-      " ",
-      {
-       "w": "erstmals",
-       "l": "erstmals",
-       "g": "for the first time"
-      },
-      " ",
-      {
-       "w": "seit",
-       "l": "seit",
-       "g": "for, since"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "Jahren",
-       "l": "das Jahr",
-       "g": "years",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Halbfinale",
-       "l": "das Halbfinale",
-       "g": "semifinal"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "ausscheiden",
-       "g": "(part of ausscheiden)"
-      },
-      ". ",
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Nachspielzeit",
-       "l": "die Nachspielzeit",
-       "g": "stoppage time"
-      },
-      " ",
-      {
-       "w": "sahen",
-       "l": "sehen",
-       "g": "saw (were shown)"
-      },
-      " ",
-      {
-       "w": "Facundo",
-       "l": "Facundo",
-       "g": "Facundo (first name)"
-      },
-      " ",
-      {
-       "w": "Medina",
-       "l": "Medina",
-       "g": "Medina (surname)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Brajan",
-       "l": "Brajan",
-       "g": "Brajan (first name)"
-      },
-      " ",
-      {
-       "w": "Gruda",
-       "l": "Gruda",
-       "g": "Gruda (surname)"
-      },
-      " ",
-      {
-       "w": "wegen",
-       "l": "wegen",
-       "g": "because of"
-      },
-      " ",
-      {
-       "w": "Tätlichkeiten",
-       "l": "die Tätlichkeit",
-       "g": "violent conduct",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Rote",
-       "l": "rot",
-       "g": "red"
-      },
-      " ",
-      {
-       "w": "Karte",
-       "l": "die Karte",
-       "g": "card"
-      },
-      ". ",
-      {
-       "w": "Leipzigs",
-       "l": "Leipzig",
-       "g": "Leipzig's"
-      },
-      " ",
-      {
-       "w": "Rocco",
-       "l": "Rocco",
-       "g": "Rocco (first name)"
-      },
-      " ",
-      {
-       "w": "Reitz",
-       "l": "Reitz",
-       "g": "Reitz (surname)"
-      },
-      " ",
-      {
-       "w": "nannte",
-       "l": "nennen",
-       "g": "called"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Geschehen",
-       "l": "das Geschehen",
-       "g": "events"
-      },
-      " „",
-      {
-       "w": "Wahnsinn",
-       "l": "der Wahnsinn",
-       "g": "madness"
-      },
-      "“."
-     ],
-     "en": "Leverkusen missed out on a fifth competitive win in a row and were knocked out before the semifinal for the first time in four years. In stoppage time Facundo Medina and Brajan Gruda were sent off for violent conduct. Leipzig's Rocco Reitz called what happened \"madness\"."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Wie fiel das 3:3 nach 90 Minuten?",
-     "q_en": "How did the 3-3 come about after 90 minutes?",
-     "options": [
-      "Durch einen Elfmeter",
-      "Durch einen abgefälschten Schuss von Rocco Reitz",
-      "Durch ein Eigentor"
-     ],
-     "options_en": [
-      "Through a penalty",
-      "Through a deflected shot by Rocco Reitz",
-      "Through an own goal"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Warum gab es vor der Pause keinen Elfmeter?",
-     "q_en": "Why was there no penalty before the break?",
-     "options": [
-      "Der Schiedsrichter prüfte die Bilder und entschied dagegen.",
-      "Das Spiel wurde unterbrochen.",
-      "Niemand hatte reklamiert."
-     ],
-     "options_en": [
-      "The referee checked the footage and decided against it.",
-      "The match was interrupted.",
-      "Nobody had complained."
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Wann fiel das Siegtor?",
-     "q_en": "When was the winning goal scored?",
-     "options": [
-      "In der 17. Minute",
-      "In der 66. Minute",
-      "In der 119. Minute"
-     ],
-     "options_en": [
-      "In the 17th minute",
-      "In the 66th minute",
-      "In the 119th minute"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was gilt für Leverkusen nach dem Spiel?",
-     "q_en": "What applies to Leverkusen after the match?",
-     "options": [
-      "Sie schieden erstmals seit vier Jahren vor dem Halbfinale aus.",
-      "Sie gewannen den Pokal.",
-      "Sie spielten zum ersten Mal gegen Leipzig."
-     ],
-     "options_en": [
-      "They were knocked out before the semifinal for the first time in four years.",
-      "They won the cup.",
-      "They played Leipzig for the first time."
-     ],
-     "answer": 0
-    }
-   ]
   }
- }
 }

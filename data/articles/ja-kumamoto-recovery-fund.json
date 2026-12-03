@@ -4,10 +4,20 @@
   "date": "2026-11-13",
   "topic": "politics",
   "title_en": "Government to provide 52 billion yen for Kumamoto quake reconstruction fund",
-  "source": {
-    "name": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261113de75200"
-  },
+  "sources": [
+    {
+      "name": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261113de75200"
+    },
+    {
+      "name": "熊本日日新聞",
+      "url": "https://kumanichi.com/articles/2057306"
+    },
+    {
+      "name": "首相官邸",
+      "url": "https://www.kantei.go.jp/jp/105/actions/202611/13fukkyuhonbu.html"
+    }
+  ],
   "levels": {
     "A2": {
       "title": {

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Template: tools/build.mjs generates index.html and <lang>/index.html from this file. Edit here, not there. -->
+<html lang="en" data-root="{{ROOT}}" data-lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23111'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23fbfaf6' text-anchor='middle'>G</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&family=Noto+Serif+JP:wght@400;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ROOT}}assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-top">
+    <span id="today"></span>
+    <nav class="mast-langs" aria-label="Languages">{{LANGLINKS}}</nav>
+  </div>
+  <a class="mast-title" href="{{HOME}}">The Graded Gazette</a>
+  <p class="mast-tag">{{TAG}}</p>
+{{NAV}}
+</header>
+<main id="view"><p class="empty">Loading…</p></main>
+<footer class="foot">
+  <p>Stories are AI-assisted rewrites for language learners, based on facts from several news reports; every story links to its sources.
+  Saved words stay in this browser.</p>
+  <p><a href="https://github.com/thswlsgud0423/Newspaper_in_different_languages/issues/new" target="_blank" rel="noopener">Contact · report a mistake · request removal</a></p>
+</footer>
+<script type="module" src="{{ROOT}}assets/app.js"></script>
+</body>
+</html>

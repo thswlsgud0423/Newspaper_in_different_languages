@@ -10,7 +10,10 @@ Check your file with: `node tools/build.mjs --check data/articles/<id>.json` —
   "date": "2026-11-28",               // date of the real news event/report
   "topic": "economy",                 // politics | economy | science | culture | sport | environment | society | world
   "title_en": "Train drivers announce new strike",
-  "source": { "name": "tagesschau.de", "url": "https://www.tagesschau.de/..." },  // the real article you based it on
+  "sources": [                        // AT LEAST 2 real reports from DIFFERENT outlets you used for the facts
+    { "name": "tagesschau.de", "url": "https://www.tagesschau.de/..." },
+    { "name": "Der Spiegel", "url": "https://www.spiegel.de/..." }
+  ],
   "levels": {
     "A2": { "title": BLOCK, "paragraphs": [BLOCK, BLOCK, ...], "quiz": [QUIZ, QUIZ, QUIZ] },
     "B1": { ... },
@@ -60,6 +63,17 @@ Each level's title is also a BLOCK (tokens + en) at that level's difficulty.
 Vary which index is correct.
 
 ## Content rules
-- Use a REAL, recent news story (last ~2 weeks before 2026-12-03) found via web search; put its real URL in `source`.
-- Write your OWN text from the facts. Do not copy sentences from the source.
-- Stay factual and neutral; if unsure about a detail, leave it out.
+- Use a REAL, recent news story (last ~2 weeks before 2026-12-03) found via web search.
+- Read AT LEAST 2 reports from different outlets and list them all in `sources`. Combine their facts; don't follow one article's structure or order.
+- Write your OWN text from the facts. Do not copy or closely paraphrase sentences from any source.
+- Only state facts that a source supports; if sources disagree or you're unsure, leave it out.
+- Stay factual and neutral.
+
+## Gloss quality — the most common mistakes (check every token in context!)
+Learners trust each hover gloss. Translate the word AS USED IN THIS SENTENCE, not its first dictionary meaning.
+- German: `sie`/`Sie` = "they/them/it" (not "she") when plural or referring to a feminine thing; `über` = "above/over/about/across"; `um 2 Prozent` = "by"; `auf 3 Prozent` = "to"; `Nachfrage nach` = "for"; `nach einer Schätzung` = "according to"; `noch immer` = "still"; `nicht einmal` = "not even"; `vor allem` = "above all"; `es gibt` = "there is"; relative `der/die/das` = "who/which/that"; `sein` infinitive = "be" (not "his"). Separable-verb particles get the full verb as `l` (never another verb that merely starts the same).
+- Japanese: `とは` = "(とは = is defined as / means)" not "and/with"; make every particle gloss specific (`に` "(on: date)", "(to)", "(result: becomes)"; `で` "(at: place)", "(by means of)"; `と` "(with)", "(quotation)"); `について`, `によって`, `として` are single tokens; readings of numbers are hiragana words, never digits.
+- Korean: `l` is the true dictionary form (passives like 실리다, 만들어지다; 위해 → 위하다); idioms get idiom glosses (화가 났습니다 = "got angry").
+
+## Working files
+Keep any helper scripts in your OWN subfolder of the scratchpad (named after your task) — other writers share the scratchpad.

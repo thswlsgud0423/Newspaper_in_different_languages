@@ -3,10 +3,19 @@ import { grade } from './grade.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const LANGS = { de: 'Deutsch', ja: '日本語', ko: '한국어' };
-const LANG_EN = { de: 'German', ja: 'Japanese', ko: 'Korean' };
+import { LANGS as LANG_INFO } from './langs.js';
+const LANGS = Object.fromEntries(Object.entries(LANG_INFO).map(([k, v]) => [k, v.name]));
+const LANG_EN = Object.fromEntries(Object.entries(LANG_INFO).map(([k, v]) => [k, v.en]));
+// Each language has its own page (/de/, /ja/, ...): data-lang tells us which; the root page is the language chooser.
+const ROOT = document.documentElement.dataset.root || '';
+const PAGE_LANG = document.documentElement.dataset.lang || '';
+const levelKey = 'level_' + PAGE_LANG, topicKey = 'topic_' + PAGE_LANG; // remembered per language
+if (PAGE_LANG && !S.prefs[levelKey]) S.setPref(levelKey, S.prefs.level || 'A2');
+if (PAGE_LANG && !S.prefs[topicKey]) S.setPref(topicKey, 'all');
+const myLevel = () => S.prefs[levelKey] || 'A2';
 const LEVELS = ['A2', 'B1', 'B2'];
 const TOPICS = { politics: 'Politics', economy: 'Economy', world: 'World', society: 'Society', science: 'Science', culture: 'Culture', sport: 'Sport', environment: 'Environment' };
+const REPORT_URL = 'https://github.com/thswlsgud0423/Newspaper_in_different_languages/issues/new';
 const KANJI = /[一-鿿々]/;
 const isKana = ch => /[぀-ヿ]/.test(ch);
 const fmtDate = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -16,10 +25,10 @@ $('#today').textContent = new Date().toLocaleDateString('en-GB', { weekday: 'lon
 
 let INDEX = null;
 const cache = {};
-const getIndex = async () => INDEX ??= await fetch('data/index.json').then(r => r.json());
+const getIndex = async () => INDEX ??= await fetch(ROOT + 'data/index.json').then(r => r.json());
 async function getArticle(id) {
   if (!cache[id]) {
-    const r = await fetch(`data/articles/${encodeURIComponent(id)}.json`);
+    const r = await fetch(`${ROOT}data/articles/${encodeURIComponent(id)}.json`);
     if (!r.ok) throw new Error('Article not found.');
     cache[id] = await r.json();
   }
@@ -33,7 +42,8 @@ async function route() {
   const [page, a, b] = location.hash.replace(/^#\/?/, '').split('/');
   document.querySelectorAll('.nav a').forEach(el => el.classList.toggle('on', el.dataset.page === (page || 'home')));
   try {
-    if (page === 'a') await renderArticle(decodeURIComponent(a), b);
+    if (!PAGE_LANG) await renderChooser();
+    else if (page === 'a') await renderArticle(decodeURIComponent(a), b);
     else if (page === 'words') renderWords();
     else if (page === 'cards') renderCards();
     else await renderHome();
@@ -44,27 +54,50 @@ async function route() {
 }
 
 function updateDueBadge() {
-  const n = S.dueWords('all').length;
+  const n = S.dueWords(PAGE_LANG || 'all').length;
   const el = $('#due-badge');
+  if (!el) return;
   el.textContent = n;
   el.hidden = !n;
+}
+
+// ---------------------------------------------------------------- language chooser (root page)
+async function renderChooser() {
+  // old links like /#/a/de-xyz/B1 go to the language's own page
+  const m = location.hash.match(/^#\/a\/(([a-z]+)-[^/]+)(?:\/(\w+))?/);
+  if (m && LANGS[m[2]]) { location.replace(`${m[2]}/#/a/${m[1]}/${m[3] || ''}`); return; }
+  const idx = await getIndex();
+  view.innerHTML = `<section class="chooser">
+    <p class="chooser-lead">Real news, rewritten at three levels. Click any word for its meaning, save it, and review it as a flashcard.</p>
+    <div class="lang-grid">${Object.entries(LANG_INFO).map(([k, L]) => {
+      const list = idx.filter(a => a.lang === k);
+      const due = S.dueWords(k).length;
+      return `<a class="lang-card" href="${k}/">
+        <span class="lc-name" lang="${k}">${esc(L.name)}</span>
+        <span class="lc-en">${esc(L.en)}</span>
+        <span class="lc-count">${list.length} stories · A2 · B1 · B2${due ? ` · <b>${due} cards due</b>` : ''}</span>
+        <ul class="lc-heads" lang="${k}">${list.slice(0, 3).map(a => `<li>${esc(a.titles.A2)}</li>`).join('')}</ul>
+        <span class="lc-go">Read in ${esc(L.en)} →</span>
+      </a>`;
+    }).join('')}</div>
+    <p class="chooser-note">Tip: bookmark your language's page. Each language keeps its own level, saved words and flashcards.</p>
+  </section>`;
 }
 
 // ---------------------------------------------------------------- home
 async function renderHome() {
   const idx = await getIndex();
   const p = S.prefs;
-  const inLang = idx.filter(a => p.lang === 'all' || a.lang === p.lang);
+  const inLang = idx.filter(a => a.lang === PAGE_LANG);
   const topics = Object.keys(TOPICS).filter(t => inLang.some(a => a.topic === t));
-  if (p.topic !== 'all' && !topics.includes(p.topic)) S.setPref('topic', 'all');
-  const list = inLang.filter(a => p.topic === 'all' || a.topic === p.topic);
+  if (p[topicKey] !== 'all' && !topics.includes(p[topicKey])) S.setPref(topicKey, 'all');
+  const list = inLang.filter(a => p[topicKey] === 'all' || a.topic === p[topicKey]);
   const chip = (k, v, label, count) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${esc(label)}${count != null ? `<small>${count}</small>` : ''}</button>`;
 
   view.innerHTML = `
     <section class="filters">
-      <div class="frow"><span class="flabel">Language</span>${chip('lang', 'all', 'All', idx.length)}${Object.entries(LANGS).map(([k, v]) => chip('lang', k, v, idx.filter(a => a.lang === k).length)).join('')}</div>
-      <div class="frow"><span class="flabel">Level</span>${LEVELS.map(l => chip('level', l, l)).join('')}<span class="fhint">${{ A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate' }[p.level]}</span></div>
-      <div class="frow"><span class="flabel">Topic</span>${chip('topic', 'all', 'All')}${topics.map(t => chip('topic', t, TOPICS[t])).join('')}</div>
+      <div class="frow"><span class="flabel">Level</span>${LEVELS.map(l => chip(levelKey, l, l)).join('')}<span class="fhint">${{ A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate' }[myLevel()]}</span></div>
+      <div class="frow"><span class="flabel">Topic</span>${chip(topicKey, 'all', 'All', inLang.length)}${topics.map(t => chip(topicKey, t, TOPICS[t], inLang.filter(a => a.topic === t).length)).join('')}</div>
     </section>
     ${list.length ? `<section class="front">${list.map((a, i) => card(a, i)).join('')}</section>` : '<p class="empty">No stories match these filters.</p>'}`;
 
@@ -72,9 +105,9 @@ async function renderHome() {
 }
 
 function card(a, i) {
-  const lv = S.prefs.level;
+  const lv = myLevel();
   return `<article class="card${i === 0 ? ' lead' : ''}">
-    <div class="kicker">${TOPICS[a.topic]} <span class="dot">·</span> <span lang="${a.lang}">${LANGS[a.lang]}</span></div>
+    <div class="kicker">${TOPICS[a.topic]}</div>
     <h2 lang="${a.lang}"><a href="#/a/${a.id}/${lv}">${esc(a.titles[lv])}</a></h2>
     <p class="en-sub">${esc(a.title_en)}</p>
     <p class="teaser" lang="${a.lang}">${esc(a.teaser)}</p>
@@ -86,10 +119,11 @@ function card(a, i) {
 let cur = null; // { a, lv, blocks }
 
 async function renderArticle(id, lv) {
-  if (!LEVELS.includes(lv)) lv = S.prefs.level;
+  if (!LEVELS.includes(lv)) lv = myLevel();
   const a = await getArticle(id);
+  if (a.lang !== PAGE_LANG) { location.replace(`${ROOT}${a.lang}/#/a/${a.id}/${lv}`); return; }
   const L = a.levels[lv];
-  S.setPref('level', lv);
+  S.setPref(levelKey, lv);
   const blocks = { t: L.title };
   L.paragraphs.forEach((p, i) => blocks['p' + i] = p);
   cur = { a, lv, blocks };
@@ -105,12 +139,15 @@ async function renderArticle(id, lv) {
     <div class="toolbar">
       <label class="toggle"><input type="checkbox" id="tg-en"${p.english ? ' checked' : ''}><span>English translation</span></label>
       ${a.lang === 'ja' ? `<label class="toggle"><input type="checkbox" id="tg-furi"${p.furigana ? ' checked' : ''}><span>Furigana</span></label>` : ''}
-      <span class="hint">Hover or tap any word · <b>★</b> saves it for flashcards</span>
+      <span class="hint">Click any word · <b>★</b> saves it for flashcards</span>
     </div>
     <div class="body">
       ${L.paragraphs.map((para, i) => `<div class="para"><p class="tx" lang="${a.lang}">${tokensHTML(para.tokens, 'p' + i, a.lang)}</p><p class="en">${esc(para.en)}</p></div>`).join('')}
     </div>
-    <p class="source">Rewritten for learners from reporting by <a href="${esc(a.source.url)}" target="_blank" rel="noopener">${esc(a.source.name)}</a>.</p>
+    <footer class="source">
+      <p><b>AI-assisted rewrite for learners.</b> Facts from: ${(a.sources || [a.source]).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(', ')}.</p>
+      <p>Spotted a mistake, or are you a rights holder? <a href="${REPORT_URL}?title=${encodeURIComponent('Story ' + a.id + ': ')}" target="_blank" rel="noopener">Report a problem or request removal</a>.</p>
+    </footer>
     ${quizHTML(L.quiz, a.lang)}
   </article>`;
 
@@ -157,7 +194,6 @@ pop.id = 'pop';
 pop.hidden = true;
 document.body.append(pop);
 let popFor = null, pinned = false, hideT = 0;
-const canHover = matchMedia('(hover: hover)').matches;
 
 function openPopup(el) {
   clearTimeout(hideT);
@@ -203,12 +239,8 @@ function closePopup() {
   popFor?.classList.remove('active');
   popFor = null;
 }
-const scheduleClose = () => { clearTimeout(hideT); hideT = setTimeout(() => { if (!pinned) closePopup(); }, 220); };
 
-view.addEventListener('mouseover', e => { const el = e.target.closest('.w'); if (el && canHover && !pinned) openPopup(el); });
-view.addEventListener('mouseout', e => { if (e.target.closest('.w') && canHover && !pinned) scheduleClose(); });
-pop.addEventListener('mouseenter', () => clearTimeout(hideT));
-pop.addEventListener('mouseleave', () => { if (!pinned) scheduleClose(); });
+// Words open only on click/tap (hovering covered the text while reading). Click again, click elsewhere or Esc closes.
 document.addEventListener('click', e => {
   const el = e.target.closest('.w');
   if (el && view.contains(el)) {
@@ -262,7 +294,7 @@ function wireQuiz(sec, quiz) {
 
 // ---------------------------------------------------------------- saved words
 function renderWords() {
-  const words = S.allWords();
+  const words = S.allWords().filter(w => w.lang === PAGE_LANG);
   if (!words.length) {
     view.innerHTML = `<section class="page"><h1 class="page-title">Saved words</h1><p class="empty">No saved words yet. Open a story, hover over a word and press <b>☆ Save</b>.</p></section>`;
     return;
@@ -289,7 +321,7 @@ function renderWords() {
     const q = s => `"${String(s).replace(/"/g, '""')}"`;
     const rows = words.map(w => [w.l + (w.r && w.l === w.w ? ` (${w.r})` : ''), w.g + (w.n ? ` — ${w.n}` : ''), w.sentence.before + w.sentence.word + w.sentence.after, LANG_EN[w.lang]].map(q).join(','));
     const blob = new Blob(['﻿' + rows.join('\n')], { type: 'text/csv;charset=utf-8' });
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'graded-gazette-words.csv' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `graded-gazette-${LANG_EN[PAGE_LANG].toLowerCase()}-words.csv` });
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -300,15 +332,12 @@ let session = null;
 
 function renderCards() {
   const p = S.prefs;
-  const words = S.allWords();
-  const langs = Object.keys(LANGS).filter(l => words.some(w => w.lang === l));
-  if (p.cardLang !== 'all' && !langs.includes(p.cardLang)) S.setPref('cardLang', 'all');
-  const due = S.dueWords(p.cardLang);
+  const words = S.allWords().filter(w => w.lang === PAGE_LANG);
+  const due = S.dueWords(PAGE_LANG);
   const chip = (k, v, label) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${label}</button>`;
   view.innerHTML = `<section class="page cards-page">
     <h1 class="page-title">Flashcards</h1>
     ${words.length ? `<div class="filters compact">
-      <div class="frow"><span class="flabel">Words</span>${chip('cardLang', 'all', 'All')}${langs.map(l => chip('cardLang', l, LANG_EN[l])).join('')}</div>
       <div class="frow"><span class="flabel">Mode</span>${chip('cardMode', 'flip', 'Flip — see word, recall meaning')}${chip('cardMode', 'type', 'Type — see meaning, type the word')}</div>
     </div>` : ''}
     <div id="deck"></div>
@@ -326,7 +355,7 @@ function nextCard() {
   const words = Object.fromEntries(S.allWords().map(w => [w.key, w]));
   session.queue = session.queue.filter(k => words[k]);
   if (!session.queue.length) {
-    const pool = S.allWords().filter(w => S.prefs.cardLang === 'all' || w.lang === S.prefs.cardLang);
+    const pool = S.allWords().filter(w => w.lang === PAGE_LANG);
     const next = pool.length ? Math.min(...pool.map(w => w.srs.due)) : 0;
     deck.innerHTML = `<div class="fc done">
       <p class="fc-big">${session.done ? 'Done for now 🎉' : 'Nothing due right now'}</p>
@@ -401,7 +430,7 @@ function typeCard(deck, w, left) {
       <input id="ans" lang="${w.lang}" placeholder="Type the ${LANG_EN[w.lang]} word…" autocapitalize="off" spellcheck="false">
       <button class="btn">Check</button>
     </form>
-    <p class="fc-tip">${w.lang === 'ja' ? 'Kanji, kana or romaji all count.' : w.lang === 'de' ? 'Article and umlauts optional — small typos are fine.' : 'Small typos are fine.'}</p>
+    <p class="fc-tip">${esc(LANG_INFO[w.lang].typeTip)}</p>
     <div class="fc-back"></div>
   </div>`;
   deck.onkey = null;

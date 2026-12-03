@@ -1,3195 +1,3205 @@
 {
- "id": "de-el-nino-corals",
- "lang": "de",
- "date": "2026-11-15",
- "topic": "environment",
- "title_en": "Coral study: El Niño has become much stronger",
- "source": {
-  "name": "ZDFheute",
-  "url": "https://www.zdfheute.de/wissen/el-nino-korallen-klimawandel-erderwaermung-studie-100.html"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "El",
-      "l": "El Niño",
-      "g": "(part of the name El Niño)"
-     },
-     " ",
-     {
-      "w": "Niño",
-      "l": "El Niño",
-      "g": "El Niño (periodic warming of the Pacific)"
-     },
-     " ",
-     {
-      "w": "wird",
-      "l": "werden",
-      "g": "is getting"
-     },
-     " ",
-     {
-      "w": "stärker",
-      "l": "stark",
-      "g": "stronger"
-     }
-    ],
-    "en": "El Niño is getting stronger"
-   },
-   "paragraphs": [
+  "id": "de-el-nino-corals",
+  "lang": "de",
+  "date": "2026-11-15",
+  "topic": "environment",
+  "title_en": "Coral study: El Niño has become much stronger",
+  "sources": [
     {
-     "tokens": [
-      {
-       "w": "Forscher",
-       "l": "der Forscher",
-       "g": "researchers",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "aus",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "USA",
-       "l": "die USA",
-       "g": "the USA"
-      },
-      " ",
-      {
-       "w": "haben",
-       "l": "haben",
-       "g": "have"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Pazifik",
-       "l": "der Pazifik",
-       "g": "the Pacific"
-      },
-      " ",
-      {
-       "w": "untersucht",
-       "l": "untersuchen",
-       "g": "examined"
-      },
-      ". ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "sind",
-       "l": "sein",
-       "g": "are"
-      },
-      " ",
-      {
-       "w": "sehr",
-       "l": "sehr",
-       "g": "very"
-      },
-      " ",
-      {
-       "w": "alt",
-       "l": "alt",
-       "g": "old"
-      },
-      ". ",
-      {
-       "w": "Sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "zeigen",
-       "l": "zeigen",
-       "g": "show"
-      },
-      ", ",
-      {
-       "w": "wie",
-       "l": "wie",
-       "g": "how"
-      },
-      " ",
-      {
-       "w": "warm",
-       "l": "warm",
-       "g": "warm"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Wasser",
-       "l": "das Wasser",
-       "g": "water"
-      },
-      " ",
-      {
-       "w": "früher",
-       "l": "früher",
-       "g": "earlier, in the past"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      "."
-     ],
-     "en": "Researchers from the USA examined corals in the Pacific. The corals are very old. They show how warm the water used to be."
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/wissen/el-nino-korallen-klimawandel-erderwaermung-studie-100.html"
     },
     {
-     "tokens": [
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Wetterereignis",
-       "l": "das Wetterereignis",
-       "g": "weather event"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Pazifik",
-       "l": "der Pazifik",
-       "g": "the Pacific"
-      },
-      ". ",
-      {
-       "w": "Dann",
-       "l": "dann",
-       "g": "then"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Meer",
-       "l": "das Meer",
-       "g": "sea"
-      },
-      " ",
-      {
-       "w": "sehr",
-       "l": "sehr",
-       "g": "very"
-      },
-      " ",
-      {
-       "w": "warm",
-       "l": "warm",
-       "g": "warm"
-      },
-      ". ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "bringt",
-       "l": "bringen",
-       "g": "brings"
-      },
-      " ",
-      {
-       "w": "Regen",
-       "l": "der Regen",
-       "g": "rain"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "manchen",
-       "l": "manche",
-       "g": "some"
-      },
-      " ",
-      {
-       "w": "Ländern",
-       "l": "das Land",
-       "g": "countries",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Dürre",
-       "l": "die Dürre",
-       "g": "drought"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "anderen",
-       "l": "ander",
-       "g": "other (ones)"
-      },
-      "."
-     ],
-     "en": "El Niño is a weather event in the Pacific. Then the sea is very warm. This brings rain in some countries and drought in others."
+      "name": "SRF Meteo",
+      "url": "https://www.srf.ch/meteo/meteo-stories/klimawandel-korallen-zeigen-el-ninos-werden-staerker"
     },
     {
-     "tokens": [
-      {
-       "w": "Das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ergebnis",
-       "l": "das Ergebnis",
-       "g": "result"
-      },
-      ": ",
-      {
-       "w": "Heute",
-       "l": "heute",
-       "g": "today"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "viel",
-       "l": "viel",
-       "g": "much"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "stronger"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "früher",
-       "l": "früher",
-       "g": "earlier, in the past"
-      },
-      ". ",
-      {
-       "w": "Er",
-       "l": "er",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drittel",
-       "l": "das Drittel",
-       "g": "third"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "stronger"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      " ",
-      {
-       "w": "1850",
-       "l": "1850",
-       "g": "1850"
-      },
-      "."
-     ],
-     "en": "The result: Today El Niño is much stronger than before. It is more than a third stronger than before the year 1850."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Experte",
-       "l": "der Experte",
-       "g": "expert"
-      },
-      " ",
-      {
-       "w": "sagt",
-       "l": "sagen",
-       "g": "says"
-      },
-      ": ",
-      {
-       "w": "Das",
-       "l": "das",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "kein",
-       "l": "kein",
-       "g": "no, not a"
-      },
-      " ",
-      {
-       "w": "sicherer",
-       "l": "sicher",
-       "g": "certain"
-      },
-      " ",
-      {
-       "w": "Beweis",
-       "l": "der Beweis",
-       "g": "proof"
-      },
-      ". ",
-      {
-       "w": "Aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "starkes",
-       "l": "stark",
-       "g": "strong"
-      },
-      " ",
-      {
-       "w": "Zeichen",
-       "l": "das Zeichen",
-       "g": "sign"
-      },
-      ". ",
-      {
-       "w": "Wahrscheinlich",
-       "l": "wahrscheinlich",
-       "g": "probably"
-      },
-      " ",
-      {
-       "w": "spielt",
-       "l": "spielen",
-       "g": "plays"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Klimawandel",
-       "l": "der Klimawandel",
-       "g": "climate change"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Rolle",
-       "l": "die Rolle",
-       "g": "role"
-      },
-      ". ",
-      {
-       "w": "Gerade",
-       "l": "gerade",
-       "g": "right now"
-      },
-      " ",
-      {
-       "w": "gibt",
-       "l": "geben",
-       "g": "gives (es gibt = there is)"
-      },
-      " ",
-      {
-       "w": "es",
-       "l": "es",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "wieder",
-       "l": "wieder",
-       "g": "again"
-      },
-      " ",
-      {
-       "w": "einen",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      ". ",
-      {
-       "w": "Er",
-       "l": "er",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "könnte",
-       "l": "können",
-       "g": "could"
-      },
-      " ",
-      {
-       "w": "sehr",
-       "l": "sehr",
-       "g": "very"
-      },
-      " ",
-      {
-       "w": "stark",
-       "l": "stark",
-       "g": "strong"
-      },
-      " ",
-      {
-       "w": "werden",
-       "l": "werden",
-       "g": "become"
-      },
-      "."
-     ],
-     "en": "An expert says: This is not certain proof. But it is a strong sign. Climate change probably plays a role. Right now there is an El Niño again. It could become very strong."
+      "name": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/climate-change-is-supercharging-el-ninos-coral-records-show/"
     }
-   ],
-   "quiz": [
-    {
-     "q": "Was haben die Forscher untersucht?",
-     "q_en": "What did the researchers examine?",
-     "options": [
-      "Wolken",
-      "Korallen",
-      "Vögel"
-     ],
-     "options_en": [
-      "Clouds",
-      "Corals",
-      "Birds"
-     ],
-     "answer": 1
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "El",
+            "l": "El Niño",
+            "g": "(part of the name El Niño)"
+          },
+          " ",
+          {
+            "w": "Niño",
+            "l": "El Niño",
+            "g": "El Niño (periodic warming of the Pacific)"
+          },
+          " ",
+          {
+            "w": "wird",
+            "l": "werden",
+            "g": "is getting"
+          },
+          " ",
+          {
+            "w": "stärker",
+            "l": "stark",
+            "g": "stronger"
+          }
+        ],
+        "en": "El Niño is getting stronger"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "the USA"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Pazifik",
+              "l": "der Pazifik",
+              "g": "the Pacific"
+            },
+            " ",
+            {
+              "w": "untersucht",
+              "l": "untersuchen",
+              "g": "examined"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "alt",
+              "l": "alt",
+              "g": "old"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "warm",
+              "l": "warm",
+              "g": "warm"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "earlier, in the past"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            "."
+          ],
+          "en": "Researchers from the USA examined corals in the Pacific. The corals are very old. They show how warm the water used to be."
+        },
+        {
+          "tokens": [
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wetterereignis",
+              "l": "das Wetterereignis",
+              "g": "weather event"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Pazifik",
+              "l": "der Pazifik",
+              "g": "the Pacific"
+            },
+            ". ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meer",
+              "l": "das Meer",
+              "g": "sea"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "warm",
+              "l": "warm",
+              "g": "warm"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "bringt",
+              "l": "bringen",
+              "g": "brings"
+            },
+            " ",
+            {
+              "w": "Regen",
+              "l": "der Regen",
+              "g": "rain"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Dürre",
+              "l": "die Dürre",
+              "g": "drought"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "ander",
+              "g": "other (ones)"
+            },
+            "."
+          ],
+          "en": "El Niño is a weather event in the Pacific. Then the sea is very warm. This brings rain in some countries and drought in others."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            ": ",
+            {
+              "w": "Heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "earlier, in the past"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "1850",
+              "l": "1850",
+              "g": "1850"
+            },
+            "."
+          ],
+          "en": "The result: Today El Niño is much stronger than before. It is more than a third stronger than before the year 1850."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Experte",
+              "l": "der Experte",
+              "g": "expert"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no, not a"
+            },
+            " ",
+            {
+              "w": "sicherer",
+              "l": "sicher",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "Beweis",
+              "l": "der Beweis",
+              "g": "proof"
+            },
+            ". ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "starkes",
+              "l": "stark",
+              "g": "strong"
+            },
+            " ",
+            {
+              "w": "Zeichen",
+              "l": "das Zeichen",
+              "g": "sign"
+            },
+            ". ",
+            {
+              "w": "Wahrscheinlich",
+              "l": "wahrscheinlich",
+              "g": "probably"
+            },
+            " ",
+            {
+              "w": "spielt",
+              "l": "spielen",
+              "g": "plays"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klimawandel",
+              "l": "der Klimawandel",
+              "g": "climate change"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rolle",
+              "l": "die Rolle",
+              "g": "role"
+            },
+            ". ",
+            {
+              "w": "Gerade",
+              "l": "gerade",
+              "g": "right now"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "gives (es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "strong"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            "."
+          ],
+          "en": "An expert says: This is not certain proof. But it is a strong sign. Climate change probably plays a role. Right now there is an El Niño again. It could become very strong."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was haben die Forscher untersucht?",
+          "q_en": "What did the researchers examine?",
+          "options": [
+            "Wolken",
+            "Korallen",
+            "Vögel"
+          ],
+          "options_en": [
+            "Clouds",
+            "Corals",
+            "Birds"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie ist El Niño heute?",
+          "q_en": "What is El Niño like today?",
+          "options": [
+            "Schwächer als früher",
+            "Gleich wie früher",
+            "Stärker als früher"
+          ],
+          "options_en": [
+            "Weaker than before",
+            "The same as before",
+            "Stronger than before"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt der Experte?",
+          "q_en": "What does the expert say?",
+          "options": [
+            "Es ist ein sicherer Beweis.",
+            "Es ist ein starkes Zeichen.",
+            "Es ist nicht wichtig."
+          ],
+          "options_en": [
+            "It is certain proof.",
+            "It is a strong sign.",
+            "It is not important."
+          ],
+          "answer": 1
+        }
+      ]
     },
-    {
-     "q": "Wie ist El Niño heute?",
-     "q_en": "What is El Niño like today?",
-     "options": [
-      "Schwächer als früher",
-      "Gleich wie früher",
-      "Stärker als früher"
-     ],
-     "options_en": [
-      "Weaker than before",
-      "The same as before",
-      "Stronger than before"
-     ],
-     "answer": 2
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Studie",
+            "l": "die Studie",
+            "g": "study"
+          },
+          ": ",
+          {
+            "w": "Der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Klimawandel",
+            "l": "der Klimawandel",
+            "g": "climate change"
+          },
+          " ",
+          {
+            "w": "macht",
+            "l": "machen",
+            "g": "makes"
+          },
+          " ",
+          {
+            "w": "El",
+            "l": "El Niño",
+            "g": "(part of the name El Niño)"
+          },
+          " ",
+          {
+            "w": "Niño",
+            "l": "El Niño",
+            "g": "El Niño (periodic warming of the Pacific)"
+          },
+          " ",
+          {
+            "w": "stärker",
+            "l": "stark",
+            "g": "stronger"
+          }
+        ],
+        "en": "Study: Climate change makes El Niño stronger"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Universität",
+              "l": "die Universität",
+              "g": "university"
+            },
+            " ",
+            {
+              "w": "Michigan",
+              "l": "Michigan",
+              "g": "Michigan"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Galápagosinseln",
+              "l": "die Galápagosinsel",
+              "g": "Galápagos Islands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Pazifik",
+              "l": "der Pazifik",
+              "g": "the Pacific"
+            },
+            " ",
+            {
+              "w": "untersucht",
+              "l": "untersuchen",
+              "g": "examined"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "bohrten",
+              "l": "bohren",
+              "g": "drilled"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "Proben",
+              "l": "die Probe",
+              "g": "samples",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "lebenden",
+              "l": "lebend",
+              "g": "living"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "fossilen",
+              "l": "fossil",
+              "g": "fossil"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wachstumsschichten",
+              "l": "die Wachstumsschicht",
+              "g": "growth layers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "steckt",
+              "l": "stecken",
+              "g": "is contained"
+            },
+            ", ",
+            {
+              "w": "ähnlich",
+              "l": "ähnlich",
+              "g": "similarly"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "like"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Baumringen",
+              "l": "der Baumring",
+              "g": "tree rings",
+              "n": "plural (dative)"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geschichte",
+              "l": "die Geschichte",
+              "g": "history"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Klimas",
+              "l": "das Klima",
+              "g": "climate"
+            },
+            ": ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "warm",
+              "l": "warm",
+              "g": "warm"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "jedem",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            "."
+          ],
+          "en": "Researchers at the University of Michigan examined corals from the Galápagos Islands in the Pacific. They drilled small samples from living and fossil corals. The growth layers hold the history of the climate, much like tree rings: they show how warm the water was each year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "natürliche",
+              "l": "natürlich",
+              "g": "natural"
+            },
+            " ",
+            {
+              "w": "Erwärmung",
+              "l": "die Erwärmung",
+              "g": "warming"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Pazifiks",
+              "l": "der Pazifik",
+              "g": "Pacific"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "that, which"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "paar",
+              "l": "ein paar",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auftritt",
+              "l": "auftreten",
+              "g": "occurs"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Regionen",
+              "l": "die Region",
+              "g": "regions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Überschwemmungen",
+              "l": "die Überschwemmung",
+              "g": "floods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "anderen",
+              "l": "ander",
+              "g": "other (ones)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Dürren",
+              "l": "die Dürre",
+              "g": "droughts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "führen",
+              "l": "führen",
+              "g": "lead"
+            },
+            ". ",
+            {
+              "w": "Bisher",
+              "l": "bisher",
+              "g": "until now"
+            },
+            " ",
+            {
+              "w": "stritten",
+              "l": "streiten",
+              "g": "argued"
+            },
+            " ",
+            {
+              "w": "Wissenschaftler",
+              "l": "der Wissenschaftler",
+              "g": "scientists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "darüber",
+              "l": "darüber",
+              "g": "about it"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klimawandel",
+              "l": "der Klimawandel",
+              "g": "climate change"
+            },
+            " ",
+            {
+              "w": "dieses",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Phänomen",
+              "l": "das Phänomen",
+              "g": "phenomenon"
+            },
+            " ",
+            {
+              "w": "verstärkt",
+              "l": "verstärken",
+              "g": "strengthens"
+            },
+            "."
+          ],
+          "en": "El Niño is a natural warming of the Pacific that occurs every few years. It can lead to floods in some regions and droughts in others. Until now, scientists argued about whether climate change strengthens this phenomenon."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "klaren",
+              "l": "klar",
+              "g": "clear"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            ": ",
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "for, since"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to, until"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahrhunderten",
+              "l": "das Jahrhundert",
+              "g": "centuries",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before that"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "1850",
+              "l": "1850",
+              "g": "1850"
+            },
+            " ",
+            {
+              "w": "beträgt",
+              "l": "betragen",
+              "g": "amounts to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterschied",
+              "l": "der Unterschied",
+              "g": "difference"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zunahme",
+              "l": "die Zunahme",
+              "g": "increase"
+            },
+            " ",
+            {
+              "w": "verlief",
+              "l": "verlaufen",
+              "g": "ran, proceeded"
+            },
+            " ",
+            {
+              "w": "parallel",
+              "l": "parallel",
+              "g": "in parallel"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "steigenden",
+              "l": "steigend",
+              "g": "rising"
+            },
+            " ",
+            {
+              "w": "Temperatur",
+              "l": "die Temperatur",
+              "g": "temperature"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erde",
+              "l": "die Erde",
+              "g": "Earth"
+            },
+            "."
+          ],
+          "en": "The new study reaches a clear result: for about 40 to 50 years, El Niño has been clearly stronger than in the centuries before. Compared with the time before 1850, the difference is more than a third. The increase ran parallel to the rising temperature on Earth."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meteorologe",
+              "l": "der Meteorologe",
+              "g": "meteorologist"
+            },
+            " ",
+            {
+              "w": "Andreas",
+              "l": "Andreas",
+              "g": "Andreas (first name)"
+            },
+            " ",
+            {
+              "w": "Fink",
+              "l": "Fink",
+              "g": "Fink (surname)"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "KIT",
+              "l": "das KIT",
+              "g": "KIT (Karlsruhe Institute of Technology)"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "starken",
+              "l": "stark",
+              "g": "strong"
+            },
+            " ",
+            {
+              "w": "Indiz",
+              "l": "das Indiz",
+              "g": "indication"
+            },
+            ", ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "endgültigen",
+              "l": "endgültig",
+              "g": "final"
+            },
+            " ",
+            {
+              "w": "Beweis",
+              "l": "der Beweis",
+              "g": "proof"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammen",
+              "l": "stammen",
+              "g": "come (from)"
+            },
+            " ",
+            {
+              "w": "nämlich",
+              "l": "nämlich",
+              "g": "after all"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "wenigen",
+              "l": "wenige",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weltwetterorganisation",
+              "l": "die Weltwetterorganisation",
+              "g": "World Meteorological Organization"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "diesen",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Winter",
+              "l": "der Winter",
+              "g": "winter"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "starken",
+              "l": "stark",
+              "g": "strong"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            "."
+          ],
+          "en": "The meteorologist Andreas Fink of the KIT speaks of a strong indication, not a final proof. The data come from only a few corals, after all. In addition, the World Meteorological Organization expects an especially strong El Niño this winter."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Woher stammen die untersuchten Korallen?",
+          "q_en": "Where do the examined corals come from?",
+          "options": [
+            "Von den Galápagosinseln",
+            "Aus der Nordsee",
+            "Von der Küste Australiens"
+          ],
+          "options_en": [
+            "From the Galápagos Islands",
+            "From the North Sea",
+            "From the coast of Australia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was zeigen die Wachstumsschichten der Korallen?",
+          "q_en": "What do the coral growth layers show?",
+          "options": [
+            "Wie tief das Meer ist",
+            "Wie warm das Wasser war",
+            "Wie viele Fische dort lebten"
+          ],
+          "options_en": [
+            "How deep the sea is",
+            "How warm the water was",
+            "How many fish lived there"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Seit wann ist El Niño laut Studie deutlich stärker?",
+          "q_en": "Since when has El Niño been clearly stronger according to the study?",
+          "options": [
+            "Seit 400 Jahren",
+            "Seit etwa 5 Jahren",
+            "Seit etwa 40 bis 50 Jahren"
+          ],
+          "options_en": [
+            "For 400 years",
+            "For about 5 years",
+            "For about 40 to 50 years"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt Andreas Fink über die Studie?",
+          "q_en": "What does Andreas Fink say about the study?",
+          "options": [
+            "Sie ist ein starkes Indiz.",
+            "Sie ist völlig falsch.",
+            "Sie ist ein endgültiger Beweis."
+          ],
+          "options_en": [
+            "It is a strong indication.",
+            "It is completely wrong.",
+            "It is a final proof."
+          ],
+          "answer": 0
+        }
+      ]
     },
-    {
-     "q": "Was sagt der Experte?",
-     "q_en": "What does the expert say?",
-     "options": [
-      "Es ist ein sicherer Beweis.",
-      "Es ist ein starkes Zeichen.",
-      "Es ist nicht wichtig."
-     ],
-     "options_en": [
-      "It is certain proof.",
-      "It is a strong sign.",
-      "It is not important."
-     ],
-     "answer": 1
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Korallen",
+            "l": "die Koralle",
+            "g": "corals",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "belegen",
+            "l": "belegen",
+            "g": "show, prove"
+          },
+          ": ",
+          {
+            "w": "El",
+            "l": "El Niño",
+            "g": "(part of the name El Niño)"
+          },
+          " ",
+          {
+            "w": "Niño",
+            "l": "El Niño",
+            "g": "El Niño (periodic warming of the Pacific)"
+          },
+          " ",
+          {
+            "w": "hat",
+            "l": "haben",
+            "g": "has"
+          },
+          " ",
+          {
+            "w": "deutlich",
+            "l": "deutlich",
+            "g": "clearly"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "an",
+            "g": "in (an Stärke gewinnen = gain strength)"
+          },
+          " ",
+          {
+            "w": "Stärke",
+            "l": "die Stärke",
+            "g": "strength"
+          },
+          " ",
+          {
+            "w": "gewonnen",
+            "l": "gewinnen",
+            "g": "won, gained"
+          }
+        ],
+        "en": "Corals show: El Niño has clearly gained strength"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Forscherteam",
+              "l": "das Forscherteam",
+              "g": "research team"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Universität",
+              "l": "die Universität",
+              "g": "university"
+            },
+            " ",
+            {
+              "w": "Michigan",
+              "l": "Michigan",
+              "g": "Michigan"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "around, led by"
+            },
+            " ",
+            {
+              "w": "Julia",
+              "l": "Julia",
+              "g": "Julia (first name)"
+            },
+            " ",
+            {
+              "w": "Cole",
+              "l": "Cole",
+              "g": "Cole (surname)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "anhand",
+              "l": "anhand",
+              "g": "using"
+            },
+            " ",
+            {
+              "w": "fossiler",
+              "l": "fossil",
+              "g": "fossil"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "lebender",
+              "l": "lebend",
+              "g": "living"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of, from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Galápagosinseln",
+              "l": "die Galápagosinsel",
+              "g": "Galápagos Islands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "rekonstruiert",
+              "l": "rekonstruieren",
+              "g": "reconstructed"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive: itself)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klimaphänomen",
+              "l": "das Klimaphänomen",
+              "g": "climate phenomenon"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "Jahrhunderte",
+              "l": "das Jahrhundert",
+              "g": "centuries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entwickelt",
+              "l": "entwickeln",
+              "g": "developed"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wissenschaftler",
+              "l": "der Wissenschaftler",
+              "g": "scientists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entnahmen",
+              "l": "entnehmen",
+              "g": "took (samples)"
+            },
+            " ",
+            {
+              "w": "zylinderförmige",
+              "l": "zylinderförmig",
+              "g": "cylindrical"
+            },
+            " ",
+            {
+              "w": "Bohrkerne",
+              "l": "der Bohrkern",
+              "g": "drill cores",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "analysierten",
+              "l": "analysieren",
+              "g": "analyzed"
+            },
+            " ",
+            {
+              "w": "darin",
+              "l": "darin",
+              "g": "in them"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gehalt",
+              "l": "der Gehalt",
+              "g": "content"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Strontium",
+              "l": "das Strontium",
+              "g": "strontium"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sauerstoff",
+              "l": "der Sauerstoff",
+              "g": "oxygen"
+            },
+            "."
+          ],
+          "en": "A research team at the University of Michigan led by Julia Cole used fossil and living corals from the Galápagos Islands to reconstruct how the climate phenomenon El Niño has developed over centuries. The scientists took cylindrical drill cores and analyzed their strontium and oxygen content."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagern",
+              "l": "ablagern",
+              "g": "deposit"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to, until"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Zentimeter",
+              "l": "der Zentimeter",
+              "g": "centimeters"
+            },
+            " ",
+            {
+              "w": "Kalk",
+              "l": "der Kalk",
+              "g": "limestone"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablagern",
+              "g": "(part of ablagern)"
+            },
+            ". ",
+            {
+              "w": "Warme",
+              "l": "warm",
+              "g": "warm"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hinterlassen",
+              "l": "hinterlassen",
+              "g": "leave behind"
+            },
+            " ",
+            {
+              "w": "darin",
+              "l": "darin",
+              "g": "in them"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "different"
+            },
+            " ",
+            {
+              "w": "chemische",
+              "l": "chemisch",
+              "g": "chemical"
+            },
+            " ",
+            {
+              "w": "Spuren",
+              "l": "die Spur",
+              "g": "traces",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "kalte",
+              "l": "kalt",
+              "g": "cold (ones)"
+            },
+            ", ",
+            {
+              "w": "sodass",
+              "l": "sodass",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive: itself)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meerestemperatur",
+              "l": "die Meerestemperatur",
+              "g": "sea temperature"
+            },
+            " ",
+            {
+              "w": "weit",
+              "l": "weit",
+              "g": "far"
+            },
+            " ",
+            {
+              "w": "zurückverfolgen",
+              "l": "zurückverfolgen",
+              "g": "trace back"
+            },
+            " ",
+            {
+              "w": "lässt",
+              "l": "lassen",
+              "g": "can be (sich ... lässt = can be)"
+            },
+            "."
+          ],
+          "en": "Corals deposit one to two centimeters of limestone per year. Warm years leave different chemical traces in it than cold ones, so that the sea temperature can be traced far back."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnissen",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            " ",
+            {
+              "w": "heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "1850",
+              "l": "1850",
+              "g": "1850"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "zwischen",
+              "l": "zwischen",
+              "g": "between"
+            },
+            " ",
+            {
+              "w": "1851",
+              "l": "1851",
+              "g": "1851"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "1982",
+              "l": "1982",
+              "g": "1982"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "past"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to, until"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "Jahrzehnten",
+              "l": "das Jahrzehnt",
+              "g": "decades",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "übertraf",
+              "l": "übertreffen",
+              "g": "exceeded"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its, his"
+            },
+            " ",
+            {
+              "w": "Stärke",
+              "l": "die Stärke",
+              "g": "strength"
+            },
+            " ",
+            {
+              "w": "alles",
+              "l": "alles",
+              "g": "everything"
+            },
+            ", ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "that, what"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorindustriellen",
+              "l": "vorindustriell",
+              "g": "preindustrial"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu finden ist = can be found)"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ". ",
+            {
+              "w": "Cole",
+              "l": "Cole",
+              "g": "Cole (surname)"
+            },
+            " ",
+            {
+              "w": "räumte",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einräumen",
+              "g": "(part of einräumen)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datenbasis",
+              "l": "die Datenbasis",
+              "g": "data base"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "wenigen",
+              "l": "wenige",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Korallen",
+              "l": "die Koralle",
+              "g": "corals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beruht",
+              "l": "beruhen",
+              "g": "rests (on)"
+            },
+            "."
+          ],
+          "en": "According to the results, El Niño is now more than a third stronger than before 1850 and about 16 percent stronger than between 1851 and 1982. Over the past four to five decades, its strength has exceeded everything found in the preindustrial data. Cole admitted that the data base is small because it rests on only a few corals."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Karlsruher",
+              "l": "Karlsruher",
+              "g": "of Karlsruhe, Karlsruhe"
+            },
+            " ",
+            {
+              "w": "Meteorologe",
+              "l": "der Meteorologe",
+              "g": "meteorologist"
+            },
+            " ",
+            {
+              "w": "Andreas",
+              "l": "Andreas",
+              "g": "Andreas (first name)"
+            },
+            " ",
+            {
+              "w": "Fink",
+              "l": "Fink",
+              "g": "Fink (surname)"
+            },
+            " ",
+            {
+              "w": "ordnete",
+              "l": "einordnen",
+              "g": "classed"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "starkes",
+              "l": "stark",
+              "g": "strong"
+            },
+            " ",
+            {
+              "w": "Indiz",
+              "l": "das Indiz",
+              "g": "indication"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einordnen",
+              "g": "(part of einordnen)"
+            },
+            ", ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "unwiderlegbaren",
+              "l": "unwiderlegbar",
+              "g": "irrefutable"
+            },
+            " ",
+            {
+              "w": "Beweis",
+              "l": "der Beweis",
+              "g": "proof"
+            },
+            ". ",
+            {
+              "w": "Wärmere",
+              "l": "warm",
+              "g": "warmer"
+            },
+            " ",
+            {
+              "w": "Ozeane",
+              "l": "der Ozean",
+              "g": "oceans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ließen",
+              "l": "lassen",
+              "g": "let"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "verdunsten",
+              "l": "verdunsten",
+              "g": "evaporate"
+            },
+            ", ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "extreme",
+              "l": "extrem",
+              "g": "extreme"
+            },
+            " ",
+            {
+              "w": "Niederschläge",
+              "l": "der Niederschlag",
+              "g": "rainfall",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pazifikküste",
+              "l": "die Pazifikküste",
+              "g": "Pacific coast"
+            },
+            " ",
+            {
+              "w": "Südamerikas",
+              "l": "Südamerika",
+              "g": "of South America"
+            },
+            " ",
+            {
+              "w": "verstärke",
+              "l": "verstärken",
+              "g": "intensifies (reported speech)"
+            },
+            "."
+          ],
+          "en": "The Karlsruhe meteorologist Andreas Fink classed the study as a strong indication, but not as irrefutable proof. Warmer oceans let more water evaporate, he said, which intensifies extreme rainfall, for example on the Pacific coast of South America."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Aktuell",
+              "l": "aktuell",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects, reckons"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weltorganisation",
+              "l": "die Weltorganisation",
+              "g": "world organization"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Meteorologie",
+              "l": "die Meteorologie",
+              "g": "meteorology"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "möglicherweise",
+              "l": "möglicherweise",
+              "g": "possibly"
+            },
+            " ",
+            {
+              "w": "rekordverdächtigen",
+              "l": "rekordverdächtig",
+              "g": "record-breaking"
+            },
+            " ",
+            {
+              "w": "El",
+              "l": "El Niño",
+              "g": "(part of the name El Niño)"
+            },
+            " ",
+            {
+              "w": "Niño",
+              "l": "El Niño",
+              "g": "El Niño (periodic warming of the Pacific)"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meerestemperatur",
+              "l": "die Meerestemperatur",
+              "g": "sea temperature"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "tropischen",
+              "l": "tropisch",
+              "g": "tropical"
+            },
+            " ",
+            {
+              "w": "Pazifik",
+              "l": "der Pazifik",
+              "g": "the Pacific"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to, until"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Mittel",
+              "l": "das Mittel",
+              "g": "average (im Mittel = on average)"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Grad",
+              "l": "der Grad",
+              "g": "degrees"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Normalwert",
+              "l": "der Normalwert",
+              "g": "normal value"
+            },
+            " ",
+            {
+              "w": "liegen",
+              "l": "liegen",
+              "g": "be, lie"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Organisation",
+              "l": "die Organisation",
+              "g": "organization"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive: itself)"
+            },
+            " ",
+            {
+              "w": "Dürren",
+              "l": "die Dürre",
+              "g": "droughts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Starkregen",
+              "l": "der Starkregen",
+              "g": "heavy rain"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "häufen",
+              "l": "sich häufen",
+              "g": "become more frequent"
+            },
+            "."
+          ],
+          "en": "Currently, the World Meteorological Organization expects an El Niño that may be record-breaking: the sea temperature in the tropical Pacific could be almost four degrees above normal on average until January. The organization expects droughts and heavy rain in the region to become more frequent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Woran erkennen die Forscher vergangene Meerestemperaturen?",
+          "q_en": "How do the researchers recognize past sea temperatures?",
+          "options": [
+            "An Satellitenbildern",
+            "An chemischen Spuren in den Wachstumsschichten der Korallen",
+            "An alten Wetterberichten"
+          ],
+          "options_en": [
+            "From satellite images",
+            "From chemical traces in the coral growth layers",
+            "From old weather reports"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Schwäche der Studie räumt Julia Cole ein?",
+          "q_en": "Which weakness of the study does Julia Cole admit?",
+          "options": [
+            "Die Daten stammen nur von wenigen Korallen.",
+            "Die Messgeräte waren defekt.",
+            "Die Studie dauerte zu lange."
+          ],
+          "options_en": [
+            "The data come from only a few corals.",
+            "The measuring devices were broken.",
+            "The study took too long."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie bewertet Andreas Fink die Studie?",
+          "q_en": "How does Andreas Fink rate the study?",
+          "options": [
+            "Als unwiderlegbaren Beweis",
+            "Als irrelevant",
+            "Als starkes Indiz"
+          ],
+          "options_en": [
+            "As irrefutable proof",
+            "As irrelevant",
+            "As a strong indication"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was erwartet die Weltorganisation für Meteorologie?",
+          "q_en": "What does the World Meteorological Organization expect?",
+          "options": [
+            "Einen sehr schwachen El Niño",
+            "Einen möglicherweise rekordverdächtigen El Niño",
+            "Das Ende von El Niño"
+          ],
+          "options_en": [
+            "A very weak El Niño",
+            "A possibly record-breaking El Niño",
+            "The end of El Niño"
+          ],
+          "answer": 1
+        }
+      ]
     }
-   ]
-  },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Studie",
-      "l": "die Studie",
-      "g": "study"
-     },
-     ": ",
-     {
-      "w": "Der",
-      "l": "der",
-      "g": "the"
-     },
-     " ",
-     {
-      "w": "Klimawandel",
-      "l": "der Klimawandel",
-      "g": "climate change"
-     },
-     " ",
-     {
-      "w": "macht",
-      "l": "machen",
-      "g": "makes"
-     },
-     " ",
-     {
-      "w": "El",
-      "l": "El Niño",
-      "g": "(part of the name El Niño)"
-     },
-     " ",
-     {
-      "w": "Niño",
-      "l": "El Niño",
-      "g": "El Niño (periodic warming of the Pacific)"
-     },
-     " ",
-     {
-      "w": "stärker",
-      "l": "stark",
-      "g": "stronger"
-     }
-    ],
-    "en": "Study: Climate change makes El Niño stronger"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Forscher",
-       "l": "der Forscher",
-       "g": "researchers",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Universität",
-       "l": "die Universität",
-       "g": "university"
-      },
-      " ",
-      {
-       "w": "Michigan",
-       "l": "Michigan",
-       "g": "Michigan"
-      },
-      " ",
-      {
-       "w": "haben",
-       "l": "haben",
-       "g": "have"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Galápagosinseln",
-       "l": "die Galápagosinsel",
-       "g": "Galápagos Islands",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Pazifik",
-       "l": "der Pazifik",
-       "g": "the Pacific"
-      },
-      " ",
-      {
-       "w": "untersucht",
-       "l": "untersuchen",
-       "g": "examined"
-      },
-      ". ",
-      {
-       "w": "Sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "bohrten",
-       "l": "bohren",
-       "g": "drilled"
-      },
-      " ",
-      {
-       "w": "kleine",
-       "l": "klein",
-       "g": "small"
-      },
-      " ",
-      {
-       "w": "Proben",
-       "l": "die Probe",
-       "g": "samples",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "aus",
-       "l": "aus",
-       "g": "from"
-      },
-      " ",
-      {
-       "w": "lebenden",
-       "l": "lebend",
-       "g": "living"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "fossilen",
-       "l": "fossil",
-       "g": "fossil"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      ". ",
-      {
-       "w": "In",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Wachstumsschichten",
-       "l": "die Wachstumsschicht",
-       "g": "growth layers",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "steckt",
-       "l": "stecken",
-       "g": "is contained"
-      },
-      ", ",
-      {
-       "w": "ähnlich",
-       "l": "ähnlich",
-       "g": "similarly"
-      },
-      " ",
-      {
-       "w": "wie",
-       "l": "wie",
-       "g": "like"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "Baumringen",
-       "l": "der Baumring",
-       "g": "tree rings",
-       "n": "plural (dative)"
-      },
-      ", ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Geschichte",
-       "l": "die Geschichte",
-       "g": "history"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Klimas",
-       "l": "das Klima",
-       "g": "climate"
-      },
-      ": ",
-      {
-       "w": "Sie",
-       "l": "sie",
-       "g": "they"
-      },
-      " ",
-      {
-       "w": "zeigen",
-       "l": "zeigen",
-       "g": "show"
-      },
-      ", ",
-      {
-       "w": "wie",
-       "l": "wie",
-       "g": "how"
-      },
-      " ",
-      {
-       "w": "warm",
-       "l": "warm",
-       "g": "warm"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Wasser",
-       "l": "das Wasser",
-       "g": "water"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "jedem",
-       "l": "jeder",
-       "g": "each"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      " ",
-      {
-       "w": "war",
-       "l": "sein",
-       "g": "was"
-      },
-      "."
-     ],
-     "en": "Researchers at the University of Michigan examined corals from the Galápagos Islands in the Pacific. They drilled small samples from living and fossil corals. The growth layers hold the history of the climate, much like tree rings: they show how warm the water was each year."
-    },
-    {
-     "tokens": [
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "eine",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "natürliche",
-       "l": "natürlich",
-       "g": "natural"
-      },
-      " ",
-      {
-       "w": "Erwärmung",
-       "l": "die Erwärmung",
-       "g": "warming"
-      },
-      " ",
-      {
-       "w": "des",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Pazifiks",
-       "l": "der Pazifik",
-       "g": "Pacific"
-      },
-      ", ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "that, which"
-      },
-      " ",
-      {
-       "w": "alle",
-       "l": "alle",
-       "g": "every"
-      },
-      " ",
-      {
-       "w": "paar",
-       "l": "ein paar",
-       "g": "few"
-      },
-      " ",
-      {
-       "w": "Jahre",
-       "l": "das Jahr",
-       "g": "years",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "auftritt",
-       "l": "auftreten",
-       "g": "occurs"
-      },
-      ". ",
-      {
-       "w": "Sie",
-       "l": "sie",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "kann",
-       "l": "können",
-       "g": "can"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "manchen",
-       "l": "manche",
-       "g": "some"
-      },
-      " ",
-      {
-       "w": "Regionen",
-       "l": "die Region",
-       "g": "regions",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "Überschwemmungen",
-       "l": "die Überschwemmung",
-       "g": "floods",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "anderen",
-       "l": "ander",
-       "g": "other (ones)"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "Dürren",
-       "l": "die Dürre",
-       "g": "droughts",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "führen",
-       "l": "führen",
-       "g": "lead"
-      },
-      ". ",
-      {
-       "w": "Bisher",
-       "l": "bisher",
-       "g": "until now"
-      },
-      " ",
-      {
-       "w": "stritten",
-       "l": "streiten",
-       "g": "argued"
-      },
-      " ",
-      {
-       "w": "Wissenschaftler",
-       "l": "der Wissenschaftler",
-       "g": "scientists",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "darüber",
-       "l": "darüber",
-       "g": "about it"
-      },
-      ", ",
-      {
-       "w": "ob",
-       "l": "ob",
-       "g": "whether"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Klimawandel",
-       "l": "der Klimawandel",
-       "g": "climate change"
-      },
-      " ",
-      {
-       "w": "dieses",
-       "l": "dieser",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "Phänomen",
-       "l": "das Phänomen",
-       "g": "phenomenon"
-      },
-      " ",
-      {
-       "w": "verstärkt",
-       "l": "verstärken",
-       "g": "strengthens"
-      },
-      "."
-     ],
-     "en": "El Niño is a natural warming of the Pacific that occurs every few years. It can lead to floods in some regions and droughts in others. Until now, scientists argued about whether climate change strengthens this phenomenon."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "neue",
-       "l": "neu",
-       "g": "new"
-      },
-      " ",
-      {
-       "w": "Studie",
-       "l": "die Studie",
-       "g": "study"
-      },
-      " ",
-      {
-       "w": "kommt",
-       "l": "kommen",
-       "g": "comes"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "to"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "klaren",
-       "l": "klar",
-       "g": "clear"
-      },
-      " ",
-      {
-       "w": "Ergebnis",
-       "l": "das Ergebnis",
-       "g": "result"
-      },
-      ": ",
-      {
-       "w": "Seit",
-       "l": "seit",
-       "g": "for, since"
-      },
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "40",
-       "l": "40",
-       "g": "40"
-      },
-      " ",
-      {
-       "w": "bis",
-       "l": "bis",
-       "g": "to, until"
-      },
-      " ",
-      {
-       "w": "50",
-       "l": "50",
-       "g": "50"
-      },
-      " ",
-      {
-       "w": "Jahren",
-       "l": "das Jahr",
-       "g": "years",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "deutlich",
-       "l": "deutlich",
-       "g": "clearly"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "stronger"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Jahrhunderten",
-       "l": "das Jahrhundert",
-       "g": "centuries",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "davor",
-       "l": "davor",
-       "g": "before that"
-      },
-      ". ",
-      {
-       "w": "Im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Vergleich",
-       "l": "der Vergleich",
-       "g": "comparison"
-      },
-      " ",
-      {
-       "w": "zur",
-       "l": "zu",
-       "g": "to the"
-      },
-      " ",
-      {
-       "w": "Zeit",
-       "l": "die Zeit",
-       "g": "time"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "1850",
-       "l": "1850",
-       "g": "1850"
-      },
-      " ",
-      {
-       "w": "beträgt",
-       "l": "betragen",
-       "g": "amounts to"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Unterschied",
-       "l": "der Unterschied",
-       "g": "difference"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drittel",
-       "l": "das Drittel",
-       "g": "third"
-      },
-      ". ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Zunahme",
-       "l": "die Zunahme",
-       "g": "increase"
-      },
-      " ",
-      {
-       "w": "verlief",
-       "l": "verlaufen",
-       "g": "ran, proceeded"
-      },
-      " ",
-      {
-       "w": "parallel",
-       "l": "parallel",
-       "g": "in parallel"
-      },
-      " ",
-      {
-       "w": "zur",
-       "l": "zu",
-       "g": "to the"
-      },
-      " ",
-      {
-       "w": "steigenden",
-       "l": "steigend",
-       "g": "rising"
-      },
-      " ",
-      {
-       "w": "Temperatur",
-       "l": "die Temperatur",
-       "g": "temperature"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Erde",
-       "l": "die Erde",
-       "g": "Earth"
-      },
-      "."
-     ],
-     "en": "The new study reaches a clear result: for about 40 to 50 years, El Niño has been clearly stronger than in the centuries before. Compared with the time before 1850, the difference is more than a third. The increase ran parallel to the rising temperature on Earth."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Meteorologe",
-       "l": "der Meteorologe",
-       "g": "meteorologist"
-      },
-      " ",
-      {
-       "w": "Andreas",
-       "l": "Andreas",
-       "g": "Andreas (first name)"
-      },
-      " ",
-      {
-       "w": "Fink",
-       "l": "Fink",
-       "g": "Fink (surname)"
-      },
-      " ",
-      {
-       "w": "vom",
-       "l": "von",
-       "g": "from the"
-      },
-      " ",
-      {
-       "w": "KIT",
-       "l": "das KIT",
-       "g": "KIT (Karlsruhe Institute of Technology)"
-      },
-      " ",
-      {
-       "w": "spricht",
-       "l": "sprechen",
-       "g": "speaks"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "starken",
-       "l": "stark",
-       "g": "strong"
-      },
-      " ",
-      {
-       "w": "Indiz",
-       "l": "das Indiz",
-       "g": "indication"
-      },
-      ", ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "endgültigen",
-       "l": "endgültig",
-       "g": "final"
-      },
-      " ",
-      {
-       "w": "Beweis",
-       "l": "der Beweis",
-       "g": "proof"
-      },
-      ". ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Daten",
-       "l": "die Daten",
-       "g": "data",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "stammen",
-       "l": "stammen",
-       "g": "come (from)"
-      },
-      " ",
-      {
-       "w": "nämlich",
-       "l": "nämlich",
-       "g": "after all"
-      },
-      " ",
-      {
-       "w": "nur",
-       "l": "nur",
-       "g": "only"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "wenigen",
-       "l": "wenige",
-       "g": "few"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      ". ",
-      {
-       "w": "Außerdem",
-       "l": "außerdem",
-       "g": "in addition"
-      },
-      " ",
-      {
-       "w": "erwartet",
-       "l": "erwarten",
-       "g": "expects"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Weltwetterorganisation",
-       "l": "die Weltwetterorganisation",
-       "g": "World Meteorological Organization"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "diesen",
-       "l": "dieser",
-       "g": "this"
-      },
-      " ",
-      {
-       "w": "Winter",
-       "l": "der Winter",
-       "g": "winter"
-      },
-      " ",
-      {
-       "w": "einen",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "besonders",
-       "l": "besonders",
-       "g": "especially"
-      },
-      " ",
-      {
-       "w": "starken",
-       "l": "stark",
-       "g": "strong"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      "."
-     ],
-     "en": "The meteorologist Andreas Fink of the KIT speaks of a strong indication, not a final proof. The data come from only a few corals, after all. In addition, the World Meteorological Organization expects an especially strong El Niño this winter."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Woher stammen die untersuchten Korallen?",
-     "q_en": "Where do the examined corals come from?",
-     "options": [
-      "Von den Galápagosinseln",
-      "Aus der Nordsee",
-      "Von der Küste Australiens"
-     ],
-     "options_en": [
-      "From the Galápagos Islands",
-      "From the North Sea",
-      "From the coast of Australia"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Was zeigen die Wachstumsschichten der Korallen?",
-     "q_en": "What do the coral growth layers show?",
-     "options": [
-      "Wie tief das Meer ist",
-      "Wie warm das Wasser war",
-      "Wie viele Fische dort lebten"
-     ],
-     "options_en": [
-      "How deep the sea is",
-      "How warm the water was",
-      "How many fish lived there"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Seit wann ist El Niño laut Studie deutlich stärker?",
-     "q_en": "Since when has El Niño been clearly stronger according to the study?",
-     "options": [
-      "Seit 400 Jahren",
-      "Seit etwa 5 Jahren",
-      "Seit etwa 40 bis 50 Jahren"
-     ],
-     "options_en": [
-      "For 400 years",
-      "For about 5 years",
-      "For about 40 to 50 years"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was sagt Andreas Fink über die Studie?",
-     "q_en": "What does Andreas Fink say about the study?",
-     "options": [
-      "Sie ist ein starkes Indiz.",
-      "Sie ist völlig falsch.",
-      "Sie ist ein endgültiger Beweis."
-     ],
-     "options_en": [
-      "It is a strong indication.",
-      "It is completely wrong.",
-      "It is a final proof."
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "Korallen",
-      "l": "die Koralle",
-      "g": "corals",
-      "n": "plural"
-     },
-     " ",
-     {
-      "w": "belegen",
-      "l": "belegen",
-      "g": "show, prove"
-     },
-     ": ",
-     {
-      "w": "El",
-      "l": "El Niño",
-      "g": "(part of the name El Niño)"
-     },
-     " ",
-     {
-      "w": "Niño",
-      "l": "El Niño",
-      "g": "El Niño (periodic warming of the Pacific)"
-     },
-     " ",
-     {
-      "w": "hat",
-      "l": "haben",
-      "g": "has"
-     },
-     " ",
-     {
-      "w": "deutlich",
-      "l": "deutlich",
-      "g": "clearly"
-     },
-     " ",
-     {
-      "w": "an",
-      "l": "an",
-      "g": "in (an Stärke gewinnen = gain strength)"
-     },
-     " ",
-     {
-      "w": "Stärke",
-      "l": "die Stärke",
-      "g": "strength"
-     },
-     " ",
-     {
-      "w": "gewonnen",
-      "l": "gewinnen",
-      "g": "won, gained"
-     }
-    ],
-    "en": "Corals show: El Niño has clearly gained strength"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "Ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Forscherteam",
-       "l": "das Forscherteam",
-       "g": "research team"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "of the"
-      },
-      " ",
-      {
-       "w": "Universität",
-       "l": "die Universität",
-       "g": "university"
-      },
-      " ",
-      {
-       "w": "Michigan",
-       "l": "Michigan",
-       "g": "Michigan"
-      },
-      " ",
-      {
-       "w": "um",
-       "l": "um",
-       "g": "around, led by"
-      },
-      " ",
-      {
-       "w": "Julia",
-       "l": "Julia",
-       "g": "Julia (first name)"
-      },
-      " ",
-      {
-       "w": "Cole",
-       "l": "Cole",
-       "g": "Cole (surname)"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      " ",
-      {
-       "w": "anhand",
-       "l": "anhand",
-       "g": "using"
-      },
-      " ",
-      {
-       "w": "fossiler",
-       "l": "fossil",
-       "g": "fossil"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "lebender",
-       "l": "lebend",
-       "g": "living"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "von",
-       "l": "von",
-       "g": "of, from"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Galápagosinseln",
-       "l": "die Galápagosinsel",
-       "g": "Galápagos Islands",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "rekonstruiert",
-       "l": "rekonstruieren",
-       "g": "reconstructed"
-      },
-      ", ",
-      {
-       "w": "wie",
-       "l": "wie",
-       "g": "how"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive: itself)"
-      },
-      " ",
-      {
-       "w": "das",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Klimaphänomen",
-       "l": "das Klimaphänomen",
-       "g": "climate phenomenon"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "over"
-      },
-      " ",
-      {
-       "w": "Jahrhunderte",
-       "l": "das Jahrhundert",
-       "g": "centuries",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "entwickelt",
-       "l": "entwickeln",
-       "g": "developed"
-      },
-      " ",
-      {
-       "w": "hat",
-       "l": "haben",
-       "g": "has"
-      },
-      ". ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Wissenschaftler",
-       "l": "der Wissenschaftler",
-       "g": "scientists",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "entnahmen",
-       "l": "entnehmen",
-       "g": "took (samples)"
-      },
-      " ",
-      {
-       "w": "zylinderförmige",
-       "l": "zylinderförmig",
-       "g": "cylindrical"
-      },
-      " ",
-      {
-       "w": "Bohrkerne",
-       "l": "der Bohrkern",
-       "g": "drill cores",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "analysierten",
-       "l": "analysieren",
-       "g": "analyzed"
-      },
-      " ",
-      {
-       "w": "darin",
-       "l": "darin",
-       "g": "in them"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Gehalt",
-       "l": "der Gehalt",
-       "g": "content"
-      },
-      " ",
-      {
-       "w": "an",
-       "l": "an",
-       "g": "of"
-      },
-      " ",
-      {
-       "w": "Strontium",
-       "l": "das Strontium",
-       "g": "strontium"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Sauerstoff",
-       "l": "der Sauerstoff",
-       "g": "oxygen"
-      },
-      "."
-     ],
-     "en": "A research team at the University of Michigan led by Julia Cole used fossil and living corals from the Galápagos Islands to reconstruct how the climate phenomenon El Niño has developed over centuries. The scientists took cylindrical drill cores and analyzed their strontium and oxygen content."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "lagern",
-       "l": "ablagern",
-       "g": "deposit"
-      },
-      " ",
-      {
-       "w": "pro",
-       "l": "pro",
-       "g": "per"
-      },
-      " ",
-      {
-       "w": "Jahr",
-       "l": "das Jahr",
-       "g": "year"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "bis",
-       "l": "bis",
-       "g": "to, until"
-      },
-      " ",
-      {
-       "w": "zwei",
-       "l": "zwei",
-       "g": "two"
-      },
-      " ",
-      {
-       "w": "Zentimeter",
-       "l": "der Zentimeter",
-       "g": "centimeters"
-      },
-      " ",
-      {
-       "w": "Kalk",
-       "l": "der Kalk",
-       "g": "limestone"
-      },
-      " ",
-      {
-       "w": "ab",
-       "l": "ablagern",
-       "g": "(part of ablagern)"
-      },
-      ". ",
-      {
-       "w": "Warme",
-       "l": "warm",
-       "g": "warm"
-      },
-      " ",
-      {
-       "w": "Jahre",
-       "l": "das Jahr",
-       "g": "years",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "hinterlassen",
-       "l": "hinterlassen",
-       "g": "leave behind"
-      },
-      " ",
-      {
-       "w": "darin",
-       "l": "darin",
-       "g": "in them"
-      },
-      " ",
-      {
-       "w": "andere",
-       "l": "ander",
-       "g": "different"
-      },
-      " ",
-      {
-       "w": "chemische",
-       "l": "chemisch",
-       "g": "chemical"
-      },
-      " ",
-      {
-       "w": "Spuren",
-       "l": "die Spur",
-       "g": "traces",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "kalte",
-       "l": "kalt",
-       "g": "cold (ones)"
-      },
-      ", ",
-      {
-       "w": "sodass",
-       "l": "sodass",
-       "g": "so that"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive: itself)"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Meerestemperatur",
-       "l": "die Meerestemperatur",
-       "g": "sea temperature"
-      },
-      " ",
-      {
-       "w": "weit",
-       "l": "weit",
-       "g": "far"
-      },
-      " ",
-      {
-       "w": "zurückverfolgen",
-       "l": "zurückverfolgen",
-       "g": "trace back"
-      },
-      " ",
-      {
-       "w": "lässt",
-       "l": "lassen",
-       "g": "can be (sich ... lässt = can be)"
-      },
-      "."
-     ],
-     "en": "Corals deposit one to two centimeters of limestone per year. Warm years leave different chemical traces in it than cold ones, so that the sea temperature can be traced far back."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Ergebnissen",
-       "l": "das Ergebnis",
-       "g": "results",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "zufolge",
-       "l": "zufolge",
-       "g": "according to"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      " ",
-      {
-       "w": "heute",
-       "l": "heute",
-       "g": "today"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "Drittel",
-       "l": "das Drittel",
-       "g": "third"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "stronger"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "vor",
-       "l": "vor",
-       "g": "before"
-      },
-      " ",
-      {
-       "w": "1850",
-       "l": "1850",
-       "g": "1850"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "about"
-      },
-      " ",
-      {
-       "w": "16",
-       "l": "16",
-       "g": "16"
-      },
-      " ",
-      {
-       "w": "Prozent",
-       "l": "das Prozent",
-       "g": "percent"
-      },
-      " ",
-      {
-       "w": "stärker",
-       "l": "stark",
-       "g": "stronger"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "than"
-      },
-      " ",
-      {
-       "w": "zwischen",
-       "l": "zwischen",
-       "g": "between"
-      },
-      " ",
-      {
-       "w": "1851",
-       "l": "1851",
-       "g": "1851"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "1982",
-       "l": "1982",
-       "g": "1982"
-      },
-      ". ",
-      {
-       "w": "In",
-       "l": "in",
-       "g": "over"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "vergangenen",
-       "l": "vergangen",
-       "g": "past"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "bis",
-       "l": "bis",
-       "g": "to, until"
-      },
-      " ",
-      {
-       "w": "fünf",
-       "l": "fünf",
-       "g": "five"
-      },
-      " ",
-      {
-       "w": "Jahrzehnten",
-       "l": "das Jahrzehnt",
-       "g": "decades",
-       "n": "plural (dative)"
-      },
-      " ",
-      {
-       "w": "übertraf",
-       "l": "übertreffen",
-       "g": "exceeded"
-      },
-      " ",
-      {
-       "w": "seine",
-       "l": "sein",
-       "g": "its, his"
-      },
-      " ",
-      {
-       "w": "Stärke",
-       "l": "die Stärke",
-       "g": "strength"
-      },
-      " ",
-      {
-       "w": "alles",
-       "l": "alles",
-       "g": "everything"
-      },
-      ", ",
-      {
-       "w": "was",
-       "l": "was",
-       "g": "that, what"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "den",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "vorindustriellen",
-       "l": "vorindustriell",
-       "g": "preindustrial"
-      },
-      " ",
-      {
-       "w": "Daten",
-       "l": "die Daten",
-       "g": "data",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "zu",
-       "l": "zu",
-       "g": "(zu finden ist = can be found)"
-      },
-      " ",
-      {
-       "w": "finden",
-       "l": "finden",
-       "g": "found"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      ". ",
-      {
-       "w": "Cole",
-       "l": "Cole",
-       "g": "Cole (surname)"
-      },
-      " ",
-      {
-       "w": "räumte",
-       "l": "einräumen",
-       "g": "admitted"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "einräumen",
-       "g": "(part of einräumen)"
-      },
-      ", ",
-      {
-       "w": "dass",
-       "l": "dass",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Datenbasis",
-       "l": "die Datenbasis",
-       "g": "data base"
-      },
-      " ",
-      {
-       "w": "klein",
-       "l": "klein",
-       "g": "small"
-      },
-      " ",
-      {
-       "w": "ist",
-       "l": "sein",
-       "g": "is"
-      },
-      ", ",
-      {
-       "w": "weil",
-       "l": "weil",
-       "g": "because"
-      },
-      " ",
-      {
-       "w": "sie",
-       "l": "sie",
-       "g": "it"
-      },
-      " ",
-      {
-       "w": "nur",
-       "l": "nur",
-       "g": "only"
-      },
-      " ",
-      {
-       "w": "auf",
-       "l": "auf",
-       "g": "on"
-      },
-      " ",
-      {
-       "w": "wenigen",
-       "l": "wenige",
-       "g": "few"
-      },
-      " ",
-      {
-       "w": "Korallen",
-       "l": "die Koralle",
-       "g": "corals",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "beruht",
-       "l": "beruhen",
-       "g": "rests (on)"
-      },
-      "."
-     ],
-     "en": "According to the results, El Niño is now more than a third stronger than before 1850 and about 16 percent stronger than between 1851 and 1982. Over the past four to five decades, its strength has exceeded everything found in the preindustrial data. Cole admitted that the data base is small because it rests on only a few corals."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Karlsruher",
-       "l": "Karlsruher",
-       "g": "of Karlsruhe, Karlsruhe"
-      },
-      " ",
-      {
-       "w": "Meteorologe",
-       "l": "der Meteorologe",
-       "g": "meteorologist"
-      },
-      " ",
-      {
-       "w": "Andreas",
-       "l": "Andreas",
-       "g": "Andreas (first name)"
-      },
-      " ",
-      {
-       "w": "Fink",
-       "l": "Fink",
-       "g": "Fink (surname)"
-      },
-      " ",
-      {
-       "w": "ordnete",
-       "l": "einordnen",
-       "g": "classed"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Studie",
-       "l": "die Studie",
-       "g": "study"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "as"
-      },
-      " ",
-      {
-       "w": "starkes",
-       "l": "stark",
-       "g": "strong"
-      },
-      " ",
-      {
-       "w": "Indiz",
-       "l": "das Indiz",
-       "g": "indication"
-      },
-      " ",
-      {
-       "w": "ein",
-       "l": "einordnen",
-       "g": "(part of einordnen)"
-      },
-      ", ",
-      {
-       "w": "nicht",
-       "l": "nicht",
-       "g": "not"
-      },
-      " ",
-      {
-       "w": "aber",
-       "l": "aber",
-       "g": "but"
-      },
-      " ",
-      {
-       "w": "als",
-       "l": "als",
-       "g": "as"
-      },
-      " ",
-      {
-       "w": "unwiderlegbaren",
-       "l": "unwiderlegbar",
-       "g": "irrefutable"
-      },
-      " ",
-      {
-       "w": "Beweis",
-       "l": "der Beweis",
-       "g": "proof"
-      },
-      ". ",
-      {
-       "w": "Wärmere",
-       "l": "warm",
-       "g": "warmer"
-      },
-      " ",
-      {
-       "w": "Ozeane",
-       "l": "der Ozean",
-       "g": "oceans",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "ließen",
-       "l": "lassen",
-       "g": "let"
-      },
-      " ",
-      {
-       "w": "mehr",
-       "l": "mehr",
-       "g": "more"
-      },
-      " ",
-      {
-       "w": "Wasser",
-       "l": "das Wasser",
-       "g": "water"
-      },
-      " ",
-      {
-       "w": "verdunsten",
-       "l": "verdunsten",
-       "g": "evaporate"
-      },
-      ", ",
-      {
-       "w": "was",
-       "l": "was",
-       "g": "which"
-      },
-      " ",
-      {
-       "w": "extreme",
-       "l": "extrem",
-       "g": "extreme"
-      },
-      " ",
-      {
-       "w": "Niederschläge",
-       "l": "der Niederschlag",
-       "g": "rainfall",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "etwa",
-       "l": "etwa",
-       "g": "for example"
-      },
-      " ",
-      {
-       "w": "an",
-       "l": "an",
-       "g": "at"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Pazifikküste",
-       "l": "die Pazifikküste",
-       "g": "Pacific coast"
-      },
-      " ",
-      {
-       "w": "Südamerikas",
-       "l": "Südamerika",
-       "g": "of South America"
-      },
-      " ",
-      {
-       "w": "verstärke",
-       "l": "verstärken",
-       "g": "intensifies (reported speech)"
-      },
-      "."
-     ],
-     "en": "The Karlsruhe meteorologist Andreas Fink classed the study as a strong indication, but not as irrefutable proof. Warmer oceans let more water evaporate, he said, which intensifies extreme rainfall, for example on the Pacific coast of South America."
-    },
-    {
-     "tokens": [
-      {
-       "w": "Aktuell",
-       "l": "aktuell",
-       "g": "currently"
-      },
-      " ",
-      {
-       "w": "rechnet",
-       "l": "rechnen",
-       "g": "expects, reckons"
-      },
-      " ",
-      {
-       "w": "die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Weltorganisation",
-       "l": "die Weltorganisation",
-       "g": "world organization"
-      },
-      " ",
-      {
-       "w": "für",
-       "l": "für",
-       "g": "for"
-      },
-      " ",
-      {
-       "w": "Meteorologie",
-       "l": "die Meteorologie",
-       "g": "meteorology"
-      },
-      " ",
-      {
-       "w": "mit",
-       "l": "mit",
-       "g": "with"
-      },
-      " ",
-      {
-       "w": "einem",
-       "l": "ein",
-       "g": "a"
-      },
-      " ",
-      {
-       "w": "möglicherweise",
-       "l": "möglicherweise",
-       "g": "possibly"
-      },
-      " ",
-      {
-       "w": "rekordverdächtigen",
-       "l": "rekordverdächtig",
-       "g": "record-breaking"
-      },
-      " ",
-      {
-       "w": "El",
-       "l": "El Niño",
-       "g": "(part of the name El Niño)"
-      },
-      " ",
-      {
-       "w": "Niño",
-       "l": "El Niño",
-       "g": "El Niño (periodic warming of the Pacific)"
-      },
-      ": ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Meerestemperatur",
-       "l": "die Meerestemperatur",
-       "g": "sea temperature"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "tropischen",
-       "l": "tropisch",
-       "g": "tropical"
-      },
-      " ",
-      {
-       "w": "Pazifik",
-       "l": "der Pazifik",
-       "g": "the Pacific"
-      },
-      " ",
-      {
-       "w": "könnte",
-       "l": "können",
-       "g": "could"
-      },
-      " ",
-      {
-       "w": "bis",
-       "l": "bis",
-       "g": "to, until"
-      },
-      " ",
-      {
-       "w": "Januar",
-       "l": "der Januar",
-       "g": "January"
-      },
-      " ",
-      {
-       "w": "im",
-       "l": "in",
-       "g": "in the"
-      },
-      " ",
-      {
-       "w": "Mittel",
-       "l": "das Mittel",
-       "g": "average (im Mittel = on average)"
-      },
-      " ",
-      {
-       "w": "fast",
-       "l": "fast",
-       "g": "almost"
-      },
-      " ",
-      {
-       "w": "vier",
-       "l": "vier",
-       "g": "four"
-      },
-      " ",
-      {
-       "w": "Grad",
-       "l": "der Grad",
-       "g": "degrees"
-      },
-      " ",
-      {
-       "w": "über",
-       "l": "über",
-       "g": "above"
-      },
-      " ",
-      {
-       "w": "dem",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Normalwert",
-       "l": "der Normalwert",
-       "g": "normal value"
-      },
-      " ",
-      {
-       "w": "liegen",
-       "l": "liegen",
-       "g": "be, lie"
-      },
-      ". ",
-      {
-       "w": "Die",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Organisation",
-       "l": "die Organisation",
-       "g": "organization"
-      },
-      " ",
-      {
-       "w": "erwartet",
-       "l": "erwarten",
-       "g": "expects"
-      },
-      ", ",
-      {
-       "w": "dass",
-       "l": "dass",
-       "g": "that"
-      },
-      " ",
-      {
-       "w": "sich",
-       "l": "sich",
-       "g": "(reflexive: itself)"
-      },
-      " ",
-      {
-       "w": "Dürren",
-       "l": "die Dürre",
-       "g": "droughts",
-       "n": "plural"
-      },
-      " ",
-      {
-       "w": "und",
-       "l": "und",
-       "g": "and"
-      },
-      " ",
-      {
-       "w": "Starkregen",
-       "l": "der Starkregen",
-       "g": "heavy rain"
-      },
-      " ",
-      {
-       "w": "in",
-       "l": "in",
-       "g": "in"
-      },
-      " ",
-      {
-       "w": "der",
-       "l": "der",
-       "g": "the"
-      },
-      " ",
-      {
-       "w": "Region",
-       "l": "die Region",
-       "g": "region"
-      },
-      " ",
-      {
-       "w": "häufen",
-       "l": "sich häufen",
-       "g": "become more frequent"
-      },
-      "."
-     ],
-     "en": "Currently, the World Meteorological Organization expects an El Niño that may be record-breaking: the sea temperature in the tropical Pacific could be almost four degrees above normal on average until January. The organization expects droughts and heavy rain in the region to become more frequent."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Woran erkennen die Forscher vergangene Meerestemperaturen?",
-     "q_en": "How do the researchers recognize past sea temperatures?",
-     "options": [
-      "An Satellitenbildern",
-      "An chemischen Spuren in den Wachstumsschichten der Korallen",
-      "An alten Wetterberichten"
-     ],
-     "options_en": [
-      "From satellite images",
-      "From chemical traces in the coral growth layers",
-      "From old weather reports"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "Welche Schwäche der Studie räumt Julia Cole ein?",
-     "q_en": "Which weakness of the study does Julia Cole admit?",
-     "options": [
-      "Die Daten stammen nur von wenigen Korallen.",
-      "Die Messgeräte waren defekt.",
-      "Die Studie dauerte zu lange."
-     ],
-     "options_en": [
-      "The data come from only a few corals.",
-      "The measuring devices were broken.",
-      "The study took too long."
-     ],
-     "answer": 0
-    },
-    {
-     "q": "Wie bewertet Andreas Fink die Studie?",
-     "q_en": "How does Andreas Fink rate the study?",
-     "options": [
-      "Als unwiderlegbaren Beweis",
-      "Als irrelevant",
-      "Als starkes Indiz"
-     ],
-     "options_en": [
-      "As irrefutable proof",
-      "As irrelevant",
-      "As a strong indication"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "Was erwartet die Weltorganisation für Meteorologie?",
-     "q_en": "What does the World Meteorological Organization expect?",
-     "options": [
-      "Einen sehr schwachen El Niño",
-      "Einen möglicherweise rekordverdächtigen El Niño",
-      "Das Ende von El Niño"
-     ],
-     "options_en": [
-      "A very weak El Niño",
-      "A possibly record-breaking El Niño",
-      "The end of El Niño"
-     ],
-     "answer": 1
-    }
-   ]
   }
- }
 }

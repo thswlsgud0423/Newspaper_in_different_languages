@@ -1,2360 +1,2370 @@
 {
- "id": "ja-tsunoda-jiro-dies",
- "lang": "ja",
- "date": "2026-12-02",
- "topic": "culture",
- "title_en": "Horror manga pioneer Jiro Tsunoda dies at 90",
- "source": {
-  "name": "NHK News Web",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261203de85419"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "漫画家",
-      "l": "漫画家",
-      "g": "manga artist",
-      "r": "まんがか"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive/linking)"
-     },
-     {
-      "w": "つのだじろう",
-      "l": "つのだじろう",
-      "g": "Jiro Tsunoda(name)"
-     },
-     {
-      "w": "さん",
-      "l": "さん",
-      "g": "Mr./Ms."
-     },
-     "、",
-     {
-      "w": "亡くなる",
-      "l": "亡くなる",
-      "g": "passes away",
-      "r": "なくなる"
-     }
-    ],
-    "en": "Manga artist Jiro Tsunoda passes away"
-   },
-   "paragraphs": [
+  "id": "ja-tsunoda-jiro-dies",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "culture",
+  "title_en": "Horror manga pioneer Jiro Tsunoda dies at 90",
+  "sources": [
     {
-     "tokens": [
-      {
-       "w": "漫画家",
-       "l": "漫画家",
-       "g": "manga artist",
-       "r": "まんがか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "つのだじろう",
-       "l": "つのだじろう",
-       "g": "Jiro Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      "、",
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: on)"
-      },
-      {
-       "w": "亡くなりました",
-       "l": "亡くなる",
-       "g": "passed away",
-       "r": "なくなりました"
-      },
-      "。",
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "でした",
-       "l": "です",
-       "g": "was"
-      },
-      "。"
-     ],
-     "en": "Manga artist Jiro Tsunoda died on the 2nd. He was 90 years old."
+      "name": "NHK News Web",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de85419"
     },
     {
-     "tokens": [
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "こわい",
-       "l": "こわい",
-       "g": "scary"
-      },
-      {
-       "w": "話",
-       "l": "話",
-       "g": "story",
-       "r": "はなし"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "漫画",
-       "l": "漫画",
-       "g": "manga",
-       "r": "まんが"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(for: famous for)"
-      },
-      {
-       "w": "有名",
-       "l": "有名",
-       "g": "famous",
-       "r": "ゆうめい"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is"
-      },
-      "。",
-      {
-       "w": "幽霊",
-       "l": "幽霊",
-       "g": "ghosts",
-       "r": "ゆうれい"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "and so on"
-      },
-      "、",
-      {
-       "w": "ふしぎな",
-       "l": "ふしぎだ",
-       "g": "strange"
-      },
-      {
-       "w": "もの",
-       "l": "もの",
-       "g": "things"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "出てくる",
-       "l": "出てくる",
-       "g": "appear",
-       "r": "でてくる"
-      },
-      {
-       "w": "話",
-       "l": "話",
-       "g": "stories",
-       "r": "はなし"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "たくさん",
-       "l": "たくさん",
-       "g": "many"
-      },
-      {
-       "w": "描きました",
-       "l": "描く",
-       "g": "drew",
-       "r": "えがきました"
-      },
-      "。"
-     ],
-     "en": "Mr. Tsunoda was famous for scary manga. He drew many stories in which ghosts and other strange things appear."
+      "name": "共同通信 (47NEWS)",
+      "url": "https://373news.com/news/national/detail/2026120301000291"
     },
     {
-     "tokens": [
-      {
-       "w": "心霊現象",
-       "l": "心霊現象",
-       "g": "psychic phenomena",
-       "r": "しんれいげんしょう"
-      },
-      {
-       "w": "と",
-       "l": "とは",
-       "g": "(とは = is defined as / means)"
-      },
-      {
-       "w": "は",
-       "l": "とは",
-       "g": "(part of とは)"
-      },
-      "、",
-      {
-       "w": "目",
-       "l": "目",
-       "g": "eyes",
-       "r": "め"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(part of 〜に見える: can be seen)"
-      },
-      {
-       "w": "見えない",
-       "l": "見える",
-       "g": "cannot be seen",
-       "r": "みえない"
-      },
-      "、",
-      {
-       "w": "ふしぎな",
-       "l": "ふしぎだ",
-       "g": "strange"
-      },
-      {
-       "w": "出来事",
-       "l": "出来事",
-       "g": "events",
-       "r": "できごと"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "(のこと = refers to)"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is"
-      },
-      "。",
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "そのような",
-       "l": "そのような",
-       "g": "such"
-      },
-      {
-       "w": "話",
-       "l": "話",
-       "g": "stories",
-       "r": "はなし"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "漫画",
-       "l": "漫画",
-       "g": "manga",
-       "r": "まんが"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(result: 〜にする = make into)"
-      },
-      {
-       "w": "しました",
-       "l": "する",
-       "g": "made into"
-      },
-      "。"
-     ],
-     "en": "Psychic phenomena are strange events that cannot be seen. Mr. Tsunoda turned such stories into manga."
-    },
-    {
-     "tokens": [
-      {
-       "w": "いちばん",
-       "l": "いちばん",
-       "g": "most"
-      },
-      {
-       "w": "有名な",
-       "l": "有名だ",
-       "g": "famous",
-       "r": "ゆうめいな"
-      },
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "works",
-       "r": "さくひん"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and: links nouns)"
-      },
-      "「",
-      {
-       "w": "うしろの百太郎",
-       "l": "うしろの百太郎",
-       "g": "Ushiro no Hyakutaro(title)",
-       "r": "うしろのひゃくたろう"
-      },
-      "」",
-      {
-       "w": "です",
-       "l": "です",
-       "g": "are"
-      },
-      "。",
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "読む",
-       "l": "読む",
-       "g": "read",
-       "r": "よむ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "when"
-      },
-      {
-       "w": "寿命",
-       "l": "寿命",
-       "g": "lifespan",
-       "r": "じゅみょう"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "ちぢむ",
-       "l": "ちぢむ",
-       "g": "shrinks"
-      },
-      {
-       "w": "新聞",
-       "l": "新聞",
-       "g": "newspaper",
-       "r": "しんぶん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "話",
-       "l": "話",
-       "g": "story",
-       "r": "はなし"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is"
-      },
-      "。"
-     ],
-     "en": "His most famous works are \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\" \"Kyofu Shimbun\" is a story about a newspaper that shortens your life when you read it."
-    },
-    {
-     "tokens": [
-      {
-       "w": "この",
-       "l": "この",
-       "g": "these"
-      },
-      {
-       "w": "漫画",
-       "l": "漫画",
-       "g": "manga",
-       "r": "まんが"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "多く",
-       "l": "多く",
-       "g": "many",
-       "r": "おおく"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "人",
-       "l": "人",
-       "g": "people",
-       "r": "ひと"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(agent: by)"
-      },
-      {
-       "w": "読まれました",
-       "l": "読む",
-       "g": "was read",
-       "r": "よまれました"
-      },
-      "。",
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "3日",
-       "l": "3日",
-       "g": "the 3rd",
-       "r": "みっか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: on)"
-      },
-      {
-       "w": "この",
-       "l": "この",
-       "g": "this"
-      },
-      {
-       "w": "ニュース",
-       "l": "ニュース",
-       "g": "news"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "伝えました",
-       "l": "伝える",
-       "g": "reported",
-       "r": "つたえました"
-      },
-      "。"
-     ],
-     "en": "These manga were read by many people. NHK reported this news on the 3rd."
+      "name": "東京スポーツ",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/412016"
     }
-   ],
-   "quiz": [
-    {
-     "q": "つのださんは何歳でしたか。",
-     "q_en": "How old was Mr. Tsunoda?",
-     "options": [
-      "80歳",
-      "90歳",
-      "100歳"
-     ],
-     "options_en": [
-      "80",
-      "90",
-      "100"
-     ],
-     "answer": 1
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "漫画家",
+            "l": "漫画家",
+            "g": "manga artist",
+            "r": "まんがか"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive/linking)"
+          },
+          {
+            "w": "つのだじろう",
+            "l": "つのだじろう",
+            "g": "Jiro Tsunoda(name)"
+          },
+          {
+            "w": "さん",
+            "l": "さん",
+            "g": "Mr./Ms."
+          },
+          "、",
+          {
+            "w": "亡くなる",
+            "l": "亡くなる",
+            "g": "passes away",
+            "r": "なくなる"
+          }
+        ],
+        "en": "Manga artist Jiro Tsunoda passes away"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "漫画家",
+              "l": "漫画家",
+              "g": "manga artist",
+              "r": "まんがか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "つのだじろう",
+              "l": "つのだじろう",
+              "g": "Jiro Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: on)"
+            },
+            {
+              "w": "亡くなりました",
+              "l": "亡くなる",
+              "g": "passed away",
+              "r": "なくなりました"
+            },
+            "。",
+            {
+              "w": "90歳",
+              "l": "90歳",
+              "g": "90 years old",
+              "r": "きゅうじゅっさい"
+            },
+            {
+              "w": "でした",
+              "l": "です",
+              "g": "was"
+            },
+            "。"
+          ],
+          "en": "Manga artist Jiro Tsunoda died on the 2nd. He was 90 years old."
+        },
+        {
+          "tokens": [
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "こわい",
+              "l": "こわい",
+              "g": "scary"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "story",
+              "r": "はなし"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "漫画",
+              "l": "漫画",
+              "g": "manga",
+              "r": "まんが"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(for: famous for)"
+            },
+            {
+              "w": "有名",
+              "l": "有名",
+              "g": "famous",
+              "r": "ゆうめい"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "幽霊",
+              "l": "幽霊",
+              "g": "ghosts",
+              "r": "ゆうれい"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "and so on"
+            },
+            "、",
+            {
+              "w": "ふしぎな",
+              "l": "ふしぎだ",
+              "g": "strange"
+            },
+            {
+              "w": "もの",
+              "l": "もの",
+              "g": "things"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "出てくる",
+              "l": "出てくる",
+              "g": "appear",
+              "r": "でてくる"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "stories",
+              "r": "はなし"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "たくさん",
+              "l": "たくさん",
+              "g": "many"
+            },
+            {
+              "w": "描きました",
+              "l": "描く",
+              "g": "drew",
+              "r": "えがきました"
+            },
+            "。"
+          ],
+          "en": "Mr. Tsunoda was famous for scary manga. He drew many stories in which ghosts and other strange things appear."
+        },
+        {
+          "tokens": [
+            {
+              "w": "心霊現象",
+              "l": "心霊現象",
+              "g": "psychic phenomena",
+              "r": "しんれいげんしょう"
+            },
+            {
+              "w": "と",
+              "l": "とは",
+              "g": "(とは = is defined as / means)"
+            },
+            {
+              "w": "は",
+              "l": "とは",
+              "g": "(part of とは)"
+            },
+            "、",
+            {
+              "w": "目",
+              "l": "目",
+              "g": "eyes",
+              "r": "め"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(part of 〜に見える: can be seen)"
+            },
+            {
+              "w": "見えない",
+              "l": "見える",
+              "g": "cannot be seen",
+              "r": "みえない"
+            },
+            "、",
+            {
+              "w": "ふしぎな",
+              "l": "ふしぎだ",
+              "g": "strange"
+            },
+            {
+              "w": "出来事",
+              "l": "出来事",
+              "g": "events",
+              "r": "できごと"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(のこと = refers to)"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "そのような",
+              "l": "そのような",
+              "g": "such"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "stories",
+              "r": "はなし"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "漫画",
+              "l": "漫画",
+              "g": "manga",
+              "r": "まんが"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: 〜にする = make into)"
+            },
+            {
+              "w": "しました",
+              "l": "する",
+              "g": "made into"
+            },
+            "。"
+          ],
+          "en": "Psychic phenomena are strange events that cannot be seen. Mr. Tsunoda turned such stories into manga."
+        },
+        {
+          "tokens": [
+            {
+              "w": "いちばん",
+              "l": "いちばん",
+              "g": "most"
+            },
+            {
+              "w": "有名な",
+              "l": "有名だ",
+              "g": "famous",
+              "r": "ゆうめいな"
+            },
+            {
+              "w": "作品",
+              "l": "作品",
+              "g": "works",
+              "r": "さくひん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(and: links nouns)"
+            },
+            "「",
+            {
+              "w": "うしろの百太郎",
+              "l": "うしろの百太郎",
+              "g": "Ushiro no Hyakutaro(title)",
+              "r": "うしろのひゃくたろう"
+            },
+            "」",
+            {
+              "w": "です",
+              "l": "です",
+              "g": "are"
+            },
+            "。",
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "読む",
+              "l": "読む",
+              "g": "read",
+              "r": "よむ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "when"
+            },
+            {
+              "w": "寿命",
+              "l": "寿命",
+              "g": "lifespan",
+              "r": "じゅみょう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "ちぢむ",
+              "l": "ちぢむ",
+              "g": "shrinks"
+            },
+            {
+              "w": "新聞",
+              "l": "新聞",
+              "g": "newspaper",
+              "r": "しんぶん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "story",
+              "r": "はなし"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "His most famous works are \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\" \"Kyofu Shimbun\" is a story about a newspaper that shortens your life when you read it."
+        },
+        {
+          "tokens": [
+            {
+              "w": "この",
+              "l": "この",
+              "g": "these"
+            },
+            {
+              "w": "漫画",
+              "l": "漫画",
+              "g": "manga",
+              "r": "まんが"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "多く",
+              "l": "多く",
+              "g": "many",
+              "r": "おおく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "人",
+              "l": "人",
+              "g": "people",
+              "r": "ひと"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(agent: by)"
+            },
+            {
+              "w": "読まれました",
+              "l": "読む",
+              "g": "was read",
+              "r": "よまれました"
+            },
+            "。",
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: on)"
+            },
+            {
+              "w": "この",
+              "l": "この",
+              "g": "this"
+            },
+            {
+              "w": "ニュース",
+              "l": "ニュース",
+              "g": "news"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "伝えました",
+              "l": "伝える",
+              "g": "reported",
+              "r": "つたえました"
+            },
+            "。"
+          ],
+          "en": "These manga were read by many people. NHK reported this news on the 3rd."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "つのださんは何歳でしたか。",
+          "q_en": "How old was Mr. Tsunoda?",
+          "options": [
+            "80歳",
+            "90歳",
+            "100歳"
+          ],
+          "options_en": [
+            "80",
+            "90",
+            "100"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "つのださんはどんな漫画で有名ですか。",
+          "q_en": "What kind of manga was Mr. Tsunoda famous for?",
+          "options": [
+            "こわい話の漫画",
+            "スポーツの漫画",
+            "料理の漫画"
+          ],
+          "options_en": [
+            "scary-story manga",
+            "sports manga",
+            "cooking manga"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "有名な作品はどれですか。",
+          "q_en": "Which is one of his famous works?",
+          "options": [
+            "「ドラえもん」",
+            "「ワンピース」",
+            "「恐怖新聞」"
+          ],
+          "options_en": [
+            "\"Doraemon\"",
+            "\"One Piece\"",
+            "\"Kyofu Shimbun\""
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "q": "つのださんはどんな漫画で有名ですか。",
-     "q_en": "What kind of manga was Mr. Tsunoda famous for?",
-     "options": [
-      "こわい話の漫画",
-      "スポーツの漫画",
-      "料理の漫画"
-     ],
-     "options_en": [
-      "scary-story manga",
-      "sports manga",
-      "cooking manga"
-     ],
-     "answer": 0
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "漫画家",
+            "l": "漫画家",
+            "g": "manga artist",
+            "r": "まんがか"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive/linking)"
+          },
+          {
+            "w": "つのだじろう",
+            "l": "つのだじろう",
+            "g": "Jiro Tsunoda(name)"
+          },
+          {
+            "w": "さん",
+            "l": "さん",
+            "g": "Mr./Ms."
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          "、",
+          {
+            "w": "90歳",
+            "l": "90歳",
+            "g": "90 years old",
+            "r": "きゅうじゅっさい"
+          },
+          {
+            "w": "で",
+            "l": "で",
+            "g": "(at: age)"
+          },
+          {
+            "w": "死去",
+            "l": "死去",
+            "g": "death",
+            "r": "しきょ"
+          }
+        ],
+        "en": "Manga artist Jiro Tsunoda dies at 90"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "漫画家",
+              "l": "漫画家",
+              "g": "manga artist",
+              "r": "まんがか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "つのだじろう",
+              "l": "つのだじろう",
+              "g": "Jiro Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: on)"
+            },
+            {
+              "w": "亡くなった",
+              "l": "亡くなる",
+              "g": "passed away",
+              "r": "なくなった"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(nominalizer)"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            "、",
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "ニュース",
+              "l": "ニュース",
+              "g": "news"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(means: in/via)"
+            },
+            {
+              "w": "伝えられました",
+              "l": "伝える",
+              "g": "was reported",
+              "r": "つたえられました"
+            },
+            "。",
+            {
+              "w": "90歳",
+              "l": "90歳",
+              "g": "90 years old",
+              "r": "きゅうじゅっさい"
+            },
+            {
+              "w": "でした",
+              "l": "です",
+              "g": "was"
+            },
+            "。"
+          ],
+          "en": "The death of manga artist Jiro Tsunoda on the 2nd was reported in NHK news on the 3rd. He was 90."
+        },
+        {
+          "tokens": [
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "幽霊",
+              "l": "幽霊",
+              "g": "ghosts",
+              "r": "ゆうれい"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "such as"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "心霊現象",
+              "l": "心霊現象",
+              "g": "psychic phenomena",
+              "r": "しんれいげんしょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "題材",
+              "l": "題材",
+              "g": "subject matter",
+              "r": "だいざい"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: 〜を題材にする = take as subject)"
+            },
+            {
+              "w": "した",
+              "l": "する",
+              "g": "made"
+            },
+            {
+              "w": "オカルト漫画",
+              "l": "オカルト漫画",
+              "g": "occult manga",
+              "r": "おかるとまんが"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "第一人者",
+              "l": "第一人者",
+              "g": "leading figure",
+              "r": "だいいちにんしゃ"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "知られていました",
+              "l": "知る",
+              "g": "was known",
+              "r": "しられていました"
+            },
+            "。",
+            {
+              "w": "オカルト",
+              "l": "オカルト",
+              "g": "occult"
+            },
+            {
+              "w": "と",
+              "l": "とは",
+              "g": "(とは = is defined as / means)"
+            },
+            {
+              "w": "は",
+              "l": "とは",
+              "g": "(part of とは)"
+            },
+            "、",
+            {
+              "w": "幽霊",
+              "l": "幽霊",
+              "g": "ghosts",
+              "r": "ゆうれい"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and: example list)"
+            },
+            {
+              "w": "超能力",
+              "l": "超能力",
+              "g": "psychic powers",
+              "r": "ちょうのうりょく"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "and so on"
+            },
+            "、",
+            {
+              "w": "科学",
+              "l": "科学",
+              "g": "science",
+              "r": "かがく"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(means: by/with)"
+            },
+            {
+              "w": "説明しにくい",
+              "l": "説明する",
+              "g": "hard to explain",
+              "r": "せつめいしにくい"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "things"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "いいます",
+              "l": "いう",
+              "g": "is called"
+            },
+            "。"
+          ],
+          "en": "Mr. Tsunoda was known as the leading figure in occult manga, which takes ghosts and other psychic phenomena as its subject. \"Occult\" refers to things that are hard to explain by science, such as ghosts and psychic powers."
+        },
+        {
+          "tokens": [
+            {
+              "w": "代表作",
+              "l": "代表作",
+              "g": "representative works",
+              "r": "だいひょうさく"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(and: links nouns)"
+            },
+            "「",
+            {
+              "w": "うしろの百太郎",
+              "l": "うしろの百太郎",
+              "g": "Ushiro no Hyakutaro(title)",
+              "r": "うしろのひゃくたろう"
+            },
+            "」",
+            {
+              "w": "です",
+              "l": "です",
+              "g": "are"
+            },
+            "。",
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "読む",
+              "l": "読む",
+              "g": "read",
+              "r": "よむ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "when"
+            },
+            {
+              "w": "寿命",
+              "l": "寿命",
+              "g": "lifespan",
+              "r": "じゅみょう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "縮む",
+              "l": "縮む",
+              "g": "shrinks",
+              "r": "ちぢむ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation marker)"
+            },
+            {
+              "w": "いう",
+              "l": "いう",
+              "g": "called"
+            },
+            {
+              "w": "新聞",
+              "l": "新聞",
+              "g": "newspaper",
+              "r": "しんぶん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "届く",
+              "l": "届く",
+              "g": "arrives",
+              "r": "とどく"
+            },
+            {
+              "w": "物語",
+              "l": "物語",
+              "g": "story",
+              "r": "ものがたり"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            "、",
+            {
+              "w": "多く",
+              "l": "多く",
+              "g": "many",
+              "r": "おおく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "読者",
+              "l": "読者",
+              "g": "readers",
+              "r": "どくしゃ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(recipient: to/in)"
+            },
+            {
+              "w": "恐怖",
+              "l": "恐怖",
+              "g": "fear",
+              "r": "きょうふ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "与えました",
+              "l": "与える",
+              "g": "gave",
+              "r": "あたえました"
+            },
+            "。",
+            "「",
+            {
+              "w": "うしろの百太郎",
+              "l": "うしろの百太郎",
+              "g": "Ushiro no Hyakutaro(title)",
+              "r": "うしろのひゃくたろう"
+            },
+            "」",
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            "、",
+            {
+              "w": "心霊現象",
+              "l": "心霊現象",
+              "g": "psychic phenomena",
+              "r": "しんれいげんしょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "扱った",
+              "l": "扱う",
+              "g": "dealt with",
+              "r": "あつかった"
+            },
+            {
+              "w": "作品",
+              "l": "作品",
+              "g": "work",
+              "r": "さくひん"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "知られています",
+              "l": "知る",
+              "g": "is known",
+              "r": "しられています"
+            },
+            "。"
+          ],
+          "en": "His representative works are \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\" \"Kyofu Shimbun,\" a story in which a newspaper that shortens your life when you read it keeps arriving, frightened many readers."
+        },
+        {
+          "tokens": [
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "作品",
+              "l": "作品",
+              "g": "works",
+              "r": "さくひん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "1970年代",
+              "l": "1970年代",
+              "g": "the 1970s",
+              "r": "せんきゅうひゃくななじゅうねんだい"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: in)"
+            },
+            {
+              "w": "ホラー",
+              "l": "ホラー",
+              "g": "horror"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and: example list)"
+            },
+            {
+              "w": "オカルト",
+              "l": "オカルト",
+              "g": "occult"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "流行した",
+              "l": "流行する",
+              "g": "became popular",
+              "r": "りゅうこうした"
+            },
+            {
+              "w": "時代",
+              "l": "時代",
+              "g": "era",
+              "r": "じだい"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: in)"
+            },
+            {
+              "w": "人気",
+              "l": "人気",
+              "g": "popularity",
+              "r": "にんき"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "集め",
+              "l": "集める",
+              "g": "gathered",
+              "r": "あつめ"
+            },
+            "、",
+            {
+              "w": "今",
+              "l": "今",
+              "g": "now",
+              "r": "いま"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "多く",
+              "l": "多く",
+              "g": "many",
+              "r": "おおく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "人",
+              "l": "人",
+              "g": "people",
+              "r": "ひと"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(agent: by)"
+            },
+            {
+              "w": "知られています",
+              "l": "知る",
+              "g": "is known",
+              "r": "しられています"
+            },
+            "。",
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "1936年",
+              "l": "1936年",
+              "g": "1936",
+              "r": "せんきゅうひゃくさんじゅうろくねん"
+            },
+            {
+              "w": "生まれ",
+              "l": "生まれる",
+              "g": "born",
+              "r": "うまれ"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is"
+            },
+            "。"
+          ],
+          "en": "His works gained popularity in the 1970s, when horror and the occult were in fashion, and are still known to many people today. He was born in 1936."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "つのださんが亡くなったのはいつですか。",
+          "q_en": "When did Mr. Tsunoda die?",
+          "options": [
+            "1日",
+            "2日",
+            "3日"
+          ],
+          "options_en": [
+            "the 1st",
+            "the 2nd",
+            "the 3rd"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "つのださんは、どんな漫画の第一人者として知られていましたか。",
+          "q_en": "What kind of manga was Mr. Tsunoda known as a leading figure of?",
+          "options": [
+            "オカルト漫画",
+            "スポーツ漫画",
+            "料理漫画"
+          ],
+          "options_en": [
+            "occult manga",
+            "sports manga",
+            "cooking manga"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "「恐怖新聞」はどんな物語ですか。",
+          "q_en": "What kind of story is \"Kyofu Shimbun\"?",
+          "options": [
+            "時間をもどす話",
+            "読むと寿命が縮むという新聞が届く話",
+            "動物が話す話"
+          ],
+          "options_en": [
+            "a story about turning back time",
+            "a story about a newspaper that shortens your life when you read it",
+            "a story about talking animals"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "つのださんの作品が人気を集めたのはいつごろですか。",
+          "q_en": "When did his works gain popularity?",
+          "options": [
+            "1970年代",
+            "1950年代",
+            "1990年代"
+          ],
+          "options_en": [
+            "the 1970s",
+            "the 1950s",
+            "the 1990s"
+          ],
+          "answer": 0
+        }
+      ]
     },
-    {
-     "q": "有名な作品はどれですか。",
-     "q_en": "Which is one of his famous works?",
-     "options": [
-      "「ドラえもん」",
-      "「ワンピース」",
-      "「恐怖新聞」"
-     ],
-     "options_en": [
-      "\"Doraemon\"",
-      "\"One Piece\"",
-      "\"Kyofu Shimbun\""
-     ],
-     "answer": 2
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "漫画家",
+            "l": "漫画家",
+            "g": "manga artist",
+            "r": "まんがか"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive/linking)"
+          },
+          {
+            "w": "つのだじろう",
+            "l": "つのだじろう",
+            "g": "Jiro Tsunoda(name)"
+          },
+          {
+            "w": "さん",
+            "l": "さん",
+            "g": "Mr./Ms."
+          },
+          "、",
+          {
+            "w": "90歳",
+            "l": "90歳",
+            "g": "90 years old",
+            "r": "きゅうじゅっさい"
+          },
+          {
+            "w": "で",
+            "l": "で",
+            "g": "(at: age)"
+          },
+          {
+            "w": "死去",
+            "l": "死去",
+            "g": "death",
+            "r": "しきょ"
+          },
+          "、",
+          {
+            "w": "オカルト漫画",
+            "l": "オカルト漫画",
+            "g": "occult manga",
+            "r": "おかるとまんが"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive/linking)"
+          },
+          {
+            "w": "第一人者",
+            "l": "第一人者",
+            "g": "leading figure",
+            "r": "だいいちにんしゃ"
+          }
+        ],
+        "en": "Manga artist Jiro Tsunoda dies at 90, a leading figure of occult manga"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "漫画家",
+              "l": "漫画家",
+              "g": "manga artist",
+              "r": "まんがか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "つのだじろう",
+              "l": "つのだじろう",
+              "g": "Jiro Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            "、",
+            {
+              "w": "亡くなった",
+              "l": "亡くなる",
+              "g": "passed away",
+              "r": "なくなった"
+            },
+            "。",
+            {
+              "w": "90歳",
+              "l": "90歳",
+              "g": "90 years old",
+              "r": "きゅうじゅっさい"
+            },
+            {
+              "w": "だった",
+              "l": "だ",
+              "g": "was"
+            },
+            "。",
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: on)"
+            },
+            {
+              "w": "伝えた",
+              "l": "伝える",
+              "g": "reported",
+              "r": "つたえた"
+            },
+            "。"
+          ],
+          "en": "Manga artist Jiro Tsunoda died on the 2nd at the age of 90, NHK reported on the 3rd."
+        },
+        {
+          "tokens": [
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "心霊現象",
+              "l": "心霊現象",
+              "g": "psychic phenomena",
+              "r": "しんれいげんしょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "題材",
+              "l": "題材",
+              "g": "subject matter",
+              "r": "だいざい"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(result: 〜を題材にする = take as subject)"
+            },
+            {
+              "w": "した",
+              "l": "する",
+              "g": "made"
+            },
+            {
+              "w": "オカルト漫画",
+              "l": "オカルト漫画",
+              "g": "occult manga",
+              "r": "おかるとまんが"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "第一人者",
+              "l": "第一人者",
+              "g": "leading figure",
+              "r": "だいいちにんしゃ"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "知られた",
+              "l": "知る",
+              "g": "was known",
+              "r": "しられた"
+            },
+            "。",
+            {
+              "w": "オカルト漫画",
+              "l": "オカルト漫画",
+              "g": "occult manga",
+              "r": "おかるとまんが"
+            },
+            {
+              "w": "と",
+              "l": "とは",
+              "g": "(とは = is defined as / means)"
+            },
+            {
+              "w": "は",
+              "l": "とは",
+              "g": "(part of とは)"
+            },
+            "、",
+            {
+              "w": "幽霊",
+              "l": "幽霊",
+              "g": "ghosts",
+              "r": "ゆうれい"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and: example list)"
+            },
+            {
+              "w": "超能力",
+              "l": "超能力",
+              "g": "psychic powers",
+              "r": "ちょうのうりょく"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "and so on"
+            },
+            "、",
+            {
+              "w": "科学",
+              "l": "科学",
+              "g": "science",
+              "r": "かがく"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(means: by/with)"
+            },
+            {
+              "w": "説明しにくい",
+              "l": "説明する",
+              "g": "hard to explain",
+              "r": "せつめいしにくい"
+            },
+            {
+              "w": "現象",
+              "l": "現象",
+              "g": "phenomena",
+              "r": "げんしょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "描く",
+              "l": "描く",
+              "g": "depict",
+              "r": "えがく"
+            },
+            {
+              "w": "漫画",
+              "l": "漫画",
+              "g": "manga",
+              "r": "まんが"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(のこと = refers to)"
+            },
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            "。",
+            {
+              "w": "代表作",
+              "l": "代表作",
+              "g": "representative works",
+              "r": "だいひょうさく"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(location: among/in)"
+            },
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            "「",
+            {
+              "w": "うしろの百太郎",
+              "l": "うしろの百太郎",
+              "g": "Ushiro no Hyakutaro(title)",
+              "r": "うしろのひゃくたろう"
+            },
+            "」",
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "ある",
+              "l": "ある",
+              "g": "exist"
+            },
+            "。"
+          ],
+          "en": "Mr. Tsunoda was known as the leading figure of occult manga, which takes psychic phenomena as its subject. Occult manga depicts phenomena that are hard to explain by science, such as ghosts and psychic powers. His representative works include \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\""
+        },
+        {
+          "tokens": [
+            {
+              "w": "日本",
+              "l": "日本",
+              "g": "Japan",
+              "r": "にほん"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(location: in Japan)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "1970年代",
+              "l": "1970年代",
+              "g": "the 1970s",
+              "r": "せんきゅうひゃくななじゅうねんだい"
+            },
+            "、",
+            {
+              "w": "超能力",
+              "l": "超能力",
+              "g": "psychic powers",
+              "r": "ちょうのうりょく"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and: example list)"
+            },
+            {
+              "w": "UFO",
+              "l": "UFO",
+              "g": "UFO"
+            },
+            "、",
+            {
+              "w": "予言",
+              "l": "予言",
+              "g": "prophecy",
+              "r": "よげん"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "and so on"
+            },
+            {
+              "w": "へ",
+              "l": "へ",
+              "g": "(toward: part of 〜への)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "関心",
+              "l": "関心",
+              "g": "interest",
+              "r": "かんしん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "高まり",
+              "l": "高まる",
+              "g": "grew",
+              "r": "たかまり"
+            },
+            "、",
+            {
+              "w": "雑誌",
+              "l": "雑誌",
+              "g": "magazines",
+              "r": "ざっし"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and: example list)"
+            },
+            {
+              "w": "テレビ",
+              "l": "テレビ",
+              "g": "TV"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in/on: media)"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "オカルト",
+              "l": "オカルト",
+              "g": "occult"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "盛んに",
+              "l": "盛んだ",
+              "g": "actively",
+              "r": "さかんに"
+            },
+            {
+              "w": "取り上げられた",
+              "l": "取り上げる",
+              "g": "was taken up",
+              "r": "とりあげられた"
+            },
+            "。",
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "作品",
+              "l": "作品",
+              "g": "works",
+              "r": "さくひん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "こうした",
+              "l": "こうした",
+              "g": "such"
+            },
+            {
+              "w": "時代",
+              "l": "時代",
+              "g": "era",
+              "r": "じだい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "空気",
+              "l": "空気",
+              "g": "atmosphere",
+              "r": "くうき"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "中",
+              "l": "中",
+              "g": "amid",
+              "r": "なか"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(amid: in the midst of)"
+            },
+            {
+              "w": "読者",
+              "l": "読者",
+              "g": "readers",
+              "r": "どくしゃ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "引きつけた",
+              "l": "引きつける",
+              "g": "attracted",
+              "r": "ひきつけた"
+            },
+            "。"
+          ],
+          "en": "In 1970s Japan, interest in psychic powers, UFOs and prophecies grew, and the occult was actively covered in magazines and on TV. The works of Mr. Tsunoda drew readers amid this atmosphere of the era."
+        },
+        {
+          "tokens": [
+            "「",
+            {
+              "w": "恐怖新聞",
+              "l": "恐怖新聞",
+              "g": "Kyofu Shimbun(title)",
+              "r": "きょうふしんぶん"
+            },
+            "」",
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "読む",
+              "l": "読む",
+              "g": "read",
+              "r": "よむ"
+            },
+            {
+              "w": "たび",
+              "l": "たび",
+              "g": "every time"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(each time: 〜たびに)"
+            },
+            {
+              "w": "寿命",
+              "l": "寿命",
+              "g": "lifespan",
+              "r": "じゅみょう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "縮む",
+              "l": "縮む",
+              "g": "shrinks",
+              "r": "ちぢむ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quotation marker)"
+            },
+            {
+              "w": "される",
+              "l": "する",
+              "g": "is said to"
+            },
+            {
+              "w": "新聞",
+              "l": "新聞",
+              "g": "newspaper",
+              "r": "しんぶん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "真夜中",
+              "l": "真夜中",
+              "g": "midnight",
+              "r": "まよなか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: at)"
+            },
+            {
+              "w": "届く",
+              "l": "届く",
+              "g": "arrives",
+              "r": "とどく"
+            },
+            {
+              "w": "物語",
+              "l": "物語",
+              "g": "story",
+              "r": "ものがたり"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is ... and: copula te-form)"
+            },
+            "、",
+            {
+              "w": "週刊少年チャンピオン",
+              "l": "週刊少年チャンピオン",
+              "g": "Weekly Shonen Champion",
+              "r": "しゅうかんしょうねんちゃんぴおん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(in: serialized in)"
+            },
+            {
+              "w": "連載された",
+              "l": "連載する",
+              "g": "was serialized",
+              "r": "れんさいされた"
+            },
+            "。",
+            {
+              "w": "当時",
+              "l": "当時",
+              "g": "at that time",
+              "r": "とうじ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "オカルト",
+              "l": "オカルト",
+              "g": "occult"
+            },
+            {
+              "w": "ブーム",
+              "l": "ブーム",
+              "g": "boom"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive/linking)"
+            },
+            {
+              "w": "中",
+              "l": "中",
+              "g": "midst",
+              "r": "なか"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(amid: in the midst of)"
+            },
+            {
+              "w": "人気",
+              "l": "人気",
+              "g": "popularity",
+              "r": "にんき"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "集め",
+              "l": "集める",
+              "g": "gathered",
+              "r": "あつめ"
+            },
+            "、",
+            {
+              "w": "読者",
+              "l": "読者",
+              "g": "readers",
+              "r": "どくしゃ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(recipient: to)"
+            },
+            {
+              "w": "強い",
+              "l": "強い",
+              "g": "strong",
+              "r": "つよい"
+            },
+            {
+              "w": "恐怖",
+              "l": "恐怖",
+              "g": "fear",
+              "r": "きょうふ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "与えた",
+              "l": "与える",
+              "g": "gave",
+              "r": "あたえた"
+            },
+            "。"
+          ],
+          "en": "\"Kyofu Shimbun\" is a story in which a newspaper said to shorten the reader's life each time it is read arrives at midnight. It was serialized in Weekly Shonen Champion, gained popularity amid the occult boom of the time and gave readers strong fear."
+        },
+        {
+          "tokens": [
+            "「",
+            {
+              "w": "うしろの百太郎",
+              "l": "うしろの百太郎",
+              "g": "Ushiro no Hyakutaro(title)",
+              "r": "うしろのひゃくたろう"
+            },
+            "」",
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "同じ",
+              "l": "同じ",
+              "g": "same",
+              "r": "おなじ"
+            },
+            {
+              "w": "ように",
+              "l": "ように",
+              "g": "likewise"
+            },
+            {
+              "w": "心霊現象",
+              "l": "心霊現象",
+              "g": "psychic phenomena",
+              "r": "しんれいげんしょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "扱った",
+              "l": "扱う",
+              "g": "dealt with",
+              "r": "あつかった"
+            },
+            {
+              "w": "作品",
+              "l": "作品",
+              "g": "work",
+              "r": "さくひん"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "知られる",
+              "l": "知る",
+              "g": "is known",
+              "r": "しられる"
+            },
+            "。",
+            {
+              "w": "つのだ",
+              "l": "つのだ",
+              "g": "Tsunoda(name)"
+            },
+            {
+              "w": "さん",
+              "l": "さん",
+              "g": "Mr./Ms."
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "1936年",
+              "l": "1936年",
+              "g": "1936",
+              "r": "せんきゅうひゃくさんじゅうろくねん"
+            },
+            {
+              "w": "生まれ",
+              "l": "生まれる",
+              "g": "born",
+              "r": "うまれ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(is ... and: copula te-form)"
+            },
+            "、",
+            {
+              "w": "今年",
+              "l": "今年",
+              "g": "this year",
+              "r": "ことし"
+            },
+            {
+              "w": "7月",
+              "l": "7月",
+              "g": "July",
+              "r": "しちがつ"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(time: in)"
+            },
+            {
+              "w": "90歳",
+              "l": "90歳",
+              "g": "90 years old",
+              "r": "きゅうじゅっさい"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "迎えて",
+              "l": "迎える",
+              "g": "reached",
+              "r": "むかえて"
+            },
+            {
+              "w": "いた",
+              "l": "いる",
+              "g": "had"
+            },
+            "。"
+          ],
+          "en": "\"Ushiro no Hyakutaro\" is likewise known as a work dealing with psychic phenomena. Mr. Tsunoda was born in 1936 and turned 90 in July this year."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "つのださんが知られていた分野はどれか。",
+          "q_en": "In which field was Mr. Tsunoda known?",
+          "options": [
+            "オカルト漫画",
+            "料理漫画",
+            "スポーツ漫画"
+          ],
+          "options_en": [
+            "occult manga",
+            "cooking manga",
+            "sports manga"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "「恐怖新聞」に出てくる新聞はどんな新聞か。",
+          "q_en": "What kind of newspaper appears in \"Kyofu Shimbun\"?",
+          "options": [
+            "未来の出来事だけが載る",
+            "毎日違う国から届く",
+            "読むたびに寿命が縮むとされる"
+          ],
+          "options_en": [
+            "one that prints only future events",
+            "one that arrives from a different country each day",
+            "one said to shorten life each time it is read"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "「恐怖新聞」が連載された雑誌はどれか。",
+          "q_en": "In which magazine was \"Kyofu Shimbun\" serialized?",
+          "options": [
+            "週刊少年ジャンプ",
+            "週刊少年チャンピオン",
+            "週刊少年マガジン"
+          ],
+          "options_en": [
+            "Weekly Shonen Jump",
+            "Weekly Shonen Champion",
+            "Weekly Shonen Magazine"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "つのださんは何年に生まれたか。",
+          "q_en": "In what year was Mr. Tsunoda born?",
+          "options": [
+            "1926年",
+            "1936年",
+            "1946年"
+          ],
+          "options_en": [
+            "1926",
+            "1936",
+            "1946"
+          ],
+          "answer": 1
+        }
+      ]
     }
-   ]
-  },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "漫画家",
-      "l": "漫画家",
-      "g": "manga artist",
-      "r": "まんがか"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive/linking)"
-     },
-     {
-      "w": "つのだじろう",
-      "l": "つのだじろう",
-      "g": "Jiro Tsunoda(name)"
-     },
-     {
-      "w": "さん",
-      "l": "さん",
-      "g": "Mr./Ms."
-     },
-     {
-      "w": "が",
-      "l": "が",
-      "g": "(subject marker)"
-     },
-     "、",
-     {
-      "w": "90歳",
-      "l": "90歳",
-      "g": "90 years old",
-      "r": "きゅうじゅっさい"
-     },
-     {
-      "w": "で",
-      "l": "で",
-      "g": "(at: age)"
-     },
-     {
-      "w": "死去",
-      "l": "死去",
-      "g": "death",
-      "r": "しきょ"
-     }
-    ],
-    "en": "Manga artist Jiro Tsunoda dies at 90"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "漫画家",
-       "l": "漫画家",
-       "g": "manga artist",
-       "r": "まんがか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "つのだじろう",
-       "l": "つのだじろう",
-       "g": "Jiro Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: on)"
-      },
-      {
-       "w": "亡くなった",
-       "l": "亡くなる",
-       "g": "passed away",
-       "r": "なくなった"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "(nominalizer)"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      "、",
-      {
-       "w": "3日",
-       "l": "3日",
-       "g": "the 3rd",
-       "r": "みっか"
-      },
-      "、",
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "ニュース",
-       "l": "ニュース",
-       "g": "news"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(means: in/via)"
-      },
-      {
-       "w": "伝えられました",
-       "l": "伝える",
-       "g": "was reported",
-       "r": "つたえられました"
-      },
-      "。",
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "でした",
-       "l": "です",
-       "g": "was"
-      },
-      "。"
-     ],
-     "en": "The death of manga artist Jiro Tsunoda on the 2nd was reported in NHK news on the 3rd. He was 90."
-    },
-    {
-     "tokens": [
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "幽霊",
-       "l": "幽霊",
-       "g": "ghosts",
-       "r": "ゆうれい"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "such as"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "心霊現象",
-       "l": "心霊現象",
-       "g": "psychic phenomena",
-       "r": "しんれいげんしょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "題材",
-       "l": "題材",
-       "g": "subject matter",
-       "r": "だいざい"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(result: 〜を題材にする = take as subject)"
-      },
-      {
-       "w": "した",
-       "l": "する",
-       "g": "made"
-      },
-      {
-       "w": "オカルト漫画",
-       "l": "オカルト漫画",
-       "g": "occult manga",
-       "r": "おかるとまんが"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "第一人者",
-       "l": "第一人者",
-       "g": "leading figure",
-       "r": "だいいちにんしゃ"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "知られていました",
-       "l": "知る",
-       "g": "was known",
-       "r": "しられていました"
-      },
-      "。",
-      {
-       "w": "オカルト",
-       "l": "オカルト",
-       "g": "occult"
-      },
-      {
-       "w": "と",
-       "l": "とは",
-       "g": "(とは = is defined as / means)"
-      },
-      {
-       "w": "は",
-       "l": "とは",
-       "g": "(part of とは)"
-      },
-      "、",
-      {
-       "w": "幽霊",
-       "l": "幽霊",
-       "g": "ghosts",
-       "r": "ゆうれい"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and: example list)"
-      },
-      {
-       "w": "超能力",
-       "l": "超能力",
-       "g": "psychic powers",
-       "r": "ちょうのうりょく"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "and so on"
-      },
-      "、",
-      {
-       "w": "科学",
-       "l": "科学",
-       "g": "science",
-       "r": "かがく"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(means: by/with)"
-      },
-      {
-       "w": "説明しにくい",
-       "l": "説明する",
-       "g": "hard to explain",
-       "r": "せつめいしにくい"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "things"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "いいます",
-       "l": "いう",
-       "g": "is called"
-      },
-      "。"
-     ],
-     "en": "Mr. Tsunoda was known as the leading figure in occult manga, which takes ghosts and other psychic phenomena as its subject. \"Occult\" refers to things that are hard to explain by science, such as ghosts and psychic powers."
-    },
-    {
-     "tokens": [
-      {
-       "w": "代表作",
-       "l": "代表作",
-       "g": "representative works",
-       "r": "だいひょうさく"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and: links nouns)"
-      },
-      "「",
-      {
-       "w": "うしろの百太郎",
-       "l": "うしろの百太郎",
-       "g": "Ushiro no Hyakutaro(title)",
-       "r": "うしろのひゃくたろう"
-      },
-      "」",
-      {
-       "w": "です",
-       "l": "です",
-       "g": "are"
-      },
-      "。",
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "読む",
-       "l": "読む",
-       "g": "read",
-       "r": "よむ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "when"
-      },
-      {
-       "w": "寿命",
-       "l": "寿命",
-       "g": "lifespan",
-       "r": "じゅみょう"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "縮む",
-       "l": "縮む",
-       "g": "shrinks",
-       "r": "ちぢむ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(quotation marker)"
-      },
-      {
-       "w": "いう",
-       "l": "いう",
-       "g": "called"
-      },
-      {
-       "w": "新聞",
-       "l": "新聞",
-       "g": "newspaper",
-       "r": "しんぶん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "届く",
-       "l": "届く",
-       "g": "arrives",
-       "r": "とどく"
-      },
-      {
-       "w": "物語",
-       "l": "物語",
-       "g": "story",
-       "r": "ものがたり"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      "、",
-      {
-       "w": "多く",
-       "l": "多く",
-       "g": "many",
-       "r": "おおく"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "読者",
-       "l": "読者",
-       "g": "readers",
-       "r": "どくしゃ"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(recipient: to/in)"
-      },
-      {
-       "w": "恐怖",
-       "l": "恐怖",
-       "g": "fear",
-       "r": "きょうふ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "与えました",
-       "l": "与える",
-       "g": "gave",
-       "r": "あたえました"
-      },
-      "。",
-      "「",
-      {
-       "w": "うしろの百太郎",
-       "l": "うしろの百太郎",
-       "g": "Ushiro no Hyakutaro(title)",
-       "r": "うしろのひゃくたろう"
-      },
-      "」",
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      "、",
-      {
-       "w": "心霊現象",
-       "l": "心霊現象",
-       "g": "psychic phenomena",
-       "r": "しんれいげんしょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "扱った",
-       "l": "扱う",
-       "g": "dealt with",
-       "r": "あつかった"
-      },
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "work",
-       "r": "さくひん"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "知られています",
-       "l": "知る",
-       "g": "is known",
-       "r": "しられています"
-      },
-      "。"
-     ],
-     "en": "His representative works are \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\" \"Kyofu Shimbun,\" a story in which a newspaper that shortens your life when you read it keeps arriving, frightened many readers."
-    },
-    {
-     "tokens": [
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "works",
-       "r": "さくひん"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "1970年代",
-       "l": "1970年代",
-       "g": "the 1970s",
-       "r": "せんきゅうひゃくななじゅうねんだい"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: in)"
-      },
-      {
-       "w": "ホラー",
-       "l": "ホラー",
-       "g": "horror"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and: example list)"
-      },
-      {
-       "w": "オカルト",
-       "l": "オカルト",
-       "g": "occult"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "流行した",
-       "l": "流行する",
-       "g": "became popular",
-       "r": "りゅうこうした"
-      },
-      {
-       "w": "時代",
-       "l": "時代",
-       "g": "era",
-       "r": "じだい"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: in)"
-      },
-      {
-       "w": "人気",
-       "l": "人気",
-       "g": "popularity",
-       "r": "にんき"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "集め",
-       "l": "集める",
-       "g": "gathered",
-       "r": "あつめ"
-      },
-      "、",
-      {
-       "w": "今",
-       "l": "今",
-       "g": "now",
-       "r": "いま"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "多く",
-       "l": "多く",
-       "g": "many",
-       "r": "おおく"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "人",
-       "l": "人",
-       "g": "people",
-       "r": "ひと"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(agent: by)"
-      },
-      {
-       "w": "知られています",
-       "l": "知る",
-       "g": "is known",
-       "r": "しられています"
-      },
-      "。",
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "1936年",
-       "l": "1936年",
-       "g": "1936",
-       "r": "せんきゅうひゃくさんじゅうろくねん"
-      },
-      {
-       "w": "生まれ",
-       "l": "生まれる",
-       "g": "born",
-       "r": "うまれ"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is"
-      },
-      "。"
-     ],
-     "en": "His works gained popularity in the 1970s, when horror and the occult were in fashion, and are still known to many people today. He was born in 1936."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "つのださんが亡くなったのはいつですか。",
-     "q_en": "When did Mr. Tsunoda die?",
-     "options": [
-      "1日",
-      "2日",
-      "3日"
-     ],
-     "options_en": [
-      "the 1st",
-      "the 2nd",
-      "the 3rd"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "つのださんは、どんな漫画の第一人者として知られていましたか。",
-     "q_en": "What kind of manga was Mr. Tsunoda known as a leading figure of?",
-     "options": [
-      "オカルト漫画",
-      "スポーツ漫画",
-      "料理漫画"
-     ],
-     "options_en": [
-      "occult manga",
-      "sports manga",
-      "cooking manga"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "「恐怖新聞」はどんな物語ですか。",
-     "q_en": "What kind of story is \"Kyofu Shimbun\"?",
-     "options": [
-      "時間をもどす話",
-      "読むと寿命が縮むという新聞が届く話",
-      "動物が話す話"
-     ],
-     "options_en": [
-      "a story about turning back time",
-      "a story about a newspaper that shortens your life when you read it",
-      "a story about talking animals"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "つのださんの作品が人気を集めたのはいつごろですか。",
-     "q_en": "When did his works gain popularity?",
-     "options": [
-      "1970年代",
-      "1950年代",
-      "1990年代"
-     ],
-     "options_en": [
-      "the 1970s",
-      "the 1950s",
-      "the 1990s"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "漫画家",
-      "l": "漫画家",
-      "g": "manga artist",
-      "r": "まんがか"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive/linking)"
-     },
-     {
-      "w": "つのだじろう",
-      "l": "つのだじろう",
-      "g": "Jiro Tsunoda(name)"
-     },
-     {
-      "w": "さん",
-      "l": "さん",
-      "g": "Mr./Ms."
-     },
-     "、",
-     {
-      "w": "90歳",
-      "l": "90歳",
-      "g": "90 years old",
-      "r": "きゅうじゅっさい"
-     },
-     {
-      "w": "で",
-      "l": "で",
-      "g": "(at: age)"
-     },
-     {
-      "w": "死去",
-      "l": "死去",
-      "g": "death",
-      "r": "しきょ"
-     },
-     "、",
-     {
-      "w": "オカルト漫画",
-      "l": "オカルト漫画",
-      "g": "occult manga",
-      "r": "おかるとまんが"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive/linking)"
-     },
-     {
-      "w": "第一人者",
-      "l": "第一人者",
-      "g": "leading figure",
-      "r": "だいいちにんしゃ"
-     }
-    ],
-    "en": "Manga artist Jiro Tsunoda dies at 90, a leading figure of occult manga"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "漫画家",
-       "l": "漫画家",
-       "g": "manga artist",
-       "r": "まんがか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "つのだじろう",
-       "l": "つのだじろう",
-       "g": "Jiro Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      "、",
-      {
-       "w": "亡くなった",
-       "l": "亡くなる",
-       "g": "passed away",
-       "r": "なくなった"
-      },
-      "。",
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "だった",
-       "l": "だ",
-       "g": "was"
-      },
-      "。",
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "3日",
-       "l": "3日",
-       "g": "the 3rd",
-       "r": "みっか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: on)"
-      },
-      {
-       "w": "伝えた",
-       "l": "伝える",
-       "g": "reported",
-       "r": "つたえた"
-      },
-      "。"
-     ],
-     "en": "Manga artist Jiro Tsunoda died on the 2nd at the age of 90, NHK reported on the 3rd."
-    },
-    {
-     "tokens": [
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "心霊現象",
-       "l": "心霊現象",
-       "g": "psychic phenomena",
-       "r": "しんれいげんしょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "題材",
-       "l": "題材",
-       "g": "subject matter",
-       "r": "だいざい"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(result: 〜を題材にする = take as subject)"
-      },
-      {
-       "w": "した",
-       "l": "する",
-       "g": "made"
-      },
-      {
-       "w": "オカルト漫画",
-       "l": "オカルト漫画",
-       "g": "occult manga",
-       "r": "おかるとまんが"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "第一人者",
-       "l": "第一人者",
-       "g": "leading figure",
-       "r": "だいいちにんしゃ"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "知られた",
-       "l": "知る",
-       "g": "was known",
-       "r": "しられた"
-      },
-      "。",
-      {
-       "w": "オカルト漫画",
-       "l": "オカルト漫画",
-       "g": "occult manga",
-       "r": "おかるとまんが"
-      },
-      {
-       "w": "と",
-       "l": "とは",
-       "g": "(とは = is defined as / means)"
-      },
-      {
-       "w": "は",
-       "l": "とは",
-       "g": "(part of とは)"
-      },
-      "、",
-      {
-       "w": "幽霊",
-       "l": "幽霊",
-       "g": "ghosts",
-       "r": "ゆうれい"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and: example list)"
-      },
-      {
-       "w": "超能力",
-       "l": "超能力",
-       "g": "psychic powers",
-       "r": "ちょうのうりょく"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "and so on"
-      },
-      "、",
-      {
-       "w": "科学",
-       "l": "科学",
-       "g": "science",
-       "r": "かがく"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(means: by/with)"
-      },
-      {
-       "w": "説明しにくい",
-       "l": "説明する",
-       "g": "hard to explain",
-       "r": "せつめいしにくい"
-      },
-      {
-       "w": "現象",
-       "l": "現象",
-       "g": "phenomena",
-       "r": "げんしょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "描く",
-       "l": "描く",
-       "g": "depict",
-       "r": "えがく"
-      },
-      {
-       "w": "漫画",
-       "l": "漫画",
-       "g": "manga",
-       "r": "まんが"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "(のこと = refers to)"
-      },
-      {
-       "w": "だ",
-       "l": "だ",
-       "g": "is"
-      },
-      "。",
-      {
-       "w": "代表作",
-       "l": "代表作",
-       "g": "representative works",
-       "r": "だいひょうさく"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(location: among/in)"
-      },
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      "「",
-      {
-       "w": "うしろの百太郎",
-       "l": "うしろの百太郎",
-       "g": "Ushiro no Hyakutaro(title)",
-       "r": "うしろのひゃくたろう"
-      },
-      "」",
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "ある",
-       "l": "ある",
-       "g": "exist"
-      },
-      "。"
-     ],
-     "en": "Mr. Tsunoda was known as the leading figure of occult manga, which takes psychic phenomena as its subject. Occult manga depicts phenomena that are hard to explain by science, such as ghosts and psychic powers. His representative works include \"Kyofu Shimbun\" and \"Ushiro no Hyakutaro.\""
-    },
-    {
-     "tokens": [
-      {
-       "w": "日本",
-       "l": "日本",
-       "g": "Japan",
-       "r": "にほん"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(location: in Japan)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "1970年代",
-       "l": "1970年代",
-       "g": "the 1970s",
-       "r": "せんきゅうひゃくななじゅうねんだい"
-      },
-      "、",
-      {
-       "w": "超能力",
-       "l": "超能力",
-       "g": "psychic powers",
-       "r": "ちょうのうりょく"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and: example list)"
-      },
-      {
-       "w": "UFO",
-       "l": "UFO",
-       "g": "UFO"
-      },
-      "、",
-      {
-       "w": "予言",
-       "l": "予言",
-       "g": "prophecy",
-       "r": "よげん"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "and so on"
-      },
-      {
-       "w": "へ",
-       "l": "へ",
-       "g": "(toward: part of 〜への)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "関心",
-       "l": "関心",
-       "g": "interest",
-       "r": "かんしん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "高まり",
-       "l": "高まる",
-       "g": "grew",
-       "r": "たかまり"
-      },
-      "、",
-      {
-       "w": "雑誌",
-       "l": "雑誌",
-       "g": "magazines",
-       "r": "ざっし"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and: example list)"
-      },
-      {
-       "w": "テレビ",
-       "l": "テレビ",
-       "g": "TV"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(in/on: media)"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "オカルト",
-       "l": "オカルト",
-       "g": "occult"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "盛んに",
-       "l": "盛んだ",
-       "g": "actively",
-       "r": "さかんに"
-      },
-      {
-       "w": "取り上げられた",
-       "l": "取り上げる",
-       "g": "was taken up",
-       "r": "とりあげられた"
-      },
-      "。",
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "works",
-       "r": "さくひん"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "こうした",
-       "l": "こうした",
-       "g": "such"
-      },
-      {
-       "w": "時代",
-       "l": "時代",
-       "g": "era",
-       "r": "じだい"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "空気",
-       "l": "空気",
-       "g": "atmosphere",
-       "r": "くうき"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "中",
-       "l": "中",
-       "g": "amid",
-       "r": "なか"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(amid: in the midst of)"
-      },
-      {
-       "w": "読者",
-       "l": "読者",
-       "g": "readers",
-       "r": "どくしゃ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "引きつけた",
-       "l": "引きつける",
-       "g": "attracted",
-       "r": "ひきつけた"
-      },
-      "。"
-     ],
-     "en": "In 1970s Japan, interest in psychic powers, UFOs and prophecies grew, and the occult was actively covered in magazines and on TV. The works of Mr. Tsunoda drew readers amid this atmosphere of the era."
-    },
-    {
-     "tokens": [
-      "「",
-      {
-       "w": "恐怖新聞",
-       "l": "恐怖新聞",
-       "g": "Kyofu Shimbun(title)",
-       "r": "きょうふしんぶん"
-      },
-      "」",
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "読む",
-       "l": "読む",
-       "g": "read",
-       "r": "よむ"
-      },
-      {
-       "w": "たび",
-       "l": "たび",
-       "g": "every time"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(each time: 〜たびに)"
-      },
-      {
-       "w": "寿命",
-       "l": "寿命",
-       "g": "lifespan",
-       "r": "じゅみょう"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "縮む",
-       "l": "縮む",
-       "g": "shrinks",
-       "r": "ちぢむ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(quotation marker)"
-      },
-      {
-       "w": "される",
-       "l": "する",
-       "g": "is said to"
-      },
-      {
-       "w": "新聞",
-       "l": "新聞",
-       "g": "newspaper",
-       "r": "しんぶん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "真夜中",
-       "l": "真夜中",
-       "g": "midnight",
-       "r": "まよなか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: at)"
-      },
-      {
-       "w": "届く",
-       "l": "届く",
-       "g": "arrives",
-       "r": "とどく"
-      },
-      {
-       "w": "物語",
-       "l": "物語",
-       "g": "story",
-       "r": "ものがたり"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(is ... and: copula te-form)"
-      },
-      "、",
-      {
-       "w": "週刊少年チャンピオン",
-       "l": "週刊少年チャンピオン",
-       "g": "Weekly Shonen Champion",
-       "r": "しゅうかんしょうねんちゃんぴおん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(in: serialized in)"
-      },
-      {
-       "w": "連載された",
-       "l": "連載する",
-       "g": "was serialized",
-       "r": "れんさいされた"
-      },
-      "。",
-      {
-       "w": "当時",
-       "l": "当時",
-       "g": "at that time",
-       "r": "とうじ"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "オカルト",
-       "l": "オカルト",
-       "g": "occult"
-      },
-      {
-       "w": "ブーム",
-       "l": "ブーム",
-       "g": "boom"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive/linking)"
-      },
-      {
-       "w": "中",
-       "l": "中",
-       "g": "midst",
-       "r": "なか"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(amid: in the midst of)"
-      },
-      {
-       "w": "人気",
-       "l": "人気",
-       "g": "popularity",
-       "r": "にんき"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "集め",
-       "l": "集める",
-       "g": "gathered",
-       "r": "あつめ"
-      },
-      "、",
-      {
-       "w": "読者",
-       "l": "読者",
-       "g": "readers",
-       "r": "どくしゃ"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(recipient: to)"
-      },
-      {
-       "w": "強い",
-       "l": "強い",
-       "g": "strong",
-       "r": "つよい"
-      },
-      {
-       "w": "恐怖",
-       "l": "恐怖",
-       "g": "fear",
-       "r": "きょうふ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "与えた",
-       "l": "与える",
-       "g": "gave",
-       "r": "あたえた"
-      },
-      "。"
-     ],
-     "en": "\"Kyofu Shimbun\" is a story in which a newspaper said to shorten the reader's life each time it is read arrives at midnight. It was serialized in Weekly Shonen Champion, gained popularity amid the occult boom of the time and gave readers strong fear."
-    },
-    {
-     "tokens": [
-      "「",
-      {
-       "w": "うしろの百太郎",
-       "l": "うしろの百太郎",
-       "g": "Ushiro no Hyakutaro(title)",
-       "r": "うしろのひゃくたろう"
-      },
-      "」",
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "同じ",
-       "l": "同じ",
-       "g": "same",
-       "r": "おなじ"
-      },
-      {
-       "w": "ように",
-       "l": "ように",
-       "g": "likewise"
-      },
-      {
-       "w": "心霊現象",
-       "l": "心霊現象",
-       "g": "psychic phenomena",
-       "r": "しんれいげんしょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "扱った",
-       "l": "扱う",
-       "g": "dealt with",
-       "r": "あつかった"
-      },
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "work",
-       "r": "さくひん"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "知られる",
-       "l": "知る",
-       "g": "is known",
-       "r": "しられる"
-      },
-      "。",
-      {
-       "w": "つのだ",
-       "l": "つのだ",
-       "g": "Tsunoda(name)"
-      },
-      {
-       "w": "さん",
-       "l": "さん",
-       "g": "Mr./Ms."
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "1936年",
-       "l": "1936年",
-       "g": "1936",
-       "r": "せんきゅうひゃくさんじゅうろくねん"
-      },
-      {
-       "w": "生まれ",
-       "l": "生まれる",
-       "g": "born",
-       "r": "うまれ"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(is ... and: copula te-form)"
-      },
-      "、",
-      {
-       "w": "今年",
-       "l": "今年",
-       "g": "this year",
-       "r": "ことし"
-      },
-      {
-       "w": "7月",
-       "l": "7月",
-       "g": "July",
-       "r": "しちがつ"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(time: in)"
-      },
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "迎えて",
-       "l": "迎える",
-       "g": "reached",
-       "r": "むかえて"
-      },
-      {
-       "w": "いた",
-       "l": "いる",
-       "g": "had"
-      },
-      "。"
-     ],
-     "en": "\"Ushiro no Hyakutaro\" is likewise known as a work dealing with psychic phenomena. Mr. Tsunoda was born in 1936 and turned 90 in July this year."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "つのださんが知られていた分野はどれか。",
-     "q_en": "In which field was Mr. Tsunoda known?",
-     "options": [
-      "オカルト漫画",
-      "料理漫画",
-      "スポーツ漫画"
-     ],
-     "options_en": [
-      "occult manga",
-      "cooking manga",
-      "sports manga"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "「恐怖新聞」に出てくる新聞はどんな新聞か。",
-     "q_en": "What kind of newspaper appears in \"Kyofu Shimbun\"?",
-     "options": [
-      "未来の出来事だけが載る",
-      "毎日違う国から届く",
-      "読むたびに寿命が縮むとされる"
-     ],
-     "options_en": [
-      "one that prints only future events",
-      "one that arrives from a different country each day",
-      "one said to shorten life each time it is read"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "「恐怖新聞」が連載された雑誌はどれか。",
-     "q_en": "In which magazine was \"Kyofu Shimbun\" serialized?",
-     "options": [
-      "週刊少年ジャンプ",
-      "週刊少年チャンピオン",
-      "週刊少年マガジン"
-     ],
-     "options_en": [
-      "Weekly Shonen Jump",
-      "Weekly Shonen Champion",
-      "Weekly Shonen Magazine"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "つのださんは何年に生まれたか。",
-     "q_en": "In what year was Mr. Tsunoda born?",
-     "options": [
-      "1926年",
-      "1936年",
-      "1946年"
-     ],
-     "options_en": [
-      "1926",
-      "1936",
-      "1946"
-     ],
-     "answer": 1
-    }
-   ]
   }
- }
 }
