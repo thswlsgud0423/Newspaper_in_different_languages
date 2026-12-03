@@ -1,1917 +1,1920 @@
 {
- "id": "ja-kim-visits-china",
- "lang": "ja",
- "date": "2026-12-02",
- "topic": "world",
- "title_en": "North Korea's Kim visits China as state guest and confirms unity with Xi",
- "source": {
-  "name": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "キム",
-      "l": "キム",
-      "g": "Kim"
-     },
-     {
-      "w": "総書記",
-      "l": "総書記",
-      "g": "General Secretary",
-      "r": "そうしょき"
-     },
-     {
-      "w": "が",
-      "l": "が",
-      "g": "(subject marker)"
-     },
-     {
-      "w": "中国",
-      "l": "中国",
-      "g": "China",
-      "r": "ちゅうごく"
-     },
-     {
-      "w": "へ",
-      "l": "へ",
-      "g": "(direction marker)"
-     }
-    ],
-    "en": "General Secretary Kim goes to China"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "北朝鮮",
-       "l": "北朝鮮",
-       "g": "North Korea",
-       "r": "きたちょうせん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "キム",
-       "l": "キム",
-       "g": "Kim"
-      },
-      {
-       "w": "総書記",
-       "l": "総書記",
-       "g": "General Secretary",
-       "r": "そうしょき"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "中国",
-       "l": "中国",
-       "g": "China",
-       "r": "ちゅうごく"
-      },
-      {
-       "w": "へ",
-       "l": "へ",
-       "g": "(direction marker)"
-      },
-      {
-       "w": "行きました",
-       "l": "行く",
-       "g": "went",
-       "r": "いきました"
-      },
-      "。",
-      {
-       "w": "国賓",
-       "l": "国賓",
-       "g": "state guest",
-       "r": "こくひん"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      "。",
-      {
-       "w": "北京",
-       "l": "北京",
-       "g": "Beijing",
-       "r": "ぺきん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "2日間",
-       "l": "2日間",
-       "g": "for two days",
-       "r": "ふつかかん"
-      },
-      {
-       "w": "いました",
-       "l": "いる",
-       "g": "stayed"
-      },
-      "。"
-     ],
-     "en": "North Korea's General Secretary Kim went to China as a state guest. He stayed in Beijing for two days."
-    },
-    {
-     "tokens": [
-      {
-       "w": "12月1日",
-       "l": "12月1日",
-       "g": "December 1",
-       "r": "じゅうにがつついたち"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "習近平",
-       "l": "習近平",
-       "g": "Xi Jinping",
-       "r": "しゅうきんぺい"
-      },
-      {
-       "w": "主席",
-       "l": "主席",
-       "g": "president",
-       "r": "しゅせき"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "会談",
-       "l": "会談",
-       "g": "talks",
-       "r": "かいだん"
-      },
-      {
-       "w": "しました",
-       "l": "する",
-       "g": "held"
-      },
-      "。",
-      {
-       "w": "二人",
-       "l": "二人",
-       "g": "the two",
-       "r": "ふたり"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "結束",
-       "l": "結束",
-       "g": "unity",
-       "r": "けっそく"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "確認",
-       "l": "確認",
-       "g": "confirmation",
-       "r": "かくにん"
-      },
-      {
-       "w": "しました",
-       "l": "する",
-       "g": "did"
-      },
-      "。"
-     ],
-     "en": "On December 1 he held talks with President Xi Jinping. The two confirmed their unity."
-    },
-    {
-     "tokens": [
-      {
-       "w": "12月2日",
-       "l": "12月2日",
-       "g": "December 2",
-       "r": "じゅうにがつふつか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "午後",
-       "l": "午後",
-       "g": "afternoon",
-       "r": "ごご"
-      },
-      "、",
-      {
-       "w": "天津",
-       "l": "天津",
-       "g": "Tianjin",
-       "r": "てんしん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "行きました",
-       "l": "行く",
-       "g": "went",
-       "r": "いきました"
-      },
-      "。",
-      {
-       "w": "その後",
-       "l": "その後",
-       "g": "after that",
-       "r": "そのあと"
-      },
-      "、",
-      {
-       "w": "国",
-       "l": "国",
-       "g": "country",
-       "r": "くに"
-      },
-      {
-       "w": "へ",
-       "l": "へ",
-       "g": "(direction marker)"
-      },
-      {
-       "w": "帰った",
-       "l": "帰る",
-       "g": "returned",
-       "r": "かえった"
-      },
-      {
-       "w": "かもしれません",
-       "l": "かもしれない",
-       "g": "may have"
-      },
-      "。"
-     ],
-     "en": "On the afternoon of December 2 he also went to Tianjin. After that, he may have returned home."
-    },
-    {
-     "tokens": [
-      {
-       "w": "アメリカ",
-       "l": "アメリカ",
-       "g": "the United States"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "首脳会談",
-       "l": "首脳会談",
-       "g": "summit",
-       "r": "しゅのうかいだん"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "ある",
-       "l": "ある",
-       "g": "take place"
-      },
-      {
-       "w": "のでしょうか",
-       "l": "のだろうか",
-       "g": "I wonder if"
-      },
-      "。",
-      {
-       "w": "専門家",
-       "l": "専門家",
-       "g": "experts",
-       "r": "せんもんか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "聞いた",
-       "l": "聞く",
-       "g": "asked",
-       "r": "きいた"
-      },
-      {
-       "w": "ニュース",
-       "l": "ニュース",
-       "g": "news"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "あります",
-       "l": "ある",
-       "g": "there is"
-      },
-      "。"
-     ],
-     "en": "Will there be a summit with the United States? There is also news in which experts were asked."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "キム総書記はどこへ行きましたか。",
-     "q_en": "Where did General Secretary Kim go?",
-     "options": [
-      "ロシア",
-      "中国",
-      "日本"
-     ],
-     "options_en": [
-      "Russia",
-      "China",
-      "Japan"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "習主席と会談したのはいつですか。",
-     "q_en": "When did he hold talks with President Xi?",
-     "options": [
-      "12月1日",
-      "12月2日",
-      "11月30日"
-     ],
-     "options_en": [
-      "December 1",
-      "December 2",
-      "November 30"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "12月2日の午後、どこに行きましたか。",
-     "q_en": "Where did he go on the afternoon of December 2?",
-     "options": [
-      "北京",
-      "上海",
-      "天津"
-     ],
-     "options_en": [
-      "Beijing",
-      "Shanghai",
-      "Tianjin"
-     ],
-     "answer": 2
-    }
-   ]
+  "id": "ja-kim-visits-china",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "world",
+  "title_en": "North Korea's Kim visits China as state guest and confirms unity with Xi",
+  "source": {
+    "name": "NHK",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85373"
   },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "キム",
-      "l": "キム",
-      "g": "Kim"
-     },
-     {
-      "w": "総書記",
-      "l": "総書記",
-      "g": "General Secretary",
-      "r": "そうしょき"
-     },
-     {
-      "w": "が",
-      "l": "が",
-      "g": "(subject marker)"
-     },
-     {
-      "w": "国賓",
-      "l": "国賓",
-      "g": "state guest",
-      "r": "こくひん"
-     },
-     {
-      "w": "として",
-      "l": "として",
-      "g": "as"
-     },
-     {
-      "w": "訪中",
-      "l": "訪中",
-      "g": "visit to China",
-      "r": "ほうちゅう"
-     },
-     "、",
-     {
-      "w": "習主席",
-      "l": "習主席",
-      "g": "President Xi",
-      "r": "しゅうしゅせき"
-     },
-     {
-      "w": "と",
-      "l": "と",
-      "g": "(and/with)"
-     },
-     {
-      "w": "会談",
-      "l": "会談",
-      "g": "talks",
-      "r": "かいだん"
-     }
-    ],
-    "en": "Kim visits China as state guest and holds talks with Xi"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "北朝鮮",
-       "l": "北朝鮮",
-       "g": "North Korea",
-       "r": "きたちょうせん"
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "キム",
+            "l": "キム",
+            "g": "Kim"
+          },
+          {
+            "w": "総書記",
+            "l": "総書記",
+            "g": "General Secretary",
+            "r": "そうしょき"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "中国",
+            "l": "中国",
+            "g": "China",
+            "r": "ちゅうごく"
+          },
+          {
+            "w": "へ",
+            "l": "へ",
+            "g": "to (destination)"
+          }
+        ],
+        "en": "General Secretary Kim goes to China"
       },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "キム",
-       "l": "キム",
-       "g": "Kim"
-      },
-      {
-       "w": "総書記",
-       "l": "総書記",
-       "g": "General Secretary",
-       "r": "そうしょき"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      "、",
-      {
-       "w": "国賓",
-       "l": "国賓",
-       "g": "state guest",
-       "r": "こくひん"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "中国",
-       "l": "中国",
-       "g": "China",
-       "r": "ちゅうごく"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "訪れました",
-       "l": "訪れる",
-       "g": "visited",
-       "r": "おとずれました"
-      },
-      "。",
-      {
-       "w": "北京",
-       "l": "北京",
-       "g": "Beijing",
-       "r": "ぺきん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "12月2日",
-       "l": "12月2日",
-       "g": "December 2",
-       "r": "じゅうにがつふつか"
-      },
-      {
-       "w": "まで",
-       "l": "まで",
-       "g": "(until)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "2日間",
-       "l": "2日間",
-       "g": "two days",
-       "r": "ふつかかん"
-      },
-      "、",
-      {
-       "w": "滞在しました",
-       "l": "滞在する",
-       "g": "stayed",
-       "r": "たいざいしました"
-      },
-      "。"
-     ],
-     "en": "North Korea's General Secretary Kim visited China as a state guest. He stayed in Beijing for the two days up to December 2."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "北朝鮮",
+              "l": "北朝鮮",
+              "g": "North Korea",
+              "r": "きたちょうせん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "キム",
+              "l": "キム",
+              "g": "Kim"
+            },
+            {
+              "w": "総書記",
+              "l": "総書記",
+              "g": "General Secretary",
+              "r": "そうしょき"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "国賓",
+              "l": "国賓",
+              "g": "state guest",
+              "r": "こくひん"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "中国",
+              "l": "中国",
+              "g": "China",
+              "r": "ちゅうごく"
+            },
+            {
+              "w": "へ",
+              "l": "へ",
+              "g": "to (destination)"
+            },
+            {
+              "w": "行きました",
+              "l": "行く",
+              "g": "went",
+              "r": "いきました"
+            },
+            "。",
+            {
+              "w": "北京",
+              "l": "北京",
+              "g": "Beijing",
+              "r": "ぺきん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "in (location)"
+            },
+            {
+              "w": "2日間",
+              "l": "2日間",
+              "g": "for two days",
+              "r": "ふつかかん"
+            },
+            {
+              "w": "いました",
+              "l": "いる",
+              "g": "stayed"
+            },
+            "。"
+          ],
+          "en": "North Korea's General Secretary Kim went to China as a state guest. He stayed in Beijing for two days."
+        },
+        {
+          "tokens": [
+            {
+              "w": "12月1日",
+              "l": "12月1日",
+              "g": "December 1",
+              "r": "じゅうにがつついたち"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "on (date)"
+            },
+            {
+              "w": "習近平",
+              "l": "習近平",
+              "g": "Xi Jinping",
+              "r": "しゅうきんぺい"
+            },
+            {
+              "w": "主席",
+              "l": "主席",
+              "g": "president",
+              "r": "しゅせき"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "会談",
+              "l": "会談",
+              "g": "talks",
+              "r": "かいだん"
+            },
+            {
+              "w": "しました",
+              "l": "する",
+              "g": "held"
+            },
+            "。",
+            {
+              "w": "二人",
+              "l": "二人",
+              "g": "the two",
+              "r": "ふたり"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "結束",
+              "l": "結束",
+              "g": "unity",
+              "r": "けっそく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "確認",
+              "l": "確認",
+              "g": "confirmed (noun + する)",
+              "r": "かくにん"
+            },
+            {
+              "w": "しました",
+              "l": "する",
+              "g": "did → confirmed"
+            },
+            "。"
+          ],
+          "en": "On December 1 he held talks with President Xi Jinping. The two confirmed their unity."
+        },
+        {
+          "tokens": [
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "午後",
+              "l": "午後",
+              "g": "afternoon",
+              "r": "ごご"
+            },
+            "、",
+            {
+              "w": "天津",
+              "l": "天津",
+              "g": "Tianjin",
+              "r": "てんしん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "to (destination)"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "行きました",
+              "l": "行く",
+              "g": "went",
+              "r": "いきました"
+            },
+            "。",
+            {
+              "w": "その後",
+              "l": "その後",
+              "g": "after that",
+              "r": "そのあと"
+            },
+            "、",
+            {
+              "w": "国",
+              "l": "国",
+              "g": "his own country",
+              "r": "くに"
+            },
+            {
+              "w": "へ",
+              "l": "へ",
+              "g": "to (home)"
+            },
+            {
+              "w": "帰った",
+              "l": "帰る",
+              "g": "returned",
+              "r": "かえった"
+            },
+            {
+              "w": "かもしれません",
+              "l": "かもしれない",
+              "g": "may have"
+            },
+            "。"
+          ],
+          "en": "On the afternoon of December 2 he also went to Tianjin. After that, he may have returned home."
+        },
+        {
+          "tokens": [
+            {
+              "w": "アメリカ",
+              "l": "アメリカ",
+              "g": "the United States"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(links 'US' to 'summit')"
+            },
+            {
+              "w": "首脳会談",
+              "l": "首脳会談",
+              "g": "summit",
+              "r": "しゅのうかいだん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "ある",
+              "l": "ある",
+              "g": "be held / take place"
+            },
+            {
+              "w": "のでしょうか",
+              "l": "のだろうか",
+              "g": "I wonder if there will be"
+            },
+            "。",
+            {
+              "w": "専門家",
+              "l": "専門家",
+              "g": "experts",
+              "r": "せんもんか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(asked) of"
+            },
+            {
+              "w": "聞いた",
+              "l": "聞く",
+              "g": "asked",
+              "r": "きいた"
+            },
+            {
+              "w": "ニュース",
+              "l": "ニュース",
+              "g": "news"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "あります",
+              "l": "ある",
+              "g": "there is"
+            },
+            "。"
+          ],
+          "en": "Will there be a summit with the United States? There is also news in which experts were asked."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "キム総書記はどこへ行きましたか。",
+          "q_en": "Where did General Secretary Kim go?",
+          "options": [
+            "ロシア",
+            "中国",
+            "日本"
+          ],
+          "options_en": [
+            "Russia",
+            "China",
+            "Japan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "習主席と会談したのはいつですか。",
+          "q_en": "When did he hold talks with President Xi?",
+          "options": [
+            "12月1日",
+            "12月2日",
+            "11月30日"
+          ],
+          "options_en": [
+            "December 1",
+            "December 2",
+            "November 30"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "12月2日の午後、どこに行きましたか。",
+          "q_en": "Where did he go on the afternoon of December 2?",
+          "options": [
+            "北京",
+            "上海",
+            "天津"
+          ],
+          "options_en": [
+            "Beijing",
+            "Shanghai",
+            "Tianjin"
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "tokens": [
-      {
-       "w": "12月1日",
-       "l": "12月1日",
-       "g": "December 1",
-       "r": "じゅうにがつついたち"
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "キム",
+            "l": "キム",
+            "g": "Kim"
+          },
+          {
+            "w": "総書記",
+            "l": "総書記",
+            "g": "General Secretary",
+            "r": "そうしょき"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "国賓",
+            "l": "国賓",
+            "g": "state guest",
+            "r": "こくひん"
+          },
+          {
+            "w": "として",
+            "l": "として",
+            "g": "as"
+          },
+          {
+            "w": "訪中",
+            "l": "訪中",
+            "g": "visit to China",
+            "r": "ほうちゅう"
+          },
+          "、",
+          {
+            "w": "習主席",
+            "l": "習主席",
+            "g": "President Xi",
+            "r": "しゅうしゅせき"
+          },
+          {
+            "w": "と",
+            "l": "と",
+            "g": "with"
+          },
+          {
+            "w": "会談",
+            "l": "会談",
+            "g": "talks",
+            "r": "かいだん"
+          }
+        ],
+        "en": "Kim visits China as state guest and holds talks with Xi"
       },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "習近平",
-       "l": "習近平",
-       "g": "Xi Jinping",
-       "r": "しゅうきんぺい"
-      },
-      {
-       "w": "国家主席",
-       "l": "国家主席",
-       "g": "president",
-       "r": "こっかしゅせき"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "首脳会談",
-       "l": "首脳会談",
-       "g": "summit talks",
-       "r": "しゅのうかいだん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "行い",
-       "l": "行う",
-       "g": "held",
-       "r": "おこない"
-      },
-      "、",
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "意見",
-       "l": "意見",
-       "g": "opinions",
-       "r": "いけん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "交わしました",
-       "l": "交わす",
-       "g": "exchanged",
-       "r": "かわしました"
-      },
-      "。",
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "習主席",
-       "l": "習主席",
-       "g": "President Xi",
-       "r": "しゅうしゅせき"
-      },
-      {
-       "w": "から",
-       "l": "から",
-       "g": "(from)"
-      },
-      {
-       "w": "手厚い",
-       "l": "手厚い",
-       "g": "generous",
-       "r": "てあつい"
-      },
-      {
-       "w": "もてなし",
-       "l": "もてなし",
-       "g": "hospitality"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "受け",
-       "l": "受ける",
-       "g": "received",
-       "r": "うけ"
-      },
-      "、",
-      {
-       "w": "両国",
-       "l": "両国",
-       "g": "both countries",
-       "r": "りょうこく"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "結束",
-       "l": "結束",
-       "g": "unity",
-       "r": "けっそく"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "確認した",
-       "l": "確認する",
-       "g": "confirmed",
-       "r": "かくにんした"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "伝えて",
-       "l": "伝える",
-       "g": "reports",
-       "r": "つたえて"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "is (doing)"
-      },
-      "。"
-     ],
-     "en": "On December 1 he held a summit with President Xi Jinping, and they exchanged views again on the 2nd. NHK reports that he received generous hospitality from Xi and the two countries confirmed their unity."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "北朝鮮",
+              "l": "北朝鮮",
+              "g": "North Korea",
+              "r": "きたちょうせん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "キム",
+              "l": "キム",
+              "g": "Kim"
+            },
+            {
+              "w": "総書記",
+              "l": "総書記",
+              "g": "General Secretary",
+              "r": "そうしょき"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "国賓",
+              "l": "国賓",
+              "g": "state guest",
+              "r": "こくひん"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "中国",
+              "l": "中国",
+              "g": "China",
+              "r": "ちゅうごく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "訪れました",
+              "l": "訪れる",
+              "g": "visited",
+              "r": "おとずれました"
+            },
+            "。",
+            {
+              "w": "北京",
+              "l": "北京",
+              "g": "Beijing",
+              "r": "ぺきん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "in (location)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            {
+              "w": "まで",
+              "l": "まで",
+              "g": "(until)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "2日間",
+              "l": "2日間",
+              "g": "two days",
+              "r": "ふつかかん"
+            },
+            "、",
+            {
+              "w": "滞在しました",
+              "l": "滞在する",
+              "g": "stayed",
+              "r": "たいざいしました"
+            },
+            "。"
+          ],
+          "en": "North Korea's General Secretary Kim visited China as a state guest. He stayed in Beijing for the two days up to December 2."
+        },
+        {
+          "tokens": [
+            {
+              "w": "12月1日",
+              "l": "12月1日",
+              "g": "December 1",
+              "r": "じゅうにがつついたち"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "on (date)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "習近平",
+              "l": "習近平",
+              "g": "Xi Jinping",
+              "r": "しゅうきんぺい"
+            },
+            {
+              "w": "国家主席",
+              "l": "国家主席",
+              "g": "president",
+              "r": "こっかしゅせき"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "首脳会談",
+              "l": "首脳会談",
+              "g": "summit talks",
+              "r": "しゅのうかいだん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "行い",
+              "l": "行う",
+              "g": "held",
+              "r": "おこない"
+            },
+            "、",
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "on (the 2nd)"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "意見",
+              "l": "意見",
+              "g": "opinions",
+              "r": "いけん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "交わしました",
+              "l": "交わす",
+              "g": "exchanged",
+              "r": "かわしました"
+            },
+            "。",
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "習主席",
+              "l": "習主席",
+              "g": "President Xi",
+              "r": "しゅうしゅせき"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "手厚い",
+              "l": "手厚い",
+              "g": "generous",
+              "r": "てあつい"
+            },
+            {
+              "w": "もてなし",
+              "l": "もてなし",
+              "g": "hospitality"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "受け",
+              "l": "受ける",
+              "g": "received",
+              "r": "うけ"
+            },
+            "、",
+            {
+              "w": "両国",
+              "l": "両国",
+              "g": "both countries",
+              "r": "りょうこく"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "結束",
+              "l": "結束",
+              "g": "unity",
+              "r": "けっそく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "確認した",
+              "l": "確認する",
+              "g": "confirmed",
+              "r": "かくにんした"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker: that…)"
+            },
+            {
+              "w": "伝えて",
+              "l": "伝える",
+              "g": "reports",
+              "r": "つたえて"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "is (reporting)"
+            },
+            "。"
+          ],
+          "en": "On December 1 he held a summit with President Xi Jinping, and they exchanged views again on the 2nd. NHK reports that he received generous hospitality from Xi and the two countries confirmed their unity."
+        },
+        {
+          "tokens": [
+            {
+              "w": "キム",
+              "l": "キム",
+              "g": "Kim"
+            },
+            {
+              "w": "総書記",
+              "l": "総書記",
+              "g": "General Secretary",
+              "r": "そうしょき"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "午後",
+              "l": "午後",
+              "g": "afternoon",
+              "r": "ごご"
+            },
+            "、",
+            {
+              "w": "直轄市",
+              "l": "直轄市",
+              "g": "centrally administered city",
+              "r": "ちょっかつし"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "天津",
+              "l": "天津",
+              "g": "Tianjin",
+              "r": "てんしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "視察しました",
+              "l": "視察する",
+              "g": "inspected",
+              "r": "しさつしました"
+            },
+            "。",
+            {
+              "w": "その後",
+              "l": "その後",
+              "g": "after that",
+              "r": "そのあと"
+            },
+            "、",
+            {
+              "w": "帰国",
+              "l": "帰国",
+              "g": "return home",
+              "r": "きこく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "途",
+              "l": "途",
+              "g": "way",
+              "r": "と"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(帰国の途につく: set out for home)"
+            },
+            {
+              "w": "ついた",
+              "l": "つく",
+              "g": "set out"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker)"
+            },
+            {
+              "w": "みられて",
+              "l": "見る",
+              "g": "is thought"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。"
+          ],
+          "en": "On the afternoon of the 2nd, he toured Tianjin, a centrally administered city. He is thought to have then set out for home."
+        },
+        {
+          "tokens": [
+            {
+              "w": "今回",
+              "l": "今回",
+              "g": "this time",
+              "r": "こんかい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "訪問",
+              "l": "訪問",
+              "g": "visit",
+              "r": "ほうもん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "受けて",
+              "l": "受ける",
+              "g": "in response to / following",
+              "r": "うけて"
+            },
+            "、",
+            {
+              "w": "米朝",
+              "l": "米朝",
+              "g": "US-North Korea",
+              "r": "べいちょう"
+            },
+            {
+              "w": "首脳会談",
+              "l": "首脳会談",
+              "g": "summit",
+              "r": "しゅのうかいだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "開かれる",
+              "l": "開く",
+              "g": "be held",
+              "r": "ひらかれる"
+            },
+            {
+              "w": "可能性",
+              "l": "可能性",
+              "g": "possibility",
+              "r": "かのうせい"
+            },
+            {
+              "w": "について",
+              "l": "について",
+              "g": "regarding"
+            },
+            "、",
+            {
+              "w": "専門家",
+              "l": "専門家",
+              "g": "experts",
+              "r": "せんもんか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(asking) experts"
+            },
+            {
+              "w": "聞く",
+              "l": "聞く",
+              "g": "ask",
+              "r": "きく"
+            },
+            {
+              "w": "ニュース",
+              "l": "ニュース",
+              "g": "news"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "出て",
+              "l": "出る",
+              "g": "come out",
+              "r": "でて"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "(are)"
+            },
+            "。"
+          ],
+          "en": "Following this visit, there is also news asking experts about the possibility of a US-North Korea summit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "キム総書記は、どのような立場で中国を訪れましたか。",
+          "q_en": "In what capacity did Kim visit China?",
+          "options": [
+            "国賓",
+            "観光客",
+            "国連の代表"
+          ],
+          "options_en": [
+            "State guest",
+            "Tourist",
+            "UN representative"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "キム総書記が北京に滞在したのは、どのくらいの期間ですか。",
+          "q_en": "How long did Kim stay in Beijing?",
+          "options": [
+            "1日間",
+            "2日間",
+            "1週間"
+          ],
+          "options_en": [
+            "One day",
+            "Two days",
+            "One week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "2日の午後、キム総書記は何をしましたか。",
+          "q_en": "What did Kim do on the afternoon of the 2nd?",
+          "options": [
+            "北京で記者会見をした",
+            "日本を訪問した",
+            "天津を視察した"
+          ],
+          "options_en": [
+            "Held a press conference in Beijing",
+            "Visited Japan",
+            "Toured Tianjin"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "NHKによると、両国は何を確認しましたか。",
+          "q_en": "According to NHK, what did the two countries confirm?",
+          "options": [
+            "結束",
+            "新しい貿易協定",
+            "首脳会談の中止"
+          ],
+          "options_en": [
+            "Their unity",
+            "A new trade agreement",
+            "Cancellation of the summit"
+          ],
+          "answer": 0
+        }
+      ]
     },
-    {
-     "tokens": [
-      {
-       "w": "キム",
-       "l": "キム",
-       "g": "Kim"
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "金総書記",
+            "l": "金総書記",
+            "g": "General Secretary Kim",
+            "r": "きむそうしょき"
+          },
+          {
+            "w": "が",
+            "l": "が",
+            "g": "(subject marker)"
+          },
+          {
+            "w": "国賓",
+            "l": "国賓",
+            "g": "state guest",
+            "r": "こくひん"
+          },
+          {
+            "w": "として",
+            "l": "として",
+            "g": "as"
+          },
+          {
+            "w": "訪中",
+            "l": "訪中",
+            "g": "visit to China",
+            "r": "ほうちゅう"
+          },
+          "、",
+          {
+            "w": "習主席",
+            "l": "習主席",
+            "g": "President Xi",
+            "r": "しゅうしゅせき"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive)"
+          },
+          {
+            "w": "厚遇",
+            "l": "厚遇",
+            "g": "warm treatment",
+            "r": "こうぐう"
+          },
+          {
+            "w": "受け",
+            "l": "受ける",
+            "g": "receiving",
+            "r": "うけ"
+          },
+          {
+            "w": "結束",
+            "l": "結束",
+            "g": "unity",
+            "r": "けっそく"
+          },
+          {
+            "w": "確認",
+            "l": "確認",
+            "g": "confirmation",
+            "r": "かくにん"
+          }
+        ],
+        "en": "Kim visits China as state guest, receives warm welcome from Xi, confirms unity"
       },
-      {
-       "w": "総書記",
-       "l": "総書記",
-       "g": "General Secretary",
-       "r": "そうしょき"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "午後",
-       "l": "午後",
-       "g": "afternoon",
-       "r": "ごご"
-      },
-      "、",
-      {
-       "w": "直轄市",
-       "l": "直轄市",
-       "g": "centrally administered city",
-       "r": "ちょっかつし"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "天津",
-       "l": "天津",
-       "g": "Tianjin",
-       "r": "てんしん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "視察しました",
-       "l": "視察する",
-       "g": "inspected",
-       "r": "しさつしました"
-      },
-      "。",
-      {
-       "w": "その後",
-       "l": "その後",
-       "g": "after that",
-       "r": "そのあと"
-      },
-      "、",
-      {
-       "w": "帰国",
-       "l": "帰国",
-       "g": "return home",
-       "r": "きこく"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "途",
-       "l": "途",
-       "g": "way",
-       "r": "と"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "ついた",
-       "l": "つく",
-       "g": "set out"
-      },
-      {
-       "w": "とみられて",
-       "l": "みる",
-       "g": "is thought"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。"
-     ],
-     "en": "On the afternoon of the 2nd, he toured Tianjin, a centrally administered city. He is thought to have then set out for home."
-    },
-    {
-     "tokens": [
-      {
-       "w": "今回",
-       "l": "今回",
-       "g": "this time",
-       "r": "こんかい"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "訪問",
-       "l": "訪問",
-       "g": "visit",
-       "r": "ほうもん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "受けて",
-       "l": "受ける",
-       "g": "following",
-       "r": "うけて"
-      },
-      "、",
-      {
-       "w": "米朝",
-       "l": "米朝",
-       "g": "US-North Korea",
-       "r": "べいちょう"
-      },
-      {
-       "w": "首脳会談",
-       "l": "首脳会談",
-       "g": "summit",
-       "r": "しゅのうかいだん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "開かれる",
-       "l": "開く",
-       "g": "be held",
-       "r": "ひらかれる"
-      },
-      {
-       "w": "可能性",
-       "l": "可能性",
-       "g": "possibility",
-       "r": "かのうせい"
-      },
-      {
-       "w": "について",
-       "l": "について",
-       "g": "regarding"
-      },
-      "、",
-      {
-       "w": "専門家",
-       "l": "専門家",
-       "g": "experts",
-       "r": "せんもんか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "聞く",
-       "l": "聞く",
-       "g": "ask",
-       "r": "きく"
-      },
-      {
-       "w": "ニュース",
-       "l": "ニュース",
-       "g": "news"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "出て",
-       "l": "出る",
-       "g": "appear",
-       "r": "でて"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "(are)"
-      },
-      "。"
-     ],
-     "en": "Following this visit, there is also news asking experts about the possibility of a US-North Korea summit."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "北朝鮮",
+              "l": "北朝鮮",
+              "g": "North Korea",
+              "r": "きたちょうせん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "金正恩",
+              "l": "金正恩",
+              "g": "Kim Jong Un",
+              "r": "きむじょんうん"
+            },
+            {
+              "w": "総書記",
+              "l": "総書記",
+              "g": "General Secretary",
+              "r": "そうしょき"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            "、",
+            {
+              "w": "国賓",
+              "l": "国賓",
+              "g": "state guest",
+              "r": "こくひん"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "中国",
+              "l": "中国",
+              "g": "China",
+              "r": "ちゅうごく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "訪問した",
+              "l": "訪問する",
+              "g": "visited",
+              "r": "ほうもんした"
+            },
+            "。",
+            {
+              "w": "北京",
+              "l": "北京",
+              "g": "Beijing",
+              "r": "ぺきん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "in (location)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            {
+              "w": "まで",
+              "l": "まで",
+              "g": "(until)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "2日間",
+              "l": "2日間",
+              "g": "two days",
+              "r": "ふつかかん"
+            },
+            {
+              "w": "滞在し",
+              "l": "滞在する",
+              "g": "stayed",
+              "r": "たいざいし"
+            },
+            "、",
+            {
+              "w": "習近平",
+              "l": "習近平",
+              "g": "Xi Jinping",
+              "r": "しゅうきんぺい"
+            },
+            {
+              "w": "国家主席",
+              "l": "国家主席",
+              "g": "president",
+              "r": "こっかしゅせき"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(X と の 間: between … and)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "間",
+              "l": "間",
+              "g": "between",
+              "r": "あいだ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(in the space between)"
+            },
+            {
+              "w": "首脳会談",
+              "l": "首脳会談",
+              "g": "summit talks",
+              "r": "しゅのうかいだん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "行った",
+              "l": "行う",
+              "g": "held",
+              "r": "おこなった"
+            },
+            "。"
+          ],
+          "en": "North Korea's General Secretary Kim Jong Un visited China as a state guest. He stayed in Beijing for two days through December 2 and held summit talks with President Xi Jinping."
+        },
+        {
+          "tokens": [
+            {
+              "w": "会談",
+              "l": "会談",
+              "g": "talks",
+              "r": "かいだん"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "12月1日",
+              "l": "12月1日",
+              "g": "December 1",
+              "r": "じゅうにがつついたち"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "on (date)"
+            },
+            {
+              "w": "開かれ",
+              "l": "開く",
+              "g": "was held",
+              "r": "ひらかれ"
+            },
+            "、",
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "on (the 2nd)"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "両首脳",
+              "l": "両首脳",
+              "g": "both leaders",
+              "r": "りょうしゅのう"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "意見",
+              "l": "意見",
+              "g": "opinions",
+              "r": "いけん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "交わした",
+              "l": "交わす",
+              "g": "exchanged",
+              "r": "かわした"
+            },
+            "。",
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "によると",
+              "l": "によると",
+              "g": "according to",
+              "n": "によると"
+            },
+            "、",
+            {
+              "w": "金総書記",
+              "l": "金総書記",
+              "g": "General Secretary Kim",
+              "r": "きむそうしょき"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "習主席",
+              "l": "習主席",
+              "g": "President Xi",
+              "r": "しゅうしゅせき"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "手厚い",
+              "l": "手厚い",
+              "g": "generous",
+              "r": "てあつい"
+            },
+            {
+              "w": "歓迎",
+              "l": "歓迎",
+              "g": "welcome",
+              "r": "かんげい"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "受け",
+              "l": "受ける",
+              "g": "received",
+              "r": "うけ"
+            },
+            "、",
+            {
+              "w": "両国",
+              "l": "両国",
+              "g": "both countries",
+              "r": "りょうこく"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "結束",
+              "l": "結束",
+              "g": "unity",
+              "r": "けっそく"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "確認した",
+              "l": "確認する",
+              "g": "confirmed",
+              "r": "かくにんした"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker)"
+            },
+            {
+              "w": "いう",
+              "l": "いう",
+              "g": "(they) say / reportedly",
+              "n": "いう"
+            },
+            "。"
+          ],
+          "en": "The talks took place on December 1, and the two leaders exchanged views again on the 2nd. According to NHK, Kim received a generous welcome from Xi and the two countries confirmed their unity."
+        },
+        {
+          "tokens": [
+            {
+              "w": "金総書記",
+              "l": "金総書記",
+              "g": "General Secretary Kim",
+              "r": "きむそうしょき"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "午後",
+              "l": "午後",
+              "g": "afternoon",
+              "r": "ごご"
+            },
+            "、",
+            {
+              "w": "直轄市",
+              "l": "直轄市",
+              "g": "centrally administered city",
+              "r": "ちょっかつし"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "天津",
+              "l": "天津",
+              "g": "Tianjin",
+              "r": "てんしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "視察し",
+              "l": "視察する",
+              "g": "inspected",
+              "r": "しさつし"
+            },
+            "、",
+            {
+              "w": "その後",
+              "l": "その後",
+              "g": "after that",
+              "r": "そのあと"
+            },
+            "、",
+            {
+              "w": "帰国",
+              "l": "帰国",
+              "g": "return home",
+              "r": "きこく"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "途",
+              "l": "途",
+              "g": "way",
+              "r": "と"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(帰国の途につく: set out for home)"
+            },
+            {
+              "w": "ついた",
+              "l": "つく",
+              "g": "set out"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker)"
+            },
+            {
+              "w": "みられる",
+              "l": "見る",
+              "g": "is thought"
+            },
+            "。"
+          ],
+          "en": "On the afternoon of the 2nd, Kim toured Tianjin, a centrally administered city, and is believed to have then set off for home."
+        },
+        {
+          "tokens": [
+            {
+              "w": "北朝鮮",
+              "l": "北朝鮮",
+              "g": "North Korea",
+              "r": "きたちょうせん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(めぐっては: concerning)"
+            },
+            {
+              "w": "めぐって",
+              "l": "めぐって",
+              "g": "concerning",
+              "n": "めぐる"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(contrast: as for)"
+            },
+            "、",
+            {
+              "w": "ロシア",
+              "l": "ロシア",
+              "g": "Russia"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "軍事",
+              "l": "軍事",
+              "g": "military",
+              "r": "ぐんじ"
+            },
+            {
+              "w": "協力",
+              "l": "協力",
+              "g": "cooperation",
+              "r": "きょうりょく"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "注目",
+              "l": "注目",
+              "g": "attention",
+              "r": "ちゅうもく"
+            },
+            {
+              "w": "されて",
+              "l": "する",
+              "g": "is (being) given"
+            },
+            {
+              "w": "いる",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。",
+            {
+              "w": "ロシア側",
+              "l": "ロシア側",
+              "g": "Russian side",
+              "r": "ろしあがわ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "3日",
+              "l": "3日",
+              "g": "the 3rd",
+              "r": "みっか"
+            },
+            "、",
+            {
+              "w": "北朝鮮",
+              "l": "北朝鮮",
+              "g": "North Korea",
+              "r": "きたちょうせん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "軍事",
+              "l": "軍事",
+              "g": "military",
+              "r": "ぐんじ"
+            },
+            {
+              "w": "支援",
+              "l": "支援",
+              "g": "support",
+              "r": "しえん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "一時",
+              "l": "一時",
+              "g": "temporarily",
+              "r": "いちじ"
+            },
+            {
+              "w": "停止した",
+              "l": "停止する",
+              "g": "suspended",
+              "r": "ていしした"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote: that…)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(links the clause to 情報)"
+            },
+            {
+              "w": "情報",
+              "l": "情報",
+              "g": "information",
+              "r": "じょうほう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            "「",
+            {
+              "w": "でっちあげ",
+              "l": "でっちあげ",
+              "g": "fabrication"
+            },
+            "」",
+            {
+              "w": "だ",
+              "l": "だ",
+              "g": "is"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "(declaring it to be)"
+            },
+            {
+              "w": "否定した",
+              "l": "否定する",
+              "g": "denied",
+              "r": "ひていした"
+            },
+            "。"
+          ],
+          "en": "Russia-North Korea military cooperation is also drawing attention. On the 3rd, the Russian side denied information that North Korea had temporarily suspended military support, calling it a fabrication."
+        },
+        {
+          "tokens": [
+            {
+              "w": "今回",
+              "l": "今回",
+              "g": "this time",
+              "r": "こんかい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "訪中",
+              "l": "訪中",
+              "g": "China visit",
+              "r": "ほうちゅう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "受け",
+              "l": "受ける",
+              "g": "following",
+              "r": "うけ"
+            },
+            "、",
+            {
+              "w": "米朝",
+              "l": "米朝",
+              "g": "US-North Korea",
+              "r": "べいちょう"
+            },
+            {
+              "w": "首脳会談",
+              "l": "首脳会談",
+              "g": "summit",
+              "r": "しゅのうかいだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "実現する",
+              "l": "実現する",
+              "r": "じつげんする",
+              "g": "materialize"
+            },
+            {
+              "w": "可能性",
+              "l": "可能性",
+              "g": "possibility",
+              "r": "かのうせい"
+            },
+            {
+              "w": "について",
+              "l": "について",
+              "g": "regarding"
+            },
+            "、",
+            {
+              "w": "専門家",
+              "l": "専門家",
+              "g": "experts",
+              "r": "せんもんか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "見方",
+              "l": "見方",
+              "g": "views",
+              "r": "みかた"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "伝える",
+              "l": "伝える",
+              "g": "convey",
+              "r": "つたえる"
+            },
+            {
+              "w": "報道",
+              "l": "報道",
+              "g": "reports",
+              "r": "ほうどう"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "出て",
+              "l": "出る",
+              "g": "appear",
+              "r": "でて"
+            },
+            {
+              "w": "いる",
+              "l": "いる",
+              "g": "(are)"
+            },
+            "。"
+          ],
+          "en": "Following the China trip, there are also reports conveying experts' views on whether a US-North Korea summit might happen."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "金総書記が北京に滞在した期間は。",
+          "q_en": "How long did Kim stay in Beijing?",
+          "options": [
+            "12月2日までの2日間",
+            "12月3日までの1週間",
+            "12月1日の1日だけ"
+          ],
+          "options_en": [
+            "Two days through December 2",
+            "One week through December 3",
+            "Only on December 1"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "NHKによると、金総書記は習主席からどのような扱いを受けたか。",
+          "q_en": "According to NHK, how was Kim treated by Xi?",
+          "options": [
+            "厳しい批判を受けた",
+            "手厚い歓迎を受けた",
+            "会談を断られた"
+          ],
+          "options_en": [
+            "Received harsh criticism",
+            "Received a generous welcome",
+            "His request for talks was refused"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "天津について、記事は何と伝えているか。",
+          "q_en": "What does the article say about Tianjin?",
+          "options": [
+            "金総書記が12月1日に会談した場所だ",
+            "ロシア外務省が会見を開いた",
+            "金総書記が2日午後に視察した"
+          ],
+          "options_en": [
+            "It is where Kim held talks on December 1",
+            "The Russian Foreign Ministry held a press conference there",
+            "Kim toured it on the afternoon of the 2nd"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "ロシア側は、どんな情報を否定したか。",
+          "q_en": "What information did the Russian side deny?",
+          "options": [
+            "北朝鮮が軍事支援を一時停止した",
+            "金総書記が中国で入院した",
+            "米朝首脳会談が開かれた"
+          ],
+          "options_en": [
+            "That North Korea suspended military support",
+            "That Kim was hospitalized in China",
+            "That a US-North Korea summit was held"
+          ],
+          "answer": 0
+        }
+      ]
     }
-   ],
-   "quiz": [
-    {
-     "q": "キム総書記は、どのような立場で中国を訪れましたか。",
-     "q_en": "In what capacity did Kim visit China?",
-     "options": [
-      "国賓",
-      "観光客",
-      "国連の代表"
-     ],
-     "options_en": [
-      "State guest",
-      "Tourist",
-      "UN representative"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "キム総書記が北京に滞在したのは、どのくらいの期間ですか。",
-     "q_en": "How long did Kim stay in Beijing?",
-     "options": [
-      "1日間",
-      "2日間",
-      "1週間"
-     ],
-     "options_en": [
-      "One day",
-      "Two days",
-      "One week"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "2日の午後、キム総書記は何をしましたか。",
-     "q_en": "What did Kim do on the afternoon of the 2nd?",
-     "options": [
-      "北京で記者会見をした",
-      "日本を訪問した",
-      "天津を視察した"
-     ],
-     "options_en": [
-      "Held a press conference in Beijing",
-      "Visited Japan",
-      "Toured Tianjin"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "NHKによると、両国は何を確認しましたか。",
-     "q_en": "According to NHK, what did the two countries confirm?",
-     "options": [
-      "結束",
-      "新しい貿易協定",
-      "首脳会談の中止"
-     ],
-     "options_en": [
-      "Their unity",
-      "A new trade agreement",
-      "Cancellation of the summit"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "金総書記",
-      "l": "金総書記",
-      "g": "General Secretary Kim",
-      "r": "きんそうしょき"
-     },
-     {
-      "w": "が",
-      "l": "が",
-      "g": "(subject marker)"
-     },
-     {
-      "w": "国賓",
-      "l": "国賓",
-      "g": "state guest",
-      "r": "こくひん"
-     },
-     {
-      "w": "として",
-      "l": "として",
-      "g": "as"
-     },
-     {
-      "w": "訪中",
-      "l": "訪中",
-      "g": "visit to China",
-      "r": "ほうちゅう"
-     },
-     "、",
-     {
-      "w": "習主席",
-      "l": "習主席",
-      "g": "President Xi",
-      "r": "しゅうしゅせき"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive)"
-     },
-     {
-      "w": "厚遇",
-      "l": "厚遇",
-      "g": "warm treatment",
-      "r": "こうぐう"
-     },
-     {
-      "w": "受け",
-      "l": "受ける",
-      "g": "receiving",
-      "r": "うけ"
-     },
-     {
-      "w": "結束",
-      "l": "結束",
-      "g": "unity",
-      "r": "けっそく"
-     },
-     {
-      "w": "確認",
-      "l": "確認",
-      "g": "confirmation",
-      "r": "かくにん"
-     }
-    ],
-    "en": "Kim visits China as state guest, receives warm welcome from Xi, confirms unity"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "北朝鮮",
-       "l": "北朝鮮",
-       "g": "North Korea",
-       "r": "きたちょうせん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "金正恩",
-       "l": "金正恩",
-       "g": "Kim Jong Un",
-       "r": "きむじょんうん"
-      },
-      {
-       "w": "総書記",
-       "l": "総書記",
-       "g": "General Secretary",
-       "r": "そうしょき"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      "、",
-      {
-       "w": "国賓",
-       "l": "国賓",
-       "g": "state guest",
-       "r": "こくひん"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "中国",
-       "l": "中国",
-       "g": "China",
-       "r": "ちゅうごく"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "訪問した",
-       "l": "訪問する",
-       "g": "visited",
-       "r": "ほうもんした"
-      },
-      "。",
-      {
-       "w": "北京",
-       "l": "北京",
-       "g": "Beijing",
-       "r": "ぺきん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "12月2日",
-       "l": "12月2日",
-       "g": "December 2",
-       "r": "じゅうにがつふつか"
-      },
-      {
-       "w": "まで",
-       "l": "まで",
-       "g": "(until)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "2日間",
-       "l": "2日間",
-       "g": "two days",
-       "r": "ふつかかん"
-      },
-      {
-       "w": "滞在し",
-       "l": "滞在する",
-       "g": "stayed",
-       "r": "たいざいし"
-      },
-      "、",
-      {
-       "w": "習近平",
-       "l": "習近平",
-       "g": "Xi Jinping",
-       "r": "しゅうきんぺい"
-      },
-      {
-       "w": "国家主席",
-       "l": "国家主席",
-       "g": "president",
-       "r": "こっかしゅせき"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "間",
-       "l": "間",
-       "g": "between",
-       "r": "あいだ"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      {
-       "w": "首脳会談",
-       "l": "首脳会談",
-       "g": "summit talks",
-       "r": "しゅのうかいだん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "行った",
-       "l": "行う",
-       "g": "held",
-       "r": "おこなった"
-      },
-      "。"
-     ],
-     "en": "North Korea's General Secretary Kim Jong Un visited China as a state guest. He stayed in Beijing for two days through December 2 and held summit talks with President Xi Jinping."
-    },
-    {
-     "tokens": [
-      {
-       "w": "会談",
-       "l": "会談",
-       "g": "talks",
-       "r": "かいだん"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "12月1日",
-       "l": "12月1日",
-       "g": "December 1",
-       "r": "じゅうにがつついたち"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "開かれ",
-       "l": "開く",
-       "g": "was held",
-       "r": "ひらかれ"
-      },
-      "、",
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "両首脳",
-       "l": "両首脳",
-       "g": "both leaders",
-       "r": "りょうしゅのう"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "意見",
-       "l": "意見",
-       "g": "opinions",
-       "r": "いけん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "交わした",
-       "l": "交わす",
-       "g": "exchanged",
-       "r": "かわした"
-      },
-      "。",
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "によると",
-       "l": "によると",
-       "g": "according to",
-       "n": "によると"
-      },
-      "、",
-      {
-       "w": "金総書記",
-       "l": "金総書記",
-       "g": "General Secretary Kim",
-       "r": "きんそうしょき"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "習主席",
-       "l": "習主席",
-       "g": "President Xi",
-       "r": "しゅうしゅせき"
-      },
-      {
-       "w": "から",
-       "l": "から",
-       "g": "(from)"
-      },
-      {
-       "w": "手厚い",
-       "l": "手厚い",
-       "g": "generous",
-       "r": "てあつい"
-      },
-      {
-       "w": "歓迎",
-       "l": "歓迎",
-       "g": "welcome",
-       "r": "かんげい"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "受け",
-       "l": "受ける",
-       "g": "received",
-       "r": "うけ"
-      },
-      "、",
-      {
-       "w": "両国",
-       "l": "両国",
-       "g": "both countries",
-       "r": "りょうこく"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "結束",
-       "l": "結束",
-       "g": "unity",
-       "r": "けっそく"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "確認した",
-       "l": "確認する",
-       "g": "confirmed",
-       "r": "かくにんした"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(quote)"
-      },
-      {
-       "w": "いう",
-       "l": "いう",
-       "g": "it is said",
-       "n": "いう"
-      },
-      "。"
-     ],
-     "en": "The talks took place on December 1, and the two leaders exchanged views again on the 2nd. According to NHK, Kim received a generous welcome from Xi and the two countries confirmed their unity."
-    },
-    {
-     "tokens": [
-      {
-       "w": "金総書記",
-       "l": "金総書記",
-       "g": "General Secretary Kim",
-       "r": "きんそうしょき"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "午後",
-       "l": "午後",
-       "g": "afternoon",
-       "r": "ごご"
-      },
-      "、",
-      {
-       "w": "直轄市",
-       "l": "直轄市",
-       "g": "centrally administered city",
-       "r": "ちょっかつし"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "天津",
-       "l": "天津",
-       "g": "Tianjin",
-       "r": "てんしん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "視察し",
-       "l": "視察する",
-       "g": "inspected",
-       "r": "しさつし"
-      },
-      "、",
-      {
-       "w": "その後",
-       "l": "その後",
-       "g": "after that",
-       "r": "そのあと"
-      },
-      "、",
-      {
-       "w": "帰国",
-       "l": "帰国",
-       "g": "return home",
-       "r": "きこく"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "途",
-       "l": "途",
-       "g": "way",
-       "r": "と"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "ついた",
-       "l": "つく",
-       "g": "set out"
-      },
-      {
-       "w": "とみられる",
-       "l": "みる",
-       "g": "is thought to"
-      },
-      "。"
-     ],
-     "en": "On the afternoon of the 2nd, Kim toured Tianjin, a centrally administered city, and is believed to have then set off for home."
-    },
-    {
-     "tokens": [
-      {
-       "w": "北朝鮮",
-       "l": "北朝鮮",
-       "g": "North Korea",
-       "r": "きたちょうせん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "めぐって",
-       "l": "めぐって",
-       "g": "concerning",
-       "n": "めぐる"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "ロシア",
-       "l": "ロシア",
-       "g": "Russia"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "軍事",
-       "l": "軍事",
-       "g": "military",
-       "r": "ぐんじ"
-      },
-      {
-       "w": "協力",
-       "l": "協力",
-       "g": "cooperation",
-       "r": "きょうりょく"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "注目",
-       "l": "注目",
-       "g": "attention",
-       "r": "ちゅうもく"
-      },
-      {
-       "w": "されて",
-       "l": "する",
-       "g": "is receiving"
-      },
-      {
-       "w": "いる",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。",
-      {
-       "w": "ロシア側",
-       "l": "ロシア側",
-       "g": "Russian side",
-       "r": "ろしあがわ"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "3日",
-       "l": "3日",
-       "g": "the 3rd",
-       "r": "みっか"
-      },
-      "、",
-      {
-       "w": "北朝鮮",
-       "l": "北朝鮮",
-       "g": "North Korea",
-       "r": "きたちょうせん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "軍事",
-       "l": "軍事",
-       "g": "military",
-       "r": "ぐんじ"
-      },
-      {
-       "w": "支援",
-       "l": "支援",
-       "g": "support",
-       "r": "しえん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "一時",
-       "l": "一時",
-       "g": "temporarily",
-       "r": "いちじ"
-      },
-      {
-       "w": "停止した",
-       "l": "停止する",
-       "g": "suspended",
-       "r": "ていしした"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "情報",
-       "l": "情報",
-       "g": "information",
-       "r": "じょうほう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      "「",
-      {
-       "w": "でっちあげ",
-       "l": "でっちあげ",
-       "g": "fabrication"
-      },
-      "」",
-      {
-       "w": "だ",
-       "l": "だ",
-       "g": "(it is)"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "否定した",
-       "l": "否定する",
-       "g": "denied",
-       "r": "ひていした"
-      },
-      "。"
-     ],
-     "en": "Russia-North Korea military cooperation is also drawing attention. On the 3rd, the Russian side denied information that North Korea had temporarily suspended military support, calling it a fabrication."
-    },
-    {
-     "tokens": [
-      {
-       "w": "今回",
-       "l": "今回",
-       "g": "this time",
-       "r": "こんかい"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "訪中",
-       "l": "訪中",
-       "g": "China visit",
-       "r": "ほうちゅう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "受け",
-       "l": "受ける",
-       "g": "following",
-       "r": "うけ"
-      },
-      "、",
-      {
-       "w": "米朝",
-       "l": "米朝",
-       "g": "US-North Korea",
-       "r": "べいちょう"
-      },
-      {
-       "w": "首脳会談",
-       "l": "首脳会談",
-       "g": "summit",
-       "r": "しゅのうかいだん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "実現",
-       "l": "実現",
-       "g": "realization",
-       "r": "じつげん"
-      },
-      {
-       "w": "する",
-       "l": "する",
-       "g": "(to do)",
-       "n": "する"
-      },
-      {
-       "w": "可能性",
-       "l": "可能性",
-       "g": "possibility",
-       "r": "かのうせい"
-      },
-      {
-       "w": "について",
-       "l": "について",
-       "g": "regarding"
-      },
-      "、",
-      {
-       "w": "専門家",
-       "l": "専門家",
-       "g": "experts",
-       "r": "せんもんか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "見方",
-       "l": "見方",
-       "g": "views",
-       "r": "みかた"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "伝える",
-       "l": "伝える",
-       "g": "convey",
-       "r": "つたえる"
-      },
-      {
-       "w": "報道",
-       "l": "報道",
-       "g": "reports",
-       "r": "ほうどう"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "出て",
-       "l": "出る",
-       "g": "appear",
-       "r": "でて"
-      },
-      {
-       "w": "いる",
-       "l": "いる",
-       "g": "(are)"
-      },
-      "。"
-     ],
-     "en": "Following the China trip, there are also reports conveying experts' views on whether a US-North Korea summit might happen."
-    }
-   ],
-   "quiz": [
-    {
-     "q": "金総書記が北京に滞在した期間は。",
-     "q_en": "How long did Kim stay in Beijing?",
-     "options": [
-      "12月2日までの2日間",
-      "12月3日までの1週間",
-      "12月1日の1日だけ"
-     ],
-     "options_en": [
-      "Two days through December 2",
-      "One week through December 3",
-      "Only on December 1"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "NHKによると、金総書記は習主席からどのような扱いを受けたか。",
-     "q_en": "According to NHK, how was Kim treated by Xi?",
-     "options": [
-      "厳しい批判を受けた",
-      "手厚い歓迎を受けた",
-      "会談を断られた"
-     ],
-     "options_en": [
-      "Received harsh criticism",
-      "Received a generous welcome",
-      "His request for talks was refused"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "天津について、記事は何と伝えているか。",
-     "q_en": "What does the article say about Tianjin?",
-     "options": [
-      "金総書記が12月1日に会談した場所だ",
-      "ロシア外務省が会見を開いた",
-      "金総書記が2日午後に視察した"
-     ],
-     "options_en": [
-      "It is where Kim held talks on December 1",
-      "The Russian Foreign Ministry held a press conference there",
-      "Kim toured it on the afternoon of the 2nd"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "ロシア側は、どんな情報を否定したか。",
-     "q_en": "What information did the Russian side deny?",
-     "options": [
-      "北朝鮮が軍事支援を一時停止した",
-      "金総書記が中国で入院した",
-      "米朝首脳会談が開かれた"
-     ],
-     "options_en": [
-      "That North Korea suspended military support",
-      "That Kim was hospitalized in China",
-      "That a US-North Korea summit was held"
-     ],
-     "answer": 0
-    }
-   ]
   }
- }
 }

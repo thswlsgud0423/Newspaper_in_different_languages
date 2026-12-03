@@ -1,2073 +1,2063 @@
 {
- "id": "ja-rengo-wage-demand",
- "lang": "ja",
- "date": "2026-12-02",
- "topic": "economy",
- "title_en": "Rengo to demand raises of 5% or more in next spring's wage talks",
- "source": {
-  "name": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261202de85307"
- },
- "levels": {
-  "A2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "連合",
-      "l": "連合",
-      "g": "Rengo",
-      "r": "れんごう"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive)"
-     },
-     {
-      "w": "賃上げ",
-      "l": "賃上げ",
-      "g": "wage increase",
-      "r": "ちんあげ"
-     },
-     {
-      "w": "方針",
-      "l": "方針",
-      "g": "policy",
-      "r": "ほうしん"
-     }
-    ],
-    "en": "Rengo's policy on raising wages"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "12月2日",
-       "l": "12月2日",
-       "g": "December 2",
-       "r": "じゅうにがつふつか"
-      },
-      "、",
-      {
-       "w": "連合",
-       "l": "連合",
-       "g": "Rengo (labor federation)",
-       "r": "れんごう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "来年",
-       "l": "来年",
-       "g": "next year",
-       "r": "らいねん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "方針",
-       "l": "方針",
-       "g": "policy",
-       "r": "ほうしん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "決めました",
-       "l": "決める",
-       "g": "decided",
-       "r": "きめました"
-      },
-      "。",
-      {
-       "w": "連合",
-       "l": "連合",
-       "g": "Rengo",
-       "r": "れんごう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "働く",
-       "l": "働く",
-       "g": "working",
-       "r": "はたらく"
-      },
-      {
-       "w": "人",
-       "l": "人",
-       "g": "people",
-       "r": "ひと"
-      },
-      {
-       "w": "たち",
-       "l": "たち",
-       "g": "(plural suffix)"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "大きな",
-       "l": "大きな",
-       "g": "big",
-       "r": "おおきな"
-      },
-      {
-       "w": "団体",
-       "l": "団体",
-       "g": "organization",
-       "r": "だんたい"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is",
-       "n": "です"
-      },
-      "。"
-     ],
-     "en": "On December 2, Rengo decided its policy for next year's spring wage talks. Rengo is a large organization of working people."
-    },
-    {
-     "tokens": [
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "春",
-       "l": "春",
-       "g": "spring",
-       "r": "はる"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "会社",
-       "l": "会社",
-       "g": "company",
-       "r": "かいしゃ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "働く",
-       "l": "働く",
-       "g": "working",
-       "r": "はたらく"
-      },
-      {
-       "w": "人",
-       "l": "人",
-       "g": "people",
-       "r": "ひと"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "給料",
-       "l": "給料",
-       "g": "pay",
-       "r": "きゅうりょう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "話",
-       "l": "話",
-       "g": "talk",
-       "r": "はなし"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "する",
-       "l": "する",
-       "g": "do",
-       "n": "する"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "thing"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is",
-       "n": "です"
-      },
-      "。",
-      {
-       "w": "連合",
-       "l": "連合",
-       "g": "Rengo",
-       "r": "れんごう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "6%",
-       "l": "6%",
-       "g": "6 percent"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "中心",
-       "l": "中心",
-       "g": "center",
-       "r": "ちゅうしん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      "、",
-      {
-       "w": "5%",
-       "l": "5%",
-       "g": "5 percent"
-      },
-      {
-       "w": "以上",
-       "l": "以上",
-       "g": "or more",
-       "r": "いじょう"
-      },
-      "」",
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "求めます",
-       "l": "求める",
-       "g": "demands",
-       "r": "もとめます"
-      },
-      "。"
-     ],
-     "en": "Shunto is when companies and workers talk about pay in spring. Rengo will ask for a raise of 5% or more, centered on 6%."
-    },
-    {
-     "tokens": [
-      {
-       "w": "今",
-       "l": "今",
-       "g": "now",
-       "r": "いま"
-      },
-      "、",
-      {
-       "w": "物",
-       "l": "物",
-       "g": "things",
-       "r": "もの"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "値段",
-       "l": "値段",
-       "g": "price",
-       "r": "ねだん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "高い",
-       "l": "高い",
-       "g": "high",
-       "r": "たかい"
-      },
-      {
-       "w": "状態",
-       "l": "状態",
-       "g": "state",
-       "r": "じょうたい"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "続いて",
-       "l": "続く",
-       "g": "continues",
-       "r": "つづいて"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。",
-      {
-       "w": "だから",
-       "l": "だから",
-       "g": "so"
-      },
-      "、",
-      {
-       "w": "給料",
-       "l": "給料",
-       "g": "pay",
-       "r": "きゅうりょう"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "上げる",
-       "l": "上げる",
-       "g": "raise",
-       "r": "あげる"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "thing"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "大切",
-       "l": "大切だ",
-       "g": "important",
-       "r": "たいせつ"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is",
-       "n": "です"
-      },
-      "。"
-     ],
-     "en": "Prices have stayed high now. So raising pay is important."
-    },
-    {
-     "tokens": [
-      {
-       "w": "でも",
-       "l": "でも",
-       "g": "but"
-      },
-      "、",
-      {
-       "w": "会社",
-       "l": "会社",
-       "g": "company",
-       "r": "かいしゃ"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "中",
-       "l": "中",
-       "g": "among",
-       "r": "なか"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "これ以上",
-       "l": "これ以上",
-       "g": "any more",
-       "r": "これいじょう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "難しい",
-       "l": "難しい",
-       "g": "difficult",
-       "r": "むずかしい"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "言う",
-       "l": "言う",
-       "g": "say",
-       "r": "いう"
-      },
-      {
-       "w": "ところ",
-       "l": "ところ",
-       "g": "some places"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "あります",
-       "l": "ある",
-       "g": "there are"
-      },
-      "。",
-      {
-       "w": "これ",
-       "l": "これ",
-       "g": "this"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      "「",
-      {
-       "w": "賃上げ疲れ",
-       "l": "賃上げ疲れ",
-       "g": "wage-hike fatigue",
-       "r": "ちんあげづかれ"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "呼びます",
-       "l": "呼ぶ",
-       "g": "call",
-       "r": "よびます"
-      },
-      "。"
-     ],
-     "en": "But some companies say, \"We cannot go further than this.\" This is called \"wage-hike fatigue.\""
-    }
-   ],
-   "quiz": [
-    {
-     "q": "連合は何を決めましたか。",
-     "q_en": "What did Rengo decide?",
-     "options": [
-      "来年の春闘の方針",
-      "会社の名前",
-      "新しい法律"
-     ],
-     "options_en": [
-      "Its policy for next year's spring talks",
-      "A company name",
-      "A new law"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "連合はどのくらいの賃上げを求めますか。",
-     "q_en": "How much of a raise does Rengo ask for?",
-     "options": [
-      "2%以上",
-      "6%を中心に5%以上",
-      "10%以上"
-     ],
-     "options_en": [
-      "2% or more",
-      "5% or more, centered on 6%",
-      "10% or more"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "「賃上げ疲れ」とは、どんな気持ちですか。",
-     "q_en": "What feeling is \"wage-hike fatigue\"?",
-     "options": [
-      "給料が上がってうれしい",
-      "仕事がしたくない",
-      "これ以上は難しいという気持ち"
-     ],
-     "options_en": [
-      "Happy that pay went up",
-      "Not wanting to work",
-      "Feeling that going further is difficult"
-     ],
-     "answer": 2
-    }
-   ]
+  "id": "ja-rengo-wage-demand",
+  "lang": "ja",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "Rengo to demand raises of 5% or more in next spring's wage talks",
+  "source": {
+    "name": "NHK",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261202de85307"
   },
-  "B1": {
-   "title": {
-    "tokens": [
-     {
-      "w": "連合",
-      "l": "連合",
-      "g": "Rengo",
-      "r": "れんごう"
-     },
-     "、",
-     {
-      "w": "来年",
-      "l": "来年",
-      "g": "next year",
-      "r": "らいねん"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive)"
-     },
-     {
-      "w": "春闘",
-      "l": "春闘",
-      "g": "spring wage talks",
-      "r": "しゅんとう"
-     },
-     {
-      "w": "で",
-      "l": "で",
-      "g": "(particle: at/by)"
-     },
-     "「",
-     {
-      "w": "6%",
-      "l": "6%",
-      "g": "6 percent"
-     },
-     {
-      "w": "を",
-      "l": "を",
-      "g": "(object marker)"
-     },
-     {
-      "w": "中心",
-      "l": "中心",
-      "g": "center",
-      "r": "ちゅうしん"
-     },
-     {
-      "w": "に",
-      "l": "に",
-      "g": "(particle: at/to)"
-     },
-     {
-      "w": "5%",
-      "l": "5%",
-      "g": "5 percent"
-     },
-     {
-      "w": "以上",
-      "l": "以上",
-      "g": "or more",
-      "r": "いじょう"
-     },
-     "」",
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive)"
-     },
-     {
-      "w": "賃上げ",
-      "l": "賃上げ",
-      "g": "wage increase",
-      "r": "ちんあげ"
-     },
-     {
-      "w": "を",
-      "l": "を",
-      "g": "(object marker)"
-     },
-     {
-      "w": "求める",
-      "l": "求める",
-      "g": "demand",
-      "r": "もとめる"
-     }
-    ],
-    "en": "Rengo to demand raises of 5% or more, centered on 6%, in next year's spring talks"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "労働組合",
-       "l": "労働組合",
-       "g": "labor union",
-       "r": "ろうどうくみあい"
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "連合",
+            "l": "連合",
+            "g": "Rengo",
+            "r": "れんごう"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive)"
+          },
+          {
+            "w": "賃上げ",
+            "l": "賃上げ",
+            "g": "wage increase",
+            "r": "ちんあげ"
+          },
+          {
+            "w": "方針",
+            "l": "方針",
+            "g": "policy",
+            "r": "ほうしん"
+          }
+        ],
+        "en": "Rengo's policy on raising wages"
       },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "全国",
-       "l": "全国",
-       "g": "national",
-       "r": "ぜんこく"
-      },
-      {
-       "w": "組織",
-       "l": "組織",
-       "g": "organization",
-       "r": "そしき"
-      },
-      {
-       "w": "である",
-       "l": "である",
-       "g": "is"
-      },
-      {
-       "w": "連合",
-       "l": "連合",
-       "g": "Rengo",
-       "r": "れんごう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "12月2日",
-       "l": "12月2日",
-       "g": "December 2",
-       "r": "じゅうにがつふつか"
-      },
-      "、",
-      {
-       "w": "来年",
-       "l": "来年",
-       "g": "next year",
-       "r": "らいねん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      "「",
-      {
-       "w": "6%",
-       "l": "6%",
-       "g": "6 percent"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "中心",
-       "l": "中心",
-       "g": "center",
-       "r": "ちゅうしん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "5%",
-       "l": "5%",
-       "g": "5 percent"
-      },
-      {
-       "w": "以上",
-       "l": "以上",
-       "g": "or more",
-       "r": "いじょう"
-      },
-      "」",
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "求める",
-       "l": "求める",
-       "g": "demand",
-       "r": "もとめる"
-      },
-      {
-       "w": "方針",
-       "l": "方針",
-       "g": "policy",
-       "r": "ほうしん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "決めました",
-       "l": "決める",
-       "g": "decided",
-       "r": "きめました"
-      },
-      "。"
-     ],
-     "en": "Rengo, a national organization of labor unions, decided on December 2 to demand pay raises of 5% or more, centered on 6%, in next year's spring talks."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            "、",
+            {
+              "w": "連合",
+              "l": "連合",
+              "g": "Rengo (labor federation)",
+              "r": "れんごう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "来年",
+              "l": "来年",
+              "g": "next year",
+              "r": "らいねん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "方針",
+              "l": "方針",
+              "g": "policy",
+              "r": "ほうしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "決めました",
+              "l": "決める",
+              "g": "decided",
+              "r": "きめました"
+            },
+            "。",
+            {
+              "w": "連合",
+              "l": "連合",
+              "g": "Rengo",
+              "r": "れんごう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "働く",
+              "l": "働く",
+              "g": "working",
+              "r": "はたらく"
+            },
+            {
+              "w": "人",
+              "l": "人",
+              "g": "people",
+              "r": "ひと"
+            },
+            {
+              "w": "たち",
+              "l": "たち",
+              "g": "(plural suffix)"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "大きな",
+              "l": "大きな",
+              "g": "big",
+              "r": "おおきな"
+            },
+            {
+              "w": "団体",
+              "l": "団体",
+              "g": "organization",
+              "r": "だんたい"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is",
+              "n": "です"
+            },
+            "。"
+          ],
+          "en": "On December 2, Rengo decided its policy for next year's spring wage talks. Rengo is a large organization of working people."
+        },
+        {
+          "tokens": [
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "春",
+              "l": "春",
+              "g": "spring",
+              "r": "はる"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "in (spring)"
+            },
+            {
+              "w": "会社",
+              "l": "会社",
+              "g": "company",
+              "r": "かいしゃ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "働く",
+              "l": "働く",
+              "g": "working",
+              "r": "はたらく"
+            },
+            {
+              "w": "人",
+              "l": "人",
+              "g": "people",
+              "r": "ひと"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "給料",
+              "l": "給料",
+              "g": "pay",
+              "r": "きゅうりょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "話",
+              "l": "話",
+              "g": "talk",
+              "r": "はなし"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "する",
+              "l": "する",
+              "g": "have (talks)",
+              "n": "する"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(nominalizer: the act of)"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is",
+              "n": "です"
+            },
+            "。",
+            {
+              "w": "連合",
+              "l": "連合",
+              "g": "Rengo",
+              "r": "れんごう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "6%",
+              "l": "6%",
+              "g": "6 percent"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "中心",
+              "l": "中心",
+              "g": "center",
+              "r": "ちゅうしん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(〜を中心に: centered on)"
+            },
+            "、",
+            {
+              "w": "5%",
+              "l": "5%",
+              "g": "5 percent"
+            },
+            {
+              "w": "以上",
+              "l": "以上",
+              "g": "or more",
+              "r": "いじょう"
+            },
+            "」",
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "求めます",
+              "l": "求める",
+              "g": "demands",
+              "r": "もとめます"
+            },
+            "。"
+          ],
+          "en": "Shunto is when companies and workers talk about pay in spring. Rengo will ask for a raise of 5% or more, centered on 6%."
+        },
+        {
+          "tokens": [
+            {
+              "w": "今",
+              "l": "今",
+              "g": "now",
+              "r": "いま"
+            },
+            "、",
+            {
+              "w": "物",
+              "l": "物",
+              "g": "things",
+              "r": "もの"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "値段",
+              "l": "値段",
+              "g": "price",
+              "r": "ねだん"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "高い",
+              "l": "高い",
+              "g": "high",
+              "r": "たかい"
+            },
+            {
+              "w": "状態",
+              "l": "状態",
+              "g": "state",
+              "r": "じょうたい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "続いて",
+              "l": "続く",
+              "g": "have continued",
+              "r": "つづいて"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。",
+            {
+              "w": "だから",
+              "l": "だから",
+              "g": "so"
+            },
+            "、",
+            {
+              "w": "給料",
+              "l": "給料",
+              "g": "pay",
+              "r": "きゅうりょう"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "上げる",
+              "l": "上げる",
+              "g": "raise",
+              "r": "あげる"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(nominalizer: the act of)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "大切",
+              "l": "大切だ",
+              "g": "important",
+              "r": "たいせつ"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is",
+              "n": "です"
+            },
+            "。"
+          ],
+          "en": "Prices have stayed high now. So raising pay is important."
+        },
+        {
+          "tokens": [
+            {
+              "w": "でも",
+              "l": "でも",
+              "g": "but"
+            },
+            "、",
+            {
+              "w": "会社",
+              "l": "会社",
+              "g": "company",
+              "r": "かいしゃ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "中",
+              "l": "中",
+              "g": "among",
+              "r": "なか"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(の中には: among)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "これ以上",
+              "l": "これ以上",
+              "g": "any more",
+              "r": "これいじょう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "難しい",
+              "l": "難しい",
+              "g": "difficult",
+              "r": "むずかしい"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker: \"…\")"
+            },
+            {
+              "w": "言う",
+              "l": "言う",
+              "g": "say",
+              "r": "いう"
+            },
+            {
+              "w": "ところ",
+              "l": "ところ",
+              "g": "some (companies)"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "あります",
+              "l": "ある",
+              "g": "there are"
+            },
+            "。",
+            {
+              "w": "これ",
+              "l": "これ",
+              "g": "this"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            "「",
+            {
+              "w": "賃上げ疲れ",
+              "l": "賃上げ疲れ",
+              "g": "wage-hike fatigue",
+              "r": "ちんあげづかれ"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker: called \"…\")"
+            },
+            {
+              "w": "呼びます",
+              "l": "呼ぶ",
+              "g": "call",
+              "r": "よびます"
+            },
+            "。"
+          ],
+          "en": "But some companies say, \"We cannot go further than this.\" This is called \"wage-hike fatigue.\""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "連合は何を決めましたか。",
+          "q_en": "What did Rengo decide?",
+          "options": [
+            "来年の春闘の方針",
+            "会社の名前",
+            "新しい法律"
+          ],
+          "options_en": [
+            "Its policy for next year's spring talks",
+            "A company name",
+            "A new law"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "連合はどのくらいの賃上げを求めますか。",
+          "q_en": "How much of a raise does Rengo ask for?",
+          "options": [
+            "2%以上",
+            "6%を中心に5%以上",
+            "10%以上"
+          ],
+          "options_en": [
+            "2% or more",
+            "5% or more, centered on 6%",
+            "10% or more"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "「賃上げ疲れ」とは、どんな気持ちですか。",
+          "q_en": "What feeling is \"wage-hike fatigue\"?",
+          "options": [
+            "給料が上がってうれしい",
+            "仕事がしたくない",
+            "これ以上は難しいという気持ち"
+          ],
+          "options_en": [
+            "Happy that pay went up",
+            "Not wanting to work",
+            "Feeling that going further is difficult"
+          ],
+          "answer": 2
+        }
+      ]
     },
-    {
-     "tokens": [
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "連合",
+            "l": "連合",
+            "g": "Rengo",
+            "r": "れんごう"
+          },
+          "、",
+          {
+            "w": "来年",
+            "l": "来年",
+            "g": "next year",
+            "r": "らいねん"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive)"
+          },
+          {
+            "w": "春闘",
+            "l": "春闘",
+            "g": "spring wage talks",
+            "r": "しゅんとう"
+          },
+          {
+            "w": "で",
+            "l": "で",
+            "g": "in (talks)"
+          },
+          "「",
+          {
+            "w": "6%",
+            "l": "6%",
+            "g": "6 percent"
+          },
+          {
+            "w": "を",
+            "l": "を",
+            "g": "(object marker)"
+          },
+          {
+            "w": "中心",
+            "l": "中心",
+            "g": "center",
+            "r": "ちゅうしん"
+          },
+          {
+            "w": "に",
+            "l": "に",
+            "g": "(〜を中心に: centered on)"
+          },
+          {
+            "w": "5%",
+            "l": "5%",
+            "g": "5 percent"
+          },
+          {
+            "w": "以上",
+            "l": "以上",
+            "g": "or more",
+            "r": "いじょう"
+          },
+          "」",
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive)"
+          },
+          {
+            "w": "賃上げ",
+            "l": "賃上げ",
+            "g": "wage increase",
+            "r": "ちんあげ"
+          },
+          {
+            "w": "を",
+            "l": "を",
+            "g": "(object marker)"
+          },
+          {
+            "w": "求める",
+            "l": "求める",
+            "g": "demand",
+            "r": "もとめる"
+          }
+        ],
+        "en": "Rengo to demand raises of 5% or more, centered on 6%, in next year's spring talks"
       },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "毎年",
-       "l": "毎年",
-       "g": "every year",
-       "r": "まいとし"
-      },
-      {
-       "w": "春",
-       "l": "春",
-       "g": "spring",
-       "r": "はる"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "労働組合",
-       "l": "労働組合",
-       "g": "labor union",
-       "r": "ろうどうくみあい"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "会社",
-       "l": "会社",
-       "g": "company",
-       "r": "かいしゃ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "賃金",
-       "l": "賃金",
-       "g": "wages",
-       "r": "ちんぎん"
-      },
-      {
-       "w": "など",
-       "l": "など",
-       "g": "and so on"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "ついて",
-       "l": "ついて",
-       "g": "about"
-      },
-      {
-       "w": "話し合う",
-       "l": "話し合う",
-       "g": "discuss",
-       "r": "はなしあう"
-      },
-      {
-       "w": "交渉",
-       "l": "交渉",
-       "g": "negotiation",
-       "r": "こうしょう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "こと",
-       "l": "こと",
-       "g": "thing"
-      },
-      {
-       "w": "です",
-       "l": "です",
-       "g": "is",
-       "n": "です"
-      },
-      "。",
-      {
-       "w": "物価高",
-       "l": "物価高",
-       "g": "high prices",
-       "r": "ぶっかだか"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "続く",
-       "l": "続く",
-       "g": "continue",
-       "r": "つづく"
-      },
-      {
-       "w": "なか",
-       "l": "なか",
-       "g": "amid"
-      },
-      "、",
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "大きな",
-       "l": "大きな",
-       "g": "major",
-       "r": "おおきな"
-      },
-      {
-       "w": "課題",
-       "l": "課題",
-       "g": "issue",
-       "r": "かだい"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "なって",
-       "l": "なって",
-       "g": "becoming",
-       "n": "なる"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。"
-     ],
-     "en": "Shunto refers to the annual spring negotiations in which unions discuss wages and other matters with companies. With high prices continuing, wage increases are a major issue."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "労働組合",
+              "l": "労働組合",
+              "g": "labor union",
+              "r": "ろうどうくみあい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "全国",
+              "l": "全国",
+              "g": "national",
+              "r": "ぜんこく"
+            },
+            {
+              "w": "組織",
+              "l": "組織",
+              "g": "organization",
+              "r": "そしき"
+            },
+            {
+              "w": "である",
+              "l": "である",
+              "g": "is"
+            },
+            {
+              "w": "連合",
+              "l": "連合",
+              "g": "Rengo",
+              "r": "れんごう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "12月2日",
+              "l": "12月2日",
+              "g": "December 2",
+              "r": "じゅうにがつふつか"
+            },
+            "、",
+            {
+              "w": "来年",
+              "l": "来年",
+              "g": "next year",
+              "r": "らいねん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "in (talks)"
+            },
+            "「",
+            {
+              "w": "6%",
+              "l": "6%",
+              "g": "6 percent"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "中心",
+              "l": "中心",
+              "g": "center",
+              "r": "ちゅうしん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(〜を中心に: centered on)"
+            },
+            {
+              "w": "5%",
+              "l": "5%",
+              "g": "5 percent"
+            },
+            {
+              "w": "以上",
+              "l": "以上",
+              "g": "or more",
+              "r": "いじょう"
+            },
+            "」",
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "求める",
+              "l": "求める",
+              "g": "demand",
+              "r": "もとめる"
+            },
+            {
+              "w": "方針",
+              "l": "方針",
+              "g": "policy",
+              "r": "ほうしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "決めました",
+              "l": "決める",
+              "g": "decided",
+              "r": "きめました"
+            },
+            "。"
+          ],
+          "en": "Rengo, a national organization of labor unions, decided on December 2 to demand pay raises of 5% or more, centered on 6%, in next year's spring talks."
+        },
+        {
+          "tokens": [
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "とは",
+              "l": "とは",
+              "g": "(とは = is defined as / means)"
+            },
+            "、",
+            {
+              "w": "毎年",
+              "l": "毎年",
+              "g": "every year",
+              "r": "まいとし"
+            },
+            {
+              "w": "春",
+              "l": "春",
+              "g": "spring",
+              "r": "はる"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "in (spring)"
+            },
+            {
+              "w": "労働組合",
+              "l": "労働組合",
+              "g": "labor union",
+              "r": "ろうどうくみあい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "会社",
+              "l": "会社",
+              "g": "company",
+              "r": "かいしゃ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "賃金",
+              "l": "賃金",
+              "g": "wages",
+              "r": "ちんぎん"
+            },
+            {
+              "w": "など",
+              "l": "など",
+              "g": "and so on"
+            },
+            {
+              "w": "について",
+              "l": "について",
+              "g": "about"
+            },
+            {
+              "w": "話し合う",
+              "l": "話し合う",
+              "g": "discuss",
+              "r": "はなしあう"
+            },
+            {
+              "w": "交渉",
+              "l": "交渉",
+              "g": "negotiation",
+              "r": "こうしょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "こと",
+              "l": "こと",
+              "g": "(のこと: the matter of)"
+            },
+            {
+              "w": "です",
+              "l": "です",
+              "g": "is",
+              "n": "です"
+            },
+            "。",
+            {
+              "w": "物価高",
+              "l": "物価高",
+              "g": "high prices",
+              "r": "ぶっかだか"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "続く",
+              "l": "続く",
+              "g": "continue",
+              "r": "つづく"
+            },
+            {
+              "w": "なか",
+              "l": "なか",
+              "g": "amid"
+            },
+            "、",
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "大きな",
+              "l": "大きな",
+              "g": "major",
+              "r": "おおきな"
+            },
+            {
+              "w": "課題",
+              "l": "課題",
+              "g": "issue",
+              "r": "かだい"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(becomes)"
+            },
+            {
+              "w": "なって",
+              "l": "なる",
+              "g": "becoming",
+              "n": "なって = form of なる"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。"
+          ],
+          "en": "Shunto refers to the annual spring negotiations in which unions discuss wages and other matters with companies. With high prices continuing, wage increases are a major issue."
+        },
+        {
+          "tokens": [
+            {
+              "w": "一方",
+              "l": "一方",
+              "g": "on the other hand",
+              "r": "いっぽう"
+            },
+            "、",
+            {
+              "w": "企業",
+              "l": "企業",
+              "g": "companies",
+              "r": "きぎょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "側",
+              "l": "側",
+              "g": "side",
+              "r": "がわ"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from the side of)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "これ以上",
+              "l": "これ以上",
+              "g": "any further",
+              "r": "これいじょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "難しい",
+              "l": "難しい",
+              "g": "difficult",
+              "r": "むずかしい"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker: that…)"
+            },
+            {
+              "w": "いう",
+              "l": "いう",
+              "g": "(という: that says)",
+              "n": "いう"
+            },
+            "「",
+            {
+              "w": "賃上げ疲れ",
+              "l": "賃上げ疲れ",
+              "g": "wage-hike fatigue",
+              "r": "ちんあげづかれ"
+            },
+            "」",
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "声",
+              "l": "声",
+              "g": "voices",
+              "r": "こえ"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "聞かれます",
+              "l": "聞く",
+              "g": "are heard",
+              "r": "きかれます"
+            },
+            "。"
+          ],
+          "en": "On the other hand, companies are also voicing \"wage-hike fatigue,\" saying further raises are difficult."
+        },
+        {
+          "tokens": [
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "この",
+              "l": "この",
+              "g": "this"
+            },
+            "「",
+            {
+              "w": "賃上げ疲れ",
+              "l": "賃上げ疲れ",
+              "g": "wage-hike fatigue",
+              "r": "ちんあげづかれ"
+            },
+            "」",
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "どう",
+              "l": "どう",
+              "g": "how"
+            },
+            {
+              "w": "打開する",
+              "l": "打開する",
+              "g": "break through",
+              "r": "だかいする"
+            },
+            {
+              "w": "か",
+              "l": "か",
+              "g": "(whether / how: question marker)"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "課題",
+              "l": "課題",
+              "g": "issue",
+              "r": "かだい"
+            },
+            {
+              "w": "として",
+              "l": "として",
+              "g": "as"
+            },
+            {
+              "w": "取り上げて",
+              "l": "取り上げる",
+              "g": "takes up",
+              "r": "とりあげて"
+            },
+            {
+              "w": "います",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。"
+          ],
+          "en": "NHK takes up the question of how to break through this \"wage-hike fatigue\" as an issue."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "連合はどのような団体ですか。",
+          "q_en": "What kind of organization is Rengo?",
+          "options": [
+            "企業の全国組織",
+            "政府の機関",
+            "労働組合の全国組織"
+          ],
+          "options_en": [
+            "A national organization of companies",
+            "A government agency",
+            "A national organization of labor unions"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "連合が求める賃上げの目安はどれですか。",
+          "q_en": "What is Rengo's pay-raise target?",
+          "options": [
+            "6%を中心に5%以上",
+            "3%以下",
+            "10%を中心に8%以上"
+          ],
+          "options_en": [
+            "5% or more, centered on 6%",
+            "3% or less",
+            "8% or more, centered on 10%"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "春闘とは何ですか。",
+          "q_en": "What is shunto?",
+          "options": [
+            "春に開かれる祭り",
+            "春に行う労使の賃金交渉",
+            "春に出る新しい商品"
+          ],
+          "options_en": [
+            "A spring festival",
+            "Spring labor-management wage negotiations",
+            "New products released in spring"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "企業の側から聞かれる声は何ですか。",
+          "q_en": "What are companies saying?",
+          "options": [
+            "賃上げ疲れ",
+            "賃下げ要求",
+            "採用の中止"
+          ],
+          "options_en": [
+            "Wage-hike fatigue",
+            "Demands for pay cuts",
+            "Hiring freeze"
+          ],
+          "answer": 0
+        }
+      ]
     },
-    {
-     "tokens": [
-      {
-       "w": "一方",
-       "l": "一方",
-       "g": "on the other hand",
-       "r": "いっぽう"
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "連合",
+            "l": "連合",
+            "g": "Rengo",
+            "r": "れんごう"
+          },
+          "、",
+          {
+            "w": "来年",
+            "l": "来年",
+            "g": "next year",
+            "r": "らいねん"
+          },
+          {
+            "w": "の",
+            "l": "の",
+            "g": "(possessive)"
+          },
+          {
+            "w": "春闘",
+            "l": "春闘",
+            "g": "spring wage talks",
+            "r": "しゅんとう"
+          },
+          {
+            "w": "で",
+            "l": "で",
+            "g": "in (talks)"
+          },
+          "「",
+          {
+            "w": "6%",
+            "l": "6%",
+            "g": "6 percent"
+          },
+          {
+            "w": "中心",
+            "l": "中心",
+            "g": "centered on",
+            "r": "ちゅうしん"
+          },
+          {
+            "w": "5%",
+            "l": "5%",
+            "g": "5 percent"
+          },
+          {
+            "w": "以上",
+            "l": "以上",
+            "g": "or more",
+            "r": "いじょう"
+          },
+          "」",
+          {
+            "w": "を",
+            "l": "を",
+            "g": "(object marker)"
+          },
+          {
+            "w": "要求",
+            "l": "要求",
+            "r": "ようきゅう",
+            "g": "demand"
+          },
+          {
+            "w": "へ",
+            "l": "へ",
+            "g": "(headline: set to / heading toward)"
+          },
+          "、",
+          {
+            "w": "企業",
+            "l": "企業",
+            "g": "companies",
+            "r": "きぎょう"
+          },
+          {
+            "w": "に",
+            "l": "に",
+            "g": "among"
+          },
+          "「",
+          {
+            "w": "賃上げ疲れ",
+            "l": "賃上げ疲れ",
+            "g": "wage-hike fatigue",
+            "r": "ちんあげづかれ"
+          },
+          "」",
+          {
+            "w": "も",
+            "l": "も",
+            "g": "(also)"
+          }
+        ],
+        "en": "Rengo to demand '5% or more, centered on 6%' in next spring's talks; some firms show 'wage-hike fatigue'"
       },
-      "、",
-      {
-       "w": "企業",
-       "l": "企業",
-       "g": "companies",
-       "r": "きぎょう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "側",
-       "l": "側",
-       "g": "side",
-       "r": "がわ"
-      },
-      {
-       "w": "から",
-       "l": "から",
-       "g": "(from)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "これ以上",
-       "l": "これ以上",
-       "g": "any further",
-       "r": "これいじょう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "難しい",
-       "l": "難しい",
-       "g": "difficult",
-       "r": "むずかしい"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "いう",
-       "l": "いう",
-       "g": "say",
-       "n": "いう"
-      },
-      "「",
-      {
-       "w": "賃上げ疲れ",
-       "l": "賃上げ疲れ",
-       "g": "wage-hike fatigue",
-       "r": "ちんあげづかれ"
-      },
-      "」",
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "声",
-       "l": "声",
-       "g": "voices",
-       "r": "こえ"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "聞かれます",
-       "l": "聞く",
-       "g": "are heard",
-       "r": "きかれます"
-      },
-      "。"
-     ],
-     "en": "On the other hand, companies are also voicing \"wage-hike fatigue,\" saying further raises are difficult."
-    },
-    {
-     "tokens": [
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "この",
-       "l": "この",
-       "g": "this"
-      },
-      "「",
-      {
-       "w": "賃上げ疲れ",
-       "l": "賃上げ疲れ",
-       "g": "wage-hike fatigue",
-       "r": "ちんあげづかれ"
-      },
-      "」",
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "どう",
-       "l": "どう",
-       "g": "how"
-      },
-      {
-       "w": "打開する",
-       "l": "打開する",
-       "g": "break through",
-       "r": "だかいする"
-      },
-      {
-       "w": "か",
-       "l": "か",
-       "g": "(question marker)"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "課題",
-       "l": "課題",
-       "g": "issue",
-       "r": "かだい"
-      },
-      {
-       "w": "として",
-       "l": "として",
-       "g": "as"
-      },
-      {
-       "w": "取り上げて",
-       "l": "取り上げる",
-       "g": "takes up",
-       "r": "とりあげて"
-      },
-      {
-       "w": "います",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。"
-     ],
-     "en": "NHK takes up the question of how to break through this \"wage-hike fatigue\" as an issue."
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "労働団体",
+              "l": "労働団体",
+              "g": "labor group",
+              "r": "ろうどうだんたい"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "連合",
+              "l": "連合",
+              "g": "Rengo",
+              "r": "れんごう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            "、",
+            {
+              "w": "来年",
+              "l": "来年",
+              "g": "next year",
+              "r": "らいねん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "in (talks)"
+            },
+            "「",
+            {
+              "w": "6%",
+              "l": "6%",
+              "g": "6 percent"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "中心",
+              "l": "中心",
+              "g": "center",
+              "r": "ちゅうしん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(〜を中心に: centered on)"
+            },
+            {
+              "w": "5%",
+              "l": "5%",
+              "g": "5 percent"
+            },
+            {
+              "w": "以上",
+              "l": "以上",
+              "g": "or more",
+              "r": "いじょう"
+            },
+            "」",
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "要求する",
+              "l": "要求する",
+              "g": "demand",
+              "r": "ようきゅうする"
+            },
+            {
+              "w": "方針",
+              "l": "方針",
+              "g": "policy",
+              "r": "ほうしん"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "決めた",
+              "l": "決める",
+              "g": "decided",
+              "r": "きめた"
+            },
+            "。"
+          ],
+          "en": "The labor group Rengo decided on the 2nd to demand pay raises of 5% or more, centered on 6%, in next year's spring wage talks."
+        },
+        {
+          "tokens": [
+            {
+              "w": "春闘",
+              "l": "春闘",
+              "g": "spring wage talks",
+              "r": "しゅんとう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "、",
+            {
+              "w": "労働組合",
+              "l": "労働組合",
+              "g": "labor unions",
+              "r": "ろうどうくみあい"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "毎年",
+              "l": "毎年",
+              "g": "every year",
+              "r": "まいとし"
+            },
+            {
+              "w": "春",
+              "l": "春",
+              "g": "spring",
+              "r": "はる"
+            },
+            "、",
+            {
+              "w": "経営側",
+              "l": "経営側",
+              "g": "management",
+              "r": "けいえいがわ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "with"
+            },
+            {
+              "w": "賃金",
+              "l": "賃金",
+              "g": "wages",
+              "r": "ちんぎん"
+            },
+            {
+              "w": "や",
+              "l": "や",
+              "g": "(and)"
+            },
+            {
+              "w": "労働条件",
+              "l": "労働条件",
+              "g": "working conditions",
+              "r": "ろうどうじょうけん"
+            },
+            {
+              "w": "について",
+              "l": "について",
+              "g": "about"
+            },
+            {
+              "w": "交渉する",
+              "l": "交渉する",
+              "g": "negotiate",
+              "r": "こうしょうする"
+            },
+            {
+              "w": "仕組み",
+              "l": "仕組み",
+              "g": "system",
+              "r": "しくみ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(である: is)"
+            },
+            {
+              "w": "ある",
+              "l": "ある",
+              "g": "(である: is)",
+              "n": "ある"
+            },
+            "。",
+            {
+              "w": "物価高",
+              "l": "物価高",
+              "g": "high prices",
+              "r": "ぶっかだか"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "続く",
+              "l": "続く",
+              "g": "continue",
+              "r": "つづく"
+            },
+            {
+              "w": "なか",
+              "l": "なか",
+              "g": "amid"
+            },
+            "、",
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "引き続き",
+              "l": "引き続き",
+              "g": "still",
+              "r": "ひきつづき"
+            },
+            {
+              "w": "重要",
+              "l": "重要",
+              "g": "important",
+              "r": "じゅうよう"
+            },
+            {
+              "w": "な",
+              "l": "な",
+              "g": "(adjective ending)"
+            },
+            {
+              "w": "課題",
+              "l": "課題",
+              "g": "issue",
+              "r": "かだい"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(となる: becomes)"
+            },
+            {
+              "w": "なって",
+              "l": "なる",
+              "g": "becoming",
+              "n": "なって = form of なる"
+            },
+            {
+              "w": "いる",
+              "l": "いる",
+              "g": "(is)"
+            },
+            "。"
+          ],
+          "en": "Shunto is a system in which unions negotiate wages and working conditions with management each spring. With high prices continuing, wage increases remain an important issue."
+        },
+        {
+          "tokens": [
+            {
+              "w": "一方",
+              "l": "一方",
+              "g": "meanwhile",
+              "r": "いっぽう"
+            },
+            "、",
+            {
+              "w": "企業",
+              "l": "企業",
+              "g": "companies",
+              "r": "きぎょう"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "側",
+              "l": "側",
+              "g": "side",
+              "r": "がわ"
+            },
+            {
+              "w": "から",
+              "l": "から",
+              "g": "(from)"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            "「",
+            {
+              "w": "これ以上",
+              "l": "これ以上",
+              "g": "any more",
+              "r": "これいじょう"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "難しい",
+              "l": "難しい",
+              "g": "difficult",
+              "r": "むずかしい"
+            },
+            "」",
+            {
+              "w": "と",
+              "l": "と",
+              "g": "(quote marker: that…)"
+            },
+            {
+              "w": "いう",
+              "l": "いう",
+              "g": "(という: that says)",
+              "n": "いう"
+            },
+            "、",
+            {
+              "w": "いわゆる",
+              "l": "いわゆる",
+              "g": "so-called"
+            },
+            "「",
+            {
+              "w": "賃上げ疲れ",
+              "l": "賃上げ疲れ",
+              "g": "wage-hike fatigue",
+              "r": "ちんあげづかれ"
+            },
+            "」",
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "声",
+              "l": "声",
+              "g": "voices",
+              "r": "こえ"
+            },
+            {
+              "w": "も",
+              "l": "も",
+              "g": "(also)"
+            },
+            {
+              "w": "聞かれる",
+              "l": "聞く",
+              "g": "are heard",
+              "r": "きかれる"
+            },
+            "。",
+            {
+              "w": "賃上げ",
+              "l": "賃上げ",
+              "g": "wage increase",
+              "r": "ちんあげ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "求める",
+              "l": "求める",
+              "g": "seek",
+              "r": "もとめる"
+            },
+            {
+              "w": "労働側",
+              "l": "労働側",
+              "g": "labor side",
+              "r": "ろうどうがわ"
+            },
+            {
+              "w": "と",
+              "l": "と",
+              "g": "and (labor X and companies Y)"
+            },
+            "、",
+            {
+              "w": "負担",
+              "l": "負担",
+              "g": "burden",
+              "r": "ふたん"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "重さ",
+              "l": "重さ",
+              "g": "weight",
+              "r": "おもさ"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "訴える",
+              "l": "訴える",
+              "g": "complain of",
+              "r": "うったえる"
+            },
+            {
+              "w": "企業側",
+              "l": "企業側",
+              "g": "company side",
+              "r": "きぎょうがわ"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "間",
+              "l": "間",
+              "g": "between",
+              "r": "あいだ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "(between … and …)"
+            },
+            "、",
+            {
+              "w": "どう",
+              "l": "どう",
+              "g": "how"
+            },
+            {
+              "w": "折り合い",
+              "l": "折り合い",
+              "g": "compromise",
+              "r": "おりあい"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "つける",
+              "l": "つける",
+              "g": "reach (a compromise)",
+              "n": "つける"
+            },
+            {
+              "w": "か",
+              "l": "か",
+              "g": "(question marker)"
+            },
+            {
+              "w": "が",
+              "l": "が",
+              "g": "(subject marker)"
+            },
+            {
+              "w": "焦点",
+              "l": "焦点",
+              "g": "focus",
+              "r": "しょうてん"
+            },
+            {
+              "w": "に",
+              "l": "に",
+              "g": "(becomes)"
+            },
+            {
+              "w": "なり",
+              "l": "なる",
+              "g": "become",
+              "n": "なり = form of なる"
+            },
+            {
+              "w": "そうだ",
+              "l": "そうだ",
+              "g": "(it looks like)",
+              "n": "そうだ"
+            },
+            "。"
+          ],
+          "en": "Meanwhile, companies voice so-called \"wage-hike fatigue\" (\"further raises are difficult\"). How to find a compromise between labor seeking raises and companies citing heavy burdens is likely to be the focus."
+        },
+        {
+          "tokens": [
+            {
+              "w": "NHK",
+              "l": "NHK",
+              "g": "NHK"
+            },
+            {
+              "w": "は",
+              "l": "は",
+              "g": "(topic marker)"
+            },
+            {
+              "w": "2日",
+              "l": "2日",
+              "g": "the 2nd",
+              "r": "ふつか"
+            },
+            {
+              "w": "の",
+              "l": "の",
+              "g": "(possessive)"
+            },
+            {
+              "w": "記事",
+              "l": "記事",
+              "g": "article",
+              "r": "きじ"
+            },
+            {
+              "w": "で",
+              "l": "で",
+              "g": "in (an article)"
+            },
+            "、",
+            {
+              "w": "この",
+              "l": "この",
+              "g": "this"
+            },
+            "「",
+            {
+              "w": "賃上げ疲れ",
+              "l": "賃上げ疲れ",
+              "g": "wage-hike fatigue",
+              "r": "ちんあげづかれ"
+            },
+            "」",
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "打開する",
+              "l": "打開する",
+              "g": "break through",
+              "r": "だかいする"
+            },
+            {
+              "w": "には",
+              "l": "には",
+              "g": "(in order to)"
+            },
+            {
+              "w": "どう",
+              "l": "どう",
+              "g": "how"
+            },
+            {
+              "w": "すれば",
+              "l": "する",
+              "g": "if (one) does",
+              "n": "すれば = conditional of する"
+            },
+            {
+              "w": "よい",
+              "l": "よい",
+              "g": "(it is) good",
+              "n": "よい"
+            },
+            {
+              "w": "か",
+              "l": "か",
+              "g": "(question marker)"
+            },
+            {
+              "w": "を",
+              "l": "を",
+              "g": "(object marker)"
+            },
+            {
+              "w": "取り上げた",
+              "l": "取り上げる",
+              "g": "took up",
+              "r": "とりあげた"
+            },
+            "。"
+          ],
+          "en": "In a report on the 2nd, NHK took up the question of how to break through this \"wage-hike fatigue.\""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "連合はいつ、方針を決めたか。",
+          "q_en": "When did Rengo decide its policy?",
+          "options": [
+            "12月2日",
+            "11月30日",
+            "12月10日"
+          ],
+          "options_en": [
+            "December 2",
+            "November 30",
+            "December 10"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "連合が要求する賃上げの水準は。",
+          "q_en": "What pay-raise level does Rengo demand?",
+          "options": [
+            "3%程度",
+            "6%を中心に5%以上",
+            "10%以上"
+          ],
+          "options_en": [
+            "About 3%",
+            "5% or more, centered on 6%",
+            "10% or more"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "春闘の説明として、記事に合うものはどれか。",
+          "q_en": "Which describes shunto according to the article?",
+          "options": [
+            "政府が税率を決める会議",
+            "企業が新製品を発表する場",
+            "労働組合が毎年春、経営側と賃金などを交渉する仕組み"
+          ],
+          "options_en": [
+            "A meeting where the government sets tax rates",
+            "A venue for firms to announce new products",
+            "A system where unions negotiate pay with management each spring"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "「賃上げ疲れ」を訴えているのは誰か。",
+          "q_en": "Who voices \"wage-hike fatigue\"?",
+          "options": [
+            "労働組合",
+            "企業",
+            "政府"
+          ],
+          "options_en": [
+            "Labor unions",
+            "Companies",
+            "The government"
+          ],
+          "answer": 1
+        }
+      ]
     }
-   ],
-   "quiz": [
-    {
-     "q": "連合はどのような団体ですか。",
-     "q_en": "What kind of organization is Rengo?",
-     "options": [
-      "企業の全国組織",
-      "政府の機関",
-      "労働組合の全国組織"
-     ],
-     "options_en": [
-      "A national organization of companies",
-      "A government agency",
-      "A national organization of labor unions"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "連合が求める賃上げの目安はどれですか。",
-     "q_en": "What is Rengo's pay-raise target?",
-     "options": [
-      "6%を中心に5%以上",
-      "3%以下",
-      "10%を中心に8%以上"
-     ],
-     "options_en": [
-      "5% or more, centered on 6%",
-      "3% or less",
-      "8% or more, centered on 10%"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "春闘とは何ですか。",
-     "q_en": "What is shunto?",
-     "options": [
-      "春に開かれる祭り",
-      "春に行う労使の賃金交渉",
-      "春に出る新しい商品"
-     ],
-     "options_en": [
-      "A spring festival",
-      "Spring labor-management wage negotiations",
-      "New products released in spring"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "企業の側から聞かれる声は何ですか。",
-     "q_en": "What are companies saying?",
-     "options": [
-      "賃上げ疲れ",
-      "賃下げ要求",
-      "採用の中止"
-     ],
-     "options_en": [
-      "Wage-hike fatigue",
-      "Demands for pay cuts",
-      "Hiring freeze"
-     ],
-     "answer": 0
-    }
-   ]
-  },
-  "B2": {
-   "title": {
-    "tokens": [
-     {
-      "w": "連合",
-      "l": "連合",
-      "g": "Rengo",
-      "r": "れんごう"
-     },
-     "、",
-     {
-      "w": "来年",
-      "l": "来年",
-      "g": "next year",
-      "r": "らいねん"
-     },
-     {
-      "w": "の",
-      "l": "の",
-      "g": "(possessive)"
-     },
-     {
-      "w": "春闘",
-      "l": "春闘",
-      "g": "spring wage talks",
-      "r": "しゅんとう"
-     },
-     {
-      "w": "で",
-      "l": "で",
-      "g": "(particle: at/by)"
-     },
-     "「",
-     {
-      "w": "6%",
-      "l": "6%",
-      "g": "6 percent"
-     },
-     {
-      "w": "中心",
-      "l": "中心",
-      "g": "centered",
-      "r": "ちゅうしん"
-     },
-     {
-      "w": "5%",
-      "l": "5%",
-      "g": "5 percent"
-     },
-     {
-      "w": "以上",
-      "l": "以上",
-      "g": "or more",
-      "r": "いじょう"
-     },
-     "」",
-     {
-      "w": "を",
-      "l": "を",
-      "g": "(object marker)"
-     },
-     {
-      "w": "要求へ",
-      "l": "要求",
-      "g": "to demand",
-      "r": "ようきゅうへ"
-     },
-     "、",
-     {
-      "w": "企業",
-      "l": "企業",
-      "g": "companies",
-      "r": "きぎょう"
-     },
-     {
-      "w": "に",
-      "l": "に",
-      "g": "(particle: at/to)"
-     },
-     "「",
-     {
-      "w": "賃上げ疲れ",
-      "l": "賃上げ疲れ",
-      "g": "wage-hike fatigue",
-      "r": "ちんあげづかれ"
-     },
-     "」",
-     {
-      "w": "も",
-      "l": "も",
-      "g": "(also)"
-     }
-    ],
-    "en": "Rengo to demand '5% or more, centered on 6%' in next spring's talks; some firms show 'wage-hike fatigue'"
-   },
-   "paragraphs": [
-    {
-     "tokens": [
-      {
-       "w": "労働団体",
-       "l": "労働団体",
-       "g": "labor group",
-       "r": "ろうどうだんたい"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "連合",
-       "l": "連合",
-       "g": "Rengo",
-       "r": "れんごう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      "、",
-      {
-       "w": "来年",
-       "l": "来年",
-       "g": "next year",
-       "r": "らいねん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      "「",
-      {
-       "w": "6%",
-       "l": "6%",
-       "g": "6 percent"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "中心",
-       "l": "中心",
-       "g": "center",
-       "r": "ちゅうしん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "5%",
-       "l": "5%",
-       "g": "5 percent"
-      },
-      {
-       "w": "以上",
-       "l": "以上",
-       "g": "or more",
-       "r": "いじょう"
-      },
-      "」",
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "要求する",
-       "l": "要求する",
-       "g": "demand",
-       "r": "ようきゅうする"
-      },
-      {
-       "w": "方針",
-       "l": "方針",
-       "g": "policy",
-       "r": "ほうしん"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "決めた",
-       "l": "決める",
-       "g": "decided",
-       "r": "きめた"
-      },
-      "。"
-     ],
-     "en": "The labor group Rengo decided on the 2nd to demand pay raises of 5% or more, centered on 6%, in next year's spring wage talks."
-    },
-    {
-     "tokens": [
-      {
-       "w": "春闘",
-       "l": "春闘",
-       "g": "spring wage talks",
-       "r": "しゅんとう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "、",
-      {
-       "w": "労働組合",
-       "l": "労働組合",
-       "g": "labor unions",
-       "r": "ろうどうくみあい"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "毎年",
-       "l": "毎年",
-       "g": "every year",
-       "r": "まいとし"
-      },
-      {
-       "w": "春",
-       "l": "春",
-       "g": "spring",
-       "r": "はる"
-      },
-      "、",
-      {
-       "w": "経営側",
-       "l": "経営側",
-       "g": "management",
-       "r": "けいえいがわ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "賃金",
-       "l": "賃金",
-       "g": "wages",
-       "r": "ちんぎん"
-      },
-      {
-       "w": "や",
-       "l": "や",
-       "g": "(and)"
-      },
-      {
-       "w": "労働条件",
-       "l": "労働条件",
-       "g": "working conditions",
-       "r": "ろうどうじょうけん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "ついて",
-       "l": "ついて",
-       "g": "about"
-      },
-      {
-       "w": "交渉する",
-       "l": "交渉する",
-       "g": "negotiate",
-       "r": "こうしょうする"
-      },
-      {
-       "w": "仕組み",
-       "l": "仕組み",
-       "g": "system",
-       "r": "しくみ"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      {
-       "w": "ある",
-       "l": "ある",
-       "g": "there is",
-       "n": "ある"
-      },
-      "。",
-      {
-       "w": "物価高",
-       "l": "物価高",
-       "g": "high prices",
-       "r": "ぶっかだか"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "続く",
-       "l": "続く",
-       "g": "continue",
-       "r": "つづく"
-      },
-      {
-       "w": "なか",
-       "l": "なか",
-       "g": "amid"
-      },
-      "、",
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "引き続き",
-       "l": "引き続き",
-       "g": "still",
-       "r": "ひきつづき"
-      },
-      {
-       "w": "重要",
-       "l": "重要",
-       "g": "important",
-       "r": "じゅうよう"
-      },
-      {
-       "w": "な",
-       "l": "な",
-       "g": "(adjective ending)"
-      },
-      {
-       "w": "課題",
-       "l": "課題",
-       "g": "issue",
-       "r": "かだい"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "なって",
-       "l": "なって",
-       "g": "becoming",
-       "n": "なる"
-      },
-      {
-       "w": "いる",
-       "l": "いる",
-       "g": "(is)"
-      },
-      "。"
-     ],
-     "en": "Shunto is a system in which unions negotiate wages and working conditions with management each spring. With high prices continuing, wage increases remain an important issue."
-    },
-    {
-     "tokens": [
-      {
-       "w": "一方",
-       "l": "一方",
-       "g": "meanwhile",
-       "r": "いっぽう"
-      },
-      "、",
-      {
-       "w": "企業",
-       "l": "企業",
-       "g": "companies",
-       "r": "きぎょう"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "側",
-       "l": "側",
-       "g": "side",
-       "r": "がわ"
-      },
-      {
-       "w": "から",
-       "l": "から",
-       "g": "(from)"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      "「",
-      {
-       "w": "これ以上",
-       "l": "これ以上",
-       "g": "any more",
-       "r": "これいじょう"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "難しい",
-       "l": "難しい",
-       "g": "difficult",
-       "r": "むずかしい"
-      },
-      "」",
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      {
-       "w": "いう",
-       "l": "いう",
-       "g": "say",
-       "n": "いう"
-      },
-      "、",
-      {
-       "w": "いわゆる",
-       "l": "いわゆる",
-       "g": "so-called"
-      },
-      "「",
-      {
-       "w": "賃上げ疲れ",
-       "l": "賃上げ疲れ",
-       "g": "wage-hike fatigue",
-       "r": "ちんあげづかれ"
-      },
-      "」",
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "声",
-       "l": "声",
-       "g": "voices",
-       "r": "こえ"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "聞かれる",
-       "l": "聞く",
-       "g": "are heard",
-       "r": "きかれる"
-      },
-      "。",
-      {
-       "w": "賃上げ",
-       "l": "賃上げ",
-       "g": "wage increase",
-       "r": "ちんあげ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "求める",
-       "l": "求める",
-       "g": "seek",
-       "r": "もとめる"
-      },
-      {
-       "w": "労働側",
-       "l": "労働側",
-       "g": "labor side",
-       "r": "ろうどうがわ"
-      },
-      {
-       "w": "と",
-       "l": "と",
-       "g": "(and/with)"
-      },
-      "、",
-      {
-       "w": "負担",
-       "l": "負担",
-       "g": "burden",
-       "r": "ふたん"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "重さ",
-       "l": "重さ",
-       "g": "weight",
-       "r": "おもさ"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "訴える",
-       "l": "訴える",
-       "g": "appeal",
-       "r": "うったえる"
-      },
-      {
-       "w": "企業側",
-       "l": "企業側",
-       "g": "company side",
-       "r": "きぎょうがわ"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "間",
-       "l": "間",
-       "g": "between",
-       "r": "あいだ"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      "、",
-      {
-       "w": "どう",
-       "l": "どう",
-       "g": "how"
-      },
-      {
-       "w": "折り合い",
-       "l": "折り合い",
-       "g": "compromise",
-       "r": "おりあい"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "つける",
-       "l": "つける",
-       "g": "to make",
-       "n": "つける"
-      },
-      {
-       "w": "か",
-       "l": "か",
-       "g": "(question marker)"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "焦点",
-       "l": "焦点",
-       "g": "focus",
-       "r": "しょうてん"
-      },
-      {
-       "w": "に",
-       "l": "に",
-       "g": "(particle: at/to)"
-      },
-      {
-       "w": "なり",
-       "l": "なり",
-       "g": "become",
-       "n": "なる"
-      },
-      {
-       "w": "そうだ",
-       "l": "そうだ",
-       "g": "seems",
-       "n": "そうだ"
-      },
-      "。"
-     ],
-     "en": "Meanwhile, companies voice so-called \"wage-hike fatigue\" (\"further raises are difficult\"). How to find a compromise between labor seeking raises and companies citing heavy burdens is likely to be the focus."
-    },
-    {
-     "tokens": [
-      {
-       "w": "NHK",
-       "l": "NHK",
-       "g": "NHK"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "2日",
-       "l": "2日",
-       "g": "the 2nd",
-       "r": "ふつか"
-      },
-      {
-       "w": "の",
-       "l": "の",
-       "g": "(possessive)"
-      },
-      {
-       "w": "記事",
-       "l": "記事",
-       "g": "article",
-       "r": "きじ"
-      },
-      {
-       "w": "で",
-       "l": "で",
-       "g": "(particle: at/by)"
-      },
-      "、",
-      {
-       "w": "この",
-       "l": "この",
-       "g": "this"
-      },
-      "「",
-      {
-       "w": "賃上げ疲れ",
-       "l": "賃上げ疲れ",
-       "g": "wage-hike fatigue",
-       "r": "ちんあげづかれ"
-      },
-      "」",
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "打開する",
-       "l": "打開する",
-       "g": "break through",
-       "r": "だかいする"
-      },
-      {
-       "w": "には",
-       "l": "には",
-       "g": "for"
-      },
-      {
-       "w": "どう",
-       "l": "どう",
-       "g": "how"
-      },
-      {
-       "w": "すれば",
-       "l": "すれば",
-       "g": "if one does",
-       "n": "する"
-      },
-      {
-       "w": "よい",
-       "l": "よい",
-       "g": "good",
-       "n": "よい"
-      },
-      {
-       "w": "か",
-       "l": "か",
-       "g": "(question marker)"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "取り上げた",
-       "l": "取り上げる",
-       "g": "took up",
-       "r": "とりあげた"
-      },
-      "。"
-     ],
-     "en": "In a report on the 2nd, NHK took up the question of how to break through this \"wage-hike fatigue.\""
-    }
-   ],
-   "quiz": [
-    {
-     "q": "連合はいつ、方針を決めたか。",
-     "q_en": "When did Rengo decide its policy?",
-     "options": [
-      "12月2日",
-      "11月30日",
-      "12月10日"
-     ],
-     "options_en": [
-      "December 2",
-      "November 30",
-      "December 10"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "連合が要求する賃上げの水準は。",
-     "q_en": "What pay-raise level does Rengo demand?",
-     "options": [
-      "3%程度",
-      "6%を中心に5%以上",
-      "10%以上"
-     ],
-     "options_en": [
-      "About 3%",
-      "5% or more, centered on 6%",
-      "10% or more"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "春闘の説明として、記事に合うものはどれか。",
-     "q_en": "Which describes shunto according to the article?",
-     "options": [
-      "政府が税率を決める会議",
-      "企業が新製品を発表する場",
-      "労働組合が毎年春、経営側と賃金などを交渉する仕組み"
-     ],
-     "options_en": [
-      "A meeting where the government sets tax rates",
-      "A venue for firms to announce new products",
-      "A system where unions negotiate pay with management each spring"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "「賃上げ疲れ」を訴えているのは誰か。",
-     "q_en": "Who voices \"wage-hike fatigue\"?",
-     "options": [
-      "労働組合",
-      "企業",
-      "政府"
-     ],
-     "options_en": [
-      "Labor unions",
-      "Companies",
-      "The government"
-     ],
-     "answer": 1
-    }
-   ]
   }
- }
 }
