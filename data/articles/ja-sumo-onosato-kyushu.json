@@ -1,0 +1,2642 @@
+{
+ "id": "ja-sumo-onosato-kyushu",
+ "lang": "ja",
+ "date": "2026-11-22",
+ "topic": "sport",
+ "title_en": "Yokozuna Onosato wins the Kyushu sumo tournament in a playoff",
+ "source": {
+  "name": "NHK News Web",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261122de79989"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "九州場所",
+      "l": "九州場所",
+      "g": "Kyushu tournament",
+      "r": "きゅうしゅうばしょ"
+     },
+     "、",
+     {
+      "w": "横綱",
+      "l": "横綱",
+      "g": "yokozuna",
+      "r": "よこづな"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive/linking)"
+     },
+     {
+      "w": "大の里",
+      "l": "大の里",
+      "g": "Onosato(name)",
+      "r": "おおのさと"
+     },
+     {
+      "w": "が",
+      "l": "が",
+      "g": "(subject marker)"
+     },
+     {
+      "w": "優勝",
+      "l": "優勝",
+      "g": "win the title",
+      "r": "ゆうしょう"
+     }
+    ],
+    "en": "Onosato wins the Kyushu tournament"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "11月",
+       "l": "11月",
+       "g": "November",
+       "r": "じゅういちがつ"
+      },
+      {
+       "w": "22日",
+       "l": "22日",
+       "g": "the 22nd",
+       "r": "にじゅうににち"
+      },
+      "、",
+      {
+       "w": "大相撲",
+       "l": "大相撲",
+       "g": "grand sumo",
+       "r": "おおずもう"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "終わりました",
+       "l": "終わる",
+       "g": "ended",
+       "r": "おわりました"
+      },
+      "。",
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "福岡",
+       "l": "福岡",
+       "g": "Fukuoka",
+       "r": "ふくおか"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "開かれます",
+       "l": "開く",
+       "g": "is held",
+       "r": "ひらかれます"
+      },
+      "。"
+     ],
+     "en": "On November 22, the Kyushu tournament of grand sumo ended. It is held in Fukuoka."
+    },
+    {
+     "tokens": [
+      {
+       "w": "優勝した",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうした"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna(top rank)",
+       "r": "よこづな"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。",
+      {
+       "w": "13勝2敗",
+       "l": "13勝2敗",
+       "g": "13 wins 2 losses",
+       "r": "じゅうさんしょうにはい"
+      },
+      {
+       "w": "でした",
+       "l": "です",
+       "g": "was"
+      },
+      "。"
+     ],
+     "en": "The winner was yokozuna Onosato. His record was 13 wins and 2 losses."
+    },
+    {
+     "tokens": [
+      {
+       "w": "平幕",
+       "l": "平幕",
+       "g": "maegashira(mid-ranked wrestler)",
+       "r": "ひらまく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "13勝2敗",
+       "l": "13勝2敗",
+       "g": "13 wins 2 losses",
+       "r": "じゅうさんしょうにはい"
+      },
+      {
+       "w": "でした",
+       "l": "です",
+       "g": "was"
+      },
+      "。",
+      {
+       "w": "それで",
+       "l": "それで",
+       "g": "so"
+      },
+      "、",
+      {
+       "w": "2人",
+       "l": "2人",
+       "g": "two people",
+       "r": "ふたり"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "championship",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "きめる",
+       "l": "きめる",
+       "g": "decide"
+      },
+      {
+       "w": "相撲",
+       "l": "相撲",
+       "g": "sumo bout",
+       "r": "すもう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "とりました",
+       "l": "とる",
+       "g": "fought"
+      },
+      "。",
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "勝ちました",
+       "l": "勝つ",
+       "g": "won",
+       "r": "かちました"
+      },
+      "。"
+     ],
+     "en": "Maegashira Wakamotoharu also had 13 wins and 2 losses. So the two of them fought a bout to decide the title. Onosato won."
+    },
+    {
+     "tokens": [
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "7回目",
+       "l": "7回目",
+       "g": "7th time",
+       "r": "ななかいめ"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。",
+      {
+       "w": "9月",
+       "l": "9月",
+       "g": "September",
+       "r": "くがつ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "秋場所",
+       "l": "秋場所",
+       "g": "autumn tournament",
+       "r": "あきばしょ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "優勝しました",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうしました"
+      },
+      "。",
+      {
+       "w": "2場所",
+       "l": "2場所",
+       "g": "two tournaments",
+       "r": "にばしょ"
+      },
+      {
+       "w": "つづけて",
+       "l": "つづける",
+       "g": "in a row"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "なって",
+       "l": "なる",
+       "g": "after becoming"
+      },
+      {
+       "w": "初めて",
+       "l": "初めて",
+       "g": "for the first time",
+       "r": "はじめて"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。"
+     ],
+     "en": "This is Onosato's 7th title. He also won the September autumn tournament. Winning two tournaments in a row is a first since he became yokozuna."
+    },
+    {
+     "tokens": [
+      {
+       "w": "十両",
+       "l": "十両",
+       "g": "juryo division",
+       "r": "じゅうりょう"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "いう",
+       "l": "いう",
+       "g": "called"
+      },
+      {
+       "w": "下",
+       "l": "下",
+       "g": "lower",
+       "r": "した"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "階級",
+       "l": "階級",
+       "g": "rank",
+       "r": "かいきゅう"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "若隆景",
+       "l": "若隆景",
+       "g": "Wakatakakage(name)",
+       "r": "わかたかかげ"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "14勝1敗",
+       "l": "14勝1敗",
+       "g": "14 wins 1 loss",
+       "r": "じゅうよんしょういっぱい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "優勝しました",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうしました"
+      },
+      "。",
+      {
+       "w": "けが",
+       "l": "けが",
+       "g": "injury"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "長く",
+       "l": "長い",
+       "g": "for long",
+       "r": "ながく"
+      },
+      {
+       "w": "休んでいた",
+       "l": "休む",
+       "g": "had been resting",
+       "r": "やすんでいた"
+      },
+      {
+       "w": "力士",
+       "l": "力士",
+       "g": "wrestler",
+       "r": "りきし"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。"
+     ],
+     "en": "In the lower rank called juryo, Wakatakakage won with 14 wins and 1 loss. He is a wrestler who had been resting for a long time because of injury."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "九州場所はどこで開かれますか。",
+     "q_en": "Where is the Kyushu tournament held?",
+     "options": [
+      "福岡",
+      "大阪",
+      "東京"
+     ],
+     "options_en": [
+      "Fukuoka",
+      "Osaka",
+      "Tokyo"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "優勝したのはだれですか。",
+     "q_en": "Who won the title?",
+     "options": [
+      "若元春",
+      "大の里",
+      "若隆景"
+     ],
+     "options_en": [
+      "Wakamotoharu",
+      "Onosato",
+      "Wakatakakage"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "大の里の優勝は何回目ですか。",
+     "q_en": "How many titles is this for Onosato?",
+     "options": [
+      "3回目",
+      "5回目",
+      "7回目"
+     ],
+     "options_en": [
+      "3rd",
+      "5th",
+      "7th"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "横綱",
+      "l": "横綱",
+      "g": "yokozuna",
+      "r": "よこづな"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive/linking)"
+     },
+     {
+      "w": "大の里",
+      "l": "大の里",
+      "g": "Onosato(name)",
+      "r": "おおのさと"
+     },
+     "、",
+     {
+      "w": "優勝決定戦",
+      "l": "優勝決定戦",
+      "g": "playoff",
+      "r": "ゆうしょうけっていせん"
+     },
+     {
+      "w": "を",
+      "l": "を",
+      "g": "(object marker)"
+     },
+     {
+      "w": "制して",
+      "l": "制する",
+      "g": "winning",
+      "r": "せいして"
+     },
+     {
+      "w": "九州場所",
+      "l": "九州場所",
+      "g": "Kyushu tournament",
+      "r": "きゅうしゅうばしょ"
+     },
+     {
+      "w": "V",
+      "l": "V",
+      "g": "title"
+     }
+    ],
+    "en": "Yokozuna Onosato wins the Kyushu tournament after a playoff"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "福岡",
+       "l": "福岡",
+       "g": "Fukuoka",
+       "r": "ふくおか"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "行われていた",
+       "l": "行う",
+       "g": "was being held",
+       "r": "おこなわれていた"
+      },
+      {
+       "w": "大相撲",
+       "l": "大相撲",
+       "g": "grand sumo",
+       "r": "おおずもう"
+      },
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "22日",
+       "l": "22日",
+       "g": "the 22nd",
+       "r": "にじゅうににち"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "迎え",
+       "l": "迎える",
+       "g": "reached",
+       "r": "むかえ"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "優勝しました",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうしました"
+      },
+      "。",
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "1年",
+       "l": "1年",
+       "g": "one year",
+       "r": "いちねん"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "6回",
+       "l": "6回",
+       "g": "six times",
+       "r": "ろっかい"
+      },
+      {
+       "w": "ある",
+       "l": "ある",
+       "g": "there are"
+      },
+      {
+       "w": "本場所",
+       "l": "本場所",
+       "g": "official tournaments",
+       "r": "ほんばしょ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "最後",
+       "l": "最後",
+       "g": "last",
+       "r": "さいご"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "場所",
+       "l": "場所",
+       "g": "tournament",
+       "r": "ばしょ"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。"
+     ],
+     "en": "The Kyushu tournament of grand sumo, held in Fukuoka, reached its final day on the 22nd, and yokozuna Onosato won the title. It is the last of the six official tournaments held each year."
+    },
+    {
+     "tokens": [
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "終えて",
+       "l": "終える",
+       "g": "finishing",
+       "r": "おえて"
+      },
+      "、",
+      {
+       "w": "平幕",
+       "l": "平幕",
+       "g": "maegashira",
+       "r": "ひらまく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "13勝2敗",
+       "l": "13勝2敗",
+       "g": "13 wins 2 losses",
+       "r": "じゅうさんしょうにはい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "並びました",
+       "l": "並ぶ",
+       "g": "were tied",
+       "r": "ならびました"
+      },
+      "。",
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "前",
+       "l": "前",
+       "g": "before",
+       "r": "まえ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "熱海富士",
+       "l": "熱海富士",
+       "g": "Atamifuji(name)",
+       "r": "あたみふじ"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "1差",
+       "l": "1差",
+       "g": "one win behind",
+       "r": "いっさ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "追って",
+       "l": "追う",
+       "g": "chasing",
+       "r": "おって"
+      },
+      {
+       "w": "いました",
+       "l": "いる",
+       "g": "was"
+      },
+      "。",
+      {
+       "w": "そのため",
+       "l": "そのため",
+       "g": "for that reason"
+      },
+      "、",
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "championship",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "決める",
+       "l": "決める",
+       "g": "decide",
+       "r": "きめる"
+      },
+      {
+       "w": "優勝決定戦",
+       "l": "優勝決定戦",
+       "g": "playoff",
+       "r": "ゆうしょうけっていせん"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "行われ",
+       "l": "行う",
+       "g": "was held",
+       "r": "おこなわれ"
+      },
+      "、",
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "勝ちました",
+       "l": "勝つ",
+       "g": "won",
+       "r": "かちました"
+      },
+      "。"
+     ],
+     "en": "After the final day, Onosato was tied with maegashira Wakamotoharu at 13 wins and 2 losses. Atamifuji had also been chasing one win behind before the final day. A playoff was therefore held to decide the title, and Onosato won."
+    },
+    {
+     "tokens": [
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "幕内",
+       "l": "幕内",
+       "g": "top division",
+       "r": "まくうち"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "7回目",
+       "l": "7回目",
+       "g": "7th time",
+       "r": "ななかいめ"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。",
+      {
+       "w": "9月",
+       "l": "9月",
+       "g": "September",
+       "r": "くがつ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "秋場所",
+       "l": "秋場所",
+       "g": "autumn tournament",
+       "r": "あきばしょ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "続く",
+       "l": "続く",
+       "g": "follows",
+       "r": "つづく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "昇進して",
+       "l": "昇進する",
+       "g": "being promoted",
+       "r": "しょうしんして"
+      },
+      {
+       "w": "から",
+       "l": "から",
+       "g": "from"
+      },
+      "、",
+      {
+       "w": "2場所連続",
+       "l": "2場所連続",
+       "g": "two tournaments in a row",
+       "r": "にばしょれんぞく"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "優勝した",
+       "l": "優勝する",
+       "g": "won",
+       "r": "ゆうしょうした"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "初めて",
+       "l": "初めて",
+       "g": "first time",
+       "r": "はじめて"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is"
+      },
+      "。",
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "9月",
+       "l": "9月",
+       "g": "September",
+       "r": "くがつ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "1年ぶり",
+       "l": "1年ぶり",
+       "g": "first in a year",
+       "r": "いちねんぶり"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "果たしていて",
+       "l": "果たす",
+       "g": "had achieved",
+       "r": "はたしていて"
+      },
+      "、",
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "強さ",
+       "l": "強さ",
+       "g": "strength",
+       "r": "つよさ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "見せました",
+       "l": "見せる",
+       "g": "showed",
+       "r": "みせました"
+      },
+      "。"
+     ],
+     "en": "It is Onosato's 7th top-division title. Following the September autumn tournament, it is the first time since his promotion to yokozuna that he has won two tournaments in a row. He had won in September for the first time in a year, and showed his strength again in Kyushu."
+    },
+    {
+     "tokens": [
+      {
+       "w": "十両",
+       "l": "十両",
+       "g": "juryo division",
+       "r": "じゅうりょう"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "元関脇",
+       "l": "元関脇",
+       "g": "former sekiwake",
+       "r": "もとせきわけ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "若隆景",
+       "l": "若隆景",
+       "g": "Wakatakakage(name)",
+       "r": "わかたかかげ"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "14勝1敗",
+       "l": "14勝1敗",
+       "g": "14 wins 1 loss",
+       "r": "じゅうよんしょういっぱい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "優勝しました",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうしました"
+      },
+      "。",
+      {
+       "w": "若隆景",
+       "l": "若隆景",
+       "g": "Wakatakakage(name)",
+       "r": "わかたかかげ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "手術",
+       "l": "手術",
+       "g": "surgery",
+       "r": "しゅじゅつ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "あと",
+       "l": "あと",
+       "g": "after"
+      },
+      {
+       "w": "長く",
+       "l": "長い",
+       "g": "for long",
+       "r": "ながく"
+      },
+      {
+       "w": "休んでいました",
+       "l": "休む",
+       "g": "had been resting",
+       "r": "やすんでいました"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      "、",
+      {
+       "w": "今場所",
+       "l": "今場所",
+       "g": "this tournament",
+       "r": "こんばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "復帰して",
+       "l": "復帰する",
+       "g": "returning",
+       "r": "ふっきして"
+      },
+      {
+       "w": "結果",
+       "l": "結果",
+       "g": "result",
+       "r": "けっか"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "出しました",
+       "l": "出す",
+       "g": "produced",
+       "r": "だしました"
+      },
+      "。"
+     ],
+     "en": "In the juryo division, former sekiwake Wakatakakage won with 14 wins and 1 loss. He had been resting after surgery, but returned this tournament and delivered results."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "優勝決定戦で大の里が戦った相手はだれですか。",
+     "q_en": "Who did Onosato face in the playoff?",
+     "options": [
+      "熱海富士",
+      "若元春",
+      "若隆景"
+     ],
+     "options_en": [
+      "Atamifuji",
+      "Wakamotoharu",
+      "Wakatakakage"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "大の里について、記事に書かれていることはどれですか。",
+     "q_en": "Which is stated about Onosato in the article?",
+     "options": [
+      "全勝で優勝した",
+      "十両で優勝した",
+      "横綱になって初めて2場所連続で優勝した"
+     ],
+     "options_en": [
+      "he won with a perfect record",
+      "he won in the juryo division",
+      "he won two tournaments in a row for the first time since becoming yokozuna"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "十両で優勝したのはだれですか。",
+     "q_en": "Who won the juryo division?",
+     "options": [
+      "若隆景",
+      "若元春",
+      "大の里"
+     ],
+     "options_en": [
+      "Wakatakakage",
+      "Wakamotoharu",
+      "Onosato"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "十両の優勝者の成績はどれですか。",
+     "q_en": "What was the juryo winner's record?",
+     "options": [
+      "13勝2敗",
+      "14勝1敗",
+      "15勝0敗"
+     ],
+     "options_en": [
+      "13-2",
+      "14-1",
+      "15-0"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "大の里",
+      "l": "大の里",
+      "g": "Onosato(name)",
+      "r": "おおのさと"
+     },
+     "、",
+     {
+      "w": "優勝決定戦",
+      "l": "優勝決定戦",
+      "g": "playoff",
+      "r": "ゆうしょうけっていせん"
+     },
+     {
+      "w": "を",
+      "l": "を",
+      "g": "(object marker)"
+     },
+     {
+      "w": "制し",
+      "l": "制する",
+      "g": "winning",
+      "r": "せいし"
+     },
+     {
+      "w": "7度目",
+      "l": "7度目",
+      "g": "7th time",
+      "r": "ななどめ"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive/linking)"
+     },
+     {
+      "w": "優勝",
+      "l": "優勝",
+      "g": "title",
+      "r": "ゆうしょう"
+     }
+    ],
+    "en": "Onosato wins playoff for his 7th title"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "大相撲",
+       "l": "大相撲",
+       "g": "grand sumo",
+       "r": "おおずもう"
+      },
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      "（",
+      {
+       "w": "福岡",
+       "l": "福岡",
+       "g": "Fukuoka",
+       "r": "ふくおか"
+      },
+      "）",
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "22日",
+       "l": "22日",
+       "g": "the 22nd",
+       "r": "にじゅうににち"
+      },
+      "、",
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "迎え",
+       "l": "迎える",
+       "g": "reached",
+       "r": "むかえ"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "優勝決定戦",
+       "l": "優勝決定戦",
+       "g": "playoff",
+       "r": "ゆうしょうけっていせん"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "平幕",
+       "l": "平幕",
+       "g": "maegashira",
+       "r": "ひらまく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "下し",
+       "l": "下す",
+       "g": "defeated",
+       "r": "くだし"
+      },
+      "、",
+      {
+       "w": "7回目",
+       "l": "7回目",
+       "g": "7th time",
+       "r": "ななかいめ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "幕内",
+       "l": "幕内",
+       "g": "top division",
+       "r": "まくうち"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "果たした",
+       "l": "果たす",
+       "g": "achieved",
+       "r": "はたした"
+      },
+      "。",
+      {
+       "w": "九州場所",
+       "l": "九州場所",
+       "g": "Kyushu tournament",
+       "r": "きゅうしゅうばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "年",
+       "l": "年",
+       "g": "year",
+       "r": "とし"
+      },
+      {
+       "w": "6場所",
+       "l": "6場所",
+       "g": "six tournaments",
+       "r": "ろくばしょ"
+      },
+      {
+       "w": "ある",
+       "l": "ある",
+       "g": "there are"
+      },
+      {
+       "w": "本場所",
+       "l": "本場所",
+       "g": "official tournaments",
+       "r": "ほんばしょ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "最後",
+       "l": "最後",
+       "g": "last",
+       "r": "さいご"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "場所",
+       "l": "場所",
+       "g": "tournament",
+       "r": "ばしょ"
+      },
+      {
+       "w": "だ",
+       "l": "だ",
+       "g": "is"
+      },
+      "。"
+     ],
+     "en": "The Kyushu tournament (Fukuoka) reached its final day on the 22nd, and yokozuna Onosato beat maegashira Wakamotoharu in a playoff to win his 7th top-division title. The Kyushu tournament is the last of the six official tournaments held each year."
+    },
+    {
+     "tokens": [
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "前に",
+       "l": "前に",
+       "g": "before",
+       "r": "まえに"
+      },
+      "、",
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "首位",
+       "l": "首位",
+       "g": "first place",
+       "r": "しゅい"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "並び",
+       "l": "並ぶ",
+       "g": "were level",
+       "r": "ならび"
+      },
+      "、",
+      {
+       "w": "1差",
+       "l": "1差",
+       "g": "one win behind",
+       "r": "いっさ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "熱海富士",
+       "l": "熱海富士",
+       "g": "Atamifuji(name)",
+       "r": "あたみふじ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "加えた",
+       "l": "加える",
+       "g": "added",
+       "r": "くわえた"
+      },
+      {
+       "w": "3人",
+       "l": "3人",
+       "g": "three people",
+       "r": "さんにん"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "可能性",
+       "l": "可能性",
+       "g": "possibility",
+       "r": "かのうせい"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "残っていた",
+       "l": "残る",
+       "g": "remained",
+       "r": "のこっていた"
+      },
+      "。",
+      {
+       "w": "結果",
+       "l": "結果",
+       "g": "result",
+       "r": "けっか"
+      },
+      {
+       "w": "として",
+       "l": "として",
+       "g": "as"
+      },
+      "、",
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "13勝2敗",
+       "l": "13勝2敗",
+       "g": "13 wins 2 losses",
+       "r": "じゅうさんしょうにはい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "並び",
+       "l": "並ぶ",
+       "g": "were tied",
+       "r": "ならび"
+      },
+      "、",
+      {
+       "w": "優勝決定戦",
+       "l": "優勝決定戦",
+       "g": "playoff",
+       "r": "ゆうしょうけっていせん"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "もつれ込んだ",
+       "l": "もつれ込む",
+       "g": "went into",
+       "r": "もつれこんだ"
+      },
+      "。",
+      {
+       "w": "若元春",
+       "l": "若元春",
+       "g": "Wakamotoharu(name)",
+       "r": "わかもとはる"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "平幕",
+       "l": "平幕",
+       "g": "maegashira",
+       "r": "ひらまく"
+      },
+      {
+       "w": "ながら",
+       "l": "ながら",
+       "g": "although"
+      },
+      {
+       "w": "終盤",
+       "l": "終盤",
+       "g": "late stage",
+       "r": "しゅうばん"
+      },
+      {
+       "w": "まで",
+       "l": "まで",
+       "g": "until"
+      },
+      {
+       "w": "優勝争い",
+       "l": "優勝争い",
+       "g": "title race",
+       "r": "ゆうしょうあらそい"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "中心",
+       "l": "中心",
+       "g": "center",
+       "r": "ちゅうしん"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "いた",
+       "l": "いる",
+       "g": "was"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      "、",
+      {
+       "w": "あと",
+       "l": "あと",
+       "g": "just"
+      },
+      {
+       "w": "一歩",
+       "l": "一歩",
+       "g": "one step",
+       "r": "いっぽ"
+      },
+      {
+       "w": "及ばなかった",
+       "l": "及ぶ",
+       "g": "fell short",
+       "r": "およばなかった"
+      },
+      "。",
+      {
+       "w": "優勝決定戦",
+       "l": "優勝決定戦",
+       "g": "playoff",
+       "r": "ゆうしょうけっていせん"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "千秋楽",
+       "l": "千秋楽",
+       "g": "final day",
+       "r": "せんしゅうらく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "時点",
+       "l": "時点",
+       "g": "point",
+       "r": "じてん"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "成績",
+       "l": "成績",
+       "g": "record",
+       "r": "せいせき"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "並んだ",
+       "l": "並ぶ",
+       "g": "were level",
+       "r": "ならんだ"
+      },
+      {
+       "w": "力士",
+       "l": "力士",
+       "g": "wrestlers",
+       "r": "りきし"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      "、",
+      {
+       "w": "1番",
+       "l": "1番",
+       "g": "one bout",
+       "r": "いちばん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "取組",
+       "l": "取組",
+       "g": "bout",
+       "r": "とりくみ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "争う",
+       "l": "争う",
+       "g": "compete",
+       "r": "あらそう"
+      },
+      {
+       "w": "制度",
+       "l": "制度",
+       "g": "system",
+       "r": "せいど"
+      },
+      {
+       "w": "だ",
+       "l": "だ",
+       "g": "is"
+      },
+      "。"
+     ],
+     "en": "Before the final day, Onosato and Wakamotoharu were level at the top, and three people, including Atamifuji one win behind, still had a chance at the title. In the end, Onosato and Wakamotoharu were tied at 13-2 and the title went to a playoff. Wakamotoharu, though a maegashira, was at the center of the title race until the end but fell one step short. A playoff is a system in which wrestlers level on record at the end of the final day compete in a single bout for the title."
+    },
+    {
+     "tokens": [
+      {
+       "w": "決定戦",
+       "l": "決定戦",
+       "g": "playoff",
+       "r": "けっていせん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "制した",
+       "l": "制する",
+       "g": "won",
+       "r": "せいした"
+      },
+      {
+       "w": "大の里",
+       "l": "大の里",
+       "g": "Onosato(name)",
+       "r": "おおのさと"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "9月",
+       "l": "9月",
+       "g": "September",
+       "r": "くがつ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "秋場所",
+       "l": "秋場所",
+       "g": "autumn tournament",
+       "r": "あきばしょ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "続く",
+       "l": "続く",
+       "g": "follows",
+       "r": "つづく"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "なり",
+       "l": "なる",
+       "g": "became"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "昇進後",
+       "l": "昇進後",
+       "g": "after promotion",
+       "r": "しょうしんご"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "初めて",
+       "l": "初めて",
+       "g": "for the first time",
+       "r": "はじめて"
+      },
+      {
+       "w": "2場所連続",
+       "l": "2場所連続",
+       "g": "two tournaments in a row",
+       "r": "にばしょれんぞく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "優勝",
+       "l": "優勝",
+       "g": "title",
+       "r": "ゆうしょう"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "手にした",
+       "l": "手にする",
+       "g": "took",
+       "r": "てにした"
+      },
+      "。",
+      {
+       "w": "秋場所",
+       "l": "秋場所",
+       "g": "autumn tournament",
+       "r": "あきばしょ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "1年ぶり",
+       "l": "1年ぶり",
+       "g": "first in a year",
+       "r": "いちねんぶり"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "優勝しており",
+       "l": "優勝する",
+       "g": "had won",
+       "r": "ゆうしょうしており"
+      },
+      "、",
+      {
+       "w": "横綱",
+       "l": "横綱",
+       "g": "yokozuna",
+       "r": "よこづな"
+      },
+      {
+       "w": "として",
+       "l": "として",
+       "g": "as"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "地位",
+       "l": "地位",
+       "g": "standing",
+       "r": "ちい"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "固めた",
+       "l": "固める",
+       "g": "solidified",
+       "r": "かためた"
+      },
+      {
+       "w": "形",
+       "l": "形",
+       "g": "form",
+       "r": "かたち"
+      },
+      {
+       "w": "だ",
+       "l": "だ",
+       "g": "is"
+      },
+      "。",
+      {
+       "w": "次",
+       "l": "次",
+       "g": "next",
+       "r": "つぎ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "場所",
+       "l": "場所",
+       "g": "tournament",
+       "r": "ばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "来年",
+       "l": "来年",
+       "g": "next year",
+       "r": "らいねん"
+      },
+      {
+       "w": "1月",
+       "l": "1月",
+       "g": "January",
+       "r": "いちがつ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "初場所",
+       "l": "初場所",
+       "g": "New Year tournament",
+       "r": "はつばしょ"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and / with)"
+      },
+      {
+       "w": "なる",
+       "l": "なる",
+       "g": "will be"
+      },
+      "。"
+     ],
+     "en": "Winning the playoff, Onosato took a title that follows his September autumn tournament win, and for the first time since promotion to yokozuna he won two tournaments in a row. He had won the autumn tournament for the first time in a year, so he has in effect solidified his standing as yokozuna. The next tournament will be the New Year tournament in January."
+    },
+    {
+     "tokens": [
+      {
+       "w": "十両",
+       "l": "十両",
+       "g": "juryo division",
+       "r": "じゅうりょう"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "元関脇",
+       "l": "元関脇",
+       "g": "former sekiwake",
+       "r": "もとせきわけ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "若隆景",
+       "l": "若隆景",
+       "g": "Wakatakakage(name)",
+       "r": "わかたかかげ"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "14勝1敗",
+       "l": "14勝1敗",
+       "g": "14 wins 1 loss",
+       "r": "じゅうよんしょういっぱい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(place/means marker)"
+      },
+      {
+       "w": "優勝した",
+       "l": "優勝する",
+       "g": "won the title",
+       "r": "ゆうしょうした"
+      },
+      "。",
+      {
+       "w": "若隆景",
+       "l": "若隆景",
+       "g": "Wakatakakage(name)",
+       "r": "わかたかかげ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "7月",
+       "l": "7月",
+       "g": "July",
+       "r": "しちがつ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "左脚",
+       "l": "左脚",
+       "g": "left leg",
+       "r": "ひだりあし"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive/linking)"
+      },
+      {
+       "w": "緊急",
+       "l": "緊急",
+       "g": "emergency",
+       "r": "きんきゅう"
+      },
+      {
+       "w": "手術",
+       "l": "手術",
+       "g": "surgery",
+       "r": "しゅじゅつ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "受け",
+       "l": "受ける",
+       "g": "underwent",
+       "r": "うけ"
+      },
+      "、",
+      {
+       "w": "その後",
+       "l": "その後",
+       "g": "afterwards",
+       "r": "そのご"
+      },
+      {
+       "w": "休場",
+       "l": "休場",
+       "g": "absence",
+       "r": "きゅうじょう"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "続いていた",
+       "l": "続く",
+       "g": "had continued",
+       "r": "つづいていた"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      "、",
+      {
+       "w": "今場所",
+       "l": "今場所",
+       "g": "this tournament",
+       "r": "こんばしょ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "土俵",
+       "l": "土俵",
+       "g": "ring",
+       "r": "どひょう"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(direction/time marker)"
+      },
+      {
+       "w": "戻って",
+       "l": "戻る",
+       "g": "returning",
+       "r": "もどって"
+      },
+      {
+       "w": "結果",
+       "l": "結果",
+       "g": "result",
+       "r": "けっか"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "出した",
+       "l": "出す",
+       "g": "produced",
+       "r": "だした"
+      },
+      "。"
+     ],
+     "en": "In the juryo division, former sekiwake Wakatakakage won with 14 wins and 1 loss. He had undergone emergency surgery on his left leg in July and had been absent since, but returned to the ring this tournament and produced results."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "優勝決定戦が行われたのはなぜか。",
+     "q_en": "Why was a playoff held?",
+     "options": [
+      "雨で取組が中止になったため",
+      "大の里と若元春が13勝2敗で並んだため",
+      "全勝の力士が3人いたため"
+     ],
+     "options_en": [
+      "because bouts were cancelled by rain",
+      "because Onosato and Wakamotoharu were tied at 13-2",
+      "because three wrestlers had perfect records"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "大の里が横綱昇進後に初めて達成したことは何か。",
+     "q_en": "What did Onosato achieve for the first time since being promoted to yokozuna?",
+     "options": [
+      "全勝優勝",
+      "十両優勝",
+      "2場所連続の優勝"
+     ],
+     "options_en": [
+      "a perfect-record title",
+      "a juryo title",
+      "winning two tournaments in a row"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "若隆景が休場を続けていた理由は何か。",
+     "q_en": "Why had Wakatakakage been absent?",
+     "options": [
+      "7月の左脚の手術",
+      "優勝決定戦への出場",
+      "横綱への昇進"
+     ],
+     "options_en": [
+      "surgery on his left leg in July",
+      "taking part in a playoff",
+      "promotion to yokozuna"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "千秋楽を前に、優勝の可能性が残っていたのは何人か。",
+     "q_en": "How many wrestlers still had a chance at the title before the final day?",
+     "options": [
+      "2人",
+      "3人",
+      "5人"
+     ],
+     "options_en": [
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

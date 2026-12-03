@@ -99,7 +99,7 @@
       {
        "w": "Sie",
        "l": "sie",
-       "g": "she"
+       "g": "it"
       },
       " ",
       {
@@ -129,7 +129,7 @@
       {
        "w": "keine",
        "l": "kein",
-       "g": "no"
+       "g": "(kein ... mehr = no longer)"
       },
       " ",
       {
@@ -142,7 +142,7 @@
       {
        "w": "mehr",
        "l": "mehr",
-       "g": "more"
+       "g": "(kein ... mehr = no longer)"
       },
       " ",
       {
@@ -376,13 +376,13 @@
       {
        "w": "gibt",
        "l": "geben",
-       "g": "(es gibt) there is"
+       "g": "(es gibt = exists)"
       },
       " ",
       {
        "w": "es",
        "l": "es",
-       "g": "it"
+       "g": "(es gibt = exists)"
       },
       " ",
       {
@@ -798,13 +798,13 @@
       {
        "w": "gibt",
        "l": "geben",
-       "g": "(es gibt) there is"
+       "g": "(es gibt = exists)"
       },
       " ",
       {
        "w": "es",
        "l": "es",
-       "g": "it"
+       "g": "(es gibt = exists)"
       },
       " ",
       {
@@ -939,7 +939,7 @@
       {
        "w": "als",
        "l": "als",
-       "g": "than"
+       "g": "as"
       },
       " ",
       {
@@ -965,7 +965,7 @@
       {
        "w": "nach",
        "l": "nach",
-       "g": "after"
+       "g": "for"
       },
       " ",
       {
@@ -978,7 +978,7 @@
       {
        "w": "sei",
        "l": "sein",
-       "g": "was (reported speech)"
+       "g": "is (reported speech)"
       },
       " ",
       {
@@ -1176,13 +1176,13 @@
       {
        "w": "nur",
        "l": "nur",
-       "g": "only"
+       "g": "(nur noch = only)"
       },
       " ",
       {
        "w": "noch",
        "l": "noch",
-       "g": "still"
+       "g": "(nur noch = only)"
       },
       " ",
       {
@@ -1297,7 +1297,7 @@
       {
        "w": "in",
        "l": "in",
-       "g": "in"
+       "g": "into"
       },
       " ",
       {
@@ -1386,7 +1386,7 @@
       {
        "w": "weiter",
        "l": "weiter",
-       "g": "further"
+       "g": "continue to"
       },
       " ",
       {
@@ -1502,7 +1502,7 @@
       {
        "w": "daran",
        "l": "daran",
-       "g": "that"
+       "g": "(zweifeln daran = doubt (it))"
       },
       ",",
       " ",
@@ -1533,13 +1533,13 @@
       {
        "w": "bestehen",
        "l": "bestehen",
-       "g": "survive"
+       "g": "(bestehen bleiben = continue to exist)"
       },
       " ",
       {
        "w": "bleibt",
        "l": "bleiben",
-       "g": "remains"
+       "g": "(bestehen bleiben = continue to exist)"
       },
       "."
      ],
@@ -1747,7 +1747,7 @@
       {
        "w": "Das",
        "l": "das",
-       "g": "the"
+       "g": "this"
       },
       " ",
       {
@@ -1913,7 +1913,7 @@
       {
        "w": "auf",
        "l": "auf",
-       "g": "on"
+       "g": "to"
       },
       " ",
       {
@@ -2141,13 +2141,13 @@
       {
        "w": "nicht",
        "l": "nicht",
-       "g": "not"
+       "g": "(nicht einmal = not even)"
       },
       " ",
       {
        "w": "einmal",
        "l": "einmal",
-       "g": "once"
+       "g": "(nicht einmal = not even)"
       },
       " ",
       {
@@ -2179,7 +2179,7 @@
       {
        "w": "nach",
        "l": "nach",
-       "g": "after"
+       "g": "for"
       },
       " ",
       {
@@ -2191,14 +2191,14 @@
       " ",
       {
        "w": "bleibe",
-       "l": "bleiben",
-       "g": "remains (reported speech)"
+       "l": "zurückbleiben",
+       "g": "is falling (reported speech)"
       },
       " ",
       {
        "w": "hinter",
        "l": "hinter",
-       "g": "behind"
+       "g": "(hinter ... zurückbleiben = fall short of)"
       },
       " ",
       {
@@ -2266,7 +2266,7 @@
       {
        "w": "sei",
        "l": "sein",
-       "g": "was (reported speech)"
+       "g": "has (been) (reported speech)"
       },
       " ",
       {
@@ -2303,7 +2303,7 @@
       {
        "w": "auf",
        "l": "auf",
-       "g": "on"
+       "g": "to"
       },
       " ",
       {
@@ -2469,12 +2469,12 @@
       {
        "w": "man",
        "l": "man",
-       "g": "one"
+       "g": "they, the company"
       },
       " ",
       {
        "w": "ziehe",
-       "l": "ziehen",
+       "l": "zurückziehen",
        "g": "is withdrawing (reported speech)"
       },
       " ",
@@ -2566,7 +2566,7 @@
       {
        "w": "zu",
        "l": "zu",
-       "g": "to"
+       "g": "into"
       },
       " ",
       {
@@ -2621,7 +2621,7 @@
       {
        "w": "werden",
        "l": "werden",
-       "g": "will"
+       "g": "be (passive)"
       },
       ",",
       " ",
@@ -2764,7 +2764,7 @@
       {
        "w": "lang",
        "l": "lang",
-       "g": "long"
+       "g": "(ein Jahr lang = for a year)"
       },
       " ",
       {
@@ -2776,7 +2776,7 @@
       {
        "w": "man",
        "l": "man",
-       "g": "one"
+       "g": "they"
       },
       " ",
       {
@@ -2788,7 +2788,7 @@
       {
        "w": "nach",
        "l": "nach",
-       "g": "after"
+       "g": "for"
       },
       " ",
       {
@@ -2965,7 +2965,7 @@
       {
        "w": "hat",
        "l": "haben",
-       "g": "has"
+       "g": "(Bestand haben = survive)"
       },
       ",",
       " ",
@@ -3071,7 +3071,7 @@
       {
        "w": "waren",
        "l": "sein",
-       "g": "were"
+       "g": "had been"
       },
       " ",
       {

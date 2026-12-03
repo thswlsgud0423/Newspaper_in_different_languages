@@ -261,13 +261,13 @@
       {
        "w": "noch",
        "l": "noch",
-       "g": "still, another"
+       "g": "another"
       },
       " ",
       {
        "w": "einmal",
        "l": "einmal",
-       "g": "once"
+       "g": "(noch einmal = once more)"
       },
       " ",
       {
@@ -568,7 +568,7 @@
       {
        "w": "noch",
        "l": "noch",
-       "g": "still, another"
+       "g": "also"
       },
       " ",
       {
@@ -1080,13 +1080,13 @@
       {
        "w": "nach",
        "l": "nach",
-       "g": "after"
+       "g": "(nach vorn = ahead)"
       },
       " ",
       {
        "w": "vorn",
        "l": "vorn",
-       "g": "in front"
+       "g": "ahead"
       },
       ". ",
       {
@@ -1199,7 +1199,7 @@
       {
        "w": "zum",
        "l": "zu",
-       "g": "to the, for the"
+       "g": "to make it"
       },
       " ",
       {
@@ -1247,13 +1247,13 @@
       {
        "w": "noch",
        "l": "noch",
-       "g": "still, another"
+       "g": "once"
       },
       " ",
       {
        "w": "einmal",
        "l": "einmal",
-       "g": "once"
+       "g": "more"
       },
       " ",
       {
@@ -2372,7 +2372,7 @@
       {
        "w": "von",
        "l": "von",
-       "g": "of, from"
+       "g": "by"
       },
       " ",
       {
@@ -2451,7 +2451,7 @@
       {
        "w": "auf",
        "l": "auf",
-       "g": "on"
+       "g": "for (entscheiden auf = award)"
       },
       " ",
       {
@@ -2594,13 +2594,13 @@
       {
        "w": "noch",
        "l": "noch",
-       "g": "still, another"
+       "g": "once"
       },
       " ",
       {
        "w": "einmal",
        "l": "einmal",
-       "g": "once"
+       "g": "more"
       },
       " ",
       {
@@ -2971,7 +2971,7 @@
      "q": "Was gilt für Leverkusen nach dem Spiel?",
      "q_en": "What applies to Leverkusen after the match?",
      "options": [
-      "Sie schieden erstmals seit vier Jahren vor dem Halbfinale [aus|ausscheiden|(part of ausscheiden)].",
+      "Sie schieden erstmals seit vier Jahren vor dem Halbfinale aus.",
       "Sie gewannen den Pokal.",
       "Sie spielten zum ersten Mal gegen Leipzig."
      ],
