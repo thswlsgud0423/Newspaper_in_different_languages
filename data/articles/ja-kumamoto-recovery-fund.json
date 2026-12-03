@@ -1,0 +1,2314 @@
+{
+ "id": "ja-kumamoto-recovery-fund",
+ "lang": "ja",
+ "date": "2026-11-13",
+ "topic": "politics",
+ "title_en": "Government to provide 52 billion yen for Kumamoto quake reconstruction fund",
+ "source": {
+  "name": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261113de75200"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "熊本",
+      "l": "熊本",
+      "g": "Kumamoto",
+      "r": "くまもと"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive)"
+     },
+     {
+      "w": "復興",
+      "l": "復興",
+      "g": "reconstruction",
+      "r": "ふっこう"
+     },
+     {
+      "w": "に",
+      "l": "に",
+      "g": "(particle: at/to)"
+     },
+     {
+      "w": "お金",
+      "l": "お金",
+      "g": "money",
+      "r": "おかね"
+     }
+    ],
+    "en": "Money for Kumamoto's reconstruction"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "熊本",
+       "l": "熊本",
+       "g": "Kumamoto",
+       "r": "くまもと"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "大きな",
+       "l": "大きな",
+       "g": "big",
+       "r": "おおきな"
+      },
+      {
+       "w": "地震",
+       "l": "地震",
+       "g": "earthquake",
+       "r": "じしん"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "ありました",
+       "l": "ありました",
+       "g": "there was",
+       "n": "ある"
+      },
+      "。",
+      {
+       "w": "国",
+       "l": "国",
+       "g": "the country",
+       "r": "くに"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "被害",
+       "l": "被害",
+       "g": "damage",
+       "r": "ひがい"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "受けた",
+       "l": "受ける",
+       "g": "suffered",
+       "r": "うけた"
+      },
+      {
+       "w": "地域",
+       "l": "地域",
+       "g": "area",
+       "r": "ちいき"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "助けよう",
+       "l": "助ける",
+       "g": "help",
+       "r": "たすけよう"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and/with)"
+      },
+      {
+       "w": "して",
+       "l": "して",
+       "g": "(doing)",
+       "n": "する"
+      },
+      {
+       "w": "います",
+       "l": "いる",
+       "g": "(is trying)"
+      },
+      "。"
+     ],
+     "en": "There was a big earthquake in Kumamoto. The country is trying to help the damaged areas."
+    },
+    {
+     "tokens": [
+      {
+       "w": "11月13日",
+       "l": "11月13日",
+       "g": "November 13",
+       "r": "じゅういちがつじゅうさんにち"
+      },
+      "、",
+      {
+       "w": "高市",
+       "l": "高市",
+       "g": "Takaichi",
+       "r": "たかいち"
+      },
+      {
+       "w": "総理大臣",
+       "l": "総理大臣",
+       "g": "prime minister",
+       "r": "そうりだいじん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and/with)"
+      },
+      {
+       "w": "復興",
+       "l": "復興",
+       "g": "reconstruction",
+       "r": "ふっこう"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "会議",
+       "l": "会議",
+       "g": "meeting",
+       "r": "かいぎ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "開きました",
+       "l": "開く",
+       "g": "held",
+       "r": "ひらきました"
+      },
+      "。"
+     ],
+     "en": "On November 13, Prime Minister Takaichi held a meeting on restoration and reconstruction."
+    },
+    {
+     "tokens": [
+      {
+       "w": "国",
+       "l": "国",
+       "g": "the country",
+       "r": "くに"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "熊本県",
+       "l": "熊本県",
+       "g": "Kumamoto Prefecture",
+       "r": "くまもとけん"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "作る",
+       "l": "作る",
+       "g": "make",
+       "r": "つくる"
+      },
+      {
+       "w": "基金",
+       "l": "基金",
+       "g": "fund",
+       "r": "ききん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "ため",
+       "l": "ため",
+       "g": "for the purpose of"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      "、",
+      {
+       "w": "520億円",
+       "l": "520億円",
+       "g": "52 billion yen",
+       "r": "ごひゃくにじゅうおくえん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "出す",
+       "l": "出す",
+       "g": "provide",
+       "r": "だす"
+      },
+      {
+       "w": "考え",
+       "l": "考え",
+       "g": "plan",
+       "r": "かんがえ"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is",
+       "n": "です"
+      },
+      "。",
+      {
+       "w": "この",
+       "l": "この",
+       "g": "this"
+      },
+      {
+       "w": "基金",
+       "l": "基金",
+       "g": "fund",
+       "r": "ききん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "復興",
+       "l": "復興",
+       "g": "reconstruction",
+       "r": "ふっこう"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "ため",
+       "l": "ため",
+       "g": "for the purpose of"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "使います",
+       "l": "使う",
+       "g": "use",
+       "r": "つかいます"
+      },
+      "。"
+     ],
+     "en": "The country plans to provide 52 billion yen for a fund that Kumamoto Prefecture will create. The fund will be used for reconstruction."
+    },
+    {
+     "tokens": [
+      {
+       "w": "国",
+       "l": "国",
+       "g": "the country",
+       "r": "くに"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "今年度",
+       "l": "今年度",
+       "g": "this fiscal year",
+       "r": "こんねんど"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "2回目",
+       "l": "2回目",
+       "g": "second time",
+       "r": "にかいめ"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "補正予算",
+       "l": "補正予算",
+       "g": "supplementary budget",
+       "r": "ほせいよさん"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "作ります",
+       "l": "作る",
+       "g": "make",
+       "r": "つくります"
+      },
+      "。",
+      {
+       "w": "補正予算",
+       "l": "補正予算",
+       "g": "supplementary budget",
+       "r": "ほせいよさん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "あとで",
+       "l": "あとで",
+       "g": "later"
+      },
+      {
+       "w": "足す",
+       "l": "足す",
+       "g": "add",
+       "r": "たす"
+      },
+      {
+       "w": "予算",
+       "l": "予算",
+       "g": "budget",
+       "r": "よさん"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is",
+       "n": "です"
+      },
+      "。",
+      {
+       "w": "熊本",
+       "l": "熊本",
+       "g": "Kumamoto",
+       "r": "くまもと"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "中心",
+       "l": "中心",
+       "g": "center",
+       "r": "ちゅうしん"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "なりそうです",
+       "l": "なりそうです",
+       "g": "seems to become",
+       "n": "なる"
+      },
+      "。"
+     ],
+     "en": "The country will also make a second supplementary budget this year. A supplementary budget is a budget added later. Kumamoto's restoration seems to be at its center."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "11月13日に、高市総理大臣は何をしましたか。",
+     "q_en": "What did Prime Minister Takaichi do on November 13?",
+     "options": [
+      "外国へ行った",
+      "復旧と復興の会議を開いた",
+      "新しい学校を作った"
+     ],
+     "options_en": [
+      "Went abroad",
+      "Held a restoration and reconstruction meeting",
+      "Built a new school"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "国は基金のために、いくら出す考えですか。",
+     "q_en": "How much does the country plan to provide for the fund?",
+     "options": [
+      "52億円",
+      "5200億円",
+      "520億円"
+     ],
+     "options_en": [
+      "5.2 billion yen",
+      "520 billion yen",
+      "52 billion yen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "補正予算とは、どんな予算ですか。",
+     "q_en": "What is a supplementary budget?",
+     "options": [
+      "あとで足す予算",
+      "なくなった予算",
+      "子どものための予算"
+     ],
+     "options_en": [
+      "A budget added later",
+      "A budget that disappeared",
+      "A budget for children"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "熊本地震",
+      "l": "熊本地震",
+      "g": "Kumamoto earthquake",
+      "r": "くまもとじしん"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive)"
+     },
+     {
+      "w": "復興基金",
+      "l": "復興基金",
+      "g": "reconstruction fund",
+      "r": "ふっこうききん"
+     },
+     "、",
+     {
+      "w": "国",
+      "l": "国",
+      "g": "the country",
+      "r": "くに"
+     },
+     {
+      "w": "が",
+      "l": "が",
+      "g": "(subject marker)"
+     },
+     {
+      "w": "520億円",
+      "l": "520億円",
+      "g": "52 billion yen",
+      "r": "ごひゃくにじゅうおくえん"
+     },
+     {
+      "w": "を",
+      "l": "を",
+      "g": "(object marker)"
+     },
+     {
+      "w": "措置",
+      "l": "措置",
+      "g": "provide",
+      "r": "そち"
+     },
+     {
+      "w": "方針",
+      "l": "方針",
+      "g": "policy",
+      "r": "ほうしん"
+     }
+    ],
+    "en": "Government to provide 52 billion yen for Kumamoto quake reconstruction fund"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "11月13日",
+       "l": "11月13日",
+       "g": "November 13",
+       "r": "じゅういちがつじゅうさんにち"
+      },
+      "、",
+      {
+       "w": "高市",
+       "l": "高市",
+       "g": "Takaichi",
+       "r": "たかいち"
+      },
+      {
+       "w": "総理大臣",
+       "l": "総理大臣",
+       "g": "prime minister",
+       "r": "そうりだいじん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "総理大臣官邸",
+       "l": "総理大臣官邸",
+       "g": "PM's office",
+       "r": "そうりだいじんかんてい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      "、",
+      {
+       "w": "熊本地震",
+       "l": "熊本地震",
+       "g": "Kumamoto earthquake",
+       "r": "くまもとじしん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "復興",
+       "l": "復興",
+       "g": "reconstruction",
+       "r": "ふっこう"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "関する",
+       "l": "関する",
+       "g": "concerning",
+       "r": "かんする"
+      },
+      {
+       "w": "会議",
+       "l": "会議",
+       "g": "meeting",
+       "r": "かいぎ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "開きました",
+       "l": "開く",
+       "g": "held",
+       "r": "ひらきました"
+      },
+      "。"
+     ],
+     "en": "On November 13, Prime Minister Takaichi held a meeting on restoration and reconstruction after the Kumamoto earthquake at the PM's office."
+    },
+    {
+     "tokens": [
+      {
+       "w": "政府",
+       "l": "政府",
+       "g": "government",
+       "r": "せいふ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "熊本県",
+       "l": "熊本県",
+       "g": "Kumamoto Prefecture",
+       "r": "くまもとけん"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "設ける",
+       "l": "設ける",
+       "g": "set up",
+       "r": "もうける"
+      },
+      {
+       "w": "復興基金",
+       "l": "復興基金",
+       "g": "reconstruction fund",
+       "r": "ふっこうききん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "財源",
+       "l": "財源",
+       "g": "source of funds",
+       "r": "ざいげん"
+      },
+      {
+       "w": "として",
+       "l": "として",
+       "g": "as"
+      },
+      "、",
+      {
+       "w": "特別交付税",
+       "l": "特別交付税",
+       "g": "special local allocation tax",
+       "r": "とくべつこうふぜい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "520億円",
+       "l": "520億円",
+       "g": "52 billion yen",
+       "r": "ごひゃくにじゅうおくえん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "措置する",
+       "l": "措置する",
+       "g": "provide",
+       "r": "そちする"
+      },
+      {
+       "w": "方針",
+       "l": "方針",
+       "g": "policy",
+       "r": "ほうしん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "示しました",
+       "l": "示す",
+       "g": "showed",
+       "r": "しめしました"
+      },
+      "。",
+      {
+       "w": "特別交付税",
+       "l": "特別交付税",
+       "g": "special local allocation tax",
+       "r": "とくべつこうふぜい"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "国",
+       "l": "国",
+       "g": "the country",
+       "r": "くに"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "自治体",
+       "l": "自治体",
+       "g": "local governments",
+       "r": "じちたい"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "配る",
+       "l": "配る",
+       "g": "distribute",
+       "r": "くばる"
+      },
+      {
+       "w": "お金",
+       "l": "お金",
+       "g": "money",
+       "r": "おかね"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is",
+       "n": "です"
+      },
+      "。"
+     ],
+     "en": "The government showed a policy of providing 52 billion yen through special local allocation tax as funding for the reconstruction fund the prefecture will set up. This tax is money the state distributes to local governments."
+    },
+    {
+     "tokens": [
+      {
+       "w": "熊本県",
+       "l": "熊本県",
+       "g": "Kumamoto Prefecture",
+       "r": "くまもとけん"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "11月17日",
+       "l": "11月17日",
+       "g": "November 17",
+       "r": "じゅういちがつじゅうしちにち"
+      },
+      "、",
+      {
+       "w": "371億9000万円",
+       "l": "371億9000万円",
+       "g": "37.19 billion yen",
+       "r": "さんびゃくななじゅういちおくきゅうせんまんえん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "追加する",
+       "l": "追加する",
+       "g": "add",
+       "r": "ついかする"
+      },
+      {
+       "w": "補正予算案",
+       "l": "補正予算案",
+       "g": "supplementary budget plan",
+       "r": "ほせいよさんあん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "発表しました",
+       "l": "発表する",
+       "g": "announced",
+       "r": "はっぴょうしました"
+      },
+      "。",
+      {
+       "w": "自宅",
+       "l": "自宅",
+       "g": "home",
+       "r": "じたく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "再建する",
+       "l": "再建する",
+       "g": "rebuild",
+       "r": "さいけんする"
+      },
+      {
+       "w": "被災者",
+       "l": "被災者",
+       "g": "disaster victims",
+       "r": "ひさいしゃ"
+      },
+      {
+       "w": "へ",
+       "l": "へ",
+       "g": "(direction marker)"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "利子",
+       "l": "利子",
+       "g": "interest",
+       "r": "りし"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "補助",
+       "l": "補助",
+       "g": "subsidy",
+       "r": "ほじょ"
+      },
+      {
+       "w": "や",
+       "l": "や",
+       "g": "(and)"
+      },
+      "、",
+      {
+       "w": "中小企業",
+       "l": "中小企業",
+       "g": "small and medium businesses",
+       "r": "ちゅうしょうきぎょう"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "資金繰り",
+       "l": "資金繰り",
+       "g": "cash flow",
+       "r": "しきんぐり"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "助ける",
+       "l": "助ける",
+       "g": "help",
+       "r": "たすける"
+      },
+      {
+       "w": "融資枠",
+       "l": "融資枠",
+       "g": "loan framework",
+       "r": "ゆうしわく"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "追加",
+       "l": "追加",
+       "g": "addition",
+       "r": "ついか"
+      },
+      {
+       "w": "など",
+       "l": "など",
+       "g": "and so on"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "含まれます",
+       "l": "含まれる",
+       "g": "are included",
+       "r": "ふくまれます"
+      },
+      "。"
+     ],
+     "en": "Kumamoto Prefecture also announced on November 17 a supplementary budget plan adding 37.19 billion yen. It includes interest subsidies for victims rebuilding homes and more loan capacity to help small businesses with cash flow."
+    },
+    {
+     "tokens": [
+      {
+       "w": "政府",
+       "l": "政府",
+       "g": "government",
+       "r": "せいふ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "今年度",
+       "l": "今年度",
+       "g": "this fiscal year",
+       "r": "こんねんど"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "第2次",
+       "l": "第2次",
+       "g": "second",
+       "r": "だいにじ"
+      },
+      {
+       "w": "補正予算案",
+       "l": "補正予算案",
+       "g": "supplementary budget plan",
+       "r": "ほせいよさんあん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "作る",
+       "l": "作る",
+       "g": "compile",
+       "r": "つくる"
+      },
+      {
+       "w": "作業",
+       "l": "作業",
+       "g": "work",
+       "r": "さぎょう"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "進めて",
+       "l": "進める",
+       "g": "advance",
+       "r": "すすめて"
+      },
+      {
+       "w": "います",
+       "l": "いる",
+       "g": "(is)"
+      },
+      "。",
+      {
+       "w": "NHK",
+       "l": "NHK",
+       "g": "NHK"
+      },
+      {
+       "w": "によると",
+       "l": "によると",
+       "g": "according to",
+       "n": "によると"
+      },
+      "、",
+      {
+       "w": "熊本地震",
+       "l": "熊本地震",
+       "g": "Kumamoto earthquake",
+       "r": "くまもとじしん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "など",
+       "l": "など",
+       "g": "and so on"
+      },
+      {
+       "w": "必要性",
+       "l": "必要性",
+       "g": "necessity",
+       "r": "ひつようせい"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "高い",
+       "l": "高い",
+       "g": "high",
+       "r": "たかい"
+      },
+      {
+       "w": "事業",
+       "l": "事業",
+       "g": "projects",
+       "r": "じぎょう"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "限る",
+       "l": "限る",
+       "g": "limit",
+       "r": "かぎる"
+      },
+      {
+       "w": "見通し",
+       "l": "見通し",
+       "g": "outlook",
+       "r": "みとおし"
+      },
+      {
+       "w": "です",
+       "l": "です",
+       "g": "is",
+       "n": "です"
+      },
+      "。"
+     ],
+     "en": "The government is also working on a second supplementary budget plan for this fiscal year. According to NHK, it is expected to be limited to high-priority projects such as Kumamoto earthquake restoration."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "政府は復興基金の財源として、いくらを措置する方針ですか。",
+     "q_en": "How much does the government plan to provide as funding for the reconstruction fund?",
+     "options": [
+      "37億円",
+      "520億円",
+      "1兆円"
+     ],
+     "options_en": [
+      "3.7 billion yen",
+      "52 billion yen",
+      "1 trillion yen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "特別交付税とは何ですか。",
+     "q_en": "What is special local allocation tax?",
+     "options": [
+      "国が自治体に配るお金",
+      "個人が払う税金",
+      "会社の利益"
+     ],
+     "options_en": [
+      "Money the state distributes to local governments",
+      "Tax paid by individuals",
+      "Company profit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "熊本県が11月17日に発表したのは何ですか。",
+     "q_en": "What did Kumamoto Prefecture announce on November 17?",
+     "options": [
+      "新しい知事の名前",
+      "371億9000万円を追加する補正予算案",
+      "地震の原因の調査結果"
+     ],
+     "options_en": [
+      "A new governor",
+      "A supplementary budget plan adding 37.19 billion yen",
+      "Survey results on the earthquake's cause"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "第2次補正予算案について、NHKはどう伝えていますか。",
+     "q_en": "What does NHK say about the second supplementary budget?",
+     "options": [
+      "必要性の高い事業に限る見通し",
+      "すべての自治体に配られる",
+      "来年に延期される"
+     ],
+     "options_en": [
+      "Expected to be limited to high-priority projects",
+      "It will go to every municipality",
+      "It will be postponed to next year"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "熊本地震",
+      "l": "熊本地震",
+      "g": "Kumamoto earthquake",
+      "r": "くまもとじしん"
+     },
+     {
+      "w": "復興",
+      "l": "復興",
+      "g": "reconstruction",
+      "r": "ふっこう"
+     },
+     {
+      "w": "へ",
+      "l": "へ",
+      "g": "(direction marker)"
+     },
+     {
+      "w": "基金",
+      "l": "基金",
+      "g": "fund",
+      "r": "ききん"
+     },
+     {
+      "w": "に",
+      "l": "に",
+      "g": "(particle: at/to)"
+     },
+     {
+      "w": "520億円",
+      "l": "520億円",
+      "g": "52 billion yen",
+      "r": "ごひゃくにじゅうおくえん"
+     },
+     "、",
+     {
+      "w": "県",
+      "l": "県",
+      "g": "prefecture",
+      "r": "けん"
+     },
+     {
+      "w": "は",
+      "l": "は",
+      "g": "(topic marker)"
+     },
+     {
+      "w": "371億円",
+      "l": "371億円",
+      "g": "37.1 billion yen",
+      "r": "さんびゃくななじゅういちおくえん"
+     },
+     {
+      "w": "の",
+      "l": "の",
+      "g": "(possessive)"
+     },
+     {
+      "w": "補正予算案",
+      "l": "補正予算案",
+      "g": "supplementary budget plan",
+      "r": "ほせいよさんあん"
+     }
+    ],
+    "en": "52 billion yen for reconstruction fund; prefecture proposes 37.1 billion yen supplementary budget"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "高市",
+       "l": "高市",
+       "g": "Takaichi",
+       "r": "たかいち"
+      },
+      {
+       "w": "首相",
+       "l": "首相",
+       "g": "prime minister",
+       "r": "しゅしょう"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "11月13日",
+       "l": "11月13日",
+       "g": "November 13",
+       "r": "じゅういちがつじゅうさんにち"
+      },
+      "、",
+      {
+       "w": "首相官邸",
+       "l": "首相官邸",
+       "g": "PM's office",
+       "r": "しゅしょうかんてい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "熊本地震",
+       "l": "熊本地震",
+       "g": "Kumamoto earthquake",
+       "r": "くまもとじしん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "復興",
+       "l": "復興",
+       "g": "reconstruction",
+       "r": "ふっこう"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "関する",
+       "l": "関する",
+       "g": "concerning",
+       "r": "かんする"
+      },
+      {
+       "w": "会議",
+       "l": "会議",
+       "g": "meeting",
+       "r": "かいぎ"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "開き",
+       "l": "開く",
+       "g": "held",
+       "r": "ひらき"
+      },
+      "、",
+      {
+       "w": "県",
+       "l": "県",
+       "g": "prefecture",
+       "r": "けん"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "創設する",
+       "l": "創設する",
+       "g": "establish",
+       "r": "そうせつする"
+      },
+      {
+       "w": "復興基金",
+       "l": "復興基金",
+       "g": "reconstruction fund",
+       "r": "ふっこうききん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "財源",
+       "l": "財源",
+       "g": "source of funds",
+       "r": "ざいげん"
+      },
+      {
+       "w": "として",
+       "l": "として",
+       "g": "as"
+      },
+      "、",
+      {
+       "w": "特別交付税",
+       "l": "特別交付税",
+       "g": "special local allocation tax",
+       "r": "とくべつこうふぜい"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "520億円",
+       "l": "520億円",
+       "g": "52 billion yen",
+       "r": "ごひゃくにじゅうおくえん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "措置する",
+       "l": "措置する",
+       "g": "provide",
+       "r": "そちする"
+      },
+      {
+       "w": "方針",
+       "l": "方針",
+       "g": "policy",
+       "r": "ほうしん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "示した",
+       "l": "示す",
+       "g": "showed",
+       "r": "しめした"
+      },
+      "。"
+     ],
+     "en": "On November 13, Prime Minister Takaichi held a meeting on the Kumamoto earthquake recovery at her office and indicated a policy of providing 52 billion yen in special local allocation tax as funding for the prefecture's reconstruction fund."
+    },
+    {
+     "tokens": [
+      {
+       "w": "熊本県",
+       "l": "熊本県",
+       "g": "Kumamoto Prefecture",
+       "r": "くまもとけん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "17日",
+       "l": "17日",
+       "g": "the 17th",
+       "r": "じゅうしちにち"
+      },
+      "、",
+      {
+       "w": "27日",
+       "l": "27日",
+       "g": "the 27th",
+       "r": "にじゅうしちにち"
+      },
+      {
+       "w": "開会",
+       "l": "開会",
+       "g": "opening",
+       "r": "かいかい"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "定例",
+       "l": "定例",
+       "g": "regular",
+       "r": "ていれい"
+      },
+      {
+       "w": "県議会",
+       "l": "県議会",
+       "g": "prefectural assembly",
+       "r": "けんぎかい"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "提出する",
+       "l": "提出する",
+       "g": "submit",
+       "r": "ていしゅつする"
+      },
+      {
+       "w": "議案",
+       "l": "議案",
+       "g": "bills",
+       "r": "ぎあん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "発表した",
+       "l": "発表する",
+       "g": "announced",
+       "r": "はっぴょうした"
+      },
+      "。",
+      {
+       "w": "2026年度",
+       "l": "2026年度",
+       "g": "fiscal 2026",
+       "r": "にせんにじゅうろくねんど"
+      },
+      {
+       "w": "一般会計",
+       "l": "一般会計",
+       "g": "general account",
+       "r": "いっぱんかいけい"
+      },
+      {
+       "w": "補正予算案",
+       "l": "補正予算案",
+       "g": "supplementary budget plan",
+       "r": "ほせいよさんあん"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "371億9000万円",
+       "l": "371億9000万円",
+       "g": "37.19 billion yen",
+       "r": "さんびゃくななじゅういちおくきゅうせんまんえん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "追加",
+       "l": "追加",
+       "g": "addition",
+       "r": "ついか"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      "、",
+      {
+       "w": "補正後",
+       "l": "補正後",
+       "g": "after revision",
+       "r": "ほせいご"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "総額",
+       "l": "総額",
+       "g": "total",
+       "r": "そうがく"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "1兆1850億円",
+       "l": "1兆1850億円",
+       "g": "1.185 trillion yen",
+       "r": "いっちょうせんはっぴゃくごじゅうおくえん"
+      },
+      {
+       "w": "余り",
+       "l": "余り",
+       "g": "a little over",
+       "r": "あまり"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and/with)"
+      },
+      {
+       "w": "なる",
+       "l": "なる",
+       "g": "become"
+      },
+      "。"
+     ],
+     "en": "On the 17th, Kumamoto Prefecture announced bills to submit to the regular assembly session opening on the 27th. The fiscal 2026 general account supplementary budget plan adds 37.19 billion yen, bringing the total to a little over 1.185 trillion yen."
+    },
+    {
+     "tokens": [
+      {
+       "w": "内訳",
+       "l": "内訳",
+       "g": "breakdown",
+       "r": "うちわけ"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "全壊",
+       "l": "全壊",
+       "g": "total destruction",
+       "r": "ぜんかい"
+      },
+      {
+       "w": "や",
+       "l": "や",
+       "g": "(and)"
+      },
+      {
+       "w": "大規模半壊",
+       "l": "大規模半壊",
+       "g": "major partial destruction",
+       "r": "だいきぼはんかい"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "被害",
+       "l": "被害",
+       "g": "damage",
+       "r": "ひがい"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "受けた",
+       "l": "受ける",
+       "g": "suffered",
+       "r": "うけた"
+      },
+      {
+       "w": "世帯",
+       "l": "世帯",
+       "g": "households",
+       "r": "せたい"
+      },
+      {
+       "w": "が",
+       "l": "が",
+       "g": "(subject marker)"
+      },
+      {
+       "w": "自宅",
+       "l": "自宅",
+       "g": "home",
+       "r": "じたく"
+      },
+      {
+       "w": "再建",
+       "l": "再建",
+       "g": "rebuilding",
+       "r": "さいけん"
+      },
+      {
+       "w": "で",
+       "l": "で",
+       "g": "(particle: at/by)"
+      },
+      {
+       "w": "融資",
+       "l": "融資",
+       "g": "loan",
+       "r": "ゆうし"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "受けた",
+       "l": "受ける",
+       "g": "received",
+       "r": "うけた"
+      },
+      {
+       "w": "場合",
+       "l": "場合",
+       "g": "case",
+       "r": "ばあい"
+      },
+      "、",
+      {
+       "w": "利子",
+       "l": "利子",
+       "g": "interest",
+       "r": "りし"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "上限",
+       "l": "上限",
+       "g": "upper limit",
+       "r": "じょうげん"
+      },
+      {
+       "w": "200万円",
+       "l": "200万円",
+       "g": "2 million yen",
+       "r": "にひゃくまんえん"
+      },
+      {
+       "w": "まで",
+       "l": "まで",
+       "g": "(until)"
+      },
+      {
+       "w": "助成する",
+       "l": "助成する",
+       "g": "subsidize",
+       "r": "じょせいする"
+      },
+      "。",
+      {
+       "w": "民間",
+       "l": "民間",
+       "g": "private",
+       "r": "みんかん"
+      },
+      {
+       "w": "賃貸住宅",
+       "l": "賃貸住宅",
+       "g": "rental housing",
+       "r": "ちんたいじゅうたく"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "入る",
+       "l": "入る",
+       "g": "move into",
+       "r": "はいる"
+      },
+      {
+       "w": "場合",
+       "l": "場合",
+       "g": "case",
+       "r": "ばあい"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "礼金",
+       "l": "礼金",
+       "g": "key money",
+       "r": "れいきん"
+      },
+      {
+       "w": "や",
+       "l": "や",
+       "g": "(and)"
+      },
+      {
+       "w": "仲介手数料",
+       "l": "仲介手数料",
+       "g": "brokerage fee",
+       "r": "ちゅうかいてすうりょう"
+      },
+      {
+       "w": "など",
+       "l": "など",
+       "g": "and so on"
+      },
+      {
+       "w": "として",
+       "l": "として",
+       "g": "as"
+      },
+      {
+       "w": "20万円",
+       "l": "20万円",
+       "g": "200,000 yen",
+       "r": "にじゅうまんえん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "補助する",
+       "l": "補助する",
+       "g": "subsidize",
+       "r": "ほじょする"
+      },
+      "。",
+      {
+       "w": "中小事業者",
+       "l": "中小事業者",
+       "g": "small businesses",
+       "r": "ちゅうしょうじぎょうしゃ"
+      },
+      {
+       "w": "向け",
+       "l": "向け",
+       "g": "aimed at",
+       "r": "むけ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      "、",
+      {
+       "w": "8月",
+       "l": "8月",
+       "g": "August",
+       "r": "はちがつ"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "創設した",
+       "l": "創設する",
+       "g": "established",
+       "r": "そうせつした"
+      },
+      {
+       "w": "融資枠",
+       "l": "融資枠",
+       "g": "loan framework",
+       "r": "ゆうしわく"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "500億円",
+       "l": "500億円",
+       "g": "50 billion yen",
+       "r": "ごひゃくおくえん"
+      },
+      {
+       "w": "追加する",
+       "l": "追加する",
+       "g": "add",
+       "r": "ついかする"
+      },
+      "。"
+     ],
+     "en": "Under the plan, households whose homes were totally or heavily damaged and who take a loan to rebuild would get interest subsidized up to 2 million yen. Those moving into private rental housing would receive 200,000 yen for key money and brokerage fees. For small businesses, the loan framework created in August would be expanded by 50 billion yen."
+    },
+    {
+     "tokens": [
+      {
+       "w": "また",
+       "l": "また",
+       "g": "also"
+      },
+      "、",
+      {
+       "w": "2016年",
+       "l": "2016年",
+       "g": "2016",
+       "r": "にせんじゅうろくねん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "熊本地震",
+       "l": "熊本地震",
+       "g": "Kumamoto earthquake",
+       "r": "くまもとじしん"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "受けて",
+       "l": "受けて",
+       "g": "following",
+       "r": "うけて",
+       "n": "受ける"
+      },
+      {
+       "w": "設置",
+       "l": "設置",
+       "g": "establishment",
+       "r": "せっち"
+      },
+      {
+       "w": "された",
+       "l": "された",
+       "g": "was done",
+       "n": "する"
+      },
+      {
+       "w": "復興基金",
+       "l": "復興基金",
+       "g": "reconstruction fund",
+       "r": "ふっこうききん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "条例",
+       "l": "条例",
+       "g": "ordinance",
+       "r": "じょうれい"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "改正し",
+       "l": "改正する",
+       "g": "amend",
+       "r": "かいせいし"
+      },
+      "、",
+      {
+       "w": "目的",
+       "l": "目的",
+       "g": "purpose",
+       "r": "もくてき"
+      },
+      {
+       "w": "を",
+       "l": "を",
+       "g": "(object marker)"
+      },
+      {
+       "w": "2026年",
+       "l": "2026年",
+       "g": "2026",
+       "r": "にせんにじゅうろくねん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "地震",
+       "l": "地震",
+       "g": "earthquake",
+       "r": "じしん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復興",
+       "l": "復興",
+       "g": "reconstruction",
+       "r": "ふっこう"
+      },
+      {
+       "w": "事業",
+       "l": "事業",
+       "g": "projects",
+       "r": "じぎょう"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "変更する",
+       "l": "変更する",
+       "g": "change",
+       "r": "へんこうする"
+      },
+      "。"
+     ],
+     "en": "The ordinance for the reconstruction fund set up after the 2016 Kumamoto earthquake will also be amended so that its purpose covers reconstruction projects for the 2026 earthquake."
+    },
+    {
+     "tokens": [
+      {
+       "w": "政府",
+       "l": "政府",
+       "g": "government",
+       "r": "せいふ"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "今年度",
+       "l": "今年度",
+       "g": "this fiscal year",
+       "r": "こんねんど"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "第2次",
+       "l": "第2次",
+       "g": "second",
+       "r": "だいにじ"
+      },
+      {
+       "w": "補正予算案",
+       "l": "補正予算案",
+       "g": "supplementary budget plan",
+       "r": "ほせいよさんあん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "編成",
+       "l": "編成",
+       "g": "compilation",
+       "r": "へんせい"
+      },
+      {
+       "w": "も",
+       "l": "も",
+       "g": "(also)"
+      },
+      {
+       "w": "進めて",
+       "l": "進める",
+       "g": "advance",
+       "r": "すすめて"
+      },
+      {
+       "w": "いる",
+       "l": "いる",
+       "g": "(is)"
+      },
+      "。",
+      {
+       "w": "NHK",
+       "l": "NHK",
+       "g": "NHK"
+      },
+      {
+       "w": "は",
+       "l": "は",
+       "g": "(topic marker)"
+      },
+      {
+       "w": "25日",
+       "l": "25日",
+       "g": "the 25th",
+       "r": "にじゅうごにち"
+      },
+      "、",
+      {
+       "w": "熊本地震",
+       "l": "熊本地震",
+       "g": "Kumamoto earthquake",
+       "r": "くまもとじしん"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "復旧",
+       "l": "復旧",
+       "g": "restoration",
+       "r": "ふっきゅう"
+      },
+      {
+       "w": "など",
+       "l": "など",
+       "g": "and so on"
+      },
+      {
+       "w": "必要性",
+       "l": "必要性",
+       "g": "necessity",
+       "r": "ひつようせい"
+      },
+      {
+       "w": "の",
+       "l": "の",
+       "g": "(possessive)"
+      },
+      {
+       "w": "高い",
+       "l": "高い",
+       "g": "high",
+       "r": "たかい"
+      },
+      {
+       "w": "施策",
+       "l": "施策",
+       "g": "measures",
+       "r": "しさく"
+      },
+      {
+       "w": "に",
+       "l": "に",
+       "g": "(particle: at/to)"
+      },
+      {
+       "w": "絞られる",
+       "l": "絞る",
+       "g": "be narrowed",
+       "r": "しぼられる"
+      },
+      {
+       "w": "見通し",
+       "l": "見通し",
+       "g": "outlook",
+       "r": "みとおし"
+      },
+      {
+       "w": "だ",
+       "l": "だ",
+       "g": "is",
+       "n": "だ"
+      },
+      {
+       "w": "と",
+       "l": "と",
+       "g": "(and/with)"
+      },
+      {
+       "w": "伝えた",
+       "l": "伝える",
+       "g": "reported",
+       "r": "つたえた"
+      },
+      "。"
+     ],
+     "en": "The government is also compiling a second supplementary budget for this fiscal year. NHK reported on the 25th that it is expected to be narrowed to high-priority measures such as Kumamoto earthquake recovery."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "政府が復興基金の財源として措置する方針を示した額は。",
+     "q_en": "How much did the government plan to provide for the reconstruction fund?",
+     "options": [
+      "520億円",
+      "371億9000万円",
+      "500億円"
+     ],
+     "options_en": [
+      "52 billion yen",
+      "37.19 billion yen",
+      "50 billion yen"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "熊本県の補正予算案の追加額は。",
+     "q_en": "How much does Kumamoto's supplementary budget plan add?",
+     "options": [
+      "200万円",
+      "1兆1850億円",
+      "371億9000万円"
+     ],
+     "options_en": [
+      "2 million yen",
+      "1.185 trillion yen",
+      "37.19 billion yen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "自宅再建で融資を受けた世帯への助成は、どうなっているか。",
+     "q_en": "What subsidy is given to households that took loans to rebuild?",
+     "options": [
+      "利子を上限200万円まで助成する",
+      "家を無料で建てる",
+      "税金を全額返す"
+     ],
+     "options_en": [
+      "Interest is subsidized up to 2 million yen",
+      "A home is built free",
+      "All taxes are refunded"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2016年の熊本地震を受けた復興基金の条例は、どうなるか。",
+     "q_en": "What happens to the ordinance of the fund set up after the 2016 quake?",
+     "options": [
+      "廃止される",
+      "目的が2026年の地震の復興事業に変更される",
+      "名前だけが変わる"
+     ],
+     "options_en": [
+      "It is abolished",
+      "Its purpose is changed to cover the 2026 quake",
+      "Only its name changes"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

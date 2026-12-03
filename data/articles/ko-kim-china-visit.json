@@ -1,0 +1,2135 @@
+{
+ "id": "ko-kim-china-visit",
+ "lang": "ko",
+ "date": "2026-12-03",
+ "topic": "world",
+ "title_en": "Kim Jong-un heads home after first state visit to China",
+ "source": {
+  "name": "The Korea Herald",
+  "url": "https://www.koreaherald.com/article/10957577"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "김정은이",
+      "l": "김정은",
+      "g": "Kim Jong-un",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "중국을",
+      "l": "중국",
+      "g": "China",
+      "n": "을 = object marker"
+     },
+     " ",
+     {
+      "w": "방문했어요",
+      "l": "방문하다",
+      "g": "visited",
+      "n": "-했어요 = polite past"
+     }
+    ],
+    "en": "Kim Jong-un visited China"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "북한의",
+       "l": "북한",
+       "g": "North Korea",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "김정은",
+       "l": "김정은",
+       "g": "Kim Jong-un"
+      },
+      " ",
+      {
+       "w": "위원장이",
+       "l": "위원장",
+       "g": "chairman",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "중국에",
+       "l": "중국",
+       "g": "China",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "갔습니다",
+       "l": "가다",
+       "g": "went",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "1일에",
+       "l": "1일",
+       "g": "the 1st",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "기차로",
+       "l": "기차",
+       "g": "train",
+       "n": "로 = by"
+      },
+      " ",
+      {
+       "w": "베이징에",
+       "l": "베이징",
+       "g": "Beijing",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "도착했습니다",
+       "l": "도착하다",
+       "g": "arrived",
+       "n": "-했습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "North Korea's leader Kim Jong-un went to China. He arrived in Beijing by train on December 1."
+    },
+    {
+     "tokens": [
+      {
+       "w": "중국의",
+       "l": "중국",
+       "g": "China",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "시진핑",
+       "l": "시진핑",
+       "g": "Xi Jinping"
+      },
+      " ",
+      {
+       "w": "주석이",
+       "l": "주석",
+       "g": "president",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "그를",
+       "l": "그",
+       "g": "him",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "환영했습니다",
+       "l": "환영하다",
+       "g": "welcomed",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "예포",
+       "l": "예포",
+       "g": "gun salute"
+      },
+      " ",
+      {
+       "w": "21발도",
+       "l": "21발",
+       "g": "21 shots",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "쐈습니다",
+       "l": "쏘다",
+       "g": "fired",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "사람은",
+       "l": "사람",
+       "g": "person",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "차를",
+       "l": "차",
+       "g": "tea",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "마시고",
+       "l": "마시다",
+       "g": "to drink",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "점심도",
+       "l": "점심",
+       "g": "lunch",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "먹었습니다",
+       "l": "먹다",
+       "g": "ate",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "China's President Xi Jinping welcomed him. They also fired a 21-gun salute. The two men drank tea and had lunch."
+    },
+    {
+     "tokens": [
+      {
+       "w": "2일에는",
+       "l": "2일",
+       "g": "the 2nd",
+       "n": "에는 = on (topic)"
+      },
+      " ",
+      {
+       "w": "톈진에도",
+       "l": "톈진",
+       "g": "Tianjin",
+       "n": "에도 = also to"
+      },
+      " ",
+      {
+       "w": "갔습니다",
+       "l": "가다",
+       "g": "went",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "거기에서",
+       "l": "거기",
+       "g": "there",
+       "n": "에서 = at"
+      },
+      " ",
+      {
+       "w": "도시",
+       "l": "도시",
+       "g": "city"
+      },
+      " ",
+      {
+       "w": "계획",
+       "l": "계획",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "전시를",
+       "l": "전시",
+       "g": "exhibition",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "보고",
+       "l": "보다",
+       "g": "to see",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "공연도",
+       "l": "공연",
+       "g": "performance",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "봤습니다",
+       "l": "보다",
+       "g": "saw",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "그리고",
+       "l": "그리고",
+       "g": "and then"
+      },
+      " ",
+      {
+       "w": "북한으로",
+       "l": "북한",
+       "g": "North Korea",
+       "n": "으로 = to"
+      },
+      " ",
+      {
+       "w": "돌아갔습니다",
+       "l": "돌아가다",
+       "g": "went back",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "On the 2nd, he also went to Tianjin. There he saw a city planning exhibition and a performance. Then he went back to North Korea."
+    },
+    {
+     "tokens": [
+      {
+       "w": "북한",
+       "l": "북한",
+       "g": "North Korea"
+      },
+      " ",
+      {
+       "w": "언론은",
+       "l": "언론",
+       "g": "media",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "나라가",
+       "l": "나라",
+       "g": "country",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "새로운",
+       "l": "새롭다",
+       "g": "new",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "일에",
+       "l": "일",
+       "g": "task",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "뜻을",
+       "l": "뜻",
+       "g": "opinion, will",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "모았다고",
+       "l": "모으다",
+       "g": "gathered",
+       "n": "-았/었다고 = quoting past"
+      },
+      " ",
+      {
+       "w": "전했습니다",
+       "l": "전하다",
+       "g": "reported",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "자세한",
+       "l": "자세하다",
+       "g": "detailed",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "내용은",
+       "l": "내용",
+       "g": "content",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "없습니다",
+       "l": "없다",
+       "g": "there is not",
+       "n": "-습니다 = formal present"
+      },
+      "."
+     ],
+     "en": "North Korean media said the two countries agreed on new tasks. But there are no details."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "김정은은 어떻게 베이징에 갔습니까?",
+     "q_en": "How did Kim go to Beijing?",
+     "options": [
+      "비행기로",
+      "기차로",
+      "배로"
+     ],
+     "options_en": [
+      "By plane",
+      "By train",
+      "By ship"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "김정은은 12월 1일에 어디에 도착했습니까?",
+     "q_en": "Where did he arrive on December 1?",
+     "options": [
+      "톈진",
+      "서울",
+      "베이징"
+     ],
+     "options_en": [
+      "Tianjin",
+      "Seoul",
+      "Beijing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "2일에는 어디에 갔습니까?",
+     "q_en": "Where did he go on the 2nd?",
+     "options": [
+      "톈진",
+      "도쿄",
+      "모스크바"
+     ],
+     "options_en": [
+      "Tianjin",
+      "Tokyo",
+      "Moscow"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "북한 언론은 무엇을 전했습니까?",
+     "q_en": "What did North Korean media report?",
+     "options": [
+      "자세한 합의 내용",
+      "새로운 일에 뜻을 모았다는 것",
+      "회담이 취소되었다는 것"
+     ],
+     "options_en": [
+      "Detailed terms",
+      "That they agreed on new tasks",
+      "That the talks were cancelled"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "김정은",
+      "l": "김정은",
+      "g": "Kim Jong-un"
+     },
+     " ",
+     {
+      "w": "위원장",
+      "l": "위원장",
+      "g": "chairman"
+     },
+     " ",
+     {
+      "w": "중국",
+      "l": "중국",
+      "g": "China"
+     },
+     " ",
+     {
+      "w": "국빈",
+      "l": "국빈",
+      "g": "state guest"
+     },
+     " ",
+     {
+      "w": "방문",
+      "l": "방문",
+      "g": "visit"
+     }
+    ],
+    "en": "Kim Jong-un makes a state visit to China"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "북한의",
+       "l": "북한",
+       "g": "North Korea",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "김정은",
+       "l": "김정은",
+       "g": "Kim Jong-un"
+      },
+      " ",
+      {
+       "w": "국무위원장이",
+       "l": "국무위원장",
+       "g": "State Affairs chairman",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "December"
+      },
+      " ",
+      {
+       "w": "1일",
+       "l": "1일",
+       "g": "the 1st"
+      },
+      " ",
+      {
+       "w": "특별열차를",
+       "l": "특별열차",
+       "g": "special train",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "타고",
+       "l": "타다",
+       "g": "to ride",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "베이징에",
+       "l": "베이징",
+       "g": "Beijing",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "도착해",
+       "l": "도착하다",
+       "g": "to arrive",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "중국을",
+       "l": "중국",
+       "g": "China",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "국빈",
+       "l": "국빈",
+       "g": "state guest"
+      },
+      " ",
+      {
+       "w": "방문했습니다",
+       "l": "방문하다",
+       "g": "visited",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "government",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "시진핑",
+       "l": "시진핑",
+       "g": "Xi Jinping"
+      },
+      " ",
+      {
+       "w": "국가주석이",
+       "l": "국가주석",
+       "g": "state president",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "직접",
+       "l": "직접",
+       "g": "in person"
+      },
+      " ",
+      {
+       "w": "나와",
+       "l": "나오다",
+       "g": "to come out",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "맞이하는",
+       "l": "맞이하다",
+       "g": "to welcome",
+       "n": "-는 = modifier ending"
+      },
+      " ",
+      {
+       "w": "환영식을",
+       "l": "환영식",
+       "g": "welcome ceremony",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "열고",
+       "l": "열다",
+       "g": "to hold",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "예포",
+       "l": "예포",
+       "g": "gun salute"
+      },
+      " ",
+      {
+       "w": "21발을",
+       "l": "21발",
+       "g": "21 rounds",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "발사했습니다",
+       "l": "발사하다",
+       "g": "fired",
+       "n": "-했습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "North Korea's leader Kim Jong-un arrived in Beijing on a special train on December 1 for a state visit to China. The Chinese side held a welcome ceremony in which President Xi Jinping greeted him in person, and fired a 21-gun salute."
+    },
+    {
+     "tokens": [
+      {
+       "w": "2일에",
+       "l": "2일",
+       "g": "the 2nd",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "김",
+       "l": "김",
+       "g": "Kim"
+      },
+      " ",
+      {
+       "w": "위원장은",
+       "l": "위원장",
+       "g": "chairman",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "시",
+       "l": "시",
+       "g": "Xi"
+      },
+      " ",
+      {
+       "w": "주석과",
+       "l": "주석",
+       "g": "president",
+       "n": "과 = with"
+      },
+      " ",
+      {
+       "w": "차를",
+       "l": "차",
+       "g": "tea",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "마시며",
+       "l": "마시다",
+       "g": "to drink",
+       "n": "-(으)며 = while"
+      },
+      " ",
+      {
+       "w": "점심을",
+       "l": "점심",
+       "g": "lunch",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "함께했고",
+       "l": "함께하다",
+       "g": "to share",
+       "n": "-했고 = and (past)"
+      },
+      " ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "공산당",
+       "l": "공산당",
+       "g": "Communist Party"
+      },
+      " ",
+      {
+       "w": "중앙",
+       "l": "중앙",
+       "g": "central"
+      },
+      " ",
+      {
+       "w": "당교도",
+       "l": "당교",
+       "g": "Party School",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "둘러봤습니다",
+       "l": "둘러보다",
+       "g": "looked around",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "이어",
+       "l": "잇다",
+       "g": "then",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "톈진으로",
+       "l": "톈진",
+       "g": "Tianjin",
+       "n": "으로 = to"
+      },
+      " ",
+      {
+       "w": "이동해",
+       "l": "이동하다",
+       "g": "to move",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "도시",
+       "l": "도시",
+       "g": "city"
+      },
+      " ",
+      {
+       "w": "계획",
+       "l": "계획",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "전시관을",
+       "l": "전시관",
+       "g": "exhibition hall",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "관람하고",
+       "l": "관람하다",
+       "g": "to view",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "공연도",
+       "l": "공연",
+       "g": "performance",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "감상했습니다",
+       "l": "감상하다",
+       "g": "watched",
+       "n": "-했습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "On the 2nd, Chairman Kim had tea and lunch with President Xi and toured the Chinese Communist Party's Central Party School. He then moved to Tianjin, where he visited a city planning exhibition hall and watched a performance."
+    },
+    {
+     "tokens": [
+      {
+       "w": "북한",
+       "l": "북한",
+       "g": "North Korea"
+      },
+      " ",
+      {
+       "w": "관영",
+       "l": "관영",
+       "g": "state-run"
+      },
+      " ",
+      {
+       "w": "매체는",
+       "l": "매체",
+       "g": "media",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "정상이",
+       "l": "정상",
+       "g": "leader",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "새로운",
+       "l": "새롭다",
+       "g": "new",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "중요",
+       "l": "중요",
+       "g": "important"
+      },
+      " ",
+      {
+       "w": "과업에",
+       "l": "과업",
+       "g": "task",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "대해",
+       "l": "대하다",
+       "g": "about",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "의견을",
+       "l": "의견",
+       "g": "opinion",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "같이했다고",
+       "l": "같이하다",
+       "g": "to share",
+       "n": "-했다고 = quoting past"
+      },
+      " ",
+      {
+       "w": "보도했지만",
+       "l": "보도하다",
+       "g": "to report",
+       "n": "-했지만 = but reported"
+      },
+      " ",
+      {
+       "w": "구체적인",
+       "l": "구체적이다",
+       "g": "specific",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "내용은",
+       "l": "내용",
+       "g": "content",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "밝히지",
+       "l": "밝히다",
+       "g": "to reveal",
+       "n": "-지 = negation link"
+      },
+      " ",
+      {
+       "w": "않았습니다",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았/었습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "이번",
+       "l": "이번",
+       "g": "this time"
+      },
+      " ",
+      {
+       "w": "회담은",
+       "l": "회담",
+       "g": "talks",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "6월",
+       "l": "6월",
+       "g": "June"
+      },
+      " ",
+      {
+       "w": "시",
+       "l": "시",
+       "g": "Xi"
+      },
+      " ",
+      {
+       "w": "주석이",
+       "l": "주석",
+       "g": "president",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "평양을",
+       "l": "평양",
+       "g": "Pyongyang",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "방문한",
+       "l": "방문하다",
+       "g": "to visit",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "만남입니다",
+       "l": "만남",
+       "g": "meeting",
+       "n": "-입니다 = is"
+      },
+      "."
+     ],
+     "en": "North Korean state media reported that the two leaders shared views on new important tasks, but it did not reveal specifics. These talks are their first meeting since Xi visited Pyongyang in June."
+    },
+    {
+     "tokens": [
+      {
+       "w": "김",
+       "l": "김",
+       "g": "Kim"
+      },
+      " ",
+      {
+       "w": "위원장의",
+       "l": "위원장",
+       "g": "chairman",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "방문은",
+       "l": "방문",
+       "g": "visit",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "집권",
+       "l": "집권",
+       "g": "taking power"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since then"
+      },
+      " ",
+      {
+       "w": "일곱",
+       "l": "일곱",
+       "g": "seven"
+      },
+      " ",
+      {
+       "w": "번째지만",
+       "l": "번째",
+       "g": "th time",
+       "n": "-지만 = but"
+      },
+      " ",
+      {
+       "w": "국빈",
+       "l": "국빈",
+       "g": "state guest"
+      },
+      " ",
+      {
+       "w": "자격의",
+       "l": "자격",
+       "g": "capacity",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "방문은",
+       "l": "방문",
+       "g": "visit",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "1982년",
+       "l": "1982년",
+       "g": "the year 1982"
+      },
+      " ",
+      {
+       "w": "김일성",
+       "l": "김일성",
+       "g": "Kim Il-sung"
+      },
+      " ",
+      {
+       "w": "주석",
+       "l": "주석",
+       "g": "president"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "44년",
+       "l": "44년",
+       "g": "44 years"
+      },
+      " ",
+      {
+       "w": "만입니다",
+       "l": "만",
+       "g": "after (a period)",
+       "n": "-입니다 = is"
+      },
+      "."
+     ],
+     "en": "This was Kim's seventh visit to China since taking power, but the first in the capacity of a state guest in 44 years, since Kim Il-sung in 1982."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "김정은은 무엇을 타고 베이징에 도착했습니까?",
+     "q_en": "What did Kim travel on to Beijing?",
+     "options": [
+      "특별열차",
+      "전용기",
+      "버스"
+     ],
+     "options_en": [
+      "A special train",
+      "A private plane",
+      "A bus"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "2일에 김정은이 이동한 도시는 어디입니까?",
+     "q_en": "Which city did Kim move to on the 2nd?",
+     "options": [
+      "상하이",
+      "톈진",
+      "광저우"
+     ],
+     "options_en": [
+      "Shanghai",
+      "Tianjin",
+      "Guangzhou"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "북한 매체는 회담 내용에 대해 어떻게 했습니까?",
+     "q_en": "What did North Korean media do about the talks' content?",
+     "options": [
+      "전부 공개했다",
+      "구체적 내용은 밝히지 않았다",
+      "회담이 없었다고 했다"
+     ],
+     "options_en": [
+      "Revealed everything",
+      "Did not reveal specifics",
+      "Said there were no talks"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이번 방문의 특징은 무엇입니까?",
+     "q_en": "What stands out about this visit?",
+     "options": [
+      "44년 만의 국빈 방문이다",
+      "첫 번째 방문이다",
+      "비공식 방문이다"
+     ],
+     "options_en": [
+      "First state visit in 44 years",
+      "The first ever visit",
+      "An unofficial visit"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "김정은",
+      "l": "김정은",
+      "g": "Kim Jong-un"
+     },
+     " ",
+     {
+      "w": "첫",
+      "l": "첫",
+      "g": "first"
+     },
+     " ",
+     {
+      "w": "중국",
+      "l": "중국",
+      "g": "China"
+     },
+     " ",
+     {
+      "w": "국빈",
+      "l": "국빈",
+      "g": "state guest"
+     },
+     " ",
+     {
+      "w": "방문",
+      "l": "방문",
+      "g": "visit"
+     },
+     " ",
+     {
+      "w": "마치고",
+      "l": "마치다",
+      "g": "to finish",
+      "n": "-고 = and"
+     },
+     " ",
+     {
+      "w": "귀국길",
+      "l": "귀국길",
+      "g": "way home"
+     }
+    ],
+    "en": "Kim Jong-un heads home after first state visit to China"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "김정은",
+       "l": "김정은",
+       "g": "Kim Jong-un"
+      },
+      " ",
+      {
+       "w": "북한",
+       "l": "북한",
+       "g": "North Korea"
+      },
+      " ",
+      {
+       "w": "국무위원장이",
+       "l": "국무위원장",
+       "g": "State Affairs chairman",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "국빈",
+       "l": "국빈",
+       "g": "state guest"
+      },
+      " ",
+      {
+       "w": "방문을",
+       "l": "방문",
+       "g": "visit",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "마치고",
+       "l": "마치다",
+       "g": "to finish",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "열차를",
+       "l": "열차",
+       "g": "train",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "타고",
+       "l": "타다",
+       "g": "to ride",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "귀국길에",
+       "l": "귀국길",
+       "g": "way home",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "오른",
+       "l": "오르다",
+       "g": "to set out",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "thing",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "보인다",
+       "l": "보이다",
+       "g": "appears",
+       "n": "-ㄴ다 = plain present"
+      },
+      ". ",
+      {
+       "w": "그는",
+       "l": "그",
+       "g": "he",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "1일",
+       "l": "1일",
+       "g": "the 1st"
+      },
+      " ",
+      {
+       "w": "특별열차로",
+       "l": "특별열차",
+       "g": "special train",
+       "n": "로 = by"
+      },
+      " ",
+      {
+       "w": "베이징에",
+       "l": "베이징",
+       "g": "Beijing",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "도착했고",
+       "l": "도착하다",
+       "g": "to arrive",
+       "n": "-했고 = and (past)"
+      },
+      " ",
+      {
+       "w": "이튿날",
+       "l": "이튿날",
+       "g": "the next day"
+      },
+      " ",
+      {
+       "w": "톈진으로",
+       "l": "톈진",
+       "g": "Tianjin",
+       "n": "으로 = to"
+      },
+      " ",
+      {
+       "w": "옮겨",
+       "l": "옮기다",
+       "g": "to move",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "일정을",
+       "l": "일정",
+       "g": "schedule",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "소화한",
+       "l": "소화하다",
+       "g": "to carry out",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "밤늦게",
+       "l": "밤늦게",
+       "g": "late at night"
+      },
+      " ",
+      {
+       "w": "북한으로",
+       "l": "북한",
+       "g": "North Korea",
+       "n": "으로 = to"
+      },
+      " ",
+      {
+       "w": "출발한",
+       "l": "출발하다",
+       "g": "to depart",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "thing",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "전해졌다",
+       "l": "전해지다",
+       "g": "was reported",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "North Korean leader Kim Jong-un appears to have set out for home by train after finishing his state visit to China. He arrived in Beijing by special train on the 1st, moved to Tianjin the next day, and is reported to have left for North Korea late at night after completing his schedule."
+    },
+    {
+     "tokens": [
+      {
+       "w": "중국은",
+       "l": "중국",
+       "g": "China",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "시진핑",
+       "l": "시진핑",
+       "g": "Xi Jinping"
+      },
+      " ",
+      {
+       "w": "국가주석이",
+       "l": "국가주석",
+       "g": "state president",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "직접",
+       "l": "직접",
+       "g": "in person"
+      },
+      " ",
+      {
+       "w": "나서",
+       "l": "나서다",
+       "g": "to come forward",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "예포",
+       "l": "예포",
+       "g": "gun salute"
+      },
+      " ",
+      {
+       "w": "21발을",
+       "l": "21발",
+       "g": "21 rounds",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "쏘며",
+       "l": "쏘다",
+       "g": "to fire",
+       "n": "-(으)며 = while"
+      },
+      " ",
+      {
+       "w": "극진히",
+       "l": "극진히",
+       "g": "warmly"
+      },
+      " ",
+      {
+       "w": "영접했다",
+       "l": "영접하다",
+       "g": "to receive",
+       "n": "-았/었다 = plain past"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "정상은",
+       "l": "정상",
+       "g": "leader",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "차담과",
+       "l": "차담",
+       "g": "tea talk",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "오찬을",
+       "l": "오찬",
+       "g": "luncheon",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "함께했으며",
+       "l": "함께하다",
+       "g": "to share",
+       "n": "-(으)며 = and"
+      },
+      " ",
+      {
+       "w": "시",
+       "l": "시",
+       "g": "Xi"
+      },
+      " ",
+      {
+       "w": "주석이",
+       "l": "주석",
+       "g": "president",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "지난",
+       "l": "지나다",
+       "g": "last",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "6월",
+       "l": "6월",
+       "g": "June"
+      },
+      " ",
+      {
+       "w": "평양을",
+       "l": "평양",
+       "g": "Pyongyang",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "찾은",
+       "l": "찾다",
+       "g": "to visit",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "열린",
+       "l": "열리다",
+       "g": "was held",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "회담이다",
+       "l": "회담",
+       "g": "talks",
+       "n": "-이다 = is"
+      },
+      "."
+     ],
+     "en": "China received him warmly, with President Xi Jinping coming out in person and a 21-gun salute. The two leaders shared tea and a lunch, and these were their first talks since Xi visited Pyongyang last June."
+    },
+    {
+     "tokens": [
+      {
+       "w": "김",
+       "l": "김",
+       "g": "Kim"
+      },
+      " ",
+      {
+       "w": "위원장은",
+       "l": "위원장",
+       "g": "chairman",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "공산당",
+       "l": "공산당",
+       "g": "Communist Party"
+      },
+      " ",
+      {
+       "w": "중앙",
+       "l": "중앙",
+       "g": "central"
+      },
+      " ",
+      {
+       "w": "당교를",
+       "l": "당교",
+       "g": "Party School",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "찾아",
+       "l": "찾다",
+       "g": "to visit",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "운영",
+       "l": "운영",
+       "g": "operation"
+      },
+      " ",
+      {
+       "w": "체계와",
+       "l": "체계",
+       "g": "system",
+       "n": "와 = and"
+      },
+      " ",
+      {
+       "w": "교육",
+       "l": "교육",
+       "g": "education"
+      },
+      " ",
+      {
+       "w": "과정",
+       "l": "과정",
+       "g": "curriculum"
+      },
+      " ",
+      {
+       "w": "등에",
+       "l": "등",
+       "g": "and so on",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "대한",
+       "l": "대하다",
+       "g": "regarding",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "설명을",
+       "l": "설명",
+       "g": "explanation",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "들었고",
+       "l": "듣다",
+       "g": "to hear",
+       "n": "-았/었고 = and (past)"
+      },
+      " ",
+      {
+       "w": "톈진에서는",
+       "l": "톈진",
+       "g": "Tianjin",
+       "n": "에서는 = in (topic)"
+      },
+      " ",
+      {
+       "w": "왕후닝",
+       "l": "왕후닝",
+       "g": "Wang Huning"
+      },
+      " ",
+      {
+       "w": "정치국",
+       "l": "정치국",
+       "g": "Politburo"
+      },
+      " ",
+      {
+       "w": "상무위원과",
+       "l": "상무위원",
+       "g": "standing committee member",
+       "n": "과 = with"
+      },
+      " ",
+      {
+       "w": "함께",
+       "l": "함께",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "도시",
+       "l": "도시",
+       "g": "city"
+      },
+      " ",
+      {
+       "w": "계획",
+       "l": "계획",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "전시관을",
+       "l": "전시관",
+       "g": "exhibition hall",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "돌아봤다",
+       "l": "돌아보다",
+       "g": "to look around",
+       "n": "-았/었다 = plain past"
+      },
+      ". ",
+      {
+       "w": "북한",
+       "l": "북한",
+       "g": "North Korea"
+      },
+      " ",
+      {
+       "w": "관영",
+       "l": "관영",
+       "g": "state-run"
+      },
+      " ",
+      {
+       "w": "조선중앙통신은",
+       "l": "조선중앙통신",
+       "g": "KCNA",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "정상이",
+       "l": "정상",
+       "g": "leader",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "새로운",
+       "l": "새롭다",
+       "g": "new",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "중요",
+       "l": "중요",
+       "g": "important"
+      },
+      " ",
+      {
+       "w": "과업에",
+       "l": "과업",
+       "g": "task",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "의견",
+       "l": "의견",
+       "g": "opinion"
+      },
+      " ",
+      {
+       "w": "일치를",
+       "l": "일치",
+       "g": "agreement",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "봤다고",
+       "l": "보다",
+       "g": "to reach",
+       "n": "-았/었다고 = quoting past"
+      },
+      " ",
+      {
+       "w": "전했지만",
+       "l": "전하다",
+       "g": "to report",
+       "n": "-했지만 = but"
+      },
+      " ",
+      {
+       "w": "구체적",
+       "l": "구체적",
+       "g": "specific"
+      },
+      " ",
+      {
+       "w": "내용은",
+       "l": "내용",
+       "g": "content",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "공개하지",
+       "l": "공개하다",
+       "g": "to disclose",
+       "n": "-지 = negation link"
+      },
+      " ",
+      {
+       "w": "않았다",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "In Beijing, Kim visited the Central Party School of the Communist Party and was briefed on its system and curriculum, and in Tianjin he toured a city planning exhibition hall with Politburo Standing Committee member Wang Huning. North Korea's state-run KCNA said the two leaders reached a consensus on new important tasks but did not disclose specifics."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이번",
+       "l": "이번",
+       "g": "this time"
+      },
+      " ",
+      {
+       "w": "방문은",
+       "l": "방문",
+       "g": "visit",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "김",
+       "l": "김",
+       "g": "Kim"
+      },
+      " ",
+      {
+       "w": "위원장이",
+       "l": "위원장",
+       "g": "chairman",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "집권한",
+       "l": "집권하다",
+       "g": "to take power",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "2011년",
+       "l": "2011년",
+       "g": "the year 2011"
+      },
+      " ",
+      {
+       "w": "말",
+       "l": "말",
+       "g": "end"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "일곱",
+       "l": "일곱",
+       "g": "seven"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "th"
+      },
+      " ",
+      {
+       "w": "중국",
+       "l": "중국",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "방문이지만",
+       "l": "방문",
+       "g": "visit",
+       "n": "-이지만 = but is"
+      },
+      " ",
+      {
+       "w": "북한",
+       "l": "북한",
+       "g": "North Korea"
+      },
+      " ",
+      {
+       "w": "최고지도자의",
+       "l": "최고지도자",
+       "g": "supreme leader",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "국빈",
+       "l": "국빈",
+       "g": "state guest"
+      },
+      " ",
+      {
+       "w": "방문은",
+       "l": "방문",
+       "g": "visit",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "1982년",
+       "l": "1982년",
+       "g": "the year 1982"
+      },
+      " ",
+      {
+       "w": "김일성",
+       "l": "김일성",
+       "g": "Kim Il-sung"
+      },
+      " ",
+      {
+       "w": "주석",
+       "l": "주석",
+       "g": "president"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "44년",
+       "l": "44년",
+       "g": "44 years"
+      },
+      " ",
+      {
+       "w": "만이다",
+       "l": "만",
+       "g": "after (a period)",
+       "n": "-이다 = is"
+      },
+      ". ",
+      {
+       "w": "중국과",
+       "l": "중국",
+       "g": "China",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "북한의",
+       "l": "북한",
+       "g": "North Korea",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "밀착이",
+       "l": "밀착",
+       "g": "closeness",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "한반도",
+       "l": "한반도",
+       "g": "Korean Peninsula"
+      },
+      " ",
+      {
+       "w": "정세에",
+       "l": "정세",
+       "g": "situation",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "미칠",
+       "l": "미치다",
+       "g": "to affect",
+       "n": "-ㄹ = future modifier"
+      },
+      " ",
+      {
+       "w": "영향에",
+       "l": "영향",
+       "g": "influence",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "관심이",
+       "l": "관심",
+       "g": "attention",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "쏠린다",
+       "l": "쏠리다",
+       "g": "is focused",
+       "n": "-ㄴ다 = plain present"
+      },
+      "."
+     ],
+     "en": "This was Kim's seventh visit to China since he took power in late 2011, but the first state visit by a North Korean supreme leader in 44 years, since Kim Il-sung in 1982. Attention is focused on how closer ties between China and North Korea may affect the situation on the Korean Peninsula."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "김정은은 1일에 무엇을 타고 어디에 도착했습니까?",
+     "q_en": "What did Kim take on the 1st and where did he arrive?",
+     "options": [
+      "특별열차, 베이징",
+      "비행기, 톈진",
+      "배, 상하이"
+     ],
+     "options_en": [
+      "Special train, Beijing",
+      "Plane, Tianjin",
+      "Ship, Shanghai"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "두 정상의 만남은 무엇 이후 처음입니까?",
+     "q_en": "The meeting is the first since what?",
+     "options": [
+      "시 주석의 6월 평양 방문",
+      "2011년 즉위",
+      "1982년 방문"
+     ],
+     "options_en": [
+      "Xi's June Pyongyang visit",
+      "The 2011 succession",
+      "The 1982 visit"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "조선중앙통신은 회담에 대해 어떻게 전했습니까?",
+     "q_en": "How did KCNA report the talks?",
+     "options": [
+      "세부 합의를 모두 공개했다",
+      "새로운 과업에 의견 일치를 봤다고 했지만 구체적 내용은 없었다",
+      "회담이 결렬됐다고 전했다"
+     ],
+     "options_en": [
+      "Disclosed all details",
+      "Said they agreed on new tasks without specifics",
+      "Said the talks failed"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이번 방문이 44년 만이라는 것은 무슨 뜻입니까?",
+     "q_en": "What does the 44 years refer to?",
+     "options": [
+      "국빈 방문으로는 1982년 이후 처음이다",
+      "김정은이 44세다",
+      "방문이 44일간 이어졌다"
+     ],
+     "options_en": [
+      "First state visit since 1982",
+      "Kim is 44",
+      "The visit lasted 44 days"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

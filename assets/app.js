@@ -1,0 +1,433 @@
+import * as S from './store.js';
+import { grade } from './grade.js';
+
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const LANGS = { de: 'Deutsch', ja: '日本語', ko: '한국어' };
+const LANG_EN = { de: 'German', ja: 'Japanese', ko: 'Korean' };
+const LEVELS = ['A2', 'B1', 'B2'];
+const TOPICS = { politics: 'Politics', economy: 'Economy', world: 'World', society: 'Society', science: 'Science', culture: 'Culture', sport: 'Sport', environment: 'Environment' };
+const KANJI = /[一-鿿々]/;
+const isKana = ch => /[぀-ヿ]/.test(ch);
+const fmtDate = d => new Date(d + 'T12:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+const view = $('#view');
+$('#today').textContent = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+let INDEX = null;
+const cache = {};
+const getIndex = async () => INDEX ??= await fetch('data/index.json').then(r => r.json());
+async function getArticle(id) {
+  if (!cache[id]) {
+    const r = await fetch(`data/articles/${encodeURIComponent(id)}.json`);
+    if (!r.ok) throw new Error('Article not found.');
+    cache[id] = await r.json();
+  }
+  return cache[id];
+}
+
+// ---------------------------------------------------------------- routing
+
+async function route() {
+  closePopup();
+  const [page, a, b] = location.hash.replace(/^#\/?/, '').split('/');
+  document.querySelectorAll('.nav a').forEach(el => el.classList.toggle('on', el.dataset.page === (page || 'home')));
+  try {
+    if (page === 'a') await renderArticle(decodeURIComponent(a), b);
+    else if (page === 'words') renderWords();
+    else if (page === 'cards') renderCards();
+    else await renderHome();
+  } catch (e) {
+    view.innerHTML = `<p class="empty">Something went wrong: ${esc(e.message)}</p>`;
+  }
+  window.scrollTo(0, 0);
+}
+
+function updateDueBadge() {
+  const n = S.dueWords('all').length;
+  const el = $('#due-badge');
+  el.textContent = n;
+  el.hidden = !n;
+}
+
+// ---------------------------------------------------------------- home
+async function renderHome() {
+  const idx = await getIndex();
+  const p = S.prefs;
+  const inLang = idx.filter(a => p.lang === 'all' || a.lang === p.lang);
+  const topics = Object.keys(TOPICS).filter(t => inLang.some(a => a.topic === t));
+  if (p.topic !== 'all' && !topics.includes(p.topic)) S.setPref('topic', 'all');
+  const list = inLang.filter(a => p.topic === 'all' || a.topic === p.topic);
+  const chip = (k, v, label, count) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${esc(label)}${count != null ? `<small>${count}</small>` : ''}</button>`;
+
+  view.innerHTML = `
+    <section class="filters">
+      <div class="frow"><span class="flabel">Language</span>${chip('lang', 'all', 'All', idx.length)}${Object.entries(LANGS).map(([k, v]) => chip('lang', k, v, idx.filter(a => a.lang === k).length)).join('')}</div>
+      <div class="frow"><span class="flabel">Level</span>${LEVELS.map(l => chip('level', l, l)).join('')}<span class="fhint">${{ A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate' }[p.level]}</span></div>
+      <div class="frow"><span class="flabel">Topic</span>${chip('topic', 'all', 'All')}${topics.map(t => chip('topic', t, TOPICS[t])).join('')}</div>
+    </section>
+    ${list.length ? `<section class="front">${list.map((a, i) => card(a, i)).join('')}</section>` : '<p class="empty">No stories match these filters.</p>'}`;
+
+  view.querySelectorAll('[data-pref]').forEach(btn => btn.onclick = () => { S.setPref(btn.dataset.pref, btn.dataset.val); renderHome(); });
+}
+
+function card(a, i) {
+  const lv = S.prefs.level;
+  return `<article class="card${i === 0 ? ' lead' : ''}">
+    <div class="kicker">${TOPICS[a.topic]} <span class="dot">·</span> <span lang="${a.lang}">${LANGS[a.lang]}</span></div>
+    <h2 lang="${a.lang}"><a href="#/a/${a.id}/${lv}">${esc(a.titles[lv])}</a></h2>
+    <p class="en-sub">${esc(a.title_en)}</p>
+    <p class="teaser" lang="${a.lang}">${esc(a.teaser)}</p>
+    <div class="meta">${fmtDate(a.date)} · ${a.size[lv]} ${a.lang === 'ja' ? 'characters' : 'words'} · ${lv}</div>
+  </article>`;
+}
+
+// ---------------------------------------------------------------- article
+let cur = null; // { a, lv, blocks }
+
+async function renderArticle(id, lv) {
+  if (!LEVELS.includes(lv)) lv = S.prefs.level;
+  const a = await getArticle(id);
+  const L = a.levels[lv];
+  S.setPref('level', lv);
+  const blocks = { t: L.title };
+  L.paragraphs.forEach((p, i) => blocks['p' + i] = p);
+  cur = { a, lv, blocks };
+  const p = S.prefs;
+
+  view.innerHTML = `
+  <article class="story${p.english ? ' show-en' : ''}${p.furigana ? ' furi' : ''}">
+    <a class="back" href="#/">← All stories</a>
+    <div class="kicker">${TOPICS[a.topic]} <span class="dot">·</span> <span lang="${a.lang}">${LANGS[a.lang]}</span> <span class="dot">·</span> ${fmtDate(a.date)}</div>
+    <nav class="levels" aria-label="Level">${LEVELS.map(l => `<a class="${l === lv ? 'on' : ''}" href="#/a/${a.id}/${l}">${l}</a>`).join('')}</nav>
+    <h1 class="headline" lang="${a.lang}">${tokensHTML(L.title.tokens, 't', a.lang)}</h1>
+    <p class="en en-head">${esc(L.title.en)}</p>
+    <div class="toolbar">
+      <label class="toggle"><input type="checkbox" id="tg-en"${p.english ? ' checked' : ''}><span>English translation</span></label>
+      ${a.lang === 'ja' ? `<label class="toggle"><input type="checkbox" id="tg-furi"${p.furigana ? ' checked' : ''}><span>Furigana</span></label>` : ''}
+      <span class="hint">Hover or tap any word · <b>★</b> saves it for flashcards</span>
+    </div>
+    <div class="body">
+      ${L.paragraphs.map((para, i) => `<div class="para"><p class="tx" lang="${a.lang}">${tokensHTML(para.tokens, 'p' + i, a.lang)}</p><p class="en">${esc(para.en)}</p></div>`).join('')}
+    </div>
+    <p class="source">Rewritten for learners from reporting by <a href="${esc(a.source.url)}" target="_blank" rel="noopener">${esc(a.source.name)}</a>.</p>
+    ${quizHTML(L.quiz, a.lang)}
+  </article>`;
+
+  const story = $('.story');
+  $('#tg-en').onchange = e => { S.setPref('english', e.target.checked); story.classList.toggle('show-en', e.target.checked); };
+  const furi = $('#tg-furi');
+  if (furi) furi.onchange = e => { S.setPref('furigana', e.target.checked); story.classList.toggle('furi', e.target.checked); };
+  wireQuiz(story.querySelector('.quiz'), L.quiz);
+}
+
+function rubyHTML(w, r) {
+  // put the reading only over the kanji part: 発表しました / はっぴょうしました -> 発表(はっぴょう)しました
+  const W = [...w], R = [...r];
+  let pre = 0, suf = 0;
+  while (pre < W.length && pre < R.length && isKana(W[pre]) && W[pre] === R[pre]) pre++;
+  while (suf < W.length - pre && suf < R.length - pre && isKana(W[W.length - 1 - suf]) && W[W.length - 1 - suf] === R[R.length - 1 - suf]) suf++;
+  const core = W.slice(pre, W.length - suf).join(''), coreR = R.slice(pre, R.length - suf).join('');
+  if (!core || !coreR) return esc(w);
+  return `${esc(W.slice(0, pre).join(''))}<ruby>${esc(core)}<rt>${esc(coreR)}</rt></ruby>${esc(W.slice(W.length - suf).join(''))}`;
+}
+
+function tokensHTML(tokens, b, lang) {
+  return tokens.map((t, i) => {
+    if (typeof t === 'string') return esc(t);
+    const inner = lang === 'ja' && t.r && KANJI.test(t.w) ? rubyHTML(t.w, t.r) : esc(t.w);
+    return `<span class="w${S.isSaved(lang, t.l) ? ' saved' : ''}" data-b="${b}" data-i="${i}" data-l="${esc(t.l)}" tabindex="0">${inner}</span>`;
+  }).join('');
+}
+
+function sentenceAround(tokens, i) {
+  const END = /[.!?。！？]/;
+  let s = i, e = i;
+  while (s > 0 && !(typeof tokens[s - 1] === 'string' && END.test(tokens[s - 1]))) s--;
+  while (e < tokens.length - 1 && !(typeof tokens[e] === 'string' && END.test(tokens[e]))) e++;
+  const part = tokens.slice(s, e + 1);
+  const at = i - s;
+  const text = (arr) => arr.map(t => typeof t === 'string' ? t : t.w).join('');
+  return { before: text(part.slice(0, at)).trimStart(), word: tokens[i].w, after: text(part.slice(at + 1)).trimEnd() };
+}
+
+// ---------------------------------------------------------------- word popup
+const pop = document.createElement('div');
+pop.id = 'pop';
+pop.hidden = true;
+document.body.append(pop);
+let popFor = null, pinned = false, hideT = 0;
+const canHover = matchMedia('(hover: hover)').matches;
+
+function openPopup(el) {
+  clearTimeout(hideT);
+  if (!cur) return;
+  const t = cur.blocks[el.dataset.b]?.tokens[+el.dataset.i];
+  if (!t || typeof t === 'string') return;
+  popFor?.classList.remove('active');
+  popFor = el;
+  el.classList.add('active');
+  const lang = cur.a.lang;
+  const saved = S.isSaved(lang, t.l);
+  pop.innerHTML = `
+    <div class="pw" lang="${lang}">${esc(t.w)}</div>
+    ${t.r ? `<div class="pr" lang="ja">${esc(t.r)}</div>` : ''}
+    ${t.l !== t.w ? `<div class="pl">dictionary form <b lang="${lang}">${esc(t.l)}</b></div>` : ''}
+    <div class="pg">${esc(t.g)}</div>
+    ${t.n ? `<div class="pn">${esc(t.n)}</div>` : ''}
+    <button class="psave${saved ? ' on' : ''}">${saved ? '★ Saved' : '☆ Save for flashcards'}</button>`;
+  pop.querySelector('.psave').onclick = (e) => {
+    e.stopPropagation();
+    if (S.isSaved(lang, t.l)) S.removeWord(S.keyOf(lang, t.l));
+    else {
+      const blk = cur.blocks[el.dataset.b];
+      S.saveWord({ lang, l: t.l, w: t.w, r: t.r || '', g: t.g, n: t.n || '', sentence: sentenceAround(blk.tokens, +el.dataset.i), article: cur.a.id, level: cur.lv, title: cur.a.title_en });
+    }
+    view.querySelectorAll('.w').forEach(s => { if (s.dataset.l === t.l) s.classList.toggle('saved', S.isSaved(lang, t.l)); });
+    updateDueBadge();
+    openPopup(el);
+  };
+  pop.hidden = false;
+  const r = el.getBoundingClientRect();
+  const pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let x = r.left + r.width / 2 - pw / 2 + scrollX;
+  x = Math.max(scrollX + 8, Math.min(x, scrollX + document.documentElement.clientWidth - pw - 8));
+  let y = r.bottom + scrollY + 8;
+  if (r.bottom + ph + 16 > innerHeight && r.top > ph + 16) y = r.top + scrollY - ph - 8;
+  pop.style.left = x + 'px';
+  pop.style.top = y + 'px';
+}
+function closePopup() {
+  pinned = false;
+  pop.hidden = true;
+  popFor?.classList.remove('active');
+  popFor = null;
+}
+const scheduleClose = () => { clearTimeout(hideT); hideT = setTimeout(() => { if (!pinned) closePopup(); }, 220); };
+
+view.addEventListener('mouseover', e => { const el = e.target.closest('.w'); if (el && canHover && !pinned) openPopup(el); });
+view.addEventListener('mouseout', e => { if (e.target.closest('.w') && canHover && !pinned) scheduleClose(); });
+pop.addEventListener('mouseenter', () => clearTimeout(hideT));
+pop.addEventListener('mouseleave', () => { if (!pinned) scheduleClose(); });
+document.addEventListener('click', e => {
+  const el = e.target.closest('.w');
+  if (el && view.contains(el)) {
+    if (pinned && popFor === el) closePopup();
+    else { openPopup(el); pinned = true; }
+  } else if (!e.target.closest('#pop')) closePopup();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closePopup();
+  if (e.key === 'Enter' && e.target.classList?.contains('w')) { openPopup(e.target); pinned = true; }
+});
+window.addEventListener('resize', closePopup);
+
+// ---------------------------------------------------------------- quiz
+function quizHTML(quiz, lang) {
+  return `<section class="quiz">
+    <h3>Check your understanding</h3>
+    ${quiz.map((q, qi) => `<div class="q" data-q="${qi}">
+      <p class="qq"><span class="qn">${qi + 1}</span><span lang="${lang}">${esc(q.q)}</span></p>
+      <p class="en">${esc(q.q_en)}</p>
+      <div class="opts">${q.options.map((o, oi) => `<button class="opt" data-o="${oi}"><span lang="${lang}">${esc(o)}</span><span class="en">${esc(q.options_en[oi])}</span></button>`).join('')}</div>
+    </div>`).join('')}
+    <div class="qfoot"><p class="score"></p><button class="btn ghost retry" hidden>Try again</button></div>
+  </section>`;
+}
+function wireQuiz(sec, quiz) {
+  let right = 0, done = 0;
+  sec.querySelectorAll('.q').forEach(qEl => {
+    const q = quiz[+qEl.dataset.q];
+    qEl.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
+      if (qEl.classList.contains('answered')) return;
+      qEl.classList.add('answered');
+      const ok = +btn.dataset.o === q.answer;
+      btn.classList.add(ok ? 'right' : 'wrong');
+      qEl.querySelector(`.opt[data-o="${q.answer}"]`).classList.add('right');
+      right += ok; done++;
+      if (done === quiz.length) {
+        sec.querySelector('.score').textContent = `You got ${right} of ${quiz.length} right.` + (right === quiz.length ? ' Perfect!' : '');
+        sec.querySelector('.retry').hidden = false;
+      }
+    });
+  });
+  sec.querySelector('.retry').onclick = () => {
+    sec.querySelectorAll('.q').forEach(q => q.classList.remove('answered'));
+    sec.querySelectorAll('.opt').forEach(b => b.classList.remove('right', 'wrong'));
+    sec.querySelector('.score').textContent = '';
+    sec.querySelector('.retry').hidden = true;
+    right = done = 0;
+  };
+}
+
+// ---------------------------------------------------------------- saved words
+function renderWords() {
+  const words = S.allWords();
+  if (!words.length) {
+    view.innerHTML = `<section class="page"><h1 class="page-title">Saved words</h1><p class="empty">No saved words yet. Open a story, hover over a word and press <b>☆ Save</b>.</p></section>`;
+    return;
+  }
+  const groups = Object.keys(LANGS).filter(l => words.some(w => w.lang === l));
+  view.innerHTML = `<section class="page">
+    <h1 class="page-title">Saved words</h1>
+    <div class="page-actions">
+      <a class="btn" href="#/cards">Study flashcards →</a>
+      <button class="btn ghost" id="export">Export for Anki (.csv)</button>
+    </div>
+    ${groups.map(lang => `<h2 class="section-head">${LANG_EN[lang]} <small>${words.filter(w => w.lang === lang).length}</small></h2>
+      <ul class="wordlist">${words.filter(w => w.lang === lang).map(w => `
+        <li>
+          <div class="wl-word" lang="${lang}">${esc(w.l)}${w.r && w.l === w.w ? `<span class="wl-r">${esc(w.r)}</span>` : ''}</div>
+          <div class="wl-mean">${esc(w.g)}${w.n ? `<span class="wl-n">${esc(w.n)}</span>` : ''}</div>
+          <div class="wl-ctx" lang="${lang}">${esc(w.sentence.before)}<mark>${esc(w.sentence.word)}</mark>${esc(w.sentence.after)}</div>
+          <div class="wl-meta"><a href="#/a/${w.article}/${w.level}">${esc(w.title)}</a> · review ${S.humanTime(w.srs.due) === 'now' ? 'due now' : 'in ' + S.humanTime(w.srs.due)}</div>
+          <button class="wl-del" data-key="${esc(w.key)}" title="Remove">×</button>
+        </li>`).join('')}</ul>`).join('')}
+  </section>`;
+  view.querySelectorAll('.wl-del').forEach(b => b.onclick = () => { S.removeWord(b.dataset.key); updateDueBadge(); renderWords(); });
+  $('#export').onclick = () => {
+    const q = s => `"${String(s).replace(/"/g, '""')}"`;
+    const rows = words.map(w => [w.l + (w.r && w.l === w.w ? ` (${w.r})` : ''), w.g + (w.n ? ` — ${w.n}` : ''), w.sentence.before + w.sentence.word + w.sentence.after, LANG_EN[w.lang]].map(q).join(','));
+    const blob = new Blob(['﻿' + rows.join('\n')], { type: 'text/csv;charset=utf-8' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'graded-gazette-words.csv' });
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+}
+
+// ---------------------------------------------------------------- flashcards
+let session = null;
+
+function renderCards() {
+  const p = S.prefs;
+  const words = S.allWords();
+  const langs = Object.keys(LANGS).filter(l => words.some(w => w.lang === l));
+  if (p.cardLang !== 'all' && !langs.includes(p.cardLang)) S.setPref('cardLang', 'all');
+  const due = S.dueWords(p.cardLang);
+  const chip = (k, v, label) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${label}</button>`;
+  view.innerHTML = `<section class="page cards-page">
+    <h1 class="page-title">Flashcards</h1>
+    ${words.length ? `<div class="filters compact">
+      <div class="frow"><span class="flabel">Words</span>${chip('cardLang', 'all', 'All')}${langs.map(l => chip('cardLang', l, LANG_EN[l])).join('')}</div>
+      <div class="frow"><span class="flabel">Mode</span>${chip('cardMode', 'flip', 'Flip — see word, recall meaning')}${chip('cardMode', 'type', 'Type — see meaning, type the word')}</div>
+    </div>` : ''}
+    <div id="deck"></div>
+  </section>`;
+  view.querySelectorAll('[data-pref]').forEach(b => b.onclick = () => { S.setPref(b.dataset.pref, b.dataset.val); renderCards(); });
+  if (!words.length) { $('#deck').innerHTML = `<p class="empty">You haven't saved any words yet. Open a story, hover over a word and press <b>☆ Save</b>.</p>`; return; }
+  session = { queue: due.map(w => w.key), done: 0, practice: false };
+  nextCard();
+}
+
+function nextCard() {
+  const deck = $('#deck');
+  if (!deck) return;
+  updateDueBadge();
+  const words = Object.fromEntries(S.allWords().map(w => [w.key, w]));
+  session.queue = session.queue.filter(k => words[k]);
+  if (!session.queue.length) {
+    const pool = S.allWords().filter(w => S.prefs.cardLang === 'all' || w.lang === S.prefs.cardLang);
+    const next = pool.length ? Math.min(...pool.map(w => w.srs.due)) : 0;
+    deck.innerHTML = `<div class="fc done">
+      <p class="fc-big">${session.done ? 'Done for now 🎉' : 'Nothing due right now'}</p>
+      <p class="muted">${session.done ? `You reviewed ${session.done} card${session.done > 1 ? 's' : ''}. ` : ''}${pool.length ? `Next review in ${S.humanTime(next)}.` : ''}</p>
+      ${pool.length ? '<button class="btn ghost" id="practice">Practice all anyway</button>' : ''}
+    </div>`;
+    const pr = $('#practice');
+    if (pr) pr.onclick = () => { session.queue = pool.map(w => w.key).sort(() => Math.random() - .5); session.practice = true; nextCard(); };
+    return;
+  }
+  const w = words[session.queue[0]];
+  const left = session.queue.length;
+  if (S.prefs.cardMode === 'type') typeCard(deck, w, left); else flipCard(deck, w, left);
+}
+
+function sentenceHTML(w, blank) {
+  const s = w.sentence;
+  return `<p class="fc-ctx" lang="${w.lang}">${esc(s.before)}${blank ? '<span class="blank">＿＿＿</span>' : `<mark>${esc(s.word)}</mark>`}${esc(s.after)}</p>`;
+}
+function answerHTML(w) {
+  return `<div class="fc-answer">
+    <div class="fc-word" lang="${w.lang}">${esc(w.l)}</div>
+    ${w.r ? `<div class="fc-r" lang="ja">${esc(w.w)} · ${esc(w.r)}</div>` : w.w !== w.l ? `<div class="fc-r" lang="${w.lang}">in the text: ${esc(w.w)}</div>` : ''}
+    <div class="fc-g">${esc(w.g)}</div>
+    ${w.n ? `<div class="fc-n">${esc(w.n)}</div>` : ''}
+  </div>`;
+}
+function ratingHTML(w, suggest) {
+  const lab = { again: 'Again', good: 'Good', easy: 'Easy' };
+  return `<div class="rate">${['again', 'good', 'easy'].map((r, i) => `<button class="rbtn ${r}${suggest === r ? ' suggest' : ''}" data-r="${r}"><b>${lab[r]}</b><small>${S.humanTime(S.preview(w.srs, r).due)} · ${i + 1}</small></button>`).join('')}</div>`;
+}
+function wireRating(deck, w, suggest) {
+  const go = r => {
+    S.rate(w.key, r);
+    session.queue.shift();
+    if (r === 'again') session.queue.push(w.key); // see it again this session
+    else session.done++;
+    nextCard();
+  };
+  deck.querySelectorAll('.rbtn').forEach(b => b.onclick = () => go(b.dataset.r));
+  deck.onkey = e => {
+    if (e.target.tagName === 'INPUT' && !e.target.disabled) return;
+    const r = { 1: 'again', 2: 'good', 3: 'easy' }[e.key] || (e.key === 'Enter' && suggest);
+    if (r) { e.preventDefault(); go(r); }
+  };
+}
+document.addEventListener('keydown', e => { const d = $('#deck'); if (d?.onkey && !e.repeat) d.onkey(e); });
+
+function flipCard(deck, w, left) {
+  deck.innerHTML = `<div class="fc">
+    <div class="fc-top"><span>${LANG_EN[w.lang]}</span><span>${left} left</span></div>
+    <div class="fc-word big" lang="${w.lang}">${esc(w.l)}</div>
+    ${sentenceHTML(w, false)}
+    <div class="fc-back"></div>
+    <button class="btn" id="show">Show answer <small>space</small></button>
+  </div>`;
+  const show = () => {
+    $('#show').remove();
+    deck.querySelector('.fc-back').innerHTML = answerHTML(w) + ratingHTML(w, null);
+    wireRating(deck, w, null);
+  };
+  $('#show').onclick = show;
+  deck.onkey = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); show(); } };
+}
+
+function typeCard(deck, w, left) {
+  deck.innerHTML = `<div class="fc">
+    <div class="fc-top"><span>${LANG_EN[w.lang]}</span><span>${left} left</span></div>
+    <div class="fc-prompt">${esc(w.g)}</div>
+    ${sentenceHTML(w, true)}
+    <form class="fc-type" autocomplete="off">
+      <input id="ans" lang="${w.lang}" placeholder="Type the ${LANG_EN[w.lang]} word…" autocapitalize="off" spellcheck="false">
+      <button class="btn">Check</button>
+    </form>
+    <p class="fc-tip">${w.lang === 'ja' ? 'Kanji, kana or romaji all count.' : w.lang === 'de' ? 'Article and umlauts optional — small typos are fine.' : 'Small typos are fine.'}</p>
+    <div class="fc-back"></div>
+  </div>`;
+  deck.onkey = null;
+  const input = $('#ans');
+  input.focus();
+  deck.querySelector('form').onsubmit = e => {
+    e.preventDefault();
+    const res = grade(input.value, w);
+    input.disabled = true;
+    deck.querySelector('.fc-type .btn').remove();
+    deck.querySelector('.fc-tip').remove();
+    const suggest = res.verdict === 'wrong' ? 'again' : 'good';
+    const msg = {
+      exact: '<span class="ok">✓ Correct</span>',
+      close: `<span class="ok">✓ Close enough</span> — exact spelling: <b lang="${w.lang}">${esc(res.answer)}</b>`,
+      wrong: `<span class="no">✗ Not quite</span>`,
+    }[res.verdict];
+    input.classList.add(res.verdict);
+    deck.querySelector('.fc-ctx').outerHTML = sentenceHTML(w, false);
+    deck.querySelector('.fc-back').innerHTML = `<p class="verdict">${msg}</p>${answerHTML(w)}${ratingHTML(w, suggest)}<p class="fc-tip">Press Enter to accept the highlighted rating.</p>`;
+    // let the Enter that submitted this form finish before listening for the next one
+    setTimeout(() => wireRating(deck, w, suggest), 0);
+  };
+}
+
+// ---------------------------------------------------------------- start (after everything is defined)
+window.addEventListener('hashchange', route);
+route();
+updateDueBadge();

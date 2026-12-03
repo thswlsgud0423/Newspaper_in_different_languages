@@ -1,0 +1,1969 @@
+{
+ "id": "ko-budget-2027-deal",
+ "lang": "ko",
+ "date": "2026-12-02",
+ "topic": "politics",
+ "title_en": "Rival parties agree on 2027 budget with new Future Fund",
+ "source": {
+  "name": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/southkorea/politics/20261202/rival-parties-reach-agreement-on-6238-bil-budget-for-2027"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "여야가",
+      "l": "여야",
+      "g": "ruling and opposition parties",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "내년",
+      "l": "내년",
+      "g": "next year"
+     },
+     " ",
+     {
+      "w": "예산에",
+      "l": "예산",
+      "g": "budget",
+      "n": "에 = at/on"
+     },
+     " ",
+     {
+      "w": "합의했어요",
+      "l": "합의하다",
+      "g": "agreed",
+      "n": "-했어요 = polite past"
+     }
+    ],
+    "en": "Ruling and opposition parties agree on next year's budget"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "the 2nd (day of the month)"
+      },
+      " ",
+      {
+       "w": "여야가",
+       "l": "여야",
+       "g": "ruling and opposition parties",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "내년",
+       "l": "내년",
+       "g": "next year"
+      },
+      " ",
+      {
+       "w": "예산안에",
+       "l": "예산안",
+       "g": "budget bill",
+       "n": "에 = on/about"
+      },
+      " ",
+      {
+       "w": "합의했습니다",
+       "l": "합의하다",
+       "g": "agreed",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "법이",
+       "l": "법",
+       "g": "law",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "정한",
+       "l": "정하다",
+       "g": "set, decided",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "마감",
+       "l": "마감",
+       "g": "deadline"
+      },
+      " ",
+      {
+       "w": "몇",
+       "l": "몇",
+       "g": "a few"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "hours"
+      },
+      " ",
+      {
+       "w": "전이었습니다",
+       "l": "전",
+       "g": "before",
+       "n": "-이었습니다 = was"
+      },
+      "."
+     ],
+     "en": "On the 2nd, the ruling and opposition parties agreed on next year's budget bill. It was a few hours before the legal deadline."
+    },
+    {
+     "tokens": [
+      {
+       "w": "정부는",
+       "l": "정부",
+       "g": "the government",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "821조",
+       "l": "조",
+       "g": "821 trillion"
+      },
+      " ",
+      {
+       "w": "원을",
+       "l": "원",
+       "g": "won (currency)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "쓰자고",
+       "l": "쓰다",
+       "g": "to spend",
+       "n": "-자고 = quoting a suggestion"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "said",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "국회는",
+       "l": "국회",
+       "g": "the National Assembly",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "4조",
+       "l": "조",
+       "g": "4 trillion"
+      },
+      " ",
+      {
+       "w": "1천억",
+       "l": "천억",
+       "g": "100 billion"
+      },
+      " ",
+      {
+       "w": "원을",
+       "l": "원",
+       "g": "won",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "늘렸습니다",
+       "l": "늘리다",
+       "g": "increased",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "The government proposed 821 trillion won. The National Assembly added 4.1 trillion won more."
+    },
+    {
+     "tokens": [
+      {
+       "w": "새",
+       "l": "새",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "기금도",
+       "l": "기금",
+       "g": "fund",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "만듭니다",
+       "l": "만들다",
+       "g": "makes, creates",
+       "n": "-ㅂ니다 = formal present"
+      },
+      ". ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미래기금입니다",
+       "l": "미래기금",
+       "g": "Future Fund",
+       "n": "입니다 = is"
+      },
+      ". ",
+      {
+       "w": "162조",
+       "l": "조",
+       "g": "162 trillion"
+      },
+      " ",
+      {
+       "w": "3천억",
+       "l": "천억",
+       "g": "300 billion"
+      },
+      " ",
+      {
+       "w": "원입니다",
+       "l": "원",
+       "g": "won",
+       "n": "입니다 = is"
+      },
+      ". ",
+      {
+       "w": "미래",
+       "l": "미래",
+       "g": "future"
+      },
+      " ",
+      {
+       "w": "산업과",
+       "l": "산업",
+       "g": "industry",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "지방",
+       "l": "지방",
+       "g": "the regions"
+      },
+      " ",
+      {
+       "w": "발전에",
+       "l": "발전",
+       "g": "development",
+       "n": "에 = for"
+      },
+      " ",
+      {
+       "w": "씁니다",
+       "l": "쓰다",
+       "g": "uses",
+       "n": "-ㅂ니다 = formal present"
+      },
+      "."
+     ],
+     "en": "They are also creating a new fund. Its name is the Future Fund, and it is 162.3 trillion won. It will be used for future industries and regional development."
+    },
+    {
+     "tokens": [
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "People Power Party",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "다르게",
+       "l": "다르다",
+       "g": "differently",
+       "n": "-게 = adverb ending"
+      },
+      " ",
+      {
+       "w": "생각했습니다",
+       "l": "생각하다",
+       "g": "thought",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "남는",
+       "l": "남다",
+       "g": "remaining, left over",
+       "n": "-는 = modifier ending"
+      },
+      " ",
+      {
+       "w": "세금으로",
+       "l": "세금",
+       "g": "tax money",
+       "n": "으로 = by means of"
+      },
+      " ",
+      {
+       "w": "나랏빚을",
+       "l": "나랏빚",
+       "g": "national debt",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "갚자고",
+       "l": "갚다",
+       "g": "to repay",
+       "n": "-자고 = quoting a suggestion"
+      },
+      " ",
+      {
+       "w": "했습니다",
+       "l": "하다",
+       "g": "said",
+       "n": "-했습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "The People Power Party thought differently. It said the leftover tax money should be used to repay national debt."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "여야는 언제 합의했습니까?",
+     "q_en": "When did the parties agree?",
+     "options": [
+      "법정 마감 몇 시간 전",
+      "마감 일주일 뒤",
+      "작년 12월"
+     ],
+     "options_en": [
+      "A few hours before the legal deadline",
+      "A week after the deadline",
+      "Last December"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "국회는 예산을 얼마나 더 늘렸습니까?",
+     "q_en": "How much did the Assembly add to the budget?",
+     "options": [
+      "821조 원",
+      "4조 1천억 원",
+      "162조 원"
+     ],
+     "options_en": [
+      "821 trillion won",
+      "4.1 trillion won",
+      "162 trillion won"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "새 기금의 이름은 무엇입니까?",
+     "q_en": "What is the new fund called?",
+     "options": [
+      "지방기금",
+      "청년기금",
+      "미래기금"
+     ],
+     "options_en": [
+      "Regional Fund",
+      "Youth Fund",
+      "Future Fund"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "국민의힘은 남는 세금으로 무엇을 하자고 했습니까?",
+     "q_en": "What did the PPP want to do with leftover tax money?",
+     "options": [
+      "나랏빚을 갚자",
+      "기금을 만들자",
+      "세금을 줄이자"
+     ],
+     "options_en": [
+      "Repay national debt",
+      "Create a fund",
+      "Cut taxes"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "여야",
+      "l": "여야",
+      "g": "ruling and opposition parties"
+     },
+     " ",
+     {
+      "w": "내년",
+      "l": "내년",
+      "g": "next year"
+     },
+     " ",
+     {
+      "w": "예산안",
+      "l": "예산안",
+      "g": "budget bill",
+      "n": "에 = on"
+     },
+     " ",
+     {
+      "w": "극적",
+      "l": "극적",
+      "g": "dramatic"
+     },
+     " ",
+     {
+      "w": "합의",
+      "l": "합의",
+      "g": "agreement"
+     }
+    ],
+    "en": "Rival parties reach a dramatic agreement on next year's budget bill"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "여당인",
+       "l": "여당",
+       "g": "the ruling party",
+       "n": "-인 = which is"
+      },
+      " ",
+      {
+       "w": "더불어민주당과",
+       "l": "더불어민주당",
+       "g": "Democratic Party",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "제1야당인",
+       "l": "제1야당",
+       "g": "the main opposition party",
+       "n": "-인 = which is"
+      },
+      " ",
+      {
+       "w": "국민의힘이",
+       "l": "국민의힘",
+       "g": "People Power Party",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "the 2nd"
+      },
+      " ",
+      {
+       "w": "국회에서",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "에서 = at"
+      },
+      " ",
+      {
+       "w": "내년도",
+       "l": "내년도",
+       "g": "next year's"
+      },
+      " ",
+      {
+       "w": "예산안에",
+       "l": "예산안",
+       "g": "budget bill",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "합의했습니다",
+       "l": "합의하다",
+       "g": "agreed",
+       "n": "-했습니다 = formal past"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "당의",
+       "l": "당",
+       "g": "party",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "원내대표가",
+       "l": "원내대표",
+       "g": "floor leader",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "법정",
+       "l": "법정",
+       "g": "legal, statutory"
+      },
+      " ",
+      {
+       "w": "시한을",
+       "l": "시한",
+       "g": "time limit",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "몇",
+       "l": "몇",
+       "g": "a few"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "hours"
+      },
+      " ",
+      {
+       "w": "앞두고",
+       "l": "앞두다",
+       "g": "with ... ahead",
+       "n": "-고 = connecting ending"
+      },
+      " ",
+      {
+       "w": "협상을",
+       "l": "협상",
+       "g": "negotiation",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "끝냈습니다",
+       "l": "끝내다",
+       "g": "finished",
+       "n": "-았/었습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "The ruling Democratic Party and the main opposition People Power Party agreed on next year's budget bill in the National Assembly on the 2nd. The two parties' floor leaders finished negotiating just a few hours before the legal deadline."
+    },
+    {
+     "tokens": [
+      {
+       "w": "합의에",
+       "l": "합의",
+       "g": "agreement",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "따르면",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-(으)면 = if/according to"
+      },
+      " ",
+      {
+       "w": "총지출은",
+       "l": "총지출",
+       "g": "total spending",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "정부가",
+       "l": "정부",
+       "g": "the government",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "낸",
+       "l": "내다",
+       "g": "submitted",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "821조",
+       "l": "조",
+       "g": "821 trillion"
+      },
+      " ",
+      {
+       "w": "원보다",
+       "l": "원",
+       "g": "won",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "4조",
+       "l": "조",
+       "g": "4 trillion"
+      },
+      " ",
+      {
+       "w": "1천억",
+       "l": "천억",
+       "g": "100 billion"
+      },
+      " ",
+      {
+       "w": "원",
+       "l": "원",
+       "g": "won"
+      },
+      " ",
+      {
+       "w": "늘어납니다",
+       "l": "늘어나다",
+       "g": "increases",
+       "n": "-ㅂ니다 = formal present"
+      },
+      ". ",
+      {
+       "w": "국회는",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이날",
+       "l": "이날",
+       "g": "that day"
+      },
+      " ",
+      {
+       "w": "오후",
+       "l": "오후",
+       "g": "afternoon"
+      },
+      " ",
+      {
+       "w": "6시에",
+       "l": "6시",
+       "g": "6 o'clock",
+       "n": "에 = at"
+      },
+      " ",
+      {
+       "w": "본회의를",
+       "l": "본회의",
+       "g": "plenary session",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "열어",
+       "l": "열다",
+       "g": "to hold",
+       "n": "-어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "예산안을",
+       "l": "예산안",
+       "g": "budget bill",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "표결할",
+       "l": "표결하다",
+       "g": "to vote on",
+       "n": "-ㄹ = future modifier"
+      },
+      " ",
+      {
+       "w": "예정이었습니다",
+       "l": "예정",
+       "g": "plan, scheduled",
+       "n": "-이었습니다 = was"
+      },
+      "."
+     ],
+     "en": "According to the agreement, total spending rises by 4.1 trillion won from the 821 trillion won the government submitted. The Assembly was scheduled to hold a plenary session at 6 p.m. that day and vote on the bill."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "관심을",
+       "l": "관심",
+       "g": "interest",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "모은",
+       "l": "모으다",
+       "g": "drew, gathered",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "것은",
+       "l": "것",
+       "g": "thing",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "162조",
+       "l": "조",
+       "g": "162 trillion"
+      },
+      " ",
+      {
+       "w": "3천억",
+       "l": "천억",
+       "g": "300 billion"
+      },
+      " ",
+      {
+       "w": "원",
+       "l": "원",
+       "g": "won"
+      },
+      " ",
+      {
+       "w": "규모의",
+       "l": "규모",
+       "g": "scale, size",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "미래기금입니다",
+       "l": "미래기금",
+       "g": "Future Fund",
+       "n": "입니다 = is"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "기금은",
+       "l": "기금",
+       "g": "fund",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "미래",
+       "l": "미래",
+       "g": "future"
+      },
+      " ",
+      {
+       "w": "성장",
+       "l": "성장",
+       "g": "growth"
+      },
+      " ",
+      {
+       "w": "동력을",
+       "l": "동력",
+       "g": "driving force",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "키우고",
+       "l": "키우다",
+       "g": "to nurture",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "지역",
+       "l": "지역",
+       "g": "region"
+      },
+      " ",
+      {
+       "w": "발전을",
+       "l": "발전",
+       "g": "development",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "돕기",
+       "l": "돕다",
+       "g": "to help",
+       "n": "-기 = nominalizer"
+      },
+      " ",
+      {
+       "w": "위해",
+       "l": "위해",
+       "g": "in order to"
+      },
+      " ",
+      {
+       "w": "만들어집니다",
+       "l": "만들다",
+       "g": "is created",
+       "n": "-어집니다 = passive"
+      },
+      "."
+     ],
+     "en": "The biggest focus is the 162.3 trillion won Future Fund. It is being set up to foster future growth engines and support regional development."
+    },
+    {
+     "tokens": [
+      {
+       "w": "재원은",
+       "l": "재원",
+       "g": "funding source",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "일부",
+       "l": "일부",
+       "g": "partly"
+      },
+      " ",
+      {
+       "w": "반도체",
+       "l": "반도체",
+       "g": "semiconductor"
+      },
+      " ",
+      {
+       "w": "산업에서",
+       "l": "산업",
+       "g": "industry",
+       "n": "에서 = from"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "걷힌",
+       "l": "걷히다",
+       "g": "was collected",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "세금으로",
+       "l": "세금",
+       "g": "tax",
+       "n": "으로 = by means of"
+      },
+      " ",
+      {
+       "w": "마련합니다",
+       "l": "마련하다",
+       "g": "prepares, raises",
+       "n": "-ㅂ니다 = formal present"
+      },
+      ". ",
+      {
+       "w": "정부가",
+       "l": "정부",
+       "g": "the government",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "기금을",
+       "l": "기금",
+       "g": "fund",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "국회",
+       "l": "국회",
+       "g": "National Assembly"
+      },
+      " ",
+      {
+       "w": "승인",
+       "l": "승인",
+       "g": "approval"
+      },
+      " ",
+      {
+       "w": "없이",
+       "l": "없이",
+       "g": "without"
+      },
+      " ",
+      {
+       "w": "바꿔",
+       "l": "바꾸다",
+       "g": "to change",
+       "n": "-어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "쓸",
+       "l": "쓰다",
+       "g": "to use",
+       "n": "-ㄹ = future modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, possibility"
+      },
+      " ",
+      {
+       "w": "있는",
+       "l": "있다",
+       "g": "there is",
+       "n": "-는 = modifier ending"
+      },
+      " ",
+      {
+       "w": "비율은",
+       "l": "비율",
+       "g": "ratio",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "30%에서",
+       "l": "30%",
+       "g": "30 percent",
+       "n": "에서 = from"
+      },
+      " ",
+      {
+       "w": "20%로",
+       "l": "20%",
+       "g": "20 percent",
+       "n": "로 = to"
+      },
+      " ",
+      {
+       "w": "낮아집니다",
+       "l": "낮아지다",
+       "g": "is lowered",
+       "n": "-ㅂ니다 = formal present"
+      },
+      ". ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "People Power Party",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "남는",
+       "l": "남다",
+       "g": "remaining",
+       "n": "-는 = modifier ending"
+      },
+      " ",
+      {
+       "w": "세금을",
+       "l": "세금",
+       "g": "tax",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "나랏빚",
+       "l": "나랏빚",
+       "g": "national debt"
+      },
+      " ",
+      {
+       "w": "상환에",
+       "l": "상환",
+       "g": "repayment",
+       "n": "에 = for"
+      },
+      " ",
+      {
+       "w": "써야",
+       "l": "쓰다",
+       "g": "to use",
+       "n": "-어야 = must"
+      },
+      " ",
+      {
+       "w": "한다고",
+       "l": "하다",
+       "g": "that one should",
+       "n": "-ㄴ다고 = quoting"
+      },
+      " ",
+      {
+       "w": "주장했습니다",
+       "l": "주장하다",
+       "g": "argued",
+       "n": "-했습니다 = formal past"
+      },
+      "."
+     ],
+     "en": "The money comes partly from extra tax revenue collected from the semiconductor industry. The share of the fund that the government can reallocate without Assembly approval drops from 30% to 20%. The People Power Party argued that leftover tax money should go to repaying national debt."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "합의는 언제 이루어졌습니까?",
+     "q_en": "When was the deal reached?",
+     "options": [
+      "법정 시한 몇 시간 전",
+      "표결 다음 날",
+      "지난 11월"
+     ],
+     "options_en": [
+      "A few hours before the legal deadline",
+      "The day after the vote",
+      "Last November"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "총지출은 정부안보다 얼마나 늘었습니까?",
+     "q_en": "By how much did spending exceed the government's proposal?",
+     "options": [
+      "162조 3천억 원",
+      "821조 원",
+      "4조 1천억 원"
+     ],
+     "options_en": [
+      "162.3 trillion won",
+      "821 trillion won",
+      "4.1 trillion won"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "정부가 국회 승인 없이 바꿀 수 있는 기금 비율은 어떻게 됩니까?",
+     "q_en": "What happens to the share the government can reallocate without approval?",
+     "options": [
+      "30%에서 20%로 낮아진다",
+      "20%에서 30%로 높아진다",
+      "그대로다"
+     ],
+     "options_en": [
+      "Falls from 30% to 20%",
+      "Rises from 20% to 30%",
+      "Stays the same"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "국민의힘의 주장은 무엇입니까?",
+     "q_en": "What did the PPP argue?",
+     "options": [
+      "세금을 더 걷자",
+      "남는 세금으로 빚을 갚자",
+      "기금을 두 배로 늘리자"
+     ],
+     "options_en": [
+      "Collect more taxes",
+      "Use leftover tax to repay debt",
+      "Double the fund"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "여야",
+      "l": "여야",
+      "g": "ruling and opposition parties"
+     },
+     " ",
+     {
+      "w": "법정",
+      "l": "법정",
+      "g": "statutory"
+     },
+     " ",
+     {
+      "w": "시한",
+      "l": "시한",
+      "g": "deadline"
+     },
+     " ",
+     {
+      "w": "앞두고",
+      "l": "앞두다",
+      "g": "ahead of",
+      "n": "-고 = connecting ending"
+     },
+     " ",
+     {
+      "w": "내년",
+      "l": "내년",
+      "g": "next year"
+     },
+     " ",
+     {
+      "w": "예산안",
+      "l": "예산안",
+      "g": "budget bill"
+     },
+     " ",
+     {
+      "w": "극적",
+      "l": "극적",
+      "g": "dramatic"
+     },
+     " ",
+     {
+      "w": "타결",
+      "l": "타결",
+      "g": "settlement"
+     }
+    ],
+    "en": "Rival parties strike a dramatic budget deal ahead of the legal deadline"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "더불어민주당과",
+       "l": "더불어민주당",
+       "g": "Democratic Party",
+       "n": "과 = and"
+      },
+      " ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "People Power Party",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "the 2nd"
+      },
+      " ",
+      {
+       "w": "국회에서",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "에서 = at"
+      },
+      " ",
+      {
+       "w": "원내대표",
+       "l": "원내대표",
+       "g": "floor leader"
+      },
+      " ",
+      {
+       "w": "회동을",
+       "l": "회동",
+       "g": "meeting",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "열고",
+       "l": "열다",
+       "g": "to hold",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "내년도",
+       "l": "내년도",
+       "g": "next year's"
+      },
+      " ",
+      {
+       "w": "예산안",
+       "l": "예산안",
+       "g": "budget bill"
+      },
+      " ",
+      {
+       "w": "처리에",
+       "l": "처리",
+       "g": "handling",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "합의했다",
+       "l": "합의하다",
+       "g": "agreed",
+       "n": "-았/었다 = plain past"
+      },
+      ". ",
+      {
+       "w": "헌법이",
+       "l": "헌법",
+       "g": "constitution",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "정한",
+       "l": "정하다",
+       "g": "set",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "처리",
+       "l": "처리",
+       "g": "handling"
+      },
+      " ",
+      {
+       "w": "시한을",
+       "l": "시한",
+       "g": "deadline",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "불과",
+       "l": "불과",
+       "g": "merely"
+      },
+      " ",
+      {
+       "w": "몇",
+       "l": "몇",
+       "g": "a few"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "hours"
+      },
+      " ",
+      {
+       "w": "남겨둔",
+       "l": "남겨두다",
+       "g": "left",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "시점이었다",
+       "l": "시점",
+       "g": "point in time",
+       "n": "-이었다 = was"
+      },
+      "."
+     ],
+     "en": "The Democratic Party and the People Power Party held a floor leaders' meeting at the National Assembly on the 2nd and agreed on how to handle next year's budget bill. This came with only a few hours left before the deadline set in the Constitution."
+    },
+    {
+     "tokens": [
+      {
+       "w": "합의안에",
+       "l": "합의안",
+       "g": "agreement",
+       "n": "에 = in"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "following",
+       "n": "-아/어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "총지출은",
+       "l": "총지출",
+       "g": "total spending",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "정부가",
+       "l": "정부",
+       "g": "the government",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "제출한",
+       "l": "제출하다",
+       "g": "submitted",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "821조",
+       "l": "조",
+       "g": "821 trillion"
+      },
+      " ",
+      {
+       "w": "원에서",
+       "l": "원",
+       "g": "won",
+       "n": "에서 = from"
+      },
+      " ",
+      {
+       "w": "4조",
+       "l": "조",
+       "g": "4 trillion"
+      },
+      " ",
+      {
+       "w": "1천억",
+       "l": "천억",
+       "g": "100 billion"
+      },
+      " ",
+      {
+       "w": "원",
+       "l": "원",
+       "g": "won"
+      },
+      " ",
+      {
+       "w": "증액된다",
+       "l": "증액되다",
+       "g": "to be increased",
+       "n": "-ㄴ다 = plain present"
+      },
+      ". ",
+      {
+       "w": "국회는",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "날",
+       "l": "날",
+       "g": "day"
+      },
+      " ",
+      {
+       "w": "오후",
+       "l": "오후",
+       "g": "afternoon"
+      },
+      " ",
+      {
+       "w": "6시",
+       "l": "6시",
+       "g": "6 o'clock"
+      },
+      " ",
+      {
+       "w": "본회의를",
+       "l": "본회의",
+       "g": "plenary session",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "열어",
+       "l": "열다",
+       "g": "to hold",
+       "n": "-어 = connecting ending"
+      },
+      " ",
+      {
+       "w": "예산안을",
+       "l": "예산안",
+       "g": "budget bill",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "표결에",
+       "l": "표결",
+       "g": "vote",
+       "n": "에 = to"
+      },
+      " ",
+      {
+       "w": "부칠",
+       "l": "부치다",
+       "g": "to put to",
+       "n": "-ㄹ = future modifier"
+      },
+      " ",
+      {
+       "w": "계획이다",
+       "l": "계획",
+       "g": "plan",
+       "n": "-이다 = is"
+      },
+      "."
+     ],
+     "en": "Under the agreement, total spending will be increased by 4.1 trillion won from the 821 trillion won the government submitted. The Assembly plans to put the bill to a vote at a plenary session at 6 p.m. the same day."
+    },
+    {
+     "tokens": [
+      {
+       "w": "협상의",
+       "l": "협상",
+       "g": "negotiation",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "biggest"
+      },
+      " ",
+      {
+       "w": "쟁점이었던",
+       "l": "쟁점",
+       "g": "point of dispute",
+       "n": "-이었던 = which was"
+      },
+      " ",
+      {
+       "w": "미래기금은",
+       "l": "미래기금",
+       "g": "Future Fund",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "162조",
+       "l": "조",
+       "g": "162 trillion"
+      },
+      " ",
+      {
+       "w": "3천억",
+       "l": "천억",
+       "g": "300 billion"
+      },
+      " ",
+      {
+       "w": "원",
+       "l": "원",
+       "g": "won"
+      },
+      " ",
+      {
+       "w": "규모로",
+       "l": "규모",
+       "g": "scale",
+       "n": "로 = as"
+      },
+      " ",
+      {
+       "w": "조성된다",
+       "l": "조성되다",
+       "g": "to be created",
+       "n": "-ㄴ다 = plain present"
+      },
+      ". ",
+      {
+       "w": "미래",
+       "l": "미래",
+       "g": "future"
+      },
+      " ",
+      {
+       "w": "성장",
+       "l": "성장",
+       "g": "growth"
+      },
+      " ",
+      {
+       "w": "동력을",
+       "l": "동력",
+       "g": "driving force",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "육성하고",
+       "l": "육성하다",
+       "g": "to foster",
+       "n": "-고 = and"
+      },
+      " ",
+      {
+       "w": "지역",
+       "l": "지역",
+       "g": "region"
+      },
+      " ",
+      {
+       "w": "균형",
+       "l": "균형",
+       "g": "balance"
+      },
+      " ",
+      {
+       "w": "발전을",
+       "l": "발전",
+       "g": "development",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "꾀한다는",
+       "l": "꾀하다",
+       "g": "to seek",
+       "n": "-ㄴ다는 = quoting modifier"
+      },
+      " ",
+      {
+       "w": "취지다",
+       "l": "취지",
+       "g": "purpose",
+       "n": "-이다 = is"
+      },
+      ". ",
+      {
+       "w": "재원의",
+       "l": "재원",
+       "g": "funding source",
+       "n": "의 = of"
+      },
+      " ",
+      {
+       "w": "일부는",
+       "l": "일부",
+       "g": "part",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "반도체",
+       "l": "반도체",
+       "g": "semiconductor"
+      },
+      " ",
+      {
+       "w": "업종에서",
+       "l": "업종",
+       "g": "sector",
+       "n": "에서 = from"
+      },
+      " ",
+      {
+       "w": "예상보다",
+       "l": "예상",
+       "g": "expectation",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "걷힌",
+       "l": "걷히다",
+       "g": "was collected",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "초과",
+       "l": "초과",
+       "g": "excess"
+      },
+      " ",
+      {
+       "w": "세수로",
+       "l": "세수",
+       "g": "tax revenue",
+       "n": "로 = with"
+      },
+      " ",
+      {
+       "w": "충당한다",
+       "l": "충당하다",
+       "g": "to cover",
+       "n": "-ㄴ다 = plain present"
+      },
+      "."
+     ],
+     "en": "The Future Fund, the biggest point of contention in the talks, will be set up at 162.3 trillion won. Its purpose is to foster future growth engines and promote balanced regional development. Part of the funding will be covered by excess tax revenue collected from the semiconductor sector beyond expectations."
+    },
+    {
+     "tokens": [
+      {
+       "w": "다만",
+       "l": "다만",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "정부가",
+       "l": "정부",
+       "g": "the government",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "국회의",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "별도",
+       "l": "별도",
+       "g": "separate"
+      },
+      " ",
+      {
+       "w": "동의",
+       "l": "동의",
+       "g": "consent"
+      },
+      " ",
+      {
+       "w": "없이",
+       "l": "없이",
+       "g": "without"
+      },
+      " ",
+      {
+       "w": "기금",
+       "l": "기금",
+       "g": "fund"
+      },
+      " ",
+      {
+       "w": "지출을",
+       "l": "지출",
+       "g": "spending",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "조정할",
+       "l": "조정하다",
+       "g": "to adjust",
+       "n": "-ㄹ = future modifier"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way"
+      },
+      " ",
+      {
+       "w": "있는",
+       "l": "있다",
+       "g": "there is",
+       "n": "-는 = modifier ending"
+      },
+      " ",
+      {
+       "w": "한도는",
+       "l": "한도",
+       "g": "limit",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "30%에서",
+       "l": "30%",
+       "g": "30 percent",
+       "n": "에서 = from"
+      },
+      " ",
+      {
+       "w": "20%로",
+       "l": "20%",
+       "g": "20 percent",
+       "n": "로 = to"
+      },
+      " ",
+      {
+       "w": "줄어든다",
+       "l": "줄어들다",
+       "g": "to be reduced",
+       "n": "-ㄴ다 = plain present"
+      },
+      ". ",
+      {
+       "w": "재정",
+       "l": "재정",
+       "g": "public finances"
+      },
+      " ",
+      {
+       "w": "운용에",
+       "l": "운용",
+       "g": "management",
+       "n": "에 = of"
+      },
+      " ",
+      {
+       "w": "대한",
+       "l": "대하다",
+       "g": "regarding",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "국회의",
+       "l": "국회",
+       "g": "National Assembly",
+       "n": "의 = possessive"
+      },
+      " ",
+      {
+       "w": "감독을",
+       "l": "감독",
+       "g": "oversight",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "강화한",
+       "l": "강화하다",
+       "g": "strengthened",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
+       "w": "셈이다",
+       "l": "셈",
+       "g": "in effect",
+       "n": "-이다 = is"
+      },
+      ". ",
+      {
+       "w": "국민의힘은",
+       "l": "국민의힘",
+       "g": "People Power Party",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "초과",
+       "l": "초과",
+       "g": "excess"
+      },
+      " ",
+      {
+       "w": "세수를",
+       "l": "세수",
+       "g": "tax revenue",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "국가채무",
+       "l": "국가채무",
+       "g": "national debt"
+      },
+      " ",
+      {
+       "w": "상환에",
+       "l": "상환",
+       "g": "repayment",
+       "n": "에 = for"
+      },
+      " ",
+      {
+       "w": "우선",
+       "l": "우선",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "써야",
+       "l": "쓰다",
+       "g": "to use",
+       "n": "-어야 = must"
+      },
+      " ",
+      {
+       "w": "한다는",
+       "l": "하다",
+       "g": "that one should",
+       "n": "-ㄴ다는 = quoting modifier"
+      },
+      " ",
+      {
+       "w": "입장을",
+       "l": "입장",
+       "g": "position",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "굽히지",
+       "l": "굽히다",
+       "g": "to give up",
+       "n": "-지 = negation link"
+      },
+      " ",
+      {
+       "w": "않았지만",
+       "l": "않다",
+       "g": "did not",
+       "n": "-지만 = but"
+      },
+      " ",
+      {
+       "w": "막판",
+       "l": "막판",
+       "g": "final stage"
+      },
+      " ",
+      {
+       "w": "절충에",
+       "l": "절충",
+       "g": "compromise",
+       "n": "에 = on"
+      },
+      " ",
+      {
+       "w": "나섰다",
+       "l": "나서다",
+       "g": "stepped forward",
+       "n": "-았/었다 = plain past"
+      },
+      "."
+     ],
+     "en": "However, the limit within which the government can adjust fund spending without separate Assembly consent falls from 30% to 20%, in effect strengthening parliamentary oversight of fiscal management. The People Power Party did not drop its position that excess tax revenue should first go toward repaying national debt, but it joined a last-minute compromise."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "합의가 이루어진 시점은 언제입니까?",
+     "q_en": "When was the deal reached?",
+     "options": [
+      "법정 시한을 불과 몇 시간 앞두고",
+      "시한이 지난 뒤",
+      "표결이 끝난 뒤"
+     ],
+     "options_en": [
+      "Only hours before the deadline",
+      "After the deadline passed",
+      "After the vote ended"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "총지출은 정부 제출안보다 얼마나 증액됩니까?",
+     "q_en": "By how much is spending increased over the proposal?",
+     "options": [
+      "30조 원",
+      "4조 1천억 원",
+      "162조 3천억 원"
+     ],
+     "options_en": [
+      "30 trillion won",
+      "4.1 trillion won",
+      "162.3 trillion won"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "미래기금 재원의 일부는 어디서 나옵니까?",
+     "q_en": "Where does part of the Future Fund's money come from?",
+     "options": [
+      "국채 발행",
+      "반도체 업종의 초과 세수",
+      "지방 세금"
+     ],
+     "options_en": [
+      "Government bonds",
+      "Excess tax revenue from semiconductors",
+      "Local taxes"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "지출 조정 한도 변경의 의미는 무엇입니까?",
+     "q_en": "What does the change in the adjustment limit mean?",
+     "options": [
+      "정부 재량이 커진다",
+      "국회 감독이 강화된다",
+      "기금이 폐지된다"
+     ],
+     "options_en": [
+      "More government discretion",
+      "Stronger Assembly oversight",
+      "The fund is abolished"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

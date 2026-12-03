@@ -1,0 +1,3243 @@
+{
+ "id": "de-ford-cologne-plant",
+ "lang": "de",
+ "date": "2026-12-01",
+ "topic": "economy",
+ "title_en": "Ford to end car production in Cologne by mid-2028",
+ "source": {
+  "name": "zdfheute.de",
+  "url": "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Ford",
+      "l": "Ford",
+      "g": "Ford"
+     },
+     " ",
+     {
+      "w": "schließt",
+      "l": "schließen",
+      "g": "is closing"
+     },
+     " ",
+     {
+      "w": "die",
+      "l": "die",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Autofabrik",
+      "l": "die Autofabrik",
+      "g": "car factory"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Köln",
+      "l": "(das) Köln",
+      "g": "Cologne"
+     }
+    ],
+    "en": "Ford is closing its car factory in Cologne"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "eine",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "schlechte",
+       "l": "schlecht",
+       "g": "bad"
+      },
+      " ",
+      {
+       "w": "Nachricht",
+       "l": "die Nachricht",
+       "g": "news"
+      },
+      ".",
+      " ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "she"
+      },
+      " ",
+      {
+       "w": "baut",
+       "l": "bauen",
+       "g": "builds"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "ab",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Juni",
+       "l": "der Juni",
+       "g": "June"
+      },
+      " ",
+      {
+       "w": "2028",
+       "l": "2028",
+       "g": "2028"
+      },
+      " ",
+      {
+       "w": "keine",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Autos",
+       "l": "das Auto",
+       "g": "cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Köln",
+       "l": "(das) Köln",
+       "g": "Cologne"
+      },
+      ".",
+      " ",
+      {
+       "w": "Etwa",
+       "l": "etwa",
+       "g": "About"
+      },
+      " ",
+      {
+       "w": "2.300",
+       "l": "2.300",
+       "g": "2,300"
+      },
+      " ",
+      {
+       "w": "Mitarbeiter",
+       "l": "der Mitarbeiter",
+       "g": "employees",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "betroffen",
+       "l": "betroffen",
+       "g": "affected"
+      },
+      "."
+     ],
+     "en": "The company Ford has bad news. From June 2028 it will no longer build cars in Cologne. About 2,300 employees are affected."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "sagt",
+       "l": "sagen",
+       "g": "says"
+      },
+      ":",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Entscheidung",
+       "l": "die Entscheidung",
+       "g": "decision"
+      },
+      " ",
+      {
+       "w": "war",
+       "l": "sein",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "schwer",
+       "l": "schwer",
+       "g": "hard"
+      },
+      ".",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Autos",
+       "l": "das Auto",
+       "g": "cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "verkaufen",
+       "l": "verkaufen",
+       "g": "sell"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "schlecht",
+       "l": "schlecht",
+       "g": "badly"
+      },
+      ".",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "verliert",
+       "l": "verlieren",
+       "g": "loses"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Europa",
+       "l": "(das) Europa",
+       "g": "Europe"
+      },
+      ".",
+      " ",
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Autos",
+       "l": "das Auto",
+       "g": "cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "China",
+       "l": "(das) China",
+       "g": "China"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "billiger",
+       "l": "billig",
+       "g": "cheaper"
+      },
+      "."
+     ],
+     "en": "Ford says: the decision was very hard. The cars sell badly. The company is losing money in Europe. Cars from China are also cheaper."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Werk",
+       "l": "das Werk",
+       "g": "plant"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Köln",
+       "l": "(das) Köln",
+       "g": "Cologne"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "geben",
+       "g": "(es gibt) there is"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "1931",
+       "l": "1931",
+       "g": "1931"
+      },
+      ".",
+      " ",
+      {
+       "w": "Dort",
+       "l": "dort",
+       "g": "There"
+      },
+      " ",
+      {
+       "w": "baut",
+       "l": "bauen",
+       "g": "builds"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "heute",
+       "l": "heute",
+       "g": "today"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars",
+       "n": "plural"
+      },
+      ",",
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Explorer",
+       "l": "der Explorer",
+       "g": "Explorer"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Capri",
+       "l": "der Capri",
+       "g": "Capri"
+      },
+      "."
+     ],
+     "en": "The plant in Cologne has existed since 1931. There, Ford today builds two electric cars, the Explorer and the Capri."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Mitarbeiter",
+       "l": "der Mitarbeiter",
+       "g": "employees",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "traurig",
+       "l": "traurig",
+       "g": "sad"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "wütend",
+       "l": "wütend",
+       "g": "angry"
+      },
+      ".",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Gewerkschaft",
+       "l": "die Gewerkschaft",
+       "g": "trade union"
+      },
+      " ",
+      {
+       "w": "IG",
+       "l": "die IG",
+       "g": "IG"
+      },
+      " ",
+      {
+       "w": "Metall",
+       "l": "das Metall",
+       "g": "Metall"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "sprechen",
+       "l": "sprechen",
+       "g": "talk"
+      },
+      "."
+     ],
+     "en": "The employees are sad and angry. The trade union IG Metall wants to talk to Ford."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wann hört Ford in Köln auf, Autos zu bauen?",
+     "q_en": "When does Ford stop building cars in Cologne?",
+     "options": [
+      "Im Juni 2028",
+      "Im Januar 2027",
+      "Im Juni 1931"
+     ],
+     "options_en": [
+      "In June 2028",
+      "In January 2027",
+      "In June 1931"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie viele Menschen sind betroffen?",
+     "q_en": "How many people are affected?",
+     "options": [
+      "Etwa 230",
+      "Etwa 2.300",
+      "Etwa 23.000"
+     ],
+     "options_en": [
+      "About 230",
+      "About 2,300",
+      "About 23,000"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welche Autos baut Ford heute in Köln?",
+     "q_en": "Which cars does Ford build in Cologne today?",
+     "options": [
+      "Kleine Lastwagen",
+      "Fahrräder",
+      "Elektroautos"
+     ],
+     "options_en": [
+      "Small trucks",
+      "Bicycles",
+      "Electric cars"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Ford",
+      "l": "Ford",
+      "g": "Ford"
+     },
+     " ",
+     {
+      "w": "beendet",
+      "l": "beenden",
+      "g": "ends"
+     },
+     " ",
+     {
+      "w": "Autoproduktion",
+      "l": "die Autoproduktion",
+      "g": "car production"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Köln",
+      "l": "(das) Köln",
+      "g": "Cologne"
+     }
+    ],
+    "en": "Ford ends car production in Cologne"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Autohersteller",
+       "l": "der Autohersteller",
+       "g": "carmaker"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Produktion",
+       "l": "die Produktion",
+       "g": "production"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Fahrzeugen",
+       "l": "das Fahrzeug",
+       "g": "vehicles",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Kölner",
+       "l": "Kölner",
+       "g": "Cologne"
+      },
+      " ",
+      {
+       "w": "Werk",
+       "l": "das Werk",
+       "g": "plant"
+      },
+      " ",
+      {
+       "w": "Niehl",
+       "l": "(das) Niehl",
+       "g": "Niehl"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "until"
+      },
+      " ",
+      {
+       "w": "Mitte",
+       "l": "die Mitte",
+       "g": "middle"
+      },
+      " ",
+      {
+       "w": "2028",
+       "l": "2028",
+       "g": "2028"
+      },
+      " ",
+      {
+       "w": "beenden",
+       "l": "beenden",
+       "g": "end"
+      },
+      ".",
+      " ",
+      {
+       "w": "Davon",
+       "l": "davon",
+       "g": "Of this"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "2.300",
+       "l": "2.300",
+       "g": "2,300"
+      },
+      " ",
+      {
+       "w": "Arbeitsplätze",
+       "l": "der Arbeitsplatz",
+       "g": "jobs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "betroffen",
+       "l": "betroffen",
+       "g": "affected"
+      },
+      ".",
+      " ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Werk",
+       "l": "das Werk",
+       "g": "plant"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "geben",
+       "g": "(es gibt) there is"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "1931",
+       "l": "1931",
+       "g": "1931"
+      },
+      ".",
+      " ",
+      {
+       "w": "Zuletzt",
+       "l": "zuletzt",
+       "g": "Most recently"
+      },
+      " ",
+      {
+       "w": "baute",
+       "l": "bauen",
+       "g": "built"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "Explorer",
+       "l": "der Explorer",
+       "g": "Explorer"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Capri",
+       "l": "der Capri",
+       "g": "Capri"
+      },
+      "."
+     ],
+     "en": "The carmaker Ford wants to end vehicle production at its Cologne plant in Niehl by mid-2028. About 2,300 jobs are affected. The plant has existed since 1931. Most recently Ford built the electric cars Explorer and Capri there."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Europa-Chef",
+       "l": "der Europa-Chef",
+       "g": "Europe chief"
+      },
+      " ",
+      {
+       "w": "Jim",
+       "l": "Jim",
+       "g": "Jim"
+      },
+      " ",
+      {
+       "w": "Baumbick",
+       "l": "Baumbick",
+       "g": "Baumbick"
+      },
+      " ",
+      {
+       "w": "nannte",
+       "l": "nennen",
+       "g": "named"
+      },
+      " ",
+      {
+       "w": "hohe",
+       "l": "hoch",
+       "g": "high"
+      },
+      " ",
+      {
+       "w": "Kosten",
+       "l": "die Kosten",
+       "g": "costs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Verluste",
+       "l": "der Verlust",
+       "g": "losses",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "Gründe",
+       "l": "der Grund",
+       "g": "reasons",
+       "n": "plural"
+      },
+      ".",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nachfrage",
+       "l": "die Nachfrage",
+       "g": "demand"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sei",
+       "l": "sein",
+       "g": "was (reported speech)"
+      },
+      " ",
+      {
+       "w": "schwächer",
+       "l": "schwach",
+       "g": "weaker"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "erwartet",
+       "l": "erwarten",
+       "g": "expected"
+      },
+      ",",
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "chinesische",
+       "l": "chinesisch",
+       "g": "Chinese"
+      },
+      " ",
+      {
+       "w": "Hersteller",
+       "l": "der Hersteller",
+       "g": "manufacturers",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "seien",
+       "l": "sein",
+       "g": "are (reported speech)"
+      },
+      " ",
+      {
+       "w": "pro",
+       "l": "pro",
+       "g": "per"
+      },
+      " ",
+      {
+       "w": "Auto",
+       "l": "das Auto",
+       "g": "car"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "10.000",
+       "l": "10.000",
+       "g": "10,000"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "billiger",
+       "l": "billig",
+       "g": "cheaper"
+      },
+      ".",
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "habe",
+       "l": "haben",
+       "g": "has (reported speech)"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "zehn",
+       "l": "zehn",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Autos",
+       "l": "das Auto",
+       "g": "cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Europa",
+       "l": "(das) Europa",
+       "g": "Europe"
+      },
+      " ",
+      {
+       "w": "kein",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "verdient",
+       "l": "verdienen",
+       "g": "earned"
+      },
+      ".",
+      " ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Marktanteil",
+       "l": "der Marktanteil",
+       "g": "market share"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "EU",
+       "l": "die EU",
+       "g": "EU"
+      },
+      " ",
+      {
+       "w": "liegt",
+       "l": "liegen",
+       "g": "stands"
+      },
+      " ",
+      {
+       "w": "nur",
+       "l": "nur",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "2,2",
+       "l": "2,2",
+       "g": "2.2"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      "."
+     ],
+     "en": "Europe chief Jim Baumbick named high costs and losses as reasons. Demand for electric cars is weaker than expected, he said, and Chinese manufacturers are about 10,000 euros cheaper per car. Ford has not earned money with cars in Europe for ten years. Its market share in the EU is now only 2.2 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "betont",
+       "l": "betonen",
+       "g": "stresses"
+      },
+      ",",
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Unternehmen",
+       "l": "das Unternehmen",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "verlasse",
+       "l": "verlassen",
+       "g": "is leaving (reported speech)"
+      },
+      " ",
+      {
+       "w": "Deutschland",
+       "l": "(das) Deutschland",
+       "g": "Germany"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      ".",
+      " ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Köln-Merkenich",
+       "l": "(das) Köln-Merkenich",
+       "g": "Cologne-Merkenich"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "rund",
+       "l": "rund",
+       "g": "around"
+      },
+      " ",
+      {
+       "w": "40",
+       "l": "40",
+       "g": "40"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Campus",
+       "l": "der Campus",
+       "g": "campus"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Entwicklung",
+       "l": "die Entwicklung",
+       "g": "development"
+      },
+      ",",
+      " ",
+      {
+       "w": "Ersatzteile",
+       "l": "das Ersatzteil",
+       "g": "spare parts",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Marketing",
+       "l": "das Marketing",
+       "g": "marketing"
+      },
+      " ",
+      {
+       "w": "fließen",
+       "l": "fließen",
+       "g": "flow"
+      },
+      ".",
+      " ",
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Teile",
+       "l": "das Teil",
+       "g": "parts",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Ersatzteile",
+       "l": "das Ersatzteil",
+       "g": "spare parts",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "weiter",
+       "l": "weiter",
+       "g": "further"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Niehl",
+       "l": "(das) Niehl",
+       "g": "Niehl"
+      },
+      " ",
+      {
+       "w": "entstehen",
+       "l": "entstehen",
+       "g": "be made"
+      },
+      "."
+     ],
+     "en": "Ford stresses that the company is not leaving Germany. In Cologne-Merkenich around 40 million euros are to flow into a campus for development, spare parts and marketing. Parts and spare parts are also to continue to be made in Niehl."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Betriebsratschef",
+       "l": "der Betriebsratschef",
+       "g": "works council chair"
+      },
+      " ",
+      {
+       "w": "Benjamin",
+       "l": "Benjamin",
+       "g": "Benjamin"
+      },
+      " ",
+      {
+       "w": "Gruschka",
+       "l": "Gruschka",
+       "g": "Gruschka"
+      },
+      " ",
+      {
+       "w": "sagte",
+       "l": "sagen",
+       "g": "said"
+      },
+      ",",
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Beschäftigte",
+       "l": "der Beschäftigte",
+       "g": "employees",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "seien",
+       "l": "sein",
+       "g": "are (reported speech)"
+      },
+      " ",
+      {
+       "w": "erschüttert",
+       "l": "erschüttert",
+       "g": "shaken"
+      },
+      ".",
+      " ",
+      {
+       "w": "Betriebsrat",
+       "l": "der Betriebsrat",
+       "g": "works council"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "IG",
+       "l": "die IG",
+       "g": "IG"
+      },
+      " ",
+      {
+       "w": "Metall",
+       "l": "das Metall",
+       "g": "Metall"
+      },
+      " ",
+      {
+       "w": "zweifeln",
+       "l": "zweifeln",
+       "g": "doubt"
+      },
+      " ",
+      {
+       "w": "daran",
+       "l": "daran",
+       "g": "that"
+      },
+      ",",
+      " ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Standort",
+       "l": "der Standort",
+       "g": "site"
+      },
+      " ",
+      {
+       "w": "langfristig",
+       "l": "langfristig",
+       "g": "in the long term"
+      },
+      " ",
+      {
+       "w": "bestehen",
+       "l": "bestehen",
+       "g": "survive"
+      },
+      " ",
+      {
+       "w": "bleibt",
+       "l": "bleiben",
+       "g": "remains"
+      },
+      "."
+     ],
+     "en": "Works council chair Benjamin Gruschka said many employees are shaken. The works council and IG Metall doubt that the site will survive in the long term."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viele Arbeitsplätze sind betroffen?",
+     "q_en": "How many jobs are affected?",
+     "options": [
+      "Etwa 40",
+      "Etwa 10.000",
+      "Etwa 2.300"
+     ],
+     "options_en": [
+      "About 40",
+      "About 10,000",
+      "About 2,300"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was nannte Jim Baumbick als Grund?",
+     "q_en": "What did Jim Baumbick give as a reason?",
+     "options": [
+      "Hohe Kosten und Verluste",
+      "Zu viele Kunden",
+      "Einen Streik"
+     ],
+     "options_en": [
+      "High costs and losses",
+      "Too many customers",
+      "A strike"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was soll in Köln-Merkenich entstehen?",
+     "q_en": "What is to be created in Cologne-Merkenich?",
+     "options": [
+      "Eine neue Autofabrik",
+      "Ein Campus für Entwicklung und Marketing",
+      "Ein Museum"
+     ],
+     "options_en": [
+      "A new car factory",
+      "A campus for development and marketing",
+      "A museum"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was bezweifeln Betriebsrat und IG Metall?",
+     "q_en": "What do the works council and IG Metall doubt?",
+     "options": [
+      "Dass Ford Geld verliert",
+      "Dass Elektroautos teuer sind",
+      "Dass der Standort langfristig bestehen bleibt"
+     ],
+     "options_en": [
+      "That Ford is losing money",
+      "That electric cars are expensive",
+      "That the site will survive in the long term"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Ford",
+      "l": "Ford",
+      "g": "Ford"
+     },
+     " ",
+     {
+      "w": "stellt",
+      "l": "einstellen",
+      "g": "stops"
+     },
+     " ",
+     {
+      "w": "Fahrzeugproduktion",
+      "l": "die Fahrzeugproduktion",
+      "g": "vehicle production"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Köln",
+      "l": "(das) Köln",
+      "g": "Cologne"
+     },
+     " ",
+     {
+      "w": "bis",
+      "l": "bis",
+      "g": "until"
+     },
+     " ",
+     {
+      "w": "Mitte",
+      "l": "die Mitte",
+      "g": "middle"
+     },
+     " ",
+     {
+      "w": "2028",
+      "l": "2028",
+      "g": "2028"
+     },
+     " ",
+     {
+      "w": "ein",
+      "l": "einstellen",
+      "g": "(part of einstellen)"
+     }
+    ],
+    "en": "Ford to stop vehicle production in Cologne by mid-2028"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "wird",
+       "l": "werden",
+       "g": "will"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Fahrzeugproduktion",
+       "l": "die Fahrzeugproduktion",
+       "g": "vehicle production"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Kölner",
+       "l": "Kölner",
+       "g": "Cologne"
+      },
+      " ",
+      {
+       "w": "Werk",
+       "l": "das Werk",
+       "g": "plant"
+      },
+      " ",
+      {
+       "w": "Niehl",
+       "l": "(das) Niehl",
+       "g": "Niehl"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Juni",
+       "l": "der Juni",
+       "g": "June"
+      },
+      " ",
+      {
+       "w": "2028",
+       "l": "2028",
+       "g": "2028"
+      },
+      " ",
+      {
+       "w": "beenden",
+       "l": "beenden",
+       "g": "end"
+      },
+      ".",
+      " ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "am",
+       "l": "an",
+       "g": "on the"
+      },
+      " ",
+      {
+       "w": "Dienstag",
+       "l": "der Dienstag",
+       "g": "Tuesday"
+      },
+      " ",
+      {
+       "w": "angekündigt",
+       "l": "ankündigen",
+       "g": "announced"
+      },
+      ".",
+      " ",
+      {
+       "w": "Betroffen",
+       "l": "betroffen",
+       "g": "affected"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "rund",
+       "l": "rund",
+       "g": "around"
+      },
+      " ",
+      {
+       "w": "2.300",
+       "l": "2.300",
+       "g": "2,300"
+      },
+      " ",
+      {
+       "w": "Beschäftigte",
+       "l": "der Beschäftigte",
+       "g": "employees",
+       "n": "plural"
+      },
+      ".",
+      " ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Werk",
+       "l": "das Werk",
+       "g": "plant"
+      },
+      " ",
+      {
+       "w": "produziert",
+       "l": "produzieren",
+       "g": "has been producing"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "1931",
+       "l": "1931",
+       "g": "1931"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "war",
+       "l": "sein",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "einigen",
+       "l": "einig",
+       "g": "a few"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "knapp",
+       "l": "knapp",
+       "g": "almost"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "on"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "umgerüstet",
+       "l": "umrüsten",
+       "g": "converted"
+      },
+      " ",
+      {
+       "w": "worden",
+       "l": "werden",
+       "g": "been"
+      },
+      ".",
+      " ",
+      {
+       "w": "Dort",
+       "l": "dort",
+       "g": "There"
+      },
+      " ",
+      {
+       "w": "entstehen",
+       "l": "entstehen",
+       "g": "be made"
+      },
+      " ",
+      {
+       "w": "derzeit",
+       "l": "derzeit",
+       "g": "currently"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Modelle",
+       "l": "das Modell",
+       "g": "models",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "Explorer",
+       "l": "der Explorer",
+       "g": "Explorer"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Capri",
+       "l": "der Capri",
+       "g": "Capri"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "on"
+      },
+      " ",
+      {
+       "w": "Basis",
+       "l": "die Basis",
+       "g": "basis"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "MEB-Plattform",
+       "l": "die MEB-Plattform",
+       "g": "MEB platform"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Volkswagen",
+       "l": "(das) Volkswagen",
+       "g": "Volkswagen"
+      },
+      "."
+     ],
+     "en": "Ford will end vehicle production at its Cologne plant in Niehl in June 2028. The company announced this on Tuesday. Around 2,300 employees are affected. The plant has been producing since 1931 and was converted to electric cars a few years ago for almost two billion dollars. The models Explorer and Capri are currently made there on the basis of Volkswagen's MEB platform."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Europa-Chef",
+       "l": "der Europa-Chef",
+       "g": "Europe chief"
+      },
+      " ",
+      {
+       "w": "Jim",
+       "l": "Jim",
+       "g": "Jim"
+      },
+      " ",
+      {
+       "w": "Baumbick",
+       "l": "Baumbick",
+       "g": "Baumbick"
+      },
+      " ",
+      {
+       "w": "begründete",
+       "l": "begründen",
+       "g": "justified"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schritt",
+       "l": "der Schritt",
+       "g": "step"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "hohen",
+       "l": "hoch",
+       "g": "high"
+      },
+      " ",
+      {
+       "w": "Kosten",
+       "l": "die Kosten",
+       "g": "costs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Verlusten",
+       "l": "der Verlust",
+       "g": "losses",
+       "n": "dative plural"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "europäischen",
+       "l": "europäisch",
+       "g": "European"
+      },
+      " ",
+      {
+       "w": "Pkw-Geschäft",
+       "l": "das Pkw-Geschäft",
+       "g": "passenger car business"
+      },
+      ";",
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "aktuellen",
+       "l": "aktuell",
+       "g": "current"
+      },
+      " ",
+      {
+       "w": "Modelle",
+       "l": "das Modell",
+       "g": "models",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "deckten",
+       "l": "decken",
+       "g": "covered (reported speech)"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "einmal",
+       "l": "einmal",
+       "g": "once"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Arbeitskosten",
+       "l": "die Arbeitskosten",
+       "g": "labor costs",
+       "n": "plural"
+      },
+      ".",
+      " ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nachfrage",
+       "l": "die Nachfrage",
+       "g": "demand"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "bleibe",
+       "l": "bleiben",
+       "g": "remains (reported speech)"
+      },
+      " ",
+      {
+       "w": "hinter",
+       "l": "hinter",
+       "g": "behind"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Erwartungen",
+       "l": "die Erwartung",
+       "g": "expectations",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "zurück",
+       "l": "zurückbleiben",
+       "g": "(part of zurückbleiben)"
+      },
+      ",",
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Marktanteil",
+       "l": "der Marktanteil",
+       "g": "market share"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "EU",
+       "l": "die EU",
+       "g": "EU"
+      },
+      " ",
+      {
+       "w": "sei",
+       "l": "sein",
+       "g": "was (reported speech)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ersten",
+       "l": "erste",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "zehn",
+       "l": "zehn",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "Monaten",
+       "l": "der Monat",
+       "g": "months",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "on"
+      },
+      " ",
+      {
+       "w": "2,2",
+       "l": "2,2",
+       "g": "2.2"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "gefallen",
+       "l": "fallen",
+       "g": "fallen"
+      },
+      ",",
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Drittel",
+       "l": "das Drittel",
+       "g": "third"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Wertes",
+       "l": "der Wert",
+       "g": "value"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "2019",
+       "l": "2019",
+       "g": "2019"
+      },
+      ".",
+      " ",
+      {
+       "w": "Chinesische",
+       "l": "chinesisch",
+       "g": "Chinese"
+      },
+      " ",
+      {
+       "w": "Hersteller",
+       "l": "der Hersteller",
+       "g": "manufacturers",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "hätten",
+       "l": "haben",
+       "g": "have (reported speech)"
+      },
+      " ",
+      {
+       "w": "wegen",
+       "l": "wegen",
+       "g": "because of"
+      },
+      " ",
+      {
+       "w": "Überkapazitäten",
+       "l": "die Überkapazität",
+       "g": "overcapacity",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Kostenvorteil",
+       "l": "der Kostenvorteil",
+       "g": "cost advantage"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "rund",
+       "l": "rund",
+       "g": "around"
+      },
+      " ",
+      {
+       "w": "10.000",
+       "l": "10.000",
+       "g": "10,000"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "pro",
+       "l": "pro",
+       "g": "per"
+      },
+      " ",
+      {
+       "w": "Fahrzeug",
+       "l": "das Fahrzeug",
+       "g": "vehicle"
+      },
+      "."
+     ],
+     "en": "Europe chief Jim Baumbick justified the step with high costs and losses in the European passenger car business; the current models did not even cover labor costs. Demand for electric cars is falling short of expectations, and Ford's market share in the EU fell to 2.2 percent in the first ten months, about a third of its 2019 level. Chinese manufacturers, he said, have a cost advantage of around 10,000 euros per vehicle because of overcapacity."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      " ",
+      {
+       "w": "betonte",
+       "l": "betonen",
+       "g": "stressed"
+      },
+      ",",
+      " ",
+      {
+       "w": "man",
+       "l": "man",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "ziehe",
+       "l": "ziehen",
+       "g": "is withdrawing (reported speech)"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive)"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Deutschland",
+       "l": "(das) Deutschland",
+       "g": "Germany"
+      },
+      " ",
+      {
+       "w": "zurück",
+       "l": "zurückziehen",
+       "g": "(part of sich zurückziehen)"
+      },
+      ".",
+      " ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Standort",
+       "l": "der Standort",
+       "g": "site"
+      },
+      " ",
+      {
+       "w": "Merkenich",
+       "l": "(das) Merkenich",
+       "g": "Merkenich"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "40",
+       "l": "40",
+       "g": "40"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Campus",
+       "l": "der Campus",
+       "g": "campus"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Entwicklung",
+       "l": "die Entwicklung",
+       "g": "development"
+      },
+      ",",
+      " ",
+      {
+       "w": "Ersatzteilvertrieb",
+       "l": "der Ersatzteilvertrieb",
+       "g": "spare parts sales"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Marketing",
+       "l": "das Marketing",
+       "g": "marketing"
+      },
+      " ",
+      {
+       "w": "ausgebaut",
+       "l": "ausbauen",
+       "g": "expanded"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "will"
+      },
+      ",",
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Teile",
+       "l": "das Teil",
+       "g": "parts",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Komponenten",
+       "l": "die Komponente",
+       "g": "components",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Niehl",
+       "l": "(das) Niehl",
+       "g": "Niehl"
+      },
+      " ",
+      {
+       "w": "weiter",
+       "l": "weiter",
+       "g": "further"
+      },
+      " ",
+      {
+       "w": "gefertigt",
+       "l": "fertigen",
+       "g": "manufactured"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "will"
+      },
+      ".",
+      " ",
+      {
+       "w": "Baumbick",
+       "l": "Baumbick",
+       "g": "Baumbick"
+      },
+      " ",
+      {
+       "w": "sprach",
+       "l": "sprechen",
+       "g": "spoke"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "schwersten",
+       "l": "schwer",
+       "g": "hardest"
+      },
+      " ",
+      {
+       "w": "Entscheidung",
+       "l": "die Entscheidung",
+       "g": "decision"
+      },
+      " ",
+      {
+       "w": "seiner",
+       "l": "sein",
+       "g": "his"
+      },
+      " ",
+      {
+       "w": "Zeit",
+       "l": "die Zeit",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Ford",
+       "l": "Ford",
+       "g": "Ford"
+      },
+      ";",
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "lang",
+       "l": "lang",
+       "g": "long"
+      },
+      " ",
+      {
+       "w": "habe",
+       "l": "haben",
+       "g": "has (reported speech)"
+      },
+      " ",
+      {
+       "w": "man",
+       "l": "man",
+       "g": "one"
+      },
+      " ",
+      {
+       "w": "vergeblich",
+       "l": "vergeblich",
+       "g": "in vain"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Lösung",
+       "l": "die Lösung",
+       "g": "solution"
+      },
+      " ",
+      {
+       "w": "gesucht",
+       "l": "suchen",
+       "g": "searched"
+      },
+      "."
+     ],
+     "en": "Ford stressed that it is not withdrawing from Germany. The Merkenich site is to be expanded with about 40 million euros into a campus for development, spare parts sales and marketing, and parts and components are also to continue to be manufactured in Niehl. Baumbick spoke of the hardest decision of his time at Ford; for a year they had searched in vain for a solution."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Betriebsratschef",
+       "l": "der Betriebsratschef",
+       "g": "works council chair"
+      },
+      " ",
+      {
+       "w": "Benjamin",
+       "l": "Benjamin",
+       "g": "Benjamin"
+      },
+      " ",
+      {
+       "w": "Gruschka",
+       "l": "Gruschka",
+       "g": "Gruschka"
+      },
+      " ",
+      {
+       "w": "berichtete",
+       "l": "berichten",
+       "g": "reported"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Wut",
+       "l": "die Wut",
+       "g": "anger"
+      },
+      ",",
+      " ",
+      {
+       "w": "Sorge",
+       "l": "die Sorge",
+       "g": "worry"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Resignation",
+       "l": "die Resignation",
+       "g": "resignation"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "wiederholten",
+       "l": "wiederholt",
+       "g": "repeated"
+      },
+      " ",
+      {
+       "w": "Stellenabbaus",
+       "l": "der Stellenabbau",
+       "g": "job cuts"
+      },
+      ".",
+      " ",
+      {
+       "w": "Betriebsrat",
+       "l": "der Betriebsrat",
+       "g": "works council"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "IG",
+       "l": "die IG",
+       "g": "IG"
+      },
+      " ",
+      {
+       "w": "Metall",
+       "l": "das Metall",
+       "g": "Metall"
+      },
+      " ",
+      {
+       "w": "bezweifeln",
+       "l": "bezweifeln",
+       "g": "doubt"
+      },
+      ",",
+      " ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "gesamte",
+       "l": "gesamt",
+       "g": "entire"
+      },
+      " ",
+      {
+       "w": "Standort",
+       "l": "der Standort",
+       "g": "site"
+      },
+      " ",
+      {
+       "w": "langfristig",
+       "l": "langfristig",
+       "g": "in the long term"
+      },
+      " ",
+      {
+       "w": "Bestand",
+       "l": "der Bestand",
+       "g": "survival"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      ",",
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "warnen",
+       "l": "warnen",
+       "g": "warn"
+      },
+      ",",
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Wegfall",
+       "l": "der Wegfall",
+       "g": "loss"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Produktion",
+       "l": "die Produktion",
+       "g": "production"
+      },
+      " ",
+      {
+       "w": "setze",
+       "l": "setzen",
+       "g": "puts (reported speech)"
+      },
+      " ",
+      {
+       "w": "alle",
+       "l": "alle",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "anderen",
+       "l": "andere",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Bereiche",
+       "l": "der Bereich",
+       "g": "areas",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "unter",
+       "l": "unter",
+       "g": "under"
+      },
+      " ",
+      {
+       "w": "Druck",
+       "l": "der Druck",
+       "g": "pressure"
+      },
+      ".",
+      " ",
+      {
+       "w": "Bereits",
+       "l": "bereits",
+       "g": "Already"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "vergangenen",
+       "l": "vergangen",
+       "g": "last"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "waren",
+       "l": "sein",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Köln",
+       "l": "(das) Köln",
+       "g": "Cologne"
+      },
+      " ",
+      {
+       "w": "1.000",
+       "l": "1.000",
+       "g": "1,000"
+      },
+      " ",
+      {
+       "w": "Stellen",
+       "l": "die Stelle",
+       "g": "jobs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Produktion",
+       "l": "die Produktion",
+       "g": "production"
+      },
+      " ",
+      {
+       "w": "gestrichen",
+       "l": "streichen",
+       "g": "cut"
+      },
+      " ",
+      {
+       "w": "worden",
+       "l": "werden",
+       "g": "been"
+      },
+      ";",
+      " ",
+      {
+       "w": "2025",
+       "l": "2025",
+       "g": "2025"
+      },
+      " ",
+      {
+       "w": "endete",
+       "l": "enden",
+       "g": "ended"
+      },
+      " ",
+      {
+       "w": "zudem",
+       "l": "zudem",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Focus-Produktion",
+       "l": "die Focus-Produktion",
+       "g": "Focus production"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Saarlouis",
+       "l": "(das) Saarlouis",
+       "g": "Saarlouis"
+      },
+      "."
+     ],
+     "en": "Works council chair Benjamin Gruschka reported anger, worry and resignation after years of repeated job cuts. The works council and IG Metall doubt that the entire site will survive in the long term, and warn that the loss of production puts all other areas under pressure. Already last year 1,000 production jobs in Cologne had been cut; in 2025 Focus production in Saarlouis also ended."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wofür war das Werk vor einigen Jahren umgerüstet worden?",
+     "q_en": "What was the plant converted for a few years ago?",
+     "options": [
+      "Für Elektroautos",
+      "Für Lastwagen",
+      "Für Ersatzteile"
+     ],
+     "options_en": [
+      "For electric cars",
+      "For trucks",
+      "For spare parts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie groß ist laut Baumbick der Kostenvorteil chinesischer Hersteller?",
+     "q_en": "According to Baumbick, how big is the cost advantage of Chinese manufacturers?",
+     "options": [
+      "Etwa 40 Millionen Euro",
+      "Rund 10.000 Euro pro Fahrzeug",
+      "Etwa 2,2 Prozent"
+     ],
+     "options_en": [
+      "About 40 million euros",
+      "Around 10,000 euros per vehicle",
+      "About 2.2 percent"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was soll in Merkenich entstehen?",
+     "q_en": "What is to be created in Merkenich?",
+     "options": [
+      "Eine Batteriefabrik",
+      "Ein neues Fahrzeugwerk",
+      "Ein Campus für Entwicklung, Ersatzteilvertrieb und Marketing"
+     ],
+     "options_en": [
+      "A battery factory",
+      "A new vehicle plant",
+      "A campus for development, spare parts sales and marketing"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was warnen Betriebsrat und IG Metall?",
+     "q_en": "What do the works council and IG Metall warn?",
+     "options": [
+      "Der Wegfall der Produktion setze andere Bereiche unter Druck.",
+      "Ford werde Deutschland verlassen.",
+      "Die Löhne würden steigen."
+     ],
+     "options_en": [
+      "The loss of production puts other areas under pressure.",
+      "Ford will leave Germany.",
+      "Wages would rise."
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

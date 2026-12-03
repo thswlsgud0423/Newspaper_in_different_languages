@@ -1,0 +1,3694 @@
+{
+ "id": "de-child-loneliness-poverty",
+ "lang": "de",
+ "date": "2026-12-01",
+ "topic": "society",
+ "title_en": "Survey: children from poorer families are lonelier more often",
+ "source": {
+  "name": "ZDFheute (dpa)",
+  "url": "https://www.zdfheute.de/panorama/kinder-armut-familien-einsamkeit-umfrage-100.html"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Arme",
+      "l": "arm",
+      "g": "Poor"
+     },
+     " ",
+     {
+      "w": "Kinder",
+      "l": "das Kind",
+      "g": "children",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "sind",
+      "l": "sein",
+      "g": "are"
+     },
+     " ",
+     {
+      "w": "öfter",
+      "l": "öfter",
+      "g": "more often"
+     },
+     " ",
+     {
+      "w": "einsam",
+      "l": "einsam",
+      "g": "lonely"
+     }
+    ],
+    "en": "Poor children are lonely more often"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Deutsche",
+       "l": "deutsch",
+       "g": "German"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerk",
+       "l": "das Kinderhilfswerk",
+       "g": "Children's Fund"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Eltern",
+       "l": "die Eltern",
+       "g": "parents",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "gefragt",
+       "l": "fragen",
+       "g": "asked"
+      },
+      ". ",
+      {
+       "w": "Es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "ging",
+       "l": "gehen",
+       "g": "went (in Führung gehen = take the lead)"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "around, led by"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Thema",
+       "l": "das Thema",
+       "g": "topic"
+      },
+      " ",
+      {
+       "w": "Einsamkeit",
+       "l": "die Einsamkeit",
+       "g": "loneliness"
+      },
+      ". ",
+      {
+       "w": "1000",
+       "l": "1000",
+       "g": "1000"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "1000",
+       "l": "1000",
+       "g": "1000"
+      },
+      " ",
+      {
+       "w": "Eltern",
+       "l": "die Eltern",
+       "g": "parents",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      " ",
+      {
+       "w": "mitgemacht",
+       "l": "mitmachen",
+       "g": "took part"
+      },
+      "."
+     ],
+     "en": "The German Children's Fund asked children and parents. The topic was loneliness. 1000 children and 1000 parents took part."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Ergebnis",
+       "l": "das Ergebnis",
+       "g": "result"
+      },
+      ": ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Familien",
+       "l": "die Familie",
+       "g": "families",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "wenig",
+       "l": "wenig",
+       "g": "little"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "fühlen",
+       "l": "fühlen",
+       "g": "feel"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "öfter",
+       "l": "öfter",
+       "g": "more often"
+      },
+      " ",
+      {
+       "w": "allein",
+       "l": "allein",
+       "g": "alone"
+      },
+      ". ",
+      {
+       "w": "Bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kindern",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "6",
+       "l": "6",
+       "g": "6"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, until"
+      },
+      " ",
+      {
+       "w": "10",
+       "l": "10",
+       "g": "10"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "sagt",
+       "l": "sagen",
+       "g": "says"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "jedes",
+       "l": "jeder",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "fünfte",
+       "l": "fünfter",
+       "g": "fifth"
+      },
+      " ",
+      {
+       "w": "dieser",
+       "l": "dieser",
+       "g": "these"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "allen",
+       "l": "alle",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "Kindern",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "nur",
+       "l": "nur",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "acht",
+       "l": "acht",
+       "g": "eight"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "hundert",
+       "l": "hundert",
+       "g": "hundred"
+      },
+      "."
+     ],
+     "en": "The result: children from families with little money feel alone more often. Among children aged 6 to 10, more than every fifth of these children says so. Among all children it is only about eight in a hundred."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Was",
+       "l": "was",
+       "g": "that, what"
+      },
+      " ",
+      {
+       "w": "wünschen",
+       "l": "wünschen",
+       "g": "wish for"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      "? ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want"
+      },
+      " ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "while, at the"
+      },
+      " ",
+      {
+       "w": "Spielen",
+       "l": "das Spielen",
+       "g": "playing"
+      },
+      " ",
+      {
+       "w": "mitmachen",
+       "l": "mitmachen",
+       "g": "join in"
+      },
+      ". ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "jemand",
+       "l": "jemand",
+       "g": "someone"
+      },
+      " ",
+      {
+       "w": "zuhört",
+       "l": "zuhören",
+       "g": "listens"
+      },
+      ". ",
+      {
+       "w": "Und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want"
+      },
+      " ",
+      {
+       "w": "Orte",
+       "l": "der Ort",
+       "g": "places",
+       "n": "plural"
+      },
+      ", ",
+      {
+       "w": "wo",
+       "l": "wo",
+       "g": "where"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "andere",
+       "l": "ander",
+       "g": "different"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "treffen",
+       "l": "treffen",
+       "g": "meet"
+      },
+      "."
+     ],
+     "en": "What do the children wish for? They want to join in the games. They want someone to listen. And they want places where they can meet other children."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerk",
+       "l": "das Kinderhilfswerk",
+       "g": "Children's Fund"
+      },
+      " ",
+      {
+       "w": "sagt",
+       "l": "sagen",
+       "g": "says"
+      },
+      ": ",
+      {
+       "w": "Wir",
+       "l": "wir",
+       "g": "we"
+      },
+      " ",
+      {
+       "w": "brauchen",
+       "l": "brauchen",
+       "g": "need"
+      },
+      " ",
+      {
+       "w": "kostenlose",
+       "l": "kostenlos",
+       "g": "free"
+      },
+      " ",
+      {
+       "w": "Angebote",
+       "l": "das Angebot",
+       "g": "activities, offers",
+       "n": "plural"
+      },
+      ", ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the, for the"
+      },
+      " ",
+      {
+       "w": "Beispiel",
+       "l": "das Beispiel",
+       "g": "example"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schule",
+       "l": "die Schule",
+       "g": "school"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Verein",
+       "l": "der Verein",
+       "g": "club"
+      },
+      ". ",
+      {
+       "w": "Dann",
+       "l": "dann",
+       "g": "then"
+      },
+      " ",
+      {
+       "w": "hängt",
+       "l": "hängen",
+       "g": "depends"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "vom",
+       "l": "von",
+       "g": "from the"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Eltern",
+       "l": "die Eltern",
+       "g": "parents",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "ablagern",
+       "g": "(part of ablagern)"
+      },
+      ", ",
+      {
+       "w": "ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Kind",
+       "l": "das Kind",
+       "g": "child"
+      },
+      " ",
+      {
+       "w": "dazugehört",
+       "l": "dazugehören",
+       "g": "belongs"
+      },
+      "."
+     ],
+     "en": "The Children's Fund says: We need free activities, for example at school or in a club. Then it does not depend on the parents' money whether a child belongs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wer hat die Umfrage in Auftrag gegeben?",
+     "q_en": "Who commissioned the survey?",
+     "options": [
+      "Die Schule",
+      "Das Kinderhilfswerk",
+      "Die Polizei"
+     ],
+     "options_en": [
+      "The school",
+      "The Children's Fund",
+      "The police"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welche Kinder fühlen sich öfter allein?",
+     "q_en": "Which children feel alone more often?",
+     "options": [
+      "Kinder aus Familien mit wenig Geld",
+      "Kinder auf dem Land",
+      "Kinder ohne Geschwister"
+     ],
+     "options_en": [
+      "Children from families with little money",
+      "Children in the countryside",
+      "Children without siblings"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was wünschen sich die Kinder?",
+     "q_en": "What do the children wish for?",
+     "options": [
+      "Mehr Hausaufgaben",
+      "Ein eigenes Handy",
+      "Orte, wo sie andere Kinder treffen"
+     ],
+     "options_en": [
+      "More homework",
+      "Their own phone",
+      "Places where they can meet other children"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Umfrage",
+      "l": "die Umfrage",
+      "g": "survey"
+     },
+     ": ",
+     {
+      "w": "Kinder",
+      "l": "das Kind",
+      "g": "children",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "aus",
+      "l": "aus",
+      "g": "from"
+     },
+     " ",
+     {
+      "w": "armen",
+      "l": "arm",
+      "g": "poor"
+     },
+     " ",
+     {
+      "w": "Familien",
+      "l": "die Familie",
+      "g": "families",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "sind",
+      "l": "sein",
+      "g": "are"
+     },
+     " ",
+     {
+      "w": "öfter",
+      "l": "öfter",
+      "g": "more often"
+     },
+     " ",
+     {
+      "w": "einsam",
+      "l": "einsam",
+      "g": "lonely"
+     }
+    ],
+    "en": "Survey: Children from poor families are lonely more often"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Familien",
+       "l": "die Familie",
+       "g": "families",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "wenig",
+       "l": "wenig",
+       "g": "little"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "fühlen",
+       "l": "fühlen",
+       "g": "feel"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "häufiger",
+       "l": "häufig",
+       "g": "more often"
+      },
+      " ",
+      {
+       "w": "einsam",
+       "l": "einsam",
+       "g": "lonely"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "andere",
+       "l": "ander",
+       "g": "different"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "zeigt",
+       "l": "zeigen",
+       "g": "shows"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Umfrage",
+       "l": "die Umfrage",
+       "g": "survey"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Instituts",
+       "l": "das Institut",
+       "g": "of the institute"
+      },
+      " ",
+      {
+       "w": "Verian",
+       "l": "Verian",
+       "g": "Verian (research institute)"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Auftrag",
+       "l": "der Auftrag",
+       "g": "commission (im Auftrag = on behalf)"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Deutschen",
+       "l": "deutsch",
+       "g": "German"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerks",
+       "l": "das Kinderhilfswerk",
+       "g": "of the Children's Fund"
+      },
+      ". ",
+      {
+       "w": "Befragt",
+       "l": "befragen",
+       "g": "surveyed"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were (passive)"
+      },
+      " ",
+      {
+       "w": "Ende",
+       "l": "das Ende",
+       "g": "end"
+      },
+      " ",
+      {
+       "w": "September",
+       "l": "der September",
+       "g": "September"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Anfang",
+       "l": "der Anfang",
+       "g": "start"
+      },
+      " ",
+      {
+       "w": "Oktober",
+       "l": "der Oktober",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "1000",
+       "l": "1000",
+       "g": "1000"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "zwischen",
+       "l": "zwischen",
+       "g": "between"
+      },
+      " ",
+      {
+       "w": "6",
+       "l": "6",
+       "g": "6"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "jeweils",
+       "l": "jeweils",
+       "g": "each"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Elternteil",
+       "l": "der Elternteil",
+       "g": "parent"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "demselben",
+       "l": "derselbe",
+       "g": "the same"
+      },
+      " ",
+      {
+       "w": "Haushalt",
+       "l": "der Haushalt",
+       "g": "household"
+      },
+      "."
+     ],
+     "en": "Children from families with little money feel lonely more often than other children. This is shown by a survey by the institute Verian on behalf of the German Children's Fund. At the end of September and the start of October, 1000 children between 6 and 17 years old and one parent each from the same household were asked."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kindern",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "zwischen",
+       "l": "zwischen",
+       "g": "between"
+      },
+      " ",
+      {
+       "w": "6",
+       "l": "6",
+       "g": "6"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "10",
+       "l": "10",
+       "g": "10"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "höchstens",
+       "l": "höchstens",
+       "g": "at most"
+      },
+      " ",
+      {
+       "w": "2000",
+       "l": "2000",
+       "g": "2000"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "netto",
+       "l": "netto",
+       "g": "net"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Monat",
+       "l": "der Monat",
+       "g": "month"
+      },
+      " ",
+      {
+       "w": "gaben",
+       "l": "angeben",
+       "g": "stated"
+      },
+      " ",
+      {
+       "w": "22",
+       "l": "22",
+       "g": "22"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "angeben",
+       "g": "(part of angeben)"
+      },
+      ", ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "oft",
+       "l": "oft",
+       "g": "often"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "oft",
+       "l": "oft",
+       "g": "often"
+      },
+      " ",
+      {
+       "w": "einsam",
+       "l": "einsam",
+       "g": "lonely"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "fühlen",
+       "l": "fühlen",
+       "g": "feel"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Durchschnitt",
+       "l": "der Durchschnitt",
+       "g": "average"
+      },
+      " ",
+      {
+       "w": "aller",
+       "l": "alle",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "dieses",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Alters",
+       "l": "das Alter",
+       "g": "of age"
+      },
+      " ",
+      {
+       "w": "waren",
+       "l": "sein",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "8",
+       "l": "8",
+       "g": "8"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ". ",
+      {
+       "w": "Bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Jugendlichen",
+       "l": "der Jugendliche",
+       "g": "young people",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "11",
+       "l": "11",
+       "g": "11"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, until"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "liegt",
+       "l": "liegen",
+       "g": "is, lies"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Wert",
+       "l": "der Wert",
+       "g": "figure, value"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "armen",
+       "l": "arm",
+       "g": "poor"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "20",
+       "l": "20",
+       "g": "20"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ", ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Durchschnitt",
+       "l": "der Durchschnitt",
+       "g": "average"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "10",
+       "l": "10",
+       "g": "10"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      "."
+     ],
+     "en": "Of the children between 6 and 10 from households with at most 2000 euros net per month, 22 percent said they often or very often feel lonely. On average across all children of this age it was 8 percent. Among young people aged 11 to 17, the figure in poor households is 20 percent, and 10 percent on average."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jüngeren",
+       "l": "jünger",
+       "g": "younger ones"
+      },
+      " ",
+      {
+       "w": "wünschen",
+       "l": "wünschen",
+       "g": "wish for"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "allem",
+       "l": "alles",
+       "g": "(vor allem = above all)"
+      },
+      ", ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "while, at the"
+      },
+      " ",
+      {
+       "w": "Spielen",
+       "l": "das Spielen",
+       "g": "playing"
+      },
+      " ",
+      {
+       "w": "mitmachen",
+       "l": "mitmachen",
+       "g": "join in"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "dürfen",
+       "l": "dürfen",
+       "g": "be allowed"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ihnen",
+       "l": "sie",
+       "g": "to them"
+      },
+      " ",
+      {
+       "w": "zuhören",
+       "l": "zuhören",
+       "g": "listen"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Älteren",
+       "l": "älter",
+       "g": "older ones"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Toleranz",
+       "l": "die Toleranz",
+       "g": "tolerance"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Respekt",
+       "l": "der Respekt",
+       "g": "respect"
+      },
+      " ",
+      {
+       "w": "sowie",
+       "l": "sowie",
+       "g": "as well as"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Hilfe",
+       "l": "die Hilfe",
+       "g": "help"
+      },
+      " ",
+      {
+       "w": "gegen",
+       "l": "gegen",
+       "g": "against"
+      },
+      " ",
+      {
+       "w": "Mobbing",
+       "l": "das Mobbing",
+       "g": "bullying"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Ausgrenzung",
+       "l": "die Ausgrenzung",
+       "g": "exclusion"
+      },
+      ". ",
+      {
+       "w": "Viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "wünschen",
+       "l": "wünschen",
+       "g": "wish for"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "kostenlose",
+       "l": "kostenlos",
+       "g": "free"
+      },
+      " ",
+      {
+       "w": "Treffpunkte",
+       "l": "der Treffpunkt",
+       "g": "meeting places",
+       "n": "plural"
+      },
+      "."
+     ],
+     "en": "The younger ones above all wish to be allowed to join in the games and to have people who listen to them. The older ones want more tolerance and respect as well as more help against bullying and exclusion. Many also wish for free meeting places."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Holger",
+       "l": "Holger",
+       "g": "Holger (first name)"
+      },
+      " ",
+      {
+       "w": "Hofmann",
+       "l": "Hofmann",
+       "g": "Hofmann (surname)"
+      },
+      " ",
+      {
+       "w": "vom",
+       "l": "von",
+       "g": "from the"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerk",
+       "l": "das Kinderhilfswerk",
+       "g": "Children's Fund"
+      },
+      " ",
+      {
+       "w": "sagt",
+       "l": "sagen",
+       "g": "says"
+      },
+      ", ",
+      {
+       "w": "Vorbeugung",
+       "l": "die Vorbeugung",
+       "g": "prevention"
+      },
+      " ",
+      {
+       "w": "dürfe",
+       "l": "dürfen",
+       "g": "may (reported speech)"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "nur",
+       "l": "nur",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "while, at the"
+      },
+      " ",
+      {
+       "w": "einzelnen",
+       "l": "einzeln",
+       "g": "individual"
+      },
+      " ",
+      {
+       "w": "Kind",
+       "l": "das Kind",
+       "g": "child"
+      },
+      " ",
+      {
+       "w": "ansetzen",
+       "l": "ansetzen",
+       "g": "start, focus"
+      },
+      ". ",
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "sozialen",
+       "l": "sozial",
+       "g": "social"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "materiellen",
+       "l": "materiell",
+       "g": "material"
+      },
+      " ",
+      {
+       "w": "Lebensbedingungen",
+       "l": "die Lebensbedingung",
+       "g": "living conditions",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "müssten",
+       "l": "müssen",
+       "g": "must (reported speech)"
+      },
+      " ",
+      {
+       "w": "besser",
+       "l": "besser",
+       "g": "better"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      ". ",
+      {
+       "w": "Kostenlose",
+       "l": "kostenlos",
+       "g": "Free"
+      },
+      " ",
+      {
+       "w": "Angebote",
+       "l": "das Angebot",
+       "g": "activities, offers",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Schule",
+       "l": "die Schule",
+       "g": "school"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Verein",
+       "l": "der Verein",
+       "g": "club"
+      },
+      " ",
+      {
+       "w": "seien",
+       "l": "sein",
+       "g": "are (reported speech)"
+      },
+      " ",
+      {
+       "w": "wichtig",
+       "l": "wichtig",
+       "g": "important"
+      },
+      ", ",
+      {
+       "w": "damit",
+       "l": "damit",
+       "g": "thus"
+      },
+      " ",
+      {
+       "w": "Teilhabe",
+       "l": "die Teilhabe",
+       "g": "participation"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "vom",
+       "l": "von",
+       "g": "from the"
+      },
+      " ",
+      {
+       "w": "Einkommen",
+       "l": "das Einkommen",
+       "g": "income"
+      },
+      " ",
+      {
+       "w": "abhängt",
+       "l": "abhängen",
+       "g": "depends"
+      },
+      "."
+     ],
+     "en": "Holger Hofmann of the Children's Fund says that prevention must not focus only on the individual child. The social and material living conditions must also get better. Free activities at school and in clubs are important so that participation does not depend on income."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viele Kinder wurden befragt?",
+     "q_en": "How many children were surveyed?",
+     "options": [
+      "100",
+      "1000",
+      "10000"
+     ],
+     "options_en": [
+      "100",
+      "1000",
+      "10000"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wie viel Prozent der armen 6- bis 10-Jährigen fühlen sich oft einsam?",
+     "q_en": "What percentage of the poor 6- to 10-year-olds often feel lonely?",
+     "options": [
+      "8 Prozent",
+      "10 Prozent",
+      "22 Prozent"
+     ],
+     "options_en": [
+      "8 percent",
+      "10 percent",
+      "22 percent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was wollen die Älteren laut Umfrage besonders?",
+     "q_en": "What do the older ones particularly want according to the survey?",
+     "options": [
+      "Mehr Toleranz und Hilfe gegen Mobbing",
+      "Weniger Schule",
+      "Mehr Taschengeld"
+     ],
+     "options_en": [
+      "More tolerance and help against bullying",
+      "Less school",
+      "More pocket money"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was fordert Holger Hofmann?",
+     "q_en": "What does Holger Hofmann demand?",
+     "options": [
+      "Mehr Prüfungen in der Schule",
+      "Bessere Lebensbedingungen und kostenlose Angebote",
+      "Strengere Regeln für Eltern"
+     ],
+     "options_en": [
+      "More tests at school",
+      "Better living conditions and free activities",
+      "Stricter rules for parents"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Kinder",
+      "l": "das Kind",
+      "g": "children",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "aus",
+      "l": "aus",
+      "g": "from"
+     },
+     " ",
+     {
+      "w": "einkommensschwachen",
+      "l": "einkommensschwach",
+      "g": "low-income"
+     },
+     " ",
+     {
+      "w": "Familien",
+      "l": "die Familie",
+      "g": "families",
+      "n": "plural"
+     },
+     " ",
+     {
+      "w": "fühlen",
+      "l": "fühlen",
+      "g": "feel"
+     },
+     " ",
+     {
+      "w": "sich",
+      "l": "sich",
+      "g": "(reflexive: itself)"
+     },
+     " ",
+     {
+      "w": "deutlich",
+      "l": "deutlich",
+      "g": "clearly"
+     },
+     " ",
+     {
+      "w": "häufiger",
+      "l": "häufig",
+      "g": "more often"
+     },
+     " ",
+     {
+      "w": "einsam",
+      "l": "einsam",
+      "g": "lonely"
+     }
+    ],
+    "en": "Children from low-income families feel lonely much more often"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Jugendliche",
+       "l": "der Jugendliche",
+       "g": "young people",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "einkommensschwachen",
+       "l": "einkommensschwach",
+       "g": "low-income"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "erleben",
+       "l": "erleben",
+       "g": "experience"
+      },
+      " ",
+      {
+       "w": "deutlich",
+       "l": "deutlich",
+       "g": "clearly"
+      },
+      " ",
+      {
+       "w": "häufiger",
+       "l": "häufig",
+       "g": "more often"
+      },
+      " ",
+      {
+       "w": "Einsamkeit",
+       "l": "die Einsamkeit",
+       "g": "loneliness"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Durchschnitt",
+       "l": "der Durchschnitt",
+       "g": "average"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "geht",
+       "l": "gehen",
+       "g": "goes (es geht hervor = emerges)"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "repräsentativen",
+       "l": "repräsentativ",
+       "g": "representative"
+      },
+      " ",
+      {
+       "w": "Umfrage",
+       "l": "die Umfrage",
+       "g": "survey"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Instituts",
+       "l": "das Institut",
+       "g": "of the institute"
+      },
+      " ",
+      {
+       "w": "Verian",
+       "l": "Verian",
+       "g": "Verian (research institute)"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Deutsche",
+       "l": "deutsch",
+       "g": "German"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerk",
+       "l": "das Kinderhilfswerk",
+       "g": "Children's Fund"
+      },
+      " ",
+      {
+       "w": "hervor",
+       "l": "hervorgehen",
+       "g": "(part of hervorgehen)"
+      },
+      ", ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "over, about"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nachrichtenagentur",
+       "l": "die Nachrichtenagentur",
+       "g": "news agency"
+      },
+      " ",
+      {
+       "w": "dpa",
+       "l": "die dpa",
+       "g": "dpa (German press agency)"
+      },
+      " ",
+      {
+       "w": "berichtet",
+       "l": "berichten",
+       "g": "reports"
+      },
+      ". ",
+      {
+       "w": "Zwischen",
+       "l": "zwischen",
+       "g": "Between"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "30",
+       "l": "30",
+       "g": "30"
+      },
+      ". ",
+      {
+       "w": "September",
+       "l": "der September",
+       "g": "September"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "7",
+       "l": "7",
+       "g": "7"
+      },
+      ". ",
+      {
+       "w": "Oktober",
+       "l": "der Oktober",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were (passive)"
+      },
+      " ",
+      {
+       "w": "jeweils",
+       "l": "jeweils",
+       "g": "each"
+      },
+      " ",
+      {
+       "w": "1000",
+       "l": "1000",
+       "g": "1000"
+      },
+      " ",
+      {
+       "w": "Eltern",
+       "l": "die Eltern",
+       "g": "parents",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Alter",
+       "l": "das Alter",
+       "g": "age"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "6",
+       "l": "6",
+       "g": "6"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, until"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "online",
+       "l": "online",
+       "g": "online"
+      },
+      " ",
+      {
+       "w": "befragt",
+       "l": "befragen",
+       "g": "surveyed"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "zwar",
+       "l": "zwar",
+       "g": "namely"
+      },
+      " ",
+      {
+       "w": "paarweise",
+       "l": "paarweise",
+       "g": "in pairs"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "demselben",
+       "l": "derselbe",
+       "g": "the same"
+      },
+      " ",
+      {
+       "w": "Haushalt",
+       "l": "der Haushalt",
+       "g": "household"
+      },
+      "."
+     ],
+     "en": "Children and young people from low-income households experience loneliness much more often than the average. This emerges from a representative survey by the institute Verian for the German Children's Fund, reported by the news agency dpa. Between 30 September and 7 October, 1000 parents and 1000 children aged 6 to 17 were surveyed online, in pairs from the same household."
+    },
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Altersgruppe",
+       "l": "die Altersgruppe",
+       "g": "age group"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "6",
+       "l": "6",
+       "g": "6"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, until"
+      },
+      " ",
+      {
+       "w": "10",
+       "l": "10",
+       "g": "10"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "gaben",
+       "l": "angeben",
+       "g": "stated"
+      },
+      " ",
+      {
+       "w": "22",
+       "l": "22",
+       "g": "22"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, until"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "2000",
+       "l": "2000",
+       "g": "2000"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "Nettoeinkommen",
+       "l": "das Nettoeinkommen",
+       "g": "net income"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Monat",
+       "l": "der Monat",
+       "g": "month"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "angeben",
+       "g": "(part of angeben)"
+      },
+      ", ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "vergangenen",
+       "l": "vergangen",
+       "g": "past"
+      },
+      " ",
+      {
+       "w": "vier",
+       "l": "vier",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "Wochen",
+       "l": "die Woche",
+       "g": "weeks",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "oft",
+       "l": "oft",
+       "g": "often"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "oft",
+       "l": "oft",
+       "g": "often"
+      },
+      " ",
+      {
+       "w": "einsam",
+       "l": "einsam",
+       "g": "lonely"
+      },
+      " ",
+      {
+       "w": "gefühlt",
+       "l": "fühlen",
+       "g": "felt"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      "; ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "over, about"
+      },
+      " ",
+      {
+       "w": "alle",
+       "l": "alle",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "dieses",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Alters",
+       "l": "das Alter",
+       "g": "of age"
+      },
+      " ",
+      {
+       "w": "hinweg",
+       "l": "hinweg",
+       "g": "(über ... hinweg = across)"
+      },
+      " ",
+      {
+       "w": "waren",
+       "l": "sein",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "8",
+       "l": "8",
+       "g": "8"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ". ",
+      {
+       "w": "Unter",
+       "l": "unter",
+       "g": "Among"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jugendlichen",
+       "l": "der Jugendliche",
+       "g": "young people",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "betrug",
+       "l": "betragen",
+       "g": "was, amounted to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anteil",
+       "l": "der Anteil",
+       "g": "share"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einkommensschwachen",
+       "l": "einkommensschwach",
+       "g": "low-income"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "20",
+       "l": "20",
+       "g": "20"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ", ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Durchschnitt",
+       "l": "der Durchschnitt",
+       "g": "average"
+      },
+      " ",
+      {
+       "w": "lag",
+       "l": "liegen",
+       "g": "was, lay"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "10",
+       "l": "10",
+       "g": "10"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      "."
+     ],
+     "en": "In the age group of 6 to 10, 22 percent of children from households with up to 2000 euros net income per month said they had often or very often felt lonely in the past four weeks; across all children of this age it was 8 percent. Among adolescents, the share in low-income households was 20 percent, and the average was 10 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Gefragt",
+       "l": "fragen",
+       "g": "Asked"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Abhilfe",
+       "l": "die Abhilfe",
+       "g": "remedy"
+      },
+      ", ",
+      {
+       "w": "nannten",
+       "l": "nennen",
+       "g": "named"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jüngeren",
+       "l": "jünger",
+       "g": "younger ones"
+      },
+      ", ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "while, at the"
+      },
+      " ",
+      {
+       "w": "Spielen",
+       "l": "das Spielen",
+       "g": "playing"
+      },
+      " ",
+      {
+       "w": "einbezogen",
+       "l": "einbeziehen",
+       "g": "included"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      " (",
+      {
+       "w": "63",
+       "l": "63",
+       "g": "63"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      "), ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "offenes",
+       "l": "offen",
+       "g": "sympathetic, open"
+      },
+      " ",
+      {
+       "w": "Ohr",
+       "l": "das Ohr",
+       "g": "ear"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "Eltern",
+       "l": "die Eltern",
+       "g": "parents",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Freunden",
+       "l": "der Freund",
+       "g": "friends",
+       "n": "plural (dative)"
+      },
+      " (",
+      {
+       "w": "58",
+       "l": "58",
+       "g": "58"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      ") ",
+      {
+       "w": "sowie",
+       "l": "sowie",
+       "g": "as well as"
+      },
+      " ",
+      {
+       "w": "Orte",
+       "l": "der Ort",
+       "g": "places",
+       "n": "plural"
+      },
+      ", ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "denen",
+       "l": "der",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "(reflexive: itself)"
+      },
+      " ",
+      {
+       "w": "Kinder",
+       "l": "das Kind",
+       "g": "children",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "treffen",
+       "l": "treffen",
+       "g": "meet"
+      },
+      " ",
+      {
+       "w": "können",
+       "l": "können",
+       "g": "can"
+      },
+      ". ",
+      {
+       "w": "Bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Älteren",
+       "l": "älter",
+       "g": "older ones"
+      },
+      " ",
+      {
+       "w": "stehen",
+       "l": "stehen",
+       "g": "stand, are"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Toleranz",
+       "l": "die Toleranz",
+       "g": "tolerance"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Wertschätzung",
+       "l": "die Wertschätzung",
+       "g": "appreciation"
+      },
+      " ",
+      {
+       "w": "sowie",
+       "l": "sowie",
+       "g": "as well as"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Unterstützung",
+       "l": "die Unterstützung",
+       "g": "support"
+      },
+      " ",
+      {
+       "w": "gegen",
+       "l": "gegen",
+       "g": "against"
+      },
+      " ",
+      {
+       "w": "Mobbing",
+       "l": "das Mobbing",
+       "g": "bullying"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Ausgrenzung",
+       "l": "die Ausgrenzung",
+       "g": "exclusion"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "jeweils",
+       "l": "jeweils",
+       "g": "each"
+      },
+      " ",
+      {
+       "w": "91",
+       "l": "91",
+       "g": "91"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Spitze",
+       "l": "die Spitze",
+       "g": "top"
+      },
+      "."
+     ],
+     "en": "Asked about remedies, the younger ones named being included in play (63 percent), a sympathetic ear from parents and friends (58 percent), and places where children can meet. Among the older ones, more tolerance and appreciation as well as more support against bullying and exclusion are at the top with 91 percent each."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Hilfe",
+       "l": "die Hilfe",
+       "g": "help"
+      },
+      " ",
+      {
+       "w": "erwarten",
+       "l": "erwarten",
+       "g": "expect"
+      },
+      " ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "allem",
+       "l": "alles",
+       "g": "(vor allem = above all)"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Älteren",
+       "l": "älter",
+       "g": "older ones"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of, from"
+      },
+      " ",
+      {
+       "w": "Institutionen",
+       "l": "die Institution",
+       "g": "institutions",
+       "n": "plural"
+      },
+      ": ",
+      {
+       "w": "81",
+       "l": "81",
+       "g": "81"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jugendlichen",
+       "l": "der Jugendliche",
+       "g": "young people",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "nannten",
+       "l": "nennen",
+       "g": "named"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schule",
+       "l": "die Schule",
+       "g": "school"
+      },
+      ", ",
+      {
+       "w": "78",
+       "l": "78",
+       "g": "78"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "Vereine",
+       "l": "der Verein",
+       "g": "clubs",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "andere",
+       "l": "ander",
+       "g": "different"
+      },
+      " ",
+      {
+       "w": "Gruppen",
+       "l": "die Gruppe",
+       "g": "groups",
+       "n": "plural"
+      },
+      "."
+     ],
+     "en": "The older ones above all expect help from institutions: 81 percent of the adolescents named school, 78 percent clubs and other groups."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Holger",
+       "l": "Holger",
+       "g": "Holger (first name)"
+      },
+      " ",
+      {
+       "w": "Hofmann",
+       "l": "Hofmann",
+       "g": "Hofmann (surname)"
+      },
+      ", ",
+      {
+       "w": "Bundesgeschäftsführer",
+       "l": "der Bundesgeschäftsführer",
+       "g": "federal managing director"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Kinderhilfswerks",
+       "l": "das Kinderhilfswerk",
+       "g": "of the Children's Fund"
+      },
+      ", ",
+      {
+       "w": "forderte",
+       "l": "fordern",
+       "g": "demanded"
+      },
+      ", ",
+      {
+       "w": "Vorbeugung",
+       "l": "die Vorbeugung",
+       "g": "prevention"
+      },
+      " ",
+      {
+       "w": "dürfe",
+       "l": "dürfen",
+       "g": "may (reported speech)"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "allein",
+       "l": "allein",
+       "g": "alone"
+      },
+      " ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "while, at the"
+      },
+      " ",
+      {
+       "w": "einzelnen",
+       "l": "einzeln",
+       "g": "individual"
+      },
+      " ",
+      {
+       "w": "Kind",
+       "l": "das Kind",
+       "g": "child"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Familie",
+       "l": "die Familie",
+       "g": "family"
+      },
+      " ",
+      {
+       "w": "ansetzen",
+       "l": "ansetzen",
+       "g": "start, focus"
+      },
+      ". ",
+      {
+       "w": "Nötig",
+       "l": "nötig",
+       "g": "Necessary"
+      },
+      " ",
+      {
+       "w": "seien",
+       "l": "sein",
+       "g": "are (reported speech)"
+      },
+      " ",
+      {
+       "w": "Bedingungen",
+       "l": "die Bedingung",
+       "g": "conditions",
+       "n": "plural"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Zugehörigkeit",
+       "l": "die Zugehörigkeit",
+       "g": "belonging"
+      },
+      ", ",
+      {
+       "w": "Begegnung",
+       "l": "die Begegnung",
+       "g": "encounter"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "gesellschaftliche",
+       "l": "gesellschaftlich",
+       "g": "social"
+      },
+      " ",
+      {
+       "w": "Teilhabe",
+       "l": "die Teilhabe",
+       "g": "participation"
+      },
+      " ",
+      {
+       "w": "ermöglichten",
+       "l": "ermöglichen",
+       "g": "enabled (subjunctive: enable)"
+      },
+      ", ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "allem",
+       "l": "alles",
+       "g": "(vor allem = above all)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "benachteiligten",
+       "l": "benachteiligt",
+       "g": "disadvantaged"
+      },
+      " ",
+      {
+       "w": "Stadtteilen",
+       "l": "der Stadtteil",
+       "g": "neighborhoods",
+       "n": "plural (dative)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "ländlichen",
+       "l": "ländlich",
+       "g": "rural"
+      },
+      " ",
+      {
+       "w": "Regionen",
+       "l": "die Region",
+       "g": "regions",
+       "n": "plural"
+      },
+      ". ",
+      {
+       "w": "Kostenlose",
+       "l": "kostenlos",
+       "g": "Free"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "niederschwellige",
+       "l": "niederschwellig",
+       "g": "low-threshold"
+      },
+      " ",
+      {
+       "w": "Angebote",
+       "l": "das Angebot",
+       "g": "activities, offers",
+       "n": "plural"
+      },
+      " ",
+      {
+       "w": "sorgten",
+       "l": "sorgen",
+       "g": "ensured (subjunctive: ensure)"
+      },
+      " ",
+      {
+       "w": "dafür",
+       "l": "dafür",
+       "g": "that"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "Teilhabe",
+       "l": "die Teilhabe",
+       "g": "participation"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "vom",
+       "l": "von",
+       "g": "from the"
+      },
+      " ",
+      {
+       "w": "Geldbeutel",
+       "l": "der Geldbeutel",
+       "g": "wallet"
+      },
+      " ",
+      {
+       "w": "abhängt",
+       "l": "abhängen",
+       "g": "depends"
+      },
+      "."
+     ],
+     "en": "Holger Hofmann, federal managing director of the Children's Fund, demanded that prevention must not focus solely on the individual child or the family. What is needed are conditions that enable belonging, encounters and social participation, especially in disadvantaged neighborhoods and rural regions. Free and low-threshold activities ensure that participation does not depend on one's wallet."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie wurde die Umfrage durchgeführt?",
+     "q_en": "How was the survey conducted?",
+     "options": [
+      "Telefonisch mit Lehrern",
+      "Online, mit Eltern und Kindern aus demselben Haushalt",
+      "Auf der Straße"
+     ],
+     "options_en": [
+      "By phone with teachers",
+      "Online, with parents and children from the same household",
+      "On the street"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wie hoch war der Anteil einsamer Jugendlicher im Durchschnitt?",
+     "q_en": "What was the share of lonely adolescents on average?",
+     "options": [
+      "10 Prozent",
+      "20 Prozent",
+      "22 Prozent"
+     ],
+     "options_en": [
+      "10 percent",
+      "20 percent",
+      "22 percent"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was nannten 91 Prozent der Älteren?",
+     "q_en": "What did 91 percent of the older ones name?",
+     "options": [
+      "Mehr Freizeit",
+      "Mehr Toleranz und mehr Unterstützung gegen Mobbing",
+      "Mehr Handyzeit"
+     ],
+     "options_en": [
+      "More free time",
+      "More tolerance and more support against bullying",
+      "More phone time"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was kritisiert Holger Hofmann an der Vorbeugung?",
+     "q_en": "What does Holger Hofmann criticize about prevention?",
+     "options": [
+      "Sie sei zu teuer.",
+      "Sie dürfe nicht allein beim einzelnen Kind ansetzen.",
+      "Sie finde nur in Städten statt."
+     ],
+     "options_en": [
+      "It is too expensive.",
+      "It must not focus solely on the individual child.",
+      "It only takes place in cities."
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}
