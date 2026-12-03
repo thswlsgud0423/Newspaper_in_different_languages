@@ -115,7 +115,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in/at)"
       },
       {
        "w": "開かれます",
@@ -138,7 +138,7 @@
       {
        "w": "の",
        "l": "の",
-       "g": "(possessive/linking)"
+       "g": "(nominalizer: the one who)"
       },
       {
        "w": "は",
@@ -347,7 +347,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: this tournament)"
       },
       {
        "w": "も",
@@ -398,7 +398,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(result: after becoming)"
       },
       {
        "w": "なって",
@@ -431,7 +431,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(quotation: called)"
       },
       {
        "w": "いう",
@@ -458,7 +458,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: in this rank)"
       },
       {
        "w": "は",
@@ -486,7 +486,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(with: record)"
       },
       {
        "w": "優勝しました",
@@ -503,7 +503,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(cause: because of)"
       },
       {
        "w": "長く",
@@ -645,7 +645,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in/at)"
       },
       {
        "w": "行われていた",
@@ -679,7 +679,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: on)"
       },
       {
        "w": "千秋楽",
@@ -748,7 +748,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(per: in one year)"
       },
       {
        "w": "6回",
@@ -849,7 +849,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(with: tied with)"
       },
       {
        "w": "13勝2敗",
@@ -860,7 +860,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(with: record)"
       },
       {
        "w": "並びました",
@@ -889,7 +889,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: part of 前には = before)"
       },
       {
        "w": "は",
@@ -917,7 +917,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(by: margin)"
       },
       {
        "w": "追って",
@@ -1055,7 +1055,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(follows: 〜に続く)"
       },
       {
        "w": "続く",
@@ -1077,7 +1077,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(is ... and: copula te-form)"
       },
       "、",
       {
@@ -1089,7 +1089,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: promoted to)"
       },
       {
        "w": "昇進して",
@@ -1112,7 +1112,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: two in a row)"
       },
       {
        "w": "優勝した",
@@ -1163,7 +1163,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: in)"
       },
       {
        "w": "は",
@@ -1208,7 +1208,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: this tournament)"
       },
       {
        "w": "も",
@@ -1247,7 +1247,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: this division)"
       },
       {
        "w": "は",
@@ -1286,7 +1286,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(with: record)"
       },
       {
        "w": "優勝しました",
@@ -1573,7 +1573,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: the playoff)"
       },
       {
        "w": "平幕",
@@ -1654,7 +1654,7 @@
        "w": "年",
        "l": "年",
        "g": "year",
-       "r": "とし"
+       "r": "ねん"
       },
       {
        "w": "6場所",
@@ -1715,7 +1715,7 @@
       {
        "w": "を",
        "l": "を",
-       "g": "(object marker)"
+       "g": "(part of 〜を前に: ahead of)"
       },
       {
        "w": "前に",
@@ -1733,7 +1733,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "若元春",
@@ -1755,7 +1755,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(position: at)"
       },
       {
        "w": "並び",
@@ -1773,7 +1773,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(by: margin)"
       },
       {
        "w": "熱海富士",
@@ -1801,7 +1801,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(for: among those three)"
       },
       {
        "w": "優勝",
@@ -1853,7 +1853,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "若元春",
@@ -1875,7 +1875,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(with: record)"
       },
       {
        "w": "並び",
@@ -1893,7 +1893,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(destination: into)"
       },
       {
        "w": "もつれ込んだ",
@@ -1955,7 +1955,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(location: at the center)"
       },
       {
        "w": "いた",
@@ -1994,13 +1994,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -2023,7 +2023,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(at: that point)"
       },
       {
        "w": "成績",
@@ -2074,7 +2074,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: a single bout)"
       },
       {
        "w": "優勝",
@@ -2159,7 +2159,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(follows: 〜に続く)"
       },
       {
        "w": "続く",
@@ -2176,7 +2176,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(result: became)"
       },
       {
        "w": "なり",
@@ -2199,7 +2199,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: since promotion)"
       },
       {
        "w": "は",
@@ -2250,7 +2250,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: this tournament)"
       },
       {
        "w": "は",
@@ -2266,7 +2266,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(adverbial: after a year)"
       },
       {
        "w": "優勝しており",
@@ -2369,7 +2369,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(result: will be)"
       },
       {
        "w": "なる",
@@ -2391,7 +2391,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in: this division)"
       },
       {
        "w": "は",
@@ -2430,7 +2430,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(with: record)"
       },
       {
        "w": "優勝した",
@@ -2459,7 +2459,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: in)"
       },
       {
        "w": "左脚",
@@ -2545,7 +2545,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(destination: to)"
       },
       {
        "w": "戻って",

@@ -82,7 +82,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: on)"
       },
       {
        "w": "亡くなりました",
@@ -149,7 +149,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(for: famous for)"
       },
       {
        "w": "有名",
@@ -232,13 +232,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -250,7 +250,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(part of 〜に見える: can be seen)"
       },
       {
        "w": "見えない",
@@ -278,7 +278,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(のこと = refers to)"
       },
       {
        "w": "です",
@@ -327,7 +327,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(result: 〜にする = make into)"
       },
       {
        "w": "しました",
@@ -373,7 +373,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       "「",
       {
@@ -495,7 +495,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(agent: by)"
       },
       {
        "w": "読まれました",
@@ -523,7 +523,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: on)"
       },
       {
        "w": "この",
@@ -638,7 +638,7 @@
      {
       "w": "で",
       "l": "で",
-      "g": "(place/means marker)"
+      "g": "(at: age)"
      },
      {
       "w": "死去",
@@ -687,7 +687,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: on)"
       },
       {
        "w": "亡くなった",
@@ -731,7 +731,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(means: in/via)"
       },
       {
        "w": "伝えられました",
@@ -809,7 +809,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(result: 〜を題材にする = take as subject)"
       },
       {
        "w": "した",
@@ -852,13 +852,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -870,7 +870,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "超能力",
@@ -893,7 +893,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(means: by/with)"
       },
       {
        "w": "説明しにくい",
@@ -944,7 +944,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       "「",
       {
@@ -1061,7 +1061,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(recipient: to/in)"
       },
       {
        "w": "恐怖",
@@ -1171,7 +1171,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: in)"
       },
       {
        "w": "ホラー",
@@ -1181,7 +1181,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "オカルト",
@@ -1208,7 +1208,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: in)"
       },
       {
        "w": "人気",
@@ -1259,7 +1259,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(agent: by)"
       },
       {
        "w": "知られています",
@@ -1296,83 +1296,13 @@
        "r": "うまれ"
       },
       {
-       "w": "で",
-       "l": "で",
-       "g": "(place/means marker)"
-      },
-      "、",
-      {
-       "w": "今年",
-       "l": "今年",
-       "g": "this year",
-       "r": "ことし"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "記念する",
-       "l": "記念する",
-       "g": "commemorate",
-       "r": "きねんする"
-      },
-      {
-       "w": "展覧会",
-       "l": "展覧会",
-       "g": "exhibition",
-       "r": "てんらんかい"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "開かれ",
-       "l": "開く",
-       "g": "was held",
-       "r": "ひらかれ"
-      },
-      "、",
-      {
-       "w": "作品",
-       "l": "作品",
-       "g": "works",
-       "r": "さくひん"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "改めて",
-       "l": "改めて",
-       "g": "anew",
-       "r": "あらためて"
-      },
-      {
-       "w": "注目されていました",
-       "l": "注目する",
-       "g": "was getting attention",
-       "r": "ちゅうもくされていました"
+       "w": "です",
+       "l": "です",
+       "g": "is"
       },
       "。"
      ],
-     "en": "His works gained popularity in the 1970s, when horror and the occult were in fashion, and are still known to many people today. He was born in 1936, and an exhibition for his 90th year was held this year, drawing renewed attention to his work."
+     "en": "His works gained popularity in the 1970s, when horror and the occult were in fashion, and are still known to many people today. He was born in 1936."
     }
    ],
    "quiz": [
@@ -1472,7 +1402,7 @@
      {
       "w": "で",
       "l": "で",
-      "g": "(place/means marker)"
+      "g": "(at: age)"
      },
      {
       "w": "死去",
@@ -1573,15 +1503,9 @@
        "r": "みっか"
       },
       {
-       "w": "朝",
-       "l": "朝",
-       "g": "morning",
-       "r": "あさ"
-      },
-      {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: on)"
       },
       {
        "w": "伝えた",
@@ -1591,7 +1515,7 @@
       },
       "。"
      ],
-     "en": "Manga artist Jiro Tsunoda died on the 2nd at the age of 90, NHK reported on the morning of the 3rd."
+     "en": "Manga artist Jiro Tsunoda died on the 2nd at the age of 90, NHK reported on the 3rd."
     },
     {
      "tokens": [
@@ -1631,7 +1555,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(result: 〜を題材にする = take as subject)"
       },
       {
        "w": "した",
@@ -1675,13 +1599,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -1693,7 +1617,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "超能力",
@@ -1716,7 +1640,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(means: by/with)"
       },
       {
        "w": "説明しにくい",
@@ -1755,7 +1679,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(のこと = refers to)"
       },
       {
        "w": "だ",
@@ -1772,7 +1696,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(location: among/in)"
       },
       "「",
       {
@@ -1815,7 +1739,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in Japan)"
       },
       {
        "w": "は",
@@ -1839,7 +1763,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "UFO",
@@ -1861,7 +1785,7 @@
       {
        "w": "へ",
        "l": "へ",
-       "g": "(direction marker)"
+       "g": "(toward: part of 〜への)"
       },
       {
        "w": "の",
@@ -1895,7 +1819,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "テレビ",
@@ -1905,7 +1829,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(in/on: media)"
       },
       {
        "w": "も",
@@ -1998,7 +1922,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(amid: in the midst of)"
       },
       {
        "w": "読者",
@@ -2051,7 +1975,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(each time: 〜たびに)"
       },
       {
        "w": "寿命",
@@ -2100,7 +2024,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: at)"
       },
       {
        "w": "届く",
@@ -2117,7 +2041,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(is ... and: copula te-form)"
       },
       "、",
       {
@@ -2129,7 +2053,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(in: serialized in)"
       },
       {
        "w": "連載された",
@@ -2173,7 +2097,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(amid: in the midst of)"
       },
       {
        "w": "人気",
@@ -2202,7 +2126,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(recipient: to)"
       },
       {
        "w": "強い",
@@ -2293,81 +2217,6 @@
       },
       "。",
       {
-       "w": "今年",
-       "l": "今年",
-       "g": "this year",
-       "r": "ことし"
-      },
-      {
-       "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
-      },
-      {
-       "w": "90歳",
-       "l": "90歳",
-       "g": "90 years old",
-       "r": "きゅうじゅっさい"
-      },
-      {
-       "w": "を",
-       "l": "を",
-       "g": "(object marker)"
-      },
-      {
-       "w": "記念する",
-       "l": "記念する",
-       "g": "commemorate",
-       "r": "きねんする"
-      },
-      {
-       "w": "展覧会",
-       "l": "展覧会",
-       "g": "exhibition",
-       "r": "てんらんかい"
-      },
-      {
-       "w": "も",
-       "l": "も",
-       "g": "(also)"
-      },
-      {
-       "w": "開かれていた",
-       "l": "開く",
-       "g": "had been held",
-       "r": "ひらかれていた"
-      },
-      "、",
-      {
-       "w": "その",
-       "l": "その",
-       "g": "that"
-      },
-      {
-       "w": "業績",
-       "l": "業績",
-       "g": "achievements",
-       "r": "ぎょうせき"
-      },
-      {
-       "w": "が",
-       "l": "が",
-       "g": "(subject marker)"
-      },
-      {
-       "w": "改めて",
-       "l": "改めて",
-       "g": "anew",
-       "r": "あらためて"
-      },
-      {
-       "w": "注目されていた",
-       "l": "注目する",
-       "g": "was getting attention",
-       "r": "ちゅうもくされていた"
-      },
-      "。",
-      {
        "w": "つのだ",
        "l": "つのだ",
        "g": "Tsunoda(name)"
@@ -2397,7 +2246,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(is ... and: copula te-form)"
       },
       "、",
       {
@@ -2415,7 +2264,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(time: in)"
       },
       {
        "w": "90歳",
@@ -2441,7 +2290,7 @@
       },
       "。"
      ],
-     "en": "\"Ushiro no Hyakutaro\" is likewise known as a work dealing with psychic phenomena. An exhibition commemorating his 90th year was also held this year, and his achievements were drawing renewed attention."
+     "en": "\"Ushiro no Hyakutaro\" is likewise known as a work dealing with psychic phenomena. Mr. Tsunoda was born in 1936 and turned 90 in July this year."
     }
    ],
    "quiz": [
@@ -2491,19 +2340,19 @@
      "answer": 1
     },
     {
-     "q": "今年開かれていたのは何か。",
-     "q_en": "What was held this year?",
+     "q": "つのださんは何年に生まれたか。",
+     "q_en": "In what year was Mr. Tsunoda born?",
      "options": [
-      "90歳を記念する展覧会",
-      "新作映画の撮影",
-      "国際会議"
+      "1926年",
+      "1936年",
+      "1946年"
      ],
      "options_en": [
-      "an exhibition commemorating his 90th year",
-      "filming of a new movie",
-      "an international conference"
+      "1926",
+      "1936",
+      "1946"
      ],
-     "answer": 0
+     "answer": 1
     }
    ]
   }

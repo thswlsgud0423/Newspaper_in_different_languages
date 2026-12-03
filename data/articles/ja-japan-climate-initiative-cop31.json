@@ -112,7 +112,7 @@
        "w": "日本の気候変動対策イニシアティブ2026",
        "l": "日本の気候変動対策イニシアティブ2026",
        "g": "Japan's Climate Change Initiative 2026",
-       "r": "にほんのきこうへんどうたいさくいにしあてぃぶ2026"
+       "r": "にほんのきこうへんどうたいさくいにしあてぃぶにせんにじゅうろく"
       },
       "」",
       {
@@ -176,7 +176,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "自然",
@@ -197,7 +197,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: ことです = it means that)"
       },
       {
        "w": "です",
@@ -230,7 +230,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in)"
       },
       {
        "w": "開かれている",
@@ -257,7 +257,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(at: the conference)"
       },
       {
        "w": "発表されました",
@@ -280,7 +280,7 @@
       {
        "w": "笹川博義",
        "l": "笹川博義",
-       "g": "Hiroyoshi Sasakawa(name)",
+       "g": "Hiroyoshi Sasagawa(name)",
        "r": "ささがわひろよし"
       },
       {
@@ -301,7 +301,7 @@
       },
       "。"
      ],
-     "en": "The plan was announced at COP31, an international conference being held in Türkiye. Environment Minister Hiroyoshi Sasakawa announced it."
+     "en": "The plan was announced at COP31, an international conference being held in Türkiye. Environment Minister Hiroyoshi Sasagawa announced it."
     },
     {
      "tokens": [
@@ -314,7 +314,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(location: in the plan)"
       },
       {
        "w": "は",
@@ -370,7 +370,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: for)"
       },
       {
        "w": "そなえる",
@@ -380,7 +380,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: the act of)"
       },
       "。",
       {
@@ -392,7 +392,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "経済",
@@ -419,7 +419,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: the act of)"
       },
       "。",
       {
@@ -431,7 +431,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(with: together with)"
       },
       {
        "w": "協力する",
@@ -442,7 +442,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: the act of)"
       },
       "。"
      ],
@@ -497,7 +497,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(quotation marker)"
       },
       {
        "w": "考えています",
@@ -552,7 +552,7 @@
      "options_en": [
       "Mr. Tanaka",
       "Mr. Yamamoto",
-      "Mr. Hiroyoshi Sasakawa"
+      "Mr. Hiroyoshi Sasagawa"
      ],
      "answer": 2
     }
@@ -576,7 +576,7 @@
      {
       "w": "で",
       "l": "で",
-      "g": "(place/means marker)"
+      "g": "(at: the conference)"
      },
      {
       "w": "気候変動",
@@ -656,7 +656,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in)"
       },
       {
        "w": "開かれている",
@@ -695,14 +695,14 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(at: the conference)"
       },
       "「",
       {
        "w": "日本の気候変動対策イニシアティブ2026",
        "l": "日本の気候変動対策イニシアティブ2026",
        "g": "Japan's Climate Change Initiative 2026",
-       "r": "にほんのきこうへんどうたいさくいにしあてぃぶ2026"
+       "r": "にほんのきこうへんどうたいさくいにしあてぃぶにせんにじゅうろく"
       },
       "」",
       {
@@ -730,13 +730,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -777,7 +777,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "自然環境",
@@ -849,7 +849,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: contribute to)"
       },
       {
        "w": "どのように",
@@ -887,7 +887,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(is ... and: copula te-form)"
       },
       "、",
       {
@@ -904,7 +904,7 @@
       {
        "w": "笹川博義",
        "l": "笹川博義",
-       "g": "Hiroyoshi Sasakawa(name)",
+       "g": "Hiroyoshi Sasagawa(name)",
        "r": "ささがわひろよし"
       },
       {
@@ -925,7 +925,7 @@
       },
       "。"
      ],
-     "en": "Climate change means that the Earth's temperature rises and the weather and natural environment change. This plan shows how Japan will contribute to the world's measures, and Environment Minister Hiroyoshi Sasakawa presented it."
+     "en": "Climate change means that the Earth's temperature rises and the weather and natural environment change. This plan shows how Japan will contribute to the world's measures, and Environment Minister Hiroyoshi Sasagawa presented it."
     },
     {
      "tokens": [
@@ -938,7 +938,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(location: in the plan)"
       },
       {
        "w": "は",
@@ -1005,7 +1005,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: prepare for)"
       },
       {
        "w": "備える",
@@ -1038,7 +1038,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: the act of)"
       },
       {
        "w": "です",
@@ -1067,7 +1067,7 @@
       {
        "w": "へ",
        "l": "へ",
-       "g": "(direction marker)"
+       "g": "(toward: part of 〜への)"
       },
       {
        "w": "の",
@@ -1083,7 +1083,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "経済",
@@ -1105,7 +1105,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: useful for)"
       },
       {
        "w": "役立つ",
@@ -1146,7 +1146,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(with: together with)"
       },
       {
        "w": "協力して",
@@ -1174,7 +1174,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(nominalizer: the act of)"
       },
       {
        "w": "です",
@@ -1268,7 +1268,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: contribute to)"
       },
       {
        "w": "貢献したい",
@@ -1279,7 +1279,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(quotation marker)"
       },
       {
        "w": "している",
@@ -1446,7 +1446,7 @@
      {
       "w": "で",
       "l": "で",
-      "g": "(place/means marker)"
+      "g": "(at: the conference)"
      },
      {
       "w": "気候変動",
@@ -1514,7 +1514,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(location: in)"
       },
       {
        "w": "開かれている",
@@ -1550,14 +1550,14 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(at: the conference)"
       },
       "「",
       {
        "w": "日本の気候変動対策イニシアティブ2026",
        "l": "日本の気候変動対策イニシアティブ2026",
        "g": "Japan's Climate Change Initiative 2026",
-       "r": "にほんのきこうへんどうたいさくいにしあてぃぶ2026"
+       "r": "にほんのきこうへんどうたいさくいにしあてぃぶにせんにじゅうろく"
       },
       "」",
       {
@@ -1575,7 +1575,7 @@
       {
        "w": "笹川博義",
        "l": "笹川博義",
-       "g": "Hiroyoshi Sasakawa(name)",
+       "g": "Hiroyoshi Sasagawa(name)",
        "r": "ささがわひろよし"
       },
       {
@@ -1620,7 +1620,7 @@
       },
       "。"
      ],
-     "en": "On the 17th, the Ministry of the Environment released \"Japan's Climate Change Initiative 2026\" at COP31, the 31st Conference of the Parties to the UN Framework Convention on Climate Change in Türkiye. Environment Minister Hiroyoshi Sasakawa presented it as Japan's contribution."
+     "en": "On the 17th, the Ministry of the Environment released \"Japan's Climate Change Initiative 2026\" at COP31, the 31st Conference of the Parties to the UN Framework Convention on Climate Change in Türkiye. Environment Minister Hiroyoshi Sasagawa presented it as Japan's contribution."
     },
     {
      "tokens": [
@@ -1631,13 +1631,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -1683,7 +1683,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(per: once a year)"
       },
       {
        "w": "一度",
@@ -1757,7 +1757,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: prepare for)"
       },
       {
        "w": "備える",
@@ -1792,7 +1792,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "経済",
@@ -1814,7 +1814,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: contribute to)"
       },
       {
        "w": "貢献する",
@@ -1841,7 +1841,7 @@
       {
        "w": "で",
        "l": "で",
-       "g": "(place/means marker)"
+       "g": "(means: through)"
       },
       {
        "w": "課題",
@@ -1884,13 +1884,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -1913,7 +1913,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "異常気象",
@@ -1984,7 +1984,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(のこと = refers to)"
       },
       {
        "w": "だ",
@@ -2001,7 +2001,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "経済",
@@ -2063,7 +2063,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(and: links nouns)"
       },
       {
        "w": "経済成長",
@@ -2085,7 +2085,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(adverbial: at the same time)"
       },
       {
        "w": "進めようとする",
@@ -2197,7 +2197,7 @@
       {
        "w": "に",
        "l": "に",
-       "g": "(direction/time marker)"
+       "g": "(target: contribute to)"
       },
       {
        "w": "貢献する",
@@ -2208,7 +2208,7 @@
       {
        "w": "と",
        "l": "と",
-       "g": "(and / with)"
+       "g": "(quotation marker)"
       },
       {
        "w": "している",
@@ -2223,13 +2223,13 @@
       },
       {
        "w": "と",
-       "l": "と",
-       "g": "(and / with)"
+       "l": "とは",
+       "g": "(とは = is defined as / means)"
       },
       {
        "w": "は",
-       "l": "は",
-       "g": "(topic marker)"
+       "l": "とは",
+       "g": "(part of とは)"
       },
       "、",
       {
@@ -2268,7 +2268,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "仕組み",
@@ -2284,7 +2284,7 @@
       {
        "w": "こと",
        "l": "こと",
-       "g": "(thing)"
+       "g": "(のこと = refers to)"
       },
       {
        "w": "だ",
@@ -2312,7 +2312,7 @@
       {
        "w": "や",
        "l": "や",
-       "g": "(and, among others)"
+       "g": "(and: example list)"
       },
       {
        "w": "企業",
@@ -2421,7 +2421,7 @@
      ],
      "options_en": [
       "the prime minister",
-      "Environment Minister Hiroyoshi Sasakawa",
+      "Environment Minister Hiroyoshi Sasagawa",
       "the foreign minister"
      ],
      "answer": 1
