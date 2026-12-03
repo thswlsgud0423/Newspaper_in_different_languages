@@ -119,6 +119,8 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 24px 40px; min-height: 60vh
 .headline { font-size: clamp(30px, 4.6vw, 42px); line-height: 1.18; margin: 0 0 8px; font-weight: 700; }
 .story .en { display: none; }
 .story.show-en .en { display: block; }
+.q.answered .en { display: block; } /* quiz translations appear once a question is answered */
+.q.answered .opt .en { display: block; }
 .en-head { font-style: italic; font-size: 19px; color: var(--ink-2); margin: 0 0 6px; }
 .toolbar {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px;
@@ -332,3 +334,9 @@ mark { background: var(--hl); color: inherit; padding: 0 1px; }
   font: 500 11px var(--sans); letter-spacing: .04em; text-transform: none; color: var(--ink-3); text-decoration: underline;
 }
 .linkbtn:hover { color: var(--ink); }
+
+.sel { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
+.sel select { font: inherit; padding: 3px 6px; border: 1px solid var(--rule); background: #fff; color: var(--ink); border-radius: 0; }
+#pop .pspeak { font-size: 16px; line-height: 1; padding: 3px 6px; margin-left: 6px; vertical-align: middle; border: 1px solid var(--rule); background: #fff; cursor: pointer; }
+#pop .pspeak:hover { background: var(--hl); }
+@media (hover: none) { .w:hover { background: none; } .w.active { background: var(--hl); } }

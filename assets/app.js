@@ -151,7 +151,9 @@ async function renderArticle(id, lv) {
     <div class="toolbar">
       <label class="toggle"><input type="checkbox" id="tg-en"${p.english ? ' checked' : ''}><span>English translation</span></label>
       ${a.lang === 'ja' ? `<label class="toggle"><input type="checkbox" id="tg-furi"${p.furigana ? ' checked' : ''}><span>Furigana</span></label>` : ''}
-      <span class="hint">Click any word · <b>★</b> saves it for flashcards</span>
+      <label class="sel">Word popup <select id="sel-trig"><option value="hover">on hover (tap on phones)</option><option value="click">on click / tap</option></select></label>
+      <label class="sel">Shows <select id="sel-pos"><option value="above">above the word</option><option value="below">below the word</option></select></label>
+      <span class="hint">Point at a word · <b>🔊</b> hears it · <b>★</b> saves it</span>
     </div>
     <div class="body">
       ${L.paragraphs.map((para, i) => `<div class="para"><p class="tx" lang="${a.lang}">${tokensHTML(para.tokens, 'p' + i, a.lang)}</p><p class="en">${esc(para.en)}</p></div>`).join('')}
@@ -165,6 +167,10 @@ async function renderArticle(id, lv) {
 
   const story = $('.story');
   $('#tg-en').onchange = e => { S.setPref('english', e.target.checked); story.classList.toggle('show-en', e.target.checked); };
+  $('#sel-trig').value = p.popTrigger || 'hover';
+  $('#sel-pos').value = p.popPos || 'above';
+  $('#sel-trig').onchange = e => { S.setPref('popTrigger', e.target.value); closePopup(); };
+  $('#sel-pos').onchange = e => { S.setPref('popPos', e.target.value); closePopup(); };
   const furi = $('#tg-furi');
   if (furi) furi.onchange = e => { S.setPref('furigana', e.target.checked); story.classList.toggle('furi', e.target.checked); };
   wireQuiz(story.querySelector('.quiz'), L.quiz, a.id, lv);
@@ -233,13 +239,16 @@ function openPopup(el) {
   el.classList.add('active');
   const lang = cur.a.lang;
   const saved = S.isSaved(lang, t.l);
+  const canSpeak = 'speechSynthesis' in window;
   pop.innerHTML = `
-    <div class="pw" lang="${lang}">${esc(t.w)}</div>
+    <div class="pw" lang="${lang}">${esc(t.w)}${canSpeak ? ' <button class="pspeak" title="Hear the pronunciation" aria-label="Hear the pronunciation">🔊</button>' : ''}</div>
     ${t.r ? `<div class="pr" lang="ja">${esc(t.r)}</div>` : ''}
     ${t.l !== t.w ? `<div class="pl">dictionary form <b lang="${lang}">${esc(t.l)}</b></div>` : ''}
     <div class="pg">${esc(t.g)}</div>
     ${t.n ? `<div class="pn">${esc(t.n)}</div>` : ''}
     <button class="psave${saved ? ' on' : ''}">${saved ? '★ Saved' : '☆ Save for flashcards'}</button>`;
+  const sp = pop.querySelector('.pspeak');
+  if (sp) sp.onclick = e => { e.stopPropagation(); speak(t.r || t.w, lang); };
   pop.querySelector('.psave').onclick = (e) => {
     e.stopPropagation();
     if (S.isSaved(lang, t.l)) S.removeWord(S.keyOf(lang, t.l));
@@ -253,14 +262,29 @@ function openPopup(el) {
   };
   pop.hidden = false;
   const r = el.getBoundingClientRect();
-  const pw = pop.offsetWidth, ph = pop.offsetHeight;
+  const pw = pop.offsetWidth, ph = pop.offsetHeight, gap = 4;
   let x = r.left + r.width / 2 - pw / 2 + scrollX;
   x = Math.max(scrollX + 8, Math.min(x, scrollX + document.documentElement.clientWidth - pw - 8));
-  let y = r.bottom + scrollY + 8;
-  if (r.bottom + ph + 16 > innerHeight && r.top > ph + 16) y = r.top + scrollY - ph - 8;
+  const fitsAbove = r.top > ph + gap + 8, fitsBelow = innerHeight - r.bottom > ph + gap + 8;
+  const above = (S.prefs.popPos || 'above') === 'above' ? (fitsAbove || !fitsBelow) : !(fitsBelow || !fitsAbove);
+  const y = above ? r.top + scrollY - ph - gap : r.bottom + scrollY + gap;
   pop.style.left = x + 'px';
-  pop.style.top = y + 'px';
+  pop.style.top = Math.max(scrollY + 4, y) + 'px';
 }
+// Pronunciation through the browser's speech synthesis (works offline on most phones and desktops).
+const TTS = { de: 'de-DE', ja: 'ja-JP', ko: 'ko-KR' };
+function speak(text, lang) {
+  const ss = window.speechSynthesis;
+  if (!ss) return;
+  ss.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = TTS[lang] || lang;
+  const v = ss.getVoices().find(v => v.lang.replace('_', '-') === u.lang) || ss.getVoices().find(v => v.lang.startsWith(lang));
+  if (v) u.voice = v;
+  u.rate = 0.85;
+  ss.speak(u);
+}
+if ('speechSynthesis' in window) speechSynthesis.getVoices();
 function closePopup() {
   pinned = false;
   pop.hidden = true;
@@ -268,7 +292,19 @@ function closePopup() {
   popFor = null;
 }
 
-// Words open only on click/tap (hovering covered the text while reading). Click again, click elsewhere or Esc closes.
+// Trigger is a setting: "hover" (mouse points at a word; a click pins it) or "click". Touch screens have no hover,
+// so a tap always opens the word; tap it again or tap elsewhere to close.
+const hoverMode = () => (S.prefs.popTrigger || 'hover') === 'hover';
+document.addEventListener('pointerover', e => {
+  if (e.pointerType !== 'mouse' || !hoverMode() || pinned) return;
+  const el = e.target.closest?.('.w');
+  if (el && view.contains(el)) openPopup(el);
+  else if (e.target.closest?.('#pop')) clearTimeout(hideT);
+});
+document.addEventListener('pointerout', e => {
+  if (e.pointerType !== 'mouse' || !hoverMode() || pinned) return;
+  if (e.target.closest?.('.w, #pop') && !e.relatedTarget?.closest?.('.w, #pop')) hideT = setTimeout(closePopup, 250);
+});
 document.addEventListener('click', e => {
   const el = e.target.closest('.w');
   if (el && view.contains(el)) {
@@ -300,7 +336,7 @@ function wireQuiz(sec, quiz, id, level) {
     const q = quiz[+qEl.dataset.q];
     qEl.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
       if (qEl.classList.contains('answered')) return;
-      qEl.classList.add('answered');
+      qEl.classList.add('answered'); // reveals the English translation of the question and every option
       const ok = +btn.dataset.o === q.answer;
       btn.classList.add(ok ? 'right' : 'wrong');
       qEl.querySelector(`.opt[data-o="${q.answer}"]`).classList.add('right');
@@ -326,7 +362,7 @@ function wireQuiz(sec, quiz, id, level) {
 function renderWords() {
   const words = S.allWords().filter(w => w.lang === PAGE_LANG);
   if (!words.length) {
-    view.innerHTML = `<section class="page"><h1 class="page-title">Saved words</h1><p class="empty">No saved words yet. Open a story, hover over a word and press <b>☆ Save</b>.</p></section>`;
+    view.innerHTML = `<section class="page"><h1 class="page-title">Saved words</h1><p class="empty">No saved words yet. Open a story, point at a word and press <b>☆ Save</b>.</p></section>`;
     return;
   }
   const groups = Object.keys(LANGS).filter(l => words.some(w => w.lang === l));
@@ -373,7 +409,7 @@ function renderCards() {
     <div id="deck"></div>
   </section>`;
   view.querySelectorAll('[data-pref]').forEach(b => b.onclick = () => { S.setPref(b.dataset.pref, b.dataset.val); renderCards(); });
-  if (!words.length) { $('#deck').innerHTML = `<p class="empty">You haven't saved any words yet. Open a story, hover over a word and press <b>☆ Save</b>.</p>`; return; }
+  if (!words.length) { $('#deck').innerHTML = `<p class="empty">You haven't saved any words yet. Open a story, point at a word and press <b>☆ Save</b>.</p>`; return; }
   session = { queue: due.map(w => w.key), done: 0, practice: false };
   nextCard();
 }

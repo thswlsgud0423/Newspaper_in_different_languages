@@ -9,7 +9,7 @@ function load(key, fallback) {
 }
 
 export const prefs = load(PREFS_KEY, {
-  lang: 'all', level: 'A2', topic: 'all', english: false, furigana: true, cardLang: 'all', cardMode: 'flip',
+  lang: 'all', level: 'A2', topic: 'all', english: false, furigana: true, cardLang: 'all', cardMode: 'flip', popTrigger: 'hover', popPos: 'above',
 });
 export function setPref(k, v) { prefs[k] = v; localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); }
 
