@@ -56,3 +56,19 @@ export function humanTime(ms) {
   const days = Math.round(d / DAY);
   return days < 31 ? `${days} d` : `${Math.round(days / 30)} mo`;
 }
+
+// ---- reading history: { [articleId]: { [level]: { at: ms, quiz: "3/4" | undefined } } }
+const READ_KEY = 'gg.read.v1';
+let readLog = load(READ_KEY, {});
+const persistRead = () => localStorage.setItem(READ_KEY, JSON.stringify(readLog));
+export const readInfo = (id) => readLog[id] || null; // null = unread
+export function markRead(id, level) {
+  readLog[id] ??= {};
+  if (!readLog[id][level]) { readLog[id][level] = { at: Date.now() }; persistRead(); }
+}
+export function setQuiz(id, level, right, total) {
+  readLog[id] ??= {};
+  readLog[id][level] = { ...(readLog[id][level] || { at: Date.now() }), quiz: `${right}/${total}` };
+  persistRead();
+}
+export function markUnread(id) { delete readLog[id]; persistRead(); }

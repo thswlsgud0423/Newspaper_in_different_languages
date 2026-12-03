@@ -9,7 +9,7 @@ const LANG_EN = Object.fromEntries(Object.entries(LANG_INFO).map(([k, v]) => [k,
 // Each language has its own page (/de/, /ja/, ...): data-lang tells us which; the root page is the language chooser.
 const ROOT = document.documentElement.dataset.root || '';
 const PAGE_LANG = document.documentElement.dataset.lang || '';
-const levelKey = 'level_' + PAGE_LANG, topicKey = 'topic_' + PAGE_LANG; // remembered per language
+const levelKey = 'level_' + PAGE_LANG, topicKey = 'topic_' + PAGE_LANG, showKey = 'show_' + PAGE_LANG; // remembered per language
 if (PAGE_LANG && !S.prefs[levelKey]) S.setPref(levelKey, S.prefs.level || 'A2');
 if (PAGE_LANG && !S.prefs[topicKey]) S.setPref(topicKey, 'all');
 const myLevel = () => S.prefs[levelKey] || 'A2';
@@ -72,10 +72,11 @@ async function renderChooser() {
     <div class="lang-grid">${Object.entries(LANG_INFO).map(([k, L]) => {
       const list = idx.filter(a => a.lang === k);
       const due = S.dueWords(k).length;
+      const read = list.filter(a => S.readInfo(a.id)).length;
       return `<a class="lang-card" href="${k}/">
         <span class="lc-name" lang="${k}">${esc(L.name)}</span>
         <span class="lc-en">${esc(L.en)}</span>
-        <span class="lc-count">${list.length} stories · A2 · B1 · B2${due ? ` · <b>${due} cards due</b>` : ''}</span>
+        <span class="lc-count">${list.length} stories${read ? ` · ${read} read` : ' · A2 · B1 · B2'}${due ? ` · <b>${due} cards due</b>` : ''}</span>
         <ul class="lc-heads" lang="${k}">${list.slice(0, 3).map(a => `<li>${esc(a.titles.A2)}</li>`).join('')}</ul>
         <span class="lc-go">Read in ${esc(L.en)} →</span>
       </a>`;
@@ -91,28 +92,39 @@ async function renderHome() {
   const inLang = idx.filter(a => a.lang === PAGE_LANG);
   const topics = Object.keys(TOPICS).filter(t => inLang.some(a => a.topic === t));
   if (p[topicKey] !== 'all' && !topics.includes(p[topicKey])) S.setPref(topicKey, 'all');
-  const list = inLang.filter(a => p[topicKey] === 'all' || a.topic === p[topicKey]);
+  const inTopic = inLang.filter(a => p[topicKey] === 'all' || a.topic === p[topicKey]);
+  const show = p[showKey] || 'all';
+  const list = inTopic.filter(a => show === 'all' || (show === 'read') === !!S.readInfo(a.id));
+  const nRead = inTopic.filter(a => S.readInfo(a.id)).length;
   const chip = (k, v, label, count) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${esc(label)}${count != null ? `<small>${count}</small>` : ''}</button>`;
 
   view.innerHTML = `
     <section class="filters">
       <div class="frow"><span class="flabel">Level</span>${LEVELS.map(l => chip(levelKey, l, l)).join('')}<span class="fhint">${{ A2: 'elementary', B1: 'intermediate', B2: 'upper intermediate' }[myLevel()]}</span></div>
       <div class="frow"><span class="flabel">Topic</span>${chip(topicKey, 'all', 'All', inLang.length)}${topics.map(t => chip(topicKey, t, TOPICS[t], inLang.filter(a => a.topic === t).length)).join('')}</div>
+      <div class="frow"><span class="flabel">Show</span>${chip(showKey, 'all', 'All')}${chip(showKey, 'unread', 'Unread', inTopic.length - nRead)}${chip(showKey, 'read', '✓ Read', nRead)}</div>
     </section>
-    ${list.length ? `<section class="front">${list.map((a, i) => card(a, i)).join('')}</section>` : '<p class="empty">No stories match these filters.</p>'}`;
+    ${list.length ? `<section class="front">${list.map((a, i) => card(a, i)).join('')}</section>`
+      : `<p class="empty">${show === 'unread' && inTopic.length ? 'You have read every story here. 🎉' : show === 'read' ? 'No stories read yet.' : 'No stories match these filters.'}</p>`}`;
 
   view.querySelectorAll('[data-pref]').forEach(btn => btn.onclick = () => { S.setPref(btn.dataset.pref, btn.dataset.val); renderHome(); });
 }
 
 function card(a, i) {
   const lv = myLevel();
-  return `<article class="card${i === 0 ? ' lead' : ''}">
-    <div class="kicker">${TOPICS[a.topic]}</div>
+  const rd = S.readInfo(a.id);
+  return `<article class="card${i === 0 ? ' lead' : ''}${rd ? ' read' : ''}">
+    <div class="kicker">${TOPICS[a.topic]}${rd ? ` <span class="read-tag">${readText(rd)}</span>` : ''}</div>
     <h2 lang="${a.lang}"><a href="#/a/${a.id}/${lv}">${esc(a.titles[lv])}</a></h2>
     <p class="en-sub">${esc(a.title_en)}</p>
     <p class="teaser" lang="${a.lang}">${esc(a.teaser)}</p>
     <div class="meta">${fmtDate(a.date)} · ${a.size[lv]} ${a.lang === 'ja' ? 'characters' : 'words'} · ${lv}</div>
   </article>`;
+}
+
+// "✓ Read · A2, B1 (quiz 3/4)": levels read, with the latest quiz score per level
+function readText(rd) {
+  return '✓ Read · ' + LEVELS.filter(l => rd[l]).map(l => l + (rd[l].quiz ? ` (quiz ${rd[l].quiz})` : '')).join(', ');
 }
 
 // ---------------------------------------------------------------- article
@@ -132,7 +144,7 @@ async function renderArticle(id, lv) {
   view.innerHTML = `
   <article class="story${p.english ? ' show-en' : ''}${p.furigana ? ' furi' : ''}">
     <a class="back" href="#/">← All stories</a>
-    <div class="kicker">${TOPICS[a.topic]} <span class="dot">·</span> <span lang="${a.lang}">${LANGS[a.lang]}</span> <span class="dot">·</span> ${fmtDate(a.date)}</div>
+    <div class="kicker">${TOPICS[a.topic]} <span class="dot">·</span> <span lang="${a.lang}">${LANGS[a.lang]}</span> <span class="dot">·</span> ${fmtDate(a.date)}<span class="read-state"></span></div>
     <nav class="levels" aria-label="Level">${LEVELS.map(l => `<a class="${l === lv ? 'on' : ''}" href="#/a/${a.id}/${l}">${l}</a>`).join('')}</nav>
     <h1 class="headline" lang="${a.lang}">${tokensHTML(L.title.tokens, 't', a.lang)}</h1>
     <p class="en en-head">${esc(L.title.en)}</p>
@@ -155,7 +167,23 @@ async function renderArticle(id, lv) {
   $('#tg-en').onchange = e => { S.setPref('english', e.target.checked); story.classList.toggle('show-en', e.target.checked); };
   const furi = $('#tg-furi');
   if (furi) furi.onchange = e => { S.setPref('furigana', e.target.checked); story.classList.toggle('furi', e.target.checked); };
-  wireQuiz(story.querySelector('.quiz'), L.quiz);
+  wireQuiz(story.querySelector('.quiz'), L.quiz, a.id, lv);
+
+  // Reading to the end of the text (the sources line) marks this level as read.
+  showReadState(a.id);
+  const io = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting) && cur?.a === a) { S.markRead(a.id, lv); showReadState(a.id); io.disconnect(); }
+  });
+  io.observe(story.querySelector('.source'));
+}
+
+function showReadState(id) {
+  const el = $('.read-state');
+  if (!el) return;
+  const rd = S.readInfo(id);
+  el.innerHTML = rd ? ` <span class="dot">·</span> <span class="read-tag">${readText(rd)}</span> <button class="linkbtn" id="unread">Mark as unread</button>` : '';
+  const b = $('#unread');
+  if (b) b.onclick = () => { S.markUnread(id); showReadState(id); };
 }
 
 function rubyHTML(w, r) {
@@ -266,7 +294,7 @@ function quizHTML(quiz, lang) {
     <div class="qfoot"><p class="score"></p><button class="btn ghost retry" hidden>Try again</button></div>
   </section>`;
 }
-function wireQuiz(sec, quiz) {
+function wireQuiz(sec, quiz, id, level) {
   let right = 0, done = 0;
   sec.querySelectorAll('.q').forEach(qEl => {
     const q = quiz[+qEl.dataset.q];
@@ -280,6 +308,8 @@ function wireQuiz(sec, quiz) {
       if (done === quiz.length) {
         sec.querySelector('.score').textContent = `You got ${right} of ${quiz.length} right.` + (right === quiz.length ? ' Perfect!' : '');
         sec.querySelector('.retry').hidden = false;
+        S.setQuiz(id, level, right, quiz.length); // finishing the quiz also counts as reading
+        showReadState(id);
       }
     });
   });
