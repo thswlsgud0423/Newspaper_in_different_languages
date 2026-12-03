@@ -4,10 +4,20 @@
  "date": "2026-12-03",
  "topic": "world",
  "title_en": "Kim Jong-un heads home after first state visit to China",
- "source": {
-  "name": "The Korea Herald",
-  "url": "https://www.koreaherald.com/article/10957577"
- },
+ "sources": [
+  {
+   "name": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10957577"
+  },
+  {
+   "name": "Maeil Business (via Daum)",
+   "url": "http://v.daum.net/v/20261203101201979"
+  },
+  {
+   "name": "SBS (via Daum)",
+   "url": "http://v.daum.net/v/20261203101205990"
+  }
+ ],
  "levels": {
   "A2": {
    "title": {
@@ -867,9 +877,9 @@
       },
       " ",
       {
-       "w": "과업에",
-       "l": "과업",
-       "g": "task",
+       "w": "문제에",
+       "l": "문제",
+       "g": "issues",
        "n": "에 = on"
       },
       " ",
@@ -995,7 +1005,7 @@
       },
       "."
      ],
-     "en": "North Korean state media reported that the two leaders shared views on new important tasks, but it did not reveal specifics. These talks are their first meeting since Xi visited Pyongyang in June."
+     "en": "North Korean state media reported that the two leaders shared views on new important issues, but it did not reveal specifics. These talks are their first meeting since Xi visited Pyongyang in June."
     },
     {
      "tokens": [
@@ -1798,9 +1808,9 @@
       },
       " ",
       {
-       "w": "과업에",
-       "l": "과업",
-       "g": "task",
+       "w": "문제에",
+       "l": "문제",
+       "g": "issues",
        "n": "에 = on"
       },
       " ",
@@ -1859,7 +1869,7 @@
       },
       "."
      ],
-     "en": "In Beijing, Kim visited the Central Party School of the Communist Party and was briefed on its system and curriculum, and in Tianjin he toured a city planning exhibition hall with Politburo Standing Committee member Wang Huning. North Korea's state-run KCNA said the two leaders reached a consensus on new important tasks but did not disclose specifics."
+     "en": "In Beijing, Kim visited the Central Party School of the Communist Party and was briefed on its system and curriculum, and in Tianjin he toured a city planning exhibition hall with Politburo Standing Committee member Wang Huning. North Korea's state-run KCNA said the two leaders reached a consensus on new important issues but did not disclose specifics."
     },
     {
      "tokens": [
@@ -2104,7 +2114,7 @@
      "q_en": "How did KCNA report the talks?",
      "options": [
       "세부 합의를 모두 공개했다",
-      "새로운 과업에 의견 일치를 봤다고 했지만 구체적 내용은 없었다",
+      "새로운 문제에 의견 일치를 봤다고 했지만 구체적 내용은 없었다",
       "회담이 결렬됐다고 전했다"
      ],
      "options_en": [

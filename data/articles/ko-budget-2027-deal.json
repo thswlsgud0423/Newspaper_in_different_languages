@@ -4,10 +4,24 @@
  "date": "2026-12-02",
  "topic": "politics",
  "title_en": "Rival parties agree on 2027 budget with new Future Fund",
- "source": {
-  "name": "The Korea Times",
-  "url": "https://www.koreatimes.co.kr/southkorea/politics/20261202/rival-parties-reach-agreement-on-6238-bil-budget-for-2027"
- },
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261202/rival-parties-reach-agreement-on-6238-bil-budget-for-2027"
+  },
+  {
+   "name": "Hankook Ilbo (via Daum)",
+   "url": "http://v.daum.net/v/20261203043300895"
+  },
+  {
+   "name": "The Kyunghyang Shinmun (via Daum)",
+   "url": "http://v.daum.net/v/20261203020132592"
+  },
+  {
+   "name": "Chosun Ilbo (via Daum)",
+   "url": "http://v.daum.net/v/20261203005430234"
+  }
+ ],
  "levels": {
   "A2": {
    "title": {
@@ -234,6 +248,19 @@
       },
       ". ",
       {
+       "w": "처음",
+       "l": "처음",
+       "g": "at first"
+      },
+      " ",
+      {
+       "w": "계획은",
+       "l": "계획",
+       "g": "plan",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
        "w": "162조",
        "l": "조",
        "g": "162 trillion"
@@ -286,7 +313,7 @@
       },
       "."
      ],
-     "en": "They are also creating a new fund. Its name is the Future Fund, and it is 162.3 trillion won. It will be used for future industries and regional development."
+     "en": "They are also creating a new fund. Its name is the Future Fund, and the original plan is 162.3 trillion won. It will be used for future industries and regional development."
     },
     {
      "tokens": [
@@ -750,6 +777,20 @@
       },
       " ",
       {
+       "w": "정부가",
+       "l": "정부",
+       "g": "the government",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "계획한",
+       "l": "계획하다",
+       "g": "planned",
+       "n": "-ㄴ = modifier ending"
+      },
+      " ",
+      {
        "w": "162조",
        "l": "조",
        "g": "162 trillion"
@@ -855,7 +896,7 @@
       },
       "."
      ],
-     "en": "The biggest focus is the 162.3 trillion won Future Fund. It is being set up to foster future growth engines and support regional development."
+     "en": "The biggest focus is the Future Fund, which the government planned at 162.3 trillion won. It is being set up to foster future growth engines and support regional development."
     },
     {
      "tokens": [
@@ -1495,6 +1536,18 @@
       },
       " ",
       {
+       "w": "정부안",
+       "l": "정부안",
+       "g": "government proposal"
+      },
+      " ",
+      {
+       "w": "기준",
+       "l": "기준",
+       "g": "basis"
+      },
+      " ",
+      {
        "w": "162조",
        "l": "조",
        "g": "162 trillion"
@@ -1513,16 +1566,87 @@
       },
       " ",
       {
-       "w": "규모로",
+       "w": "규모이며",
        "l": "규모",
        "g": "scale",
-       "n": "로 = as"
+       "n": "-이며 = is, and"
+      },
+      ", ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
       },
       " ",
       {
-       "w": "조성된다",
-       "l": "조성되다",
-       "g": "to be created",
+       "w": "초과",
+       "l": "초과",
+       "g": "excess"
+      },
+      " ",
+      {
+       "w": "세수가",
+       "l": "세수",
+       "g": "tax revenue",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "더해져",
+       "l": "더해지다",
+       "g": "is added",
+       "n": "-아/어 = connective"
+      },
+      " ",
+      {
+       "w": "일부",
+       "l": "일부",
+       "g": "some"
+      },
+      " ",
+      {
+       "w": "보도에서는",
+       "l": "보도",
+       "g": "report",
+       "n": "에서는 = in (contrast)"
+      },
+      " ",
+      {
+       "w": "최종",
+       "l": "최종",
+       "g": "final"
+      },
+      " ",
+      {
+       "w": "규모를",
+       "l": "규모",
+       "g": "size",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "200조",
+       "l": "조",
+       "g": "200 trillion"
+      },
+      " ",
+      {
+       "w": "원",
+       "l": "원",
+       "g": "won"
+      },
+      " ",
+      {
+       "w": "안팎으로",
+       "l": "안팎",
+       "g": "around, or so",
+       "n": "으로 = as"
+      },
+      " ",
+      {
+       "w": "본다",
+       "l": "보다",
+       "g": "sees, regards",
        "n": "-ㄴ다 = plain present"
       },
       ". ",
@@ -1653,7 +1777,7 @@
       },
       "."
      ],
-     "en": "The Future Fund, the biggest point of contention in the talks, will be set up at 162.3 trillion won. Its purpose is to foster future growth engines and promote balanced regional development. Part of the funding will be covered by excess tax revenue collected from the semiconductor sector beyond expectations."
+     "en": "The Future Fund, the biggest point of contention in the talks, is 162.3 trillion won under the government proposal, and some reports put its final size at around 200 trillion won once this year's excess tax revenue is added. Its purpose is to foster future growth engines and promote balanced regional development. Part of the funding will be covered by excess tax revenue collected from the semiconductor sector beyond expectations."
     },
     {
      "tokens": [
