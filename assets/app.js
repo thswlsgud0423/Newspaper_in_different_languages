@@ -96,7 +96,7 @@ async function renderHome() {
   const show = p[showKey] || 'all';
   const list = inTopic.filter(a => show === 'all' || (show === 'read') === !!S.readInfo(a.id));
   const nRead = inTopic.filter(a => S.readInfo(a.id)).length;
-  const chip = (k, v, label, count) => `<button class="chip${p[k] === v ? ' on' : ''}" data-pref="${k}" data-val="${v}">${esc(label)}${count != null ? `<small>${count}</small>` : ''}</button>`;
+  const chip = (k, v, label, count) => `<button class="chip${p[k] === v || (typeof v === 'boolean' && !!p[k] === v) ? ' on' : ''}" data-pref="${k}" data-val="${v}">${esc(label)}${count != null ? `<small>${count}</small>` : ''}</button>`;
 
   view.innerHTML = `
     <section class="filters">
@@ -104,10 +104,16 @@ async function renderHome() {
       <div class="frow"><span class="flabel">Topic</span>${chip(topicKey, 'all', 'All', inLang.length)}${topics.map(t => chip(topicKey, t, TOPICS[t], inLang.filter(a => a.topic === t).length)).join('')}</div>
       <div class="frow"><span class="flabel">Show</span>${chip(showKey, 'all', 'All')}${chip(showKey, 'unread', 'Unread', inTopic.length - nRead)}${chip(showKey, 'read', '✓ Read', nRead)}</div>
     </section>
+    <details class="settings"><summary>⚙ Settings</summary>
+      <div class="frow"><span class="flabel">Word popup</span>${chip('popTrigger', 'hover', 'On hover')}${chip('popTrigger', 'click', 'On click')}<span class="fhint">phones always use tap</span></div>
+      <div class="frow"><span class="flabel">Popup position</span>${chip('popPos', 'above', 'Above the word')}${chip('popPos', 'below', 'Below the word')}</div>
+      <div class="frow"><span class="flabel">Translation</span>${chip('english', true, 'Show English under text')}${chip('english', false, 'Hide')}</div>
+      ${PAGE_LANG === 'ja' ? `<div class="frow"><span class="flabel">Furigana</span>${chip('furigana', true, 'Show')}${chip('furigana', false, 'Hide')}</div>` : ''}
+    </details>
     ${list.length ? `<section class="front">${list.map((a, i) => card(a, i)).join('')}</section>`
       : `<p class="empty">${show === 'unread' && inTopic.length ? 'You have read every story here. 🎉' : show === 'read' ? 'No stories read yet.' : 'No stories match these filters.'}</p>`}`;
 
-  view.querySelectorAll('[data-pref]').forEach(btn => btn.onclick = () => { S.setPref(btn.dataset.pref, btn.dataset.val); renderHome(); });
+  view.querySelectorAll('[data-pref]').forEach(btn => btn.onclick = () => { const v = btn.dataset.val; S.setPref(btn.dataset.pref, v === 'true' ? true : v === 'false' ? false : v); const open = view.querySelector('.settings')?.open; renderHome(); if (open) view.querySelector('.settings').open = true; });
 }
 
 function card(a, i) {
@@ -151,9 +157,7 @@ async function renderArticle(id, lv) {
     <div class="toolbar">
       <label class="toggle"><input type="checkbox" id="tg-en"${p.english ? ' checked' : ''}><span>English translation</span></label>
       ${a.lang === 'ja' ? `<label class="toggle"><input type="checkbox" id="tg-furi"${p.furigana ? ' checked' : ''}><span>Furigana</span></label>` : ''}
-      <label class="sel">Word popup <select id="sel-trig"><option value="hover">on hover (tap on phones)</option><option value="click">on click / tap</option></select></label>
-      <label class="sel">Shows <select id="sel-pos"><option value="above">above the word</option><option value="below">below the word</option></select></label>
-      <span class="hint">Point at a word · <b>🔊</b> hears it · <b>★</b> saves it</span>
+      <span class="hint">Word popups: <b>🔊</b> hears it · <b>★</b> saves it · change in ⚙ Settings on the front page</span>
     </div>
     <div class="body">
       ${L.paragraphs.map((para, i) => `<div class="para"><p class="tx" lang="${a.lang}">${tokensHTML(para.tokens, 'p' + i, a.lang)}</p><p class="en">${esc(para.en)}</p></div>`).join('')}
@@ -167,10 +171,6 @@ async function renderArticle(id, lv) {
 
   const story = $('.story');
   $('#tg-en').onchange = e => { S.setPref('english', e.target.checked); story.classList.toggle('show-en', e.target.checked); };
-  $('#sel-trig').value = p.popTrigger || 'hover';
-  $('#sel-pos').value = p.popPos || 'above';
-  $('#sel-trig').onchange = e => { S.setPref('popTrigger', e.target.value); closePopup(); };
-  $('#sel-pos').onchange = e => { S.setPref('popPos', e.target.value); closePopup(); };
   const furi = $('#tg-furi');
   if (furi) furi.onchange = e => { S.setPref('furigana', e.target.checked); story.classList.toggle('furi', e.target.checked); };
   wireQuiz(story.querySelector('.quiz'), L.quiz, a.id, lv);

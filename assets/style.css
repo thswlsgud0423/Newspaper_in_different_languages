@@ -340,3 +340,7 @@ mark { background: var(--hl); color: inherit; padding: 0 1px; }
 #pop .pspeak { font-size: 16px; line-height: 1; padding: 3px 6px; margin-left: 6px; vertical-align: middle; border: 1px solid var(--rule); background: #fff; cursor: pointer; }
 #pop .pspeak:hover { background: var(--hl); }
 @media (hover: none) { .w:hover { background: none; } .w.active { background: var(--hl); } }
+
+.settings { margin: 0 0 18px; border-bottom: 1px solid var(--rule); font: 13px var(--sans); color: var(--ink-2); }
+.settings summary { cursor: pointer; padding: 6px 0; font-weight: 600; color: var(--ink); }
+.settings .frow { margin: 8px 0; }
