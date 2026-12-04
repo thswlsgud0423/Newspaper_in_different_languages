@@ -1,0 +1,3248 @@
+{
+  "id": "de-google-belgium-data-center",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "Belgium's Wallonia halts construction of Google data center",
+  "sources": [
+    {
+      "name": "ZDFheute (AFP)",
+      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/google-belgien-rechenzentrum-bau-stopp-100.html"
+    },
+    {
+      "name": "Euronews (German edition)",
+      "url": "https://de.euronews.com/2026/12/01/wasser-alarm-google-stoppt-bau-von-ki-rechenzentrum-in-belgien"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Belgien",
+            "l": "Belgien",
+            "g": "Belgium"
+          },
+          " ",
+          {
+            "w": "stoppt",
+            "l": "stoppen",
+            "g": "stops"
+          },
+          " ",
+          {
+            "w": "Google-Rechenzentrum",
+            "l": "das Google-Rechenzentrum",
+            "g": "Google data center"
+          }
+        ],
+        "en": "Belgium stops Google data center"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "baut",
+              "l": "bauen",
+              "g": "is building"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Belgien",
+              "l": "Belgien",
+              "g": "Belgium"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "großes",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Rechenzentrum",
+              "l": "das Rechenzentrum",
+              "g": "data center"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "stand"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ".",
+            " ",
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "Wallonien",
+              "l": "Wallonien",
+              "g": "Wallonia"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "gestoppt",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            "."
+          ],
+          "en": "Google is building a large data center in Belgium. Many computers for the internet and for AI stand there. Now the region of Wallonia has stopped the construction."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            ":",
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "gültige",
+              "l": "gültig",
+              "g": "valid"
+            },
+            " ",
+            {
+              "w": "Baugenehmigung",
+              "l": "die Baugenehmigung",
+              "g": "building permit"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sprechen",
+              "l": "sprechen",
+              "g": "speak"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schweren",
+              "l": "schwer",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Straftat",
+              "l": "die Straftat",
+              "g": "crime"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebäude",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Hektar",
+              "l": "das Hektar",
+              "g": "hectares"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            "."
+          ],
+          "en": "The reason: Google has no valid building permit. The authorities speak of a serious crime. The building covers three hectares."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umweltgruppe",
+              "l": "die Umweltgruppe",
+              "g": "environmental group"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "informiert",
+              "l": "informieren",
+              "g": "informed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drohne",
+              "l": "die Drohne",
+              "g": "drone"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "taken"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "weitergehen",
+              "g": "continued"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weitergehen",
+              "g": "(part of weitergehen)"
+            },
+            "."
+          ],
+          "en": "The environmental group Greenpeace informed the authorities. It took photos with a drone. The photos show that the work continued."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "wollte",
+              "l": "wollen",
+              "g": "wanted to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anlage",
+              "l": "die Anlage",
+              "g": "facility"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fluss",
+              "l": "der Fluss",
+              "g": "river"
+            },
+            " ",
+            {
+              "w": "kühlen",
+              "l": "kühlen",
+              "g": "cool"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Problem",
+              "l": "das Problem",
+              "g": "problem"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "scarce"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            ".",
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "permitted"
+            },
+            "."
+          ],
+          "en": "Google wanted to cool the facility with water from a river. That is a problem because water can become scarce. Google says: part of the work is permitted."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo baut Google das Rechenzentrum?",
+          "q_en": "Where is Google building the data center?",
+          "options": [
+            "In Belgien",
+            "In Finnland",
+            "In Deutschland"
+          ],
+          "options_en": [
+            "In Belgium",
+            "In Finland",
+            "In Germany"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum wurde der Bau gestoppt?",
+          "q_en": "Why was the construction stopped?",
+          "options": [
+            "Es gab zu wenig Strom.",
+            "Es gibt keine gültige Baugenehmigung.",
+            "Die Arbeiter streikten."
+          ],
+          "options_en": [
+            "There was too little electricity.",
+            "There is no valid building permit.",
+            "The workers went on strike."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hat die Behörden informiert?",
+          "q_en": "Who informed the authorities?",
+          "options": [
+            "Die Zeitung",
+            "Google",
+            "Greenpeace"
+          ],
+          "options_en": [
+            "The newspaper",
+            "Google",
+            "Greenpeace"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Wallonien",
+            "l": "Wallonien",
+            "g": "Wallonia"
+          },
+          " ",
+          {
+            "w": "stoppt",
+            "l": "stoppen",
+            "g": "stops"
+          },
+          " ",
+          {
+            "w": "Bau",
+            "l": "der Bau",
+            "g": "construction"
+          },
+          " ",
+          {
+            "w": "eines",
+            "l": "ein",
+            "g": "of a"
+          },
+          " ",
+          {
+            "w": "Google-Rechenzentrums",
+            "l": "das Google-Rechenzentrum",
+            "g": "Google data center"
+          }
+        ],
+        "en": "Wallonia stops construction of a Google data center"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "belgische",
+              "l": "belgisch",
+              "g": "Belgian"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "Wallonien",
+              "l": "Wallonien",
+              "g": "Wallonia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "angewiesen",
+              "l": "anweisen",
+              "g": "ordered"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrums",
+              "l": "das Rechenzentrum",
+              "g": "data center"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Farciennes",
+              "l": "Farciennes",
+              "g": "Farciennes"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "near"
+            },
+            " ",
+            {
+              "w": "Charleroi",
+              "l": "Charleroi",
+              "g": "Charleroi"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "stoppen",
+              "l": "stoppen",
+              "g": "stop"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anlage",
+              "l": "die Anlage",
+              "g": "facility"
+            },
+            " ",
+            {
+              "w": "entsteht",
+              "l": "entstehen",
+              "g": "is being built"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Industriegebiet",
+              "l": "das Industriegebiet",
+              "g": "industrial park"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "früheren",
+              "l": "früher",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Bergbaugelände",
+              "l": "das Bergbaugelände",
+              "g": "mining site"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fehlt",
+              "l": "fehlen",
+              "g": "is missing"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "gültige",
+              "l": "gültig",
+              "g": "valid"
+            },
+            " ",
+            {
+              "w": "Baugenehmigung",
+              "l": "die Baugenehmigung",
+              "g": "building permit"
+            },
+            "."
+          ],
+          "en": "The Belgian region of Wallonia has ordered Google to stop building a data center in Farciennes near Charleroi. The facility is being built in an industrial park on a former mining site. According to the authorities, a valid building permit is missing."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "spokesperson"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schweren",
+              "l": "schwer",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Straftat",
+              "l": "die Straftat",
+              "g": "crime"
+            },
+            ",",
+            " ",
+            {
+              "w": "nämlich",
+              "l": "nämlich",
+              "g": "namely"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "illegalen",
+              "l": "illegal",
+              "g": "illegal"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Gebäudes",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Hektar",
+              "l": "das Hektar",
+              "g": "hectares"
+            },
+            " ",
+            {
+              "w": "Größe",
+              "l": "die Größe",
+              "g": "size"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aufmerksam",
+              "l": "aufmerksam machen",
+              "g": "(aufmerksam machen = draw attention)"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "aufmerksam machen",
+              "g": "(part of aufmerksam machen)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Organisation",
+              "l": "die Organisation",
+              "g": "organisation"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Eilverfahren",
+              "l": "das Eilverfahren",
+              "g": "summary proceedings"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "nachdem",
+              "l": "nachdem",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Drohnenaufnahmen",
+              "l": "die Drohnenaufnahme",
+              "g": "drone footage",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "shown"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "considerably"
+            },
+            " ",
+            {
+              "w": "vorangekommen",
+              "l": "vorankommen",
+              "g": "advanced"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            "."
+          ],
+          "en": "A spokesperson for the region spoke of a serious crime, namely the illegal construction of a building covering three hectares. Greenpeace had drawn the authorities' attention to it. The organisation had announced an urgent legal procedure after drone footage showed that construction had advanced significantly in November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "zuerst",
+              "l": "zuerst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Genehmigung",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrum",
+              "l": "das Rechenzentrum",
+              "g": "data center"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Luftkühlung",
+              "l": "die Luftkühlung",
+              "g": "air cooling"
+            },
+            ".",
+            " ",
+            {
+              "w": "Später",
+              "l": "später",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "wollte",
+              "l": "wollen",
+              "g": "wanted to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fluss",
+              "l": "der Fluss",
+              "g": "river"
+            },
+            " ",
+            {
+              "w": "Sambre",
+              "l": "Sambre",
+              "g": "Sambre"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kühlung",
+              "l": "die Kühlung",
+              "g": "cooling"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regionalregierung",
+              "l": "die Regionalregierung",
+              "g": "regional government"
+            },
+            " ",
+            {
+              "w": "lehnte",
+              "l": "ablehnen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Änderung",
+              "l": "die Änderung",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "möglichen",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "Wassermangels",
+              "l": "der Wassermangel",
+              "g": "water shortage"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablehnen",
+              "g": "(part of ablehnen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "anyway"
+            },
+            " ",
+            {
+              "w": "weitergebaut",
+              "l": "weiterbauen",
+              "g": "continued building"
+            },
+            ".",
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "erklärt",
+              "l": "erklären",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ursprüngliche",
+              "l": "ursprünglich",
+              "g": "original"
+            },
+            " ",
+            {
+              "w": "Genehmigung",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "gedeckt",
+              "l": "decken",
+              "g": "covered"
+            },
+            "."
+          ],
+          "en": "Google first had a permit for a data center with air cooling. Later the company wanted to use water from the river Sambre for cooling. The regional government rejected the change because of a possible water shortage. According to Greenpeace, building went on anyway. Google says that part of the work is covered by the original permit."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "spokesperson"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Tech-Giganten",
+              "l": "der Tech-Gigant",
+              "g": "tech giants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssten",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "sich halten an",
+              "g": "(part of sich halten an)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "sich halten an",
+              "g": "abide by"
+            },
+            ".",
+            " ",
+            {
+              "w": "Schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Finnland",
+              "l": "Finnland",
+              "g": "Finland"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Google-Standorten",
+              "l": "der Google-Standort",
+              "g": "Google sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gestoppt",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            ",",
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umweltprüfungen",
+              "l": "die Umweltprüfung",
+              "g": "environmental assessments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abgeschlossen",
+              "l": "abschließen",
+              "g": "completed"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            "."
+          ],
+          "en": "A Greenpeace spokesperson said that even tech giants must abide by the law. Back in October, authorities in Finland had halted work at two Google sites until the environmental assessments are completed."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo liegt das Rechenzentrum?",
+          "q_en": "Where is the data center located?",
+          "options": [
+            "In Farciennes bei Charleroi",
+            "In Brüssel",
+            "In Antwerpen"
+          ],
+          "options_en": [
+            "In Farciennes near Charleroi",
+            "In Brussels",
+            "In Antwerp"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Womit wollte Google ursprünglich kühlen?",
+          "q_en": "How did Google originally plan to cool?",
+          "options": [
+            "Mit Flusswasser",
+            "Mit Luft",
+            "Mit Eis"
+          ],
+          "options_en": [
+            "With river water",
+            "With air",
+            "With ice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum lehnte die Region die Änderung ab?",
+          "q_en": "Why did the region reject the change?",
+          "options": [
+            "Wegen zu hoher Kosten",
+            "Wegen des Lärms",
+            "Wegen eines möglichen Wassermangels"
+          ],
+          "options_en": [
+            "Because of the high costs",
+            "Because of the noise",
+            "Because of a possible water shortage"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was geschah im Oktober in Finnland?",
+          "q_en": "What happened in Finland in October?",
+          "options": [
+            "Die Arbeiten an zwei Google-Standorten wurden gestoppt.",
+            "Google eröffnete ein neues Rechenzentrum.",
+            "Greenpeace verlor einen Prozess."
+          ],
+          "options_en": [
+            "Work at two Google sites was halted.",
+            "Google opened a new data center.",
+            "Greenpeace lost a trial."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Baustopp",
+            "l": "der Baustopp",
+            "g": "construction halt"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Wallonien",
+            "l": "Wallonien",
+            "g": "Wallonia"
+          },
+          ":",
+          " ",
+          {
+            "w": "Streit",
+            "l": "der Streit",
+            "g": "dispute"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "over"
+          },
+          " ",
+          {
+            "w": "ein",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "Google-Rechenzentrum",
+            "l": "das Google-Rechenzentrum",
+            "g": "Google data center"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Kühlung",
+            "l": "die Kühlung",
+            "g": "cooling"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "Flusswasser",
+            "l": "das Flusswasser",
+            "g": "river water"
+          }
+        ],
+        "en": "Construction halt in Wallonia: dispute over a Google data center and cooling with river water"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "belgische",
+              "l": "belgisch",
+              "g": "Belgian"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "Wallonien",
+              "l": "Wallonien",
+              "g": "Wallonia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "angewiesen",
+              "l": "anweisen",
+              "g": "ordered"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrums",
+              "l": "das Rechenzentrum",
+              "g": "data center"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Industriegebiet",
+              "l": "das Industriegebiet",
+              "g": "industrial park"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Farciennes",
+              "l": "Farciennes",
+              "g": "Farciennes"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Region",
+              "l": "die Region",
+              "g": "region"
+            },
+            " ",
+            {
+              "w": "Charleroi",
+              "l": "Charleroi",
+              "g": "Charleroi"
+            },
+            " ",
+            {
+              "w": "einzustellen",
+              "l": "einstellen",
+              "g": "stop"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gelände",
+              "l": "das Gelände",
+              "g": "site"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "lies"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "ehemaligen",
+              "l": "ehemalig",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Bergbaufläche",
+              "l": "die Bergbaufläche",
+              "g": "mining area"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "begründen",
+              "l": "begründen",
+              "g": "justify"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "(damit, dass = by saying that)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "ordnungsgemäße",
+              "l": "ordnungsgemäß",
+              "g": "proper"
+            },
+            " ",
+            {
+              "w": "Baugenehmigung",
+              "l": "die Baugenehmigung",
+              "g": "building permit"
+            },
+            " ",
+            {
+              "w": "vorliegt",
+              "l": "vorliegen",
+              "g": "exists"
+            },
+            "."
+          ],
+          "en": "The Belgian region of Wallonia has ordered Google to stop construction of a data center in the industrial area of Farciennes in the Charleroi region. The site lies on a former mining area. The authorities justify the step by saying that no proper building permit exists."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "spokesperson"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Regionalregierung",
+              "l": "die Regionalregierung",
+              "g": "regional government"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "declared"
+            },
+            ",",
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "has (reported speech)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schwere",
+              "l": "schwer",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Straftat",
+              "l": "die Straftat",
+              "g": "crime"
+            },
+            " ",
+            {
+              "w": "festgestellt",
+              "l": "feststellen",
+              "g": "found"
+            },
+            ",",
+            " ",
+            {
+              "w": "nämlich",
+              "l": "nämlich",
+              "g": "namely"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "illegalen",
+              "l": "illegal",
+              "g": "illegal"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Gebäudes",
+              "l": "das Gebäude",
+              "g": "building"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "sich erstrecken über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Hektar",
+              "l": "das Hektar",
+              "g": "hectares"
+            },
+            " ",
+            {
+              "w": "erstreckt",
+              "l": "erstrecken",
+              "g": "extends"
+            },
+            ".",
+            " ",
+            {
+              "w": "Anlass",
+              "l": "der Anlass",
+              "g": "trigger"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hinweis",
+              "l": "der Hinweis",
+              "g": "tip"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umweltorganisation",
+              "l": "die Umweltorganisation",
+              "g": "environmental organisation"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Eilverfahren",
+              "l": "das Eilverfahren",
+              "g": "summary proceedings"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "nachdem",
+              "l": "nachdem",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Drohnenaufnahmen",
+              "l": "die Drohnenaufnahme",
+              "g": "drone footage",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "belegt",
+              "l": "belegen",
+              "g": "shown"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "erheblich",
+              "l": "erheblich",
+              "g": "considerably"
+            },
+            " ",
+            {
+              "w": "fortgeschritten",
+              "l": "fortschreiten",
+              "g": "progressed"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            "."
+          ],
+          "en": "A spokesperson for the regional government declared that a serious crime had been established, namely the illegal construction of a building extending over three hectares. The trigger was a tip from Greenpeace. The environmental organisation had announced an urgent legal procedure after drone footage had shown that construction had progressed considerably in November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zum",
+              "l": "zum Hintergrund",
+              "g": "(zum Hintergrund = by way of background)"
+            },
+            " ",
+            {
+              "w": "Hintergrund",
+              "l": "der Hintergrund",
+              "g": "background"
+            },
+            ":",
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "erhielt",
+              "l": "erhalten",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Genehmigung",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Anlage",
+              "l": "die Anlage",
+              "g": "facility"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Luftkühlung",
+              "l": "die Luftkühlung",
+              "g": "air cooling"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "beantragte",
+              "l": "beantragen",
+              "g": "applied for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "größere",
+              "l": "groß",
+              "g": "larger"
+            },
+            " ",
+            {
+              "w": "Baufläche",
+              "l": "die Baufläche",
+              "g": "building area"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzung",
+              "l": "die Nutzung",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Wasser",
+              "l": "das Wasser",
+              "g": "water"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sambre",
+              "l": "Sambre",
+              "g": "Sambre"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kühlung",
+              "l": "die Kühlung",
+              "g": "cooling"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regionalbehörden",
+              "l": "die Regionalbehörde",
+              "g": "regional authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lehnten",
+              "l": "ablehnen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Änderung",
+              "l": "die Änderung",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "angesichts",
+              "l": "angesichts",
+              "g": "in view of"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "möglichen",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "Wassermangels",
+              "l": "der Wassermangel",
+              "g": "water shortage"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablehnen",
+              "g": "(part of ablehnen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Darstellung",
+              "l": "die Darstellung",
+              "g": "account"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Greenpeace",
+              "l": "Greenpeace",
+              "g": "Greenpeace"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erweiterte",
+              "l": "erweitert",
+              "g": "extended"
+            },
+            " ",
+            {
+              "w": "Genehmigung",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "widerrufen",
+              "l": "widerrufen",
+              "g": "revoked"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "weitergehen",
+              "g": "continued"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weitergehen",
+              "g": "(part of weitergehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "dagegenhalten",
+              "g": "counters"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegenhalten",
+              "g": "(part of dagegenhalten)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bauarbeiten",
+              "l": "die Bauarbeit",
+              "g": "construction work",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ursprünglichen",
+              "l": "ursprünglich",
+              "g": "original"
+            },
+            " ",
+            {
+              "w": "Genehmigung",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "gedeckt",
+              "l": "decken",
+              "g": "covered"
+            },
+            "."
+          ],
+          "en": "By way of background: in 2024 Google received a permit for a facility with air cooling. This year the company applied for a larger building area and for the use of water from the Sambre for cooling. The regional authorities rejected the change in view of a possible water shortage. According to Greenpeace, the extended permit was revoked in August, but the work continued. Google counters that part of the construction is covered by the original permit."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Greenpeace-Sprecher",
+              "l": "der Greenpeace-Sprecher",
+              "g": "Greenpeace spokesperson"
+            },
+            " ",
+            {
+              "w": "forderte",
+              "l": "fordern",
+              "g": "called for"
+            },
+            " ",
+            {
+              "w": "klarere",
+              "l": "klar",
+              "g": "clearer"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "breitere",
+              "l": "breit",
+              "g": "broader"
+            },
+            " ",
+            {
+              "w": "öffentliche",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Debatte",
+              "l": "die Debatte",
+              "g": "debate"
+            },
+            " ",
+            {
+              "w": "darüber",
+              "l": "darüber",
+              "g": "about it"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "entstehen",
+              "l": "entstehen",
+              "g": "are built"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "from it"
+            },
+            " ",
+            {
+              "w": "profitiert",
+              "l": "profitieren",
+              "g": "benefits"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Finnland",
+              "l": "Finnland",
+              "g": "Finland"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Google-Standorten",
+              "l": "der Google-Standort",
+              "g": "Google sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "angehalten",
+              "l": "anhalten",
+              "g": "halted"
+            },
+            ",",
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorgeschriebenen",
+              "l": "vorgeschrieben",
+              "g": "mandatory"
+            },
+            " ",
+            {
+              "w": "Umweltverträglichkeitsprüfungen",
+              "l": "die Umweltverträglichkeitsprüfung",
+              "g": "environmental impact assessments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abgeschlossen",
+              "l": "abschließen",
+              "g": "completed"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fall",
+              "l": "der Fall",
+              "g": "case"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausbau",
+              "l": "der Ausbau",
+              "g": "expansion"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "KI-Infrastruktur",
+              "l": "die KI-Infrastruktur",
+              "g": "AI infrastructure"
+            },
+            " ",
+            {
+              "w": "zunehmend",
+              "l": "zunehmend",
+              "g": "increasingly"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an … stoßen",
+              "g": "(part of an … stoßen)"
+            },
+            " ",
+            {
+              "w": "Genehmigungs-",
+              "l": "die Genehmigung",
+              "g": "permit"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Umweltfragen",
+              "l": "die Umweltfrage",
+              "g": "environmental questions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stößt",
+              "l": "an … stoßen",
+              "g": "runs into"
+            },
+            "."
+          ],
+          "en": "A Greenpeace spokesperson called for clearer rules and a broader public debate about how many data centers Europe needs, where they are built and who benefits from them. In Finland, too, authorities had halted work at two Google sites in October until the mandatory environmental impact assessments are completed. The case shows how the expansion of AI infrastructure is increasingly running into permit and environmental questions."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Womit begründen die Behörden den Baustopp?",
+          "q_en": "How do the authorities justify the construction halt?",
+          "options": [
+            "Mit fehlender ordnungsgemäßer Baugenehmigung",
+            "Mit Lärm für die Anwohner",
+            "Mit einem Streik der Bauarbeiter"
+          ],
+          "options_en": [
+            "With the lack of a proper building permit",
+            "With noise for residents",
+            "With a strike by construction workers"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hatte Greenpeace angekündigt?",
+          "q_en": "What had Greenpeace announced?",
+          "options": [
+            "Eine Demonstration in Brüssel",
+            "Ein Eilverfahren",
+            "Einen Boykott von Google"
+          ],
+          "options_en": [
+            "A demonstration in Brussels",
+            "An urgent legal procedure",
+            "A boycott of Google"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was beantragte Google in diesem Jahr?",
+          "q_en": "What did Google apply for this year?",
+          "options": [
+            "Ein kleineres Gebäude",
+            "Eine Kühlung mit Luft",
+            "Eine größere Baufläche und Wasser aus der Sambre"
+          ],
+          "options_en": [
+            "A smaller building",
+            "Cooling with air",
+            "A larger building area and water from the Sambre"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie reagiert Google laut Text?",
+          "q_en": "How does Google react, according to the text?",
+          "options": [
+            "Ein Teil der Arbeiten sei durch die ursprüngliche Genehmigung gedeckt.",
+            "Es gibt den Bau sofort auf.",
+            "Es zieht nach Finnland um."
+          ],
+          "options_en": [
+            "Part of the work is covered by the original permit.",
+            "It abandons the construction immediately.",
+            "It moves to Finland."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3561 @@
+{
+  "id": "de-dm-ai-eye-check-ruling",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "Court allows dm's AI-supported eye check, with an advertising condition",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/augencheck-drogeriemarkt-dm-ki-forscher-brinker-100.html"
+    },
+    {
+      "name": "zm-online",
+      "url": "https://www.zm-online.de/news/detail/gericht-erlaubt-augenscreenings-bei-dm"
+    },
+    {
+      "name": "Pharmazeutische Zeitung",
+      "url": "https://www.pharmazeutische-zeitung.de/darum-darf-dm-augenscreenings-anbieten-172363/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gericht",
+            "l": "das Gericht",
+            "g": "court"
+          },
+          " ",
+          {
+            "w": "erlaubt",
+            "l": "erlauben",
+            "g": "allows"
+          },
+          " ",
+          {
+            "w": "Augentest",
+            "l": "der Augentest",
+            "g": "eye test"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "dm",
+            "l": "dm",
+            "g": "dm"
+          }
+        ],
+        "en": "Court allows eye test with AI at dm"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Drogerie",
+              "l": "die Drogerie",
+              "g": "drugstore"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "bietet",
+              "l": "anbieten",
+              "g": "offers"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Augentest",
+              "l": "der Augentest",
+              "g": "eye test"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anbieten",
+              "g": "(part of anbieten)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "dabei",
+              "l": "dabei",
+              "g": "with it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "kostet",
+              "l": "kosten",
+              "g": "costs"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "The drugstore dm offers an eye test. An artificial intelligence helps with it. The test costs about 15 euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Organisation",
+              "l": "die Organisation",
+              "g": "organisation"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "fairen",
+              "l": "fair",
+              "g": "fair"
+            },
+            " ",
+            {
+              "w": "Wettbewerb",
+              "l": "der Wettbewerb",
+              "g": "competition"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "geklagt",
+              "l": "klagen",
+              "g": "sued"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "halten für",
+              "g": "considers"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "halten für",
+              "g": "(part of halten für)"
+            },
+            " ",
+            {
+              "w": "riskant",
+              "l": "riskant",
+              "g": "risky"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Karlsruhe",
+              "l": "Karlsruhe",
+              "g": "Karlsruhe"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "alles",
+              "l": "alles",
+              "g": "everything"
+            },
+            " ",
+            {
+              "w": "abgelehnt",
+              "l": "ablehnen",
+              "g": "rejected"
+            },
+            ".",
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "(weiter + verb = continue to)"
+            },
+            " ",
+            {
+              "w": "anbieten",
+              "l": "anbieten",
+              "g": "offer"
+            },
+            "."
+          ],
+          "en": "An organisation for fair competition sued dm. It considers the test risky. The court in Karlsruhe rejected almost everything on 26 November. So dm may keep offering the test."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Regel",
+              "l": "die Regel",
+              "g": "rule"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Besuch",
+              "l": "der Besuch",
+              "g": "visit"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Augenarzt",
+              "l": "der Augenarzt",
+              "g": "eye doctor"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "be written"
+            },
+            "."
+          ],
+          "en": "But there is a rule for the advertising. The test does not replace a visit to the eye doctor. That has to be stated in the advertising."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "take"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "3.000",
+              "l": "3.000",
+              "g": "3.000"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Experte",
+              "l": "der Experte",
+              "g": "expert"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "wissen",
+              "l": "wissen",
+              "g": "know"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch nicht",
+              "g": "(noch nicht = not yet)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "noch nicht",
+              "g": "(part of noch nicht)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "gut",
+              "l": "gut",
+              "g": "well"
+            },
+            " ",
+            {
+              "w": "funktioniert",
+              "l": "funktionieren",
+              "g": "works"
+            },
+            "."
+          ],
+          "en": "According to dm, about 3,000 people take the test each month. An expert says: we do not yet know whether the test works well."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo hat das Gericht entschieden?",
+          "q_en": "Where did the court decide?",
+          "options": [
+            "In Karlsruhe",
+            "In Berlin",
+            "In Düsseldorf"
+          ],
+          "options_en": [
+            "In Karlsruhe",
+            "In Berlin",
+            "In Düsseldorf"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kostet der Test ungefähr?",
+          "q_en": "About how much does the test cost?",
+          "options": [
+            "5 Euro",
+            "50 Euro",
+            "15 Euro"
+          ],
+          "options_en": [
+            "5 euros",
+            "50 euros",
+            "15 euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was muss in der Werbung stehen?",
+          "q_en": "What must be stated in the advertising?",
+          "options": [
+            "Der Test ist kostenlos.",
+            "Der Test ersetzt den Augenarzt nicht.",
+            "Der Test ist nur für Kinder."
+          ],
+          "options_en": [
+            "The test is free.",
+            "The test does not replace the eye doctor.",
+            "The test is only for children."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gericht",
+            "l": "das Gericht",
+            "g": "court"
+          },
+          " ",
+          {
+            "w": "erlaubt",
+            "l": "erlauben",
+            "g": "allows"
+          },
+          " ",
+          {
+            "w": "KI-Augencheck",
+            "l": "der KI-Augencheck",
+            "g": "AI eye check"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "dm",
+            "l": "dm",
+            "g": "dm"
+          },
+          ",",
+          " ",
+          {
+            "w": "aber",
+            "l": "aber",
+            "g": "but"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "Auflage",
+            "l": "die Auflage",
+            "g": "condition"
+          }
+        ],
+        "en": "Court allows AI eye check at dm, but with a condition"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Drogeriemarktkette",
+              "l": "die Drogeriemarktkette",
+              "g": "drugstore chain"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "ihren",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Augencheck",
+              "l": "der Augencheck",
+              "g": "eye check"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "künstlicher",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "(weiter + verb = continue to)"
+            },
+            " ",
+            {
+              "w": "anbieten",
+              "l": "anbieten",
+              "g": "offer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Landgericht",
+              "l": "das Landgericht",
+              "g": "Regional Court"
+            },
+            " ",
+            {
+              "w": "Karlsruhe",
+              "l": "Karlsruhe",
+              "g": "Karlsruhe"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klage",
+              "l": "die Klage",
+              "g": "lawsuit"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbszentrale",
+              "l": "die Wettbewerbszentrale",
+              "g": "Wettbewerbszentrale (competition watchdog)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zum größten Teil",
+              "g": "for the most part"
+            },
+            " ",
+            {
+              "w": "größten",
+              "l": "zum größten Teil",
+              "g": "(part of zum größten Teil)"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "zum größten Teil",
+              "g": "(part of zum größten Teil)"
+            },
+            " ",
+            {
+              "w": "abgewiesen",
+              "l": "abweisen",
+              "g": "dismissed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Urteil",
+              "l": "das Urteil",
+              "g": "judgment"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Berufung",
+              "l": "die Berufung",
+              "g": "appeal"
+            },
+            " ",
+            {
+              "w": "möglich",
+              "l": "möglich",
+              "g": "possible"
+            },
+            "."
+          ],
+          "en": "The drugstore chain dm may continue to offer its eye check with artificial intelligence. On 26 November the Regional Court of Karlsruhe dismissed the Wettbewerbszentrale's lawsuit for the most part. An appeal against the judgment is still possible."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbszentrale",
+              "l": "die Wettbewerbszentrale",
+              "g": "Wettbewerbszentrale (competition watchdog)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "argumentiert",
+              "l": "argumentieren",
+              "g": "argued"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "staff",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Arztausbildung",
+              "l": "die Arztausbildung",
+              "g": "medical training"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Heilpraktikergesetz",
+              "l": "das Heilpraktikergesetz",
+              "g": "Heilpraktiker Act"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Krankheiten",
+              "l": "die Krankheit",
+              "g": "diseases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erkennen",
+              "l": "erkennen",
+              "g": "detect"
+            },
+            " ",
+            {
+              "w": "dürften",
+              "l": "dürfen",
+              "g": "were allowed (reported speech)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "sah",
+              "l": "sehen",
+              "g": "saw"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "anders",
+              "l": "anders",
+              "g": "differently"
+            },
+            ":",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Nichtärzte",
+              "l": "der Nichtarzt",
+              "g": "non-doctors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Check",
+              "l": "der Check",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "durchführen",
+              "l": "durchführen",
+              "g": "carry out"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Punkt",
+              "l": "der Punkt",
+              "g": "point"
+            },
+            " ",
+            {
+              "w": "gewann",
+              "l": "gewinnen",
+              "g": "won"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klägerin",
+              "l": "die Klägerin",
+              "g": "plaintiff"
+            },
+            ".",
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            " ",
+            {
+              "w": "klarstellen",
+              "l": "klarstellen",
+              "g": "make clear"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Check",
+              "l": "der Check",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Besuch",
+              "l": "der Besuch",
+              "g": "visit"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Augenarzt",
+              "l": "der Augenarzt",
+              "g": "eye doctor"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            "."
+          ],
+          "en": "The Wettbewerbszentrale had argued that staff without medical training were not allowed to detect diseases under the Heilpraktiker Act. The court saw it differently: non-doctors may also carry out the check. The plaintiff won on only one point. dm must make clear in its advertising that the check does not replace a visit to the eye doctor."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Check",
+              "l": "der Check",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "kostet",
+              "l": "kosten",
+              "g": "costs"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "wertet",
+              "l": "auswerten",
+              "g": "analyses"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "auswerten",
+              "g": "(part of auswerten)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Arzt",
+              "l": "der Arzt",
+              "g": "doctor"
+            },
+            " ",
+            {
+              "w": "prüft",
+              "l": "prüfen",
+              "g": "checks"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zusätzlich",
+              "l": "zusätzlich",
+              "g": "additionally"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "3.000",
+              "l": "3.000",
+              "g": "3.000"
+            },
+            " ",
+            {
+              "w": "Checks",
+              "l": "der Check",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "offer"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "Filialen",
+              "l": "die Filiale",
+              "g": "branches",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausweiten",
+              "l": "ausweiten",
+              "g": "expand"
+            },
+            "."
+          ],
+          "en": "The check costs around 15 euros. According to dm, an AI analyses the images and a doctor also reviews the results. The company speaks of about 3,000 checks a month. By the end of January dm wants to expand the offer to 30 branches."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arzt",
+              "l": "der Arzt",
+              "g": "doctor"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "KI-Forscher",
+              "l": "der KI-Forscher",
+              "g": "AI researcher"
+            },
+            " ",
+            {
+              "w": "Titus",
+              "l": "Titus",
+              "g": "Titus"
+            },
+            " ",
+            {
+              "w": "Brinker",
+              "l": "Brinker",
+              "g": "Brinker"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "großes",
+              "l": "groß",
+              "g": "great"
+            },
+            " ",
+            {
+              "w": "Potenzial",
+              "l": "das Potenzial",
+              "g": "potential"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Früherkennung",
+              "l": "die Früherkennung",
+              "g": "early detection"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "in this way"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reaches"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "selten",
+              "l": "selten",
+              "g": "rarely"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Vorsorge",
+              "l": "die Vorsorge",
+              "g": "check-ups"
+            },
+            " ",
+            {
+              "w": "gehen",
+              "l": "gehen",
+              "g": "go"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "wissenschaftlichen",
+              "l": "wissenschaftlich",
+              "g": "scientific"
+            },
+            " ",
+            {
+              "w": "Belege",
+              "l": "der Beleg",
+              "g": "evidence",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "calls for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "klinische",
+              "l": "klinisch",
+              "g": "clinical"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            ".",
+            " ",
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Facharzt",
+              "l": "der Facharzt",
+              "g": "specialist"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will (reported speech)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Check",
+              "l": "der Check",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ersetzen",
+              "l": "ersetzen",
+              "g": "replace"
+            },
+            "."
+          ],
+          "en": "The doctor and AI researcher Titus Brinker sees great potential for early detection, because it reaches people who rarely go for check-ups. But he criticises that there is no scientific evidence and calls for a clinical study. The check will not replace the specialist."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat gegen dm geklagt?",
+          "q_en": "Who sued dm?",
+          "options": [
+            "Ein Augenarzt",
+            "Die Wettbewerbszentrale",
+            "Die Stadt Karlsruhe"
+          ],
+          "options_en": [
+            "An eye doctor",
+            "The Wettbewerbszentrale",
+            "The city of Karlsruhe"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "In welchem Punkt gewann die Klägerin?",
+          "q_en": "On which point did the plaintiff win?",
+          "options": [
+            "Bei der Werbung",
+            "Beim Preis",
+            "Bei den Öffnungszeiten"
+          ],
+          "options_en": [
+            "On the advertising",
+            "On the price",
+            "On the opening hours"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will dm bis Ende Januar tun?",
+          "q_en": "What does dm want to do by the end of January?",
+          "options": [
+            "Den Test abschaffen",
+            "Das Angebot auf 30 Filialen ausweiten",
+            "Den Preis halbieren"
+          ],
+          "options_en": [
+            "Abolish the test",
+            "Expand the offer to 30 branches",
+            "Halve the price"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was fordert Titus Brinker?",
+          "q_en": "What does Titus Brinker call for?",
+          "options": [
+            "Ein Verbot des Tests",
+            "Mehr Werbung",
+            "Eine klinische Studie"
+          ],
+          "options_en": [
+            "A ban on the test",
+            "More advertising",
+            "A clinical study"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Landgericht",
+            "l": "das Landgericht",
+            "g": "Regional Court"
+          },
+          " ",
+          {
+            "w": "Karlsruhe",
+            "l": "Karlsruhe",
+            "g": "Karlsruhe"
+          },
+          ":",
+          " ",
+          {
+            "w": "KI-Augenscreening",
+            "l": "das KI-Augenscreening",
+            "g": "AI eye screening"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "dm",
+            "l": "dm",
+            "g": "dm"
+          },
+          " ",
+          {
+            "w": "bleibt",
+            "l": "bleiben",
+            "g": "stays"
+          },
+          " ",
+          {
+            "w": "erlaubt",
+            "l": "erlauben",
+            "g": "permitted"
+          },
+          ",",
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Werbung",
+            "l": "die Werbung",
+            "g": "advertising"
+          },
+          " ",
+          {
+            "w": "muss",
+            "l": "müssen",
+            "g": "must"
+          },
+          " ",
+          {
+            "w": "präzisiert",
+            "l": "präzisieren",
+            "g": "made more precise"
+          },
+          " ",
+          {
+            "w": "werden",
+            "l": "werden",
+            "g": "be"
+          }
+        ],
+        "en": "Regional Court of Karlsruhe: AI eye screening at dm stays permitted, advertising must be made more precise"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Drogeriemarktkette",
+              "l": "die Drogeriemarktkette",
+              "g": "drugstore chain"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "KI-gestütztes",
+              "l": "ki-gestützt",
+              "g": "AI-supported"
+            },
+            " ",
+            {
+              "w": "Augenscreening",
+              "l": "das Augenscreening",
+              "g": "eye screening"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "(weiter + verb = continue to)"
+            },
+            " ",
+            {
+              "w": "anbieten",
+              "l": "anbieten",
+              "g": "offer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Landgericht",
+              "l": "das Landgericht",
+              "g": "Regional Court"
+            },
+            " ",
+            {
+              "w": "Karlsruhe",
+              "l": "Karlsruhe",
+              "g": "Karlsruhe"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Klage",
+              "l": "die Klage",
+              "g": "lawsuit"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbszentrale",
+              "l": "die Wettbewerbszentrale",
+              "g": "Wettbewerbszentrale (competition watchdog)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "weitgehend",
+              "l": "weitgehend",
+              "g": "largely"
+            },
+            " ",
+            {
+              "w": "abgewiesen",
+              "l": "abweisen",
+              "g": "dismissed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wettbewerbszentrale",
+              "l": "die Wettbewerbszentrale",
+              "g": "Wettbewerbszentrale (competition watchdog)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Gründen",
+              "l": "der Grund",
+              "g": "grounds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Patientenschutzes",
+              "l": "der Patientenschutz",
+              "g": "patient protection"
+            },
+            " ",
+            {
+              "w": "geklagt",
+              "l": "klagen",
+              "g": "sued"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter anderem",
+              "g": "among other things"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "unter anderem",
+              "g": "(part of unter anderem)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verstoß",
+              "l": "der Verstoß",
+              "g": "breach"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Heilpraktikergesetz",
+              "l": "das Heilpraktikergesetz",
+              "g": "Heilpraktiker Act"
+            },
+            " ",
+            {
+              "w": "geltend",
+              "l": "geltend machen",
+              "g": "(geltend machen = claim)"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "geltend machen",
+              "g": "(part of geltend machen)"
+            },
+            "."
+          ],
+          "en": "The drugstore chain dm may continue to offer its AI-supported eye screening. On 26 November the Regional Court of Karlsruhe largely dismissed the lawsuit brought by the Wettbewerbszentrale. The Wettbewerbszentrale had sued on grounds of patient protection and, among other things, claimed a breach of the Heilpraktiker Act."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "in the view of"
+            },
+            " ",
+            {
+              "w": "Auffassung",
+              "l": "die Auffassung",
+              "g": "view"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Gerichts",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Nichtärzte",
+              "l": "der Nichtarzt",
+              "g": "non-doctors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Screening",
+              "l": "das Screening",
+              "g": "screening"
+            },
+            " ",
+            {
+              "w": "durchführen",
+              "l": "durchführen",
+              "g": "carry out"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "unmittelbare",
+              "l": "unmittelbar",
+              "g": "immediate"
+            },
+            " ",
+            {
+              "w": "Gesundheitsgefahr",
+              "l": "die Gesundheitsgefahr",
+              "g": "health risk"
+            },
+            " ",
+            {
+              "w": "sah",
+              "l": "sehen",
+              "g": "saw"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befürchtungen",
+              "l": "die Befürchtung",
+              "g": "fears",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Klägerin",
+              "l": "die Klägerin",
+              "g": "plaintiff"
+            },
+            " ",
+            {
+              "w": "hielt",
+              "l": "halten für",
+              "g": "considered"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "halten für",
+              "g": "(part of halten für)"
+            },
+            " ",
+            {
+              "w": "spekulativ",
+              "l": "spekulativ",
+              "g": "speculative"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "verbotene",
+              "l": "verboten",
+              "g": "prohibited"
+            },
+            " ",
+            {
+              "w": "Fernbehandlung",
+              "l": "die Fernbehandlung",
+              "g": "remote treatment"
+            },
+            " ",
+            {
+              "w": "liege",
+              "l": "vorliegen",
+              "g": "is present (reported speech)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorliegen",
+              "g": "(part of vorliegen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Risiko",
+              "l": "das Risiko",
+              "g": "risk"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ernste",
+              "l": "ernst",
+              "g": "serious"
+            },
+            " ",
+            {
+              "w": "Krankheiten",
+              "l": "die Krankheit",
+              "g": "diseases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "spät",
+              "l": "spät",
+              "g": "late"
+            },
+            " ",
+            {
+              "w": "erkannt",
+              "l": "erkennen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ",",
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will (reported speech)"
+            },
+            " ",
+            {
+              "w": "dadurch",
+              "l": "dadurch",
+              "g": "by the fact"
+            },
+            " ",
+            {
+              "w": "verringert",
+              "l": "verringern",
+              "g": "reduced"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisbericht",
+              "l": "der Ergebnisbericht",
+              "g": "results report"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "verweisen auf",
+              "g": "(part of verweisen auf)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "ärztliche",
+              "l": "ärztlich",
+              "g": "medical"
+            },
+            " ",
+            {
+              "w": "Abklärung",
+              "l": "die Abklärung",
+              "g": "clarification"
+            },
+            " ",
+            {
+              "w": "verweist",
+              "l": "verweisen",
+              "g": "refers"
+            },
+            "."
+          ],
+          "en": "In the court's view, non-doctors may also carry out the screening. It saw no immediate health risk and considered the plaintiff's fears speculative. Nor was there any prohibited remote treatment. The risk that serious illnesses are detected too late is reduced by the fact that the results report refers to further medical clarification."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Beanstandet",
+              "l": "beanstanden",
+              "g": "objected to"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Eindruck",
+              "l": "der Eindruck",
+              "g": "impression"
+            },
+            " ",
+            {
+              "w": "erwecken",
+              "l": "erwecken",
+              "g": "give"
+            },
+            " ",
+            {
+              "w": "konnte",
+              "l": "können",
+              "g": "could"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Screening",
+              "l": "das Screening",
+              "g": "screening"
+            },
+            " ",
+            {
+              "w": "mache",
+              "l": "machen",
+              "g": "makes (reported speech)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Besuch",
+              "l": "der Besuch",
+              "g": "visit"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Augenarzt",
+              "l": "der Augenarzt",
+              "g": "eye doctor"
+            },
+            " ",
+            {
+              "w": "überflüssig",
+              "l": "überflüssig",
+              "g": "unnecessary"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hier",
+              "l": "hier",
+              "g": "here"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Gesundheitswerbung",
+              "l": "die Gesundheitswerbung",
+              "g": "health advertising"
+            },
+            " ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "particularly"
+            },
+            " ",
+            {
+              "w": "strenge",
+              "l": "streng",
+              "g": "strict"
+            },
+            " ",
+            {
+              "w": "Anforderungen",
+              "l": "die Anforderung",
+              "g": "requirements",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "klärenden",
+              "l": "klärend",
+              "g": "clarifying"
+            },
+            " ",
+            {
+              "w": "Hinweis",
+              "l": "der Hinweis",
+              "g": "notice"
+            },
+            " ",
+            {
+              "w": "ergänzen",
+              "l": "ergänzen",
+              "g": "add"
+            },
+            "."
+          ],
+          "en": "The court objected only to the advertising, which could give the impression that the screening makes a visit to the eye doctor unnecessary. Particularly strict requirements apply to health advertising here. dm must therefore add a clarifying notice."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "offer"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Start",
+              "l": "der Start",
+              "g": "launch"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "14,95",
+              "l": "14,95",
+              "g": "14,95"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "lief",
+              "l": "laufen",
+              "g": "ran"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "at first"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "Filialen",
+              "l": "die Filiale",
+              "g": "branches",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Inzwischen",
+              "l": "inzwischen",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Standorten",
+              "l": "der Standort",
+              "g": "locations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "angeboten",
+              "l": "anbieten",
+              "g": "offered"
+            },
+            ",",
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "3.000",
+              "l": "3.000",
+              "g": "3.000"
+            },
+            " ",
+            {
+              "w": "Screenings",
+              "l": "das Screening",
+              "g": "screenings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Monat",
+              "l": "der Monat",
+              "g": "month"
+            },
+            " ",
+            {
+              "w": "durchgeführt",
+              "l": "durchführen",
+              "g": "carried out"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "ausgewertet",
+              "l": "auswerten",
+              "g": "analysed"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Anzeichen",
+              "l": "das Anzeichen",
+              "g": "signs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Glaukoms",
+              "l": "das Glaukom",
+              "g": "glaucoma"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zusätzlich",
+              "l": "zusätzlich",
+              "g": "additionally"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Arzt",
+              "l": "der Arzt",
+              "g": "doctor"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "reviewed"
+            },
+            "."
+          ],
+          "en": "When it launched last year the offer cost 14.95 euros and initially ran in eight branches. It is now available at 15 locations, and by the end of January there are to be 30. According to dm, about 3,000 screenings are carried out per month. The images are analysed with AI, for example for signs of glaucoma, and also reviewed by a doctor."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mediziner",
+              "l": "der Mediziner",
+              "g": "physician"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "KI-Forscher",
+              "l": "der KI-Forscher",
+              "g": "AI researcher"
+            },
+            " ",
+            {
+              "w": "Titus",
+              "l": "Titus",
+              "g": "Titus"
+            },
+            " ",
+            {
+              "w": "Brinker",
+              "l": "Brinker",
+              "g": "Brinker"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Angeboten",
+              "l": "das Angebot",
+              "g": "offers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "großes",
+              "l": "groß",
+              "g": "great"
+            },
+            " ",
+            {
+              "w": "Potenzial",
+              "l": "das Potenzial",
+              "g": "potential"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Früherkennung",
+              "l": "die Früherkennung",
+              "g": "early detection"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zugleich",
+              "l": "zugleich",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "betont",
+              "l": "betonen",
+              "g": "stresses"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es fehlt an = there is a lack of)"
+            },
+            " ",
+            {
+              "w": "fehle",
+              "l": "fehlen",
+              "g": "is lacking (reported speech)"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "fehlen an",
+              "g": "(part of fehlen an)"
+            },
+            " ",
+            {
+              "w": "wissenschaftlichen",
+              "l": "wissenschaftlich",
+              "g": "scientific"
+            },
+            " ",
+            {
+              "w": "Belegen",
+              "l": "der Beleg",
+              "g": "evidence",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "dm",
+              "l": "dm",
+              "g": "dm"
+            },
+            " ",
+            {
+              "w": "lasse",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "hohe",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Rate",
+              "l": "die Rate",
+              "g": "rate"
+            },
+            " ",
+            {
+              "w": "falsch",
+              "l": "falsch",
+              "g": "false"
+            },
+            " ",
+            {
+              "w": "positiver",
+              "l": "positiv",
+              "g": "positive"
+            },
+            " ",
+            {
+              "w": "Befunde",
+              "l": "der Befund",
+              "g": "findings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vermuten",
+              "l": "vermuten",
+              "g": "suspect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "verlangt",
+              "l": "verlangen",
+              "g": "demands"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "klinische",
+              "l": "klinisch",
+              "g": "clinical"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzen",
+              "l": "der Nutzen",
+              "g": "benefit"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Patienten",
+              "l": "der Patient",
+              "g": "patients",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "misst",
+              "l": "messen",
+              "g": "measures"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ersatz",
+              "l": "der Ersatz",
+              "g": "substitute"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Facharzt",
+              "l": "der Facharzt",
+              "g": "specialist"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will (reported speech)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Check",
+              "l": "der Check",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "The physician and AI researcher Titus Brinker sees great potential for early detection in such offers. At the same time he stresses that scientific evidence is lacking and that dm's figures suggest a high rate of false-positive findings. He demands a clinical study that measures the benefit for patients. The check will not become a substitute for the specialist."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum hielt das Gericht das Screening nicht für verboten?",
+          "q_en": "Why did the court not consider the screening prohibited?",
+          "options": [
+            "Weil nur Ärzte es durchführen",
+            "Weil es keine Fernbehandlung ist und keine unmittelbare Gefahr besteht",
+            "Weil es kostenlos ist"
+          ],
+          "options_en": [
+            "Because only doctors carry it out",
+            "Because it is not remote treatment and there is no immediate danger",
+            "Because it is free"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was beanstandete das Gericht an der Werbung?",
+          "q_en": "What did the court object to in the advertising?",
+          "options": [
+            "Der Preis war zu niedrig.",
+            "Sie konnte den Eindruck erwecken, der Augenarztbesuch sei überflüssig.",
+            "Sie wurde nur im Internet gezeigt."
+          ],
+          "options_en": [
+            "The price was too low.",
+            "It could give the impression that a visit to the eye doctor was unnecessary.",
+            "It was shown only on the internet."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Standorte gibt es laut dem Text inzwischen?",
+          "q_en": "How many locations are there now, according to the text?",
+          "options": [
+            "Acht",
+            "15",
+            "30"
+          ],
+          "options_en": [
+            "Eight",
+            "15",
+            "30"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Kritik äußert Titus Brinker?",
+          "q_en": "What criticism does Titus Brinker voice?",
+          "options": [
+            "Der Test ist zu teuer.",
+            "Es gibt zu wenige Filialen.",
+            "Es fehlen wissenschaftliche Belege für den Nutzen."
+          ],
+          "options_en": [
+            "The test is too expensive.",
+            "There are too few branches.",
+            "Scientific evidence for the benefit is lacking."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

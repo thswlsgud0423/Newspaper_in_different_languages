@@ -1,0 +1,3581 @@
+{
+  "id": "de-meta-scam-ads-dsa",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "EU Commission: Meta does too little against scam ads on Facebook and Instagram",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html"
+    },
+    {
+      "name": "European Commission (Digital Strategy)",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          " ",
+          {
+            "w": "wirft",
+            "l": "vorwerfen",
+            "g": "accuses"
+          },
+          " ",
+          {
+            "w": "Meta",
+            "l": "Meta",
+            "g": "Meta"
+          },
+          " ",
+          {
+            "w": "Betrugswerbung",
+            "l": "die Betrugswerbung",
+            "g": "scam advertising"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vorwerfen",
+            "g": "(part of vorwerfen)"
+          }
+        ],
+        "en": "EU accuses Meta over scam advertising"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Facebook",
+              "l": "Facebook",
+              "g": "Facebook"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "falsche",
+              "l": "falsch",
+              "g": "fake"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Betrüger",
+              "l": "der Betrüger",
+              "g": "fraudsters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wollen",
+              "l": "wollen",
+              "g": "want to"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "with them"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "verdienen",
+              "l": "verdienen",
+              "g": "earn"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            ":",
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "schützt",
+              "l": "schützen",
+              "g": "protects"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "gut",
+              "l": "gut",
+              "g": "well"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            "."
+          ],
+          "en": "There are many fake ads on Facebook and Instagram. Fraudsters want to earn money with them. The EU Commission now says: Meta does not protect users well enough."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "solcher",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "shown"
+            },
+            ".",
+            " ",
+            {
+              "w": "Oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "bekannte",
+              "l": "bekannt",
+              "g": "well-known"
+            },
+            " ",
+            {
+              "w": "Personen",
+              "l": "die Person",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Video",
+              "l": "das Video",
+              "g": "video"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            " ",
+            {
+              "w": "angeblich",
+              "l": "angeblich",
+              "g": "supposedly"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "offer"
+            },
+            " ",
+            {
+              "w": "gut",
+              "l": "gut",
+              "g": "well"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stimmt",
+              "l": "stimmen",
+              "g": "is true"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Millions of such ads were shown billions of times. Often you see well-known people in a video made with AI. They supposedly say that an offer is good. That is not true."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "anders",
+              "l": "anders",
+              "g": "differently"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "letzten",
+              "l": "letzt",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "159",
+              "l": "159",
+              "g": "159"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "falsche",
+              "l": "falsch",
+              "g": "fake"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelöscht",
+              "l": "löschen",
+              "g": "deleted"
+            },
+            "."
+          ],
+          "en": "Meta sees it differently. The company says it deleted more than 159 million fake ads last year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entscheidung",
+              "l": "die Entscheidung",
+              "g": "decision"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "endgültig",
+              "l": "endgültig",
+              "g": "final"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "stays"
+            },
+            ",",
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "vielleicht",
+              "l": "vielleicht",
+              "g": "maybe"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot of"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "zahlen",
+              "l": "zahlen",
+              "g": "pay"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis zu",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "bis zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "Jahresumsatz",
+              "l": "der Jahresumsatz",
+              "g": "annual turnover"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "The EU's decision is not final yet. If it stands, Meta may have to pay a lot of money. That can be up to six percent of annual turnover."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was sagt die EU-Kommission über Meta?",
+          "q_en": "What does the EU Commission say about Meta?",
+          "options": [
+            "Meta schützt die Nutzer nicht gut genug.",
+            "Meta hat keine Anzeigen.",
+            "Meta ist sehr sicher."
+          ],
+          "options_en": [
+            "Meta does not protect users well enough.",
+            "Meta has no ads.",
+            "Meta is very safe."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele falsche Anzeigen hat Meta nach eigenen Angaben gelöscht?",
+          "q_en": "How many fake ads does Meta say it deleted?",
+          "options": [
+            "Mehr als 15 Millionen",
+            "Mehr als 159 Millionen",
+            "Mehr als 1 Milliarde"
+          ],
+          "options_en": [
+            "More than 15 million",
+            "More than 159 million",
+            "More than 1 billion"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch kann die Strafe höchstens sein?",
+          "q_en": "How high can the penalty be at most?",
+          "options": [
+            "Zwei Prozent vom Jahresumsatz",
+            "Zehn Prozent vom Jahresumsatz",
+            "Sechs Prozent vom Jahresumsatz"
+          ],
+          "options_en": [
+            "Two percent of annual turnover",
+            "Ten percent of annual turnover",
+            "Six percent of annual turnover"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Brüssel",
+            "l": "Brüssel",
+            "g": "Brussels"
+          },
+          " ",
+          {
+            "w": "nimmt",
+            "l": "ins Visier nehmen",
+            "g": "targets"
+          },
+          " ",
+          {
+            "w": "Facebook",
+            "l": "Facebook",
+            "g": "Facebook"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Instagram",
+            "l": "Instagram",
+            "g": "Instagram"
+          },
+          " ",
+          {
+            "w": "wegen",
+            "l": "wegen",
+            "g": "because of"
+          },
+          " ",
+          {
+            "w": "Betrugsanzeigen",
+            "l": "die Betrugsanzeige",
+            "g": "scam ads",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "ins",
+            "l": "ins Visier nehmen",
+            "g": "(part of ins Visier nehmen)"
+          },
+          " ",
+          {
+            "w": "Visier",
+            "l": "ins Visier nehmen",
+            "g": "(part of ins Visier nehmen)"
+          }
+        ],
+        "en": "Brussels targets Facebook and Instagram over scam ads"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "wirft",
+              "l": "vorwerfen",
+              "g": "accuses"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorwerfen",
+              "g": "(part of vorwerfen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Facebook",
+              "l": "Facebook",
+              "g": "Facebook"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ausreichend",
+              "l": "ausreichend",
+              "g": "sufficiently"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "betrügerischer",
+              "l": "betrügerisch",
+              "g": "fraudulent"
+            },
+            " ",
+            {
+              "w": "Werbung",
+              "l": "die Werbung",
+              "g": "advertising"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "schützen",
+              "l": "schützen",
+              "g": "protect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "vorläufigen",
+              "l": "vorläufig",
+              "g": "preliminary"
+            },
+            " ",
+            {
+              "w": "Einschätzung",
+              "l": "die Einschätzung",
+              "g": "assessment"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thereby"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Dienste",
+              "l": "der Dienst",
+              "g": "services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verstoßen",
+              "l": "verstoßen",
+              "g": "violated"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "veröffentlichte",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            "."
+          ],
+          "en": "The EU Commission accuses the company Meta of not sufficiently protecting users of Facebook and Instagram from fraudulent advertising. According to a preliminary assessment, Meta has thereby violated the Digital Services Act. The authority published its findings on 3 December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kommission",
+              "l": "die Kommission",
+              "g": "Commission"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betrügerischer",
+              "l": "betrügerisch",
+              "g": "fraudulent"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "angezeigt",
+              "l": "anzeigen",
+              "g": "shown"
+            },
+            ".",
+            " ",
+            {
+              "w": "Oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "erzeugte",
+              "l": "erzeugen",
+              "g": "generated"
+            },
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "bekannten",
+              "l": "bekannt",
+              "g": "well-known"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "angeblich",
+              "l": "angeblich",
+              "g": "supposedly"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Finanzprodukt",
+              "l": "das Finanzprodukt",
+              "g": "financial product"
+            },
+            " ",
+            {
+              "w": "empfehlen",
+              "l": "empfehlen",
+              "g": "recommend"
+            },
+            ".",
+            " ",
+            {
+              "w": "Allein",
+              "l": "allein",
+              "g": "alone"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Betrug",
+              "l": "der Betrug",
+              "g": "fraud"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Zahlungsverkehr",
+              "l": "der Zahlungsverkehr",
+              "g": "payment transactions"
+            },
+            " ",
+            {
+              "w": "entstand",
+              "l": "entstehen",
+              "g": "arose"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schaden",
+              "l": "der Schaden",
+              "g": "damage"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "2,4",
+              "l": "2,4",
+              "g": "2,4"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ",",
+            " ",
+            {
+              "w": "wobei",
+              "l": "wobei",
+              "g": "although"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schaden",
+              "l": "der Schaden",
+              "g": "damage"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "caused by"
+            },
+            " ",
+            {
+              "w": "soziale",
+              "l": "sozial",
+              "g": "social"
+            },
+            " ",
+            {
+              "w": "Netzwerke",
+              "l": "das Netzwerk",
+              "g": "networks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "genau",
+              "l": "genau",
+              "g": "exactly"
+            },
+            " ",
+            {
+              "w": "beziffern",
+              "l": "beziffern",
+              "g": "quantify"
+            },
+            " ",
+            {
+              "w": "lässt",
+              "l": "lassen",
+              "g": "(sich beziffern lässt = can be quantified)"
+            },
+            "."
+          ],
+          "en": "According to the Commission, millions of fraudulent ads were shown billions of times in the EU. They often show AI-generated videos of well-known people who supposedly recommend a financial product. Fraud in payment transactions alone caused damage of at least 2.4 billion euros in 2025, although the damage caused by social networks cannot be quantified exactly."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clear"
+            },
+            ":",
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "nehme",
+              "l": "nehmen",
+              "g": "takes (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Risiken",
+              "l": "das Risiko",
+              "g": "risks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ernst",
+              "l": "ernst",
+              "g": "seriously"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            ",",
+            " ",
+            {
+              "w": "erkenne",
+              "l": "erkennen",
+              "g": "detects (reported speech)"
+            },
+            " ",
+            {
+              "w": "falsche",
+              "l": "falsch",
+              "g": "fake"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "schlecht",
+              "l": "schlecht",
+              "g": "poorly"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "biete",
+              "l": "bieten",
+              "g": "offers (reported speech)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzern",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "guten",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "Wege",
+              "l": "der Weg",
+              "g": "ways",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Betrug",
+              "l": "der Betrug",
+              "g": "fraud"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "melden",
+              "l": "melden",
+              "g": "report"
+            },
+            ".",
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "weist",
+              "l": "zurückweisen",
+              "g": "rejects"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorwürfe",
+              "l": "der Vorwurf",
+              "g": "accusations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erklärt",
+              "l": "erklären",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "159",
+              "l": "159",
+              "g": "159"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betrügerische",
+              "l": "betrügerisch",
+              "g": "fraudulent"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernen",
+              "g": "removed"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            "."
+          ],
+          "en": "The criticism is clear: Meta does not take the risks seriously enough, detects fake accounts too poorly and offers users no good ways to report fraud. Meta rejects the accusations and says it removed more than 159 million fraudulent ads last year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "as yet"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "entschieden",
+              "l": "entscheiden",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "antworten",
+              "l": "antworten",
+              "g": "respond"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Verbesserungen",
+              "l": "die Verbesserung",
+              "g": "improvements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zusagen",
+              "l": "zusagen",
+              "g": "promise"
+            },
+            ".",
+            " ",
+            {
+              "w": "Einigen",
+              "l": "sich einigen",
+              "g": "agree"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Seiten",
+              "l": "die Seite",
+              "g": "sides",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ",",
+            " ",
+            {
+              "w": "droht",
+              "l": "drohen",
+              "g": "looms"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Geldbuße",
+              "l": "die Geldbuße",
+              "g": "fine"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis zu",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "bis zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "global"
+            },
+            " ",
+            {
+              "w": "Jahresumsatzes",
+              "l": "der Jahresumsatz",
+              "g": "annual turnover"
+            },
+            "."
+          ],
+          "en": "Nothing has been decided yet. Meta can respond and promise improvements. If the two sides do not agree, a fine of up to six percent of global annual turnover looms."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was wirft die EU-Kommission Meta vor?",
+          "q_en": "What does the EU Commission accuse Meta of?",
+          "options": [
+            "Zu hohe Preise für Werbung",
+            "Zu wenig Schutz vor betrügerischer Werbung",
+            "Das Löschen von Konten"
+          ],
+          "options_en": [
+            "Too-high prices for advertising",
+            "Too little protection against fraudulent advertising",
+            "Deleting accounts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was zeigen viele der falschen Anzeigen?",
+          "q_en": "What do many of the fake ads show?",
+          "options": [
+            "Videos von bekannten Menschen, die mit KI erzeugt wurden",
+            "Nur Texte ohne Bilder",
+            "Werbung für Autos"
+          ],
+          "options_en": [
+            "AI-generated videos of well-known people",
+            "Only text without images",
+            "Advertising for cars"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie reagiert Meta?",
+          "q_en": "How does Meta react?",
+          "options": [
+            "Es gibt alle Vorwürfe zu.",
+            "Es weist die Vorwürfe zurück.",
+            "Es schließt Facebook."
+          ],
+          "options_en": [
+            "It admits all the accusations.",
+            "It rejects the accusations.",
+            "It closes Facebook."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch könnte die Geldbuße höchstens sein?",
+          "q_en": "How high could the fine be at most?",
+          "options": [
+            "Bis zu einem Prozent des Umsatzes",
+            "Bis zu sechs Prozent des weltweiten Jahresumsatzes",
+            "Bis zu 159 Millionen Euro"
+          ],
+          "options_en": [
+            "Up to one percent of turnover",
+            "Up to six percent of global annual turnover",
+            "Up to 159 million euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Betrugsanzeigen",
+            "l": "die Betrugsanzeige",
+            "g": "scam ads",
+            "n": "plural"
+          },
+          ":",
+          " ",
+          {
+            "w": "EU-Kommission",
+            "l": "die EU-Kommission",
+            "g": "EU Commission"
+          },
+          " ",
+          {
+            "w": "sieht",
+            "l": "sehen",
+            "g": "sees"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "in the case of"
+          },
+          " ",
+          {
+            "w": "Meta",
+            "l": "Meta",
+            "g": "Meta"
+          },
+          " ",
+          {
+            "w": "einen",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "vorläufigen",
+            "l": "vorläufig",
+            "g": "preliminary"
+          },
+          " ",
+          {
+            "w": "Verstoß",
+            "l": "der Verstoß",
+            "g": "breach"
+          },
+          " ",
+          {
+            "w": "gegen",
+            "l": "gegen",
+            "g": "against"
+          },
+          " ",
+          {
+            "w": "das",
+            "l": "das",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Gesetz",
+            "l": "das Gesetz",
+            "g": "law"
+          },
+          " ",
+          {
+            "w": "über",
+            "l": "über",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "digitale",
+            "l": "digital",
+            "g": "digital"
+          },
+          " ",
+          {
+            "w": "Dienste",
+            "l": "der Dienst",
+            "g": "services",
+            "n": "plural"
+          }
+        ],
+        "en": "Scam ads: EU Commission sees a preliminary breach of the Digital Services Act by Meta"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Kommission",
+              "l": "die Kommission",
+              "g": "Commission"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "vorläufig",
+              "l": "vorläufig",
+              "g": "preliminarily"
+            },
+            " ",
+            {
+              "w": "festgestellt",
+              "l": "feststellen",
+              "g": "found"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Dienste",
+              "l": "der Dienst",
+              "g": "services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verstößt",
+              "l": "verstoßen",
+              "g": "violates"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "bemängelt",
+              "l": "bemängeln",
+              "g": "complains"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Facebook",
+              "l": "Facebook",
+              "g": "Facebook"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ausreichend",
+              "l": "ausreichend",
+              "g": "sufficiently"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "betrügerischen",
+              "l": "betrügerisch",
+              "g": "fraudulent"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schützen",
+              "l": "schützen",
+              "g": "protect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "sich handeln um",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "sich handeln um",
+              "g": "(sich handeln um = be a matter of)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "vorläufige",
+              "l": "vorläufig",
+              "g": "preliminary"
+            },
+            " ",
+            {
+              "w": "Einschätzung",
+              "l": "die Einschätzung",
+              "g": "assessment"
+            },
+            ",",
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "sich handeln um",
+              "g": "(sich handeln um = be a matter of)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "endgültige",
+              "l": "endgültig",
+              "g": "final"
+            },
+            " ",
+            {
+              "w": "Entscheidung",
+              "l": "die Entscheidung",
+              "g": "decision"
+            },
+            "."
+          ],
+          "en": "On 3 December the European Commission preliminarily found that the company Meta is violating the Digital Services Act. The authority complains that Facebook and Instagram do not sufficiently protect their users from fraudulent ads. This is a preliminary assessment, not a final decision."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ermittlungen",
+              "l": "die Ermittlung",
+              "g": "investigation",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "solcher",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Aufrufe",
+              "l": "der Aufruf",
+              "g": "views",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "erzielt",
+              "l": "erzielen",
+              "g": "achieved"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Risiko",
+              "l": "das Risiko",
+              "g": "risk"
+            },
+            " ",
+            {
+              "w": "schwerer",
+              "l": "schwer",
+              "g": "severe"
+            },
+            " ",
+            {
+              "w": "finanzieller",
+              "l": "finanziell",
+              "g": "financial"
+            },
+            " ",
+            {
+              "w": "Verluste",
+              "l": "der Verlust",
+              "g": "losses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausgesetzt",
+              "l": "aussetzen",
+              "g": "exposed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kommission",
+              "l": "die Kommission",
+              "g": "Commission"
+            },
+            " ",
+            {
+              "w": "beziffert",
+              "l": "beziffern",
+              "g": "puts"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schaden",
+              "l": "der Schaden",
+              "g": "damage"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Betrug",
+              "l": "der Betrug",
+              "g": "fraud"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Zahlungsverkehr",
+              "l": "der Zahlungsverkehr",
+              "g": "payment transactions"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "2,4",
+              "l": "2,4",
+              "g": "2,4"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ";",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anteil",
+              "l": "der Anteil",
+              "g": "share"
+            },
+            " ",
+            {
+              "w": "sozialer",
+              "l": "sozial",
+              "g": "social"
+            },
+            " ",
+            {
+              "w": "Netzwerke",
+              "l": "das Netzwerk",
+              "g": "networks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "daran",
+              "l": "daran",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "lasse",
+              "l": "lassen",
+              "g": "(sich angeben lasse = can be stated)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "genau",
+              "l": "genau",
+              "g": "exactly"
+            },
+            " ",
+            {
+              "w": "angeben",
+              "l": "angeben",
+              "g": "state"
+            },
+            ".",
+            " ",
+            {
+              "w": "Häufig",
+              "l": "häufig",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "KI-Videos",
+              "l": "das KI-Video",
+              "g": "AI videos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eingesetzt",
+              "l": "einsetzen",
+              "g": "used"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "bekannte",
+              "l": "bekannt",
+              "g": "well-known"
+            },
+            " ",
+            {
+              "w": "Persönlichkeiten",
+              "l": "die Persönlichkeit",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fälschlich",
+              "l": "fälschlich",
+              "g": "falsely"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "offer"
+            },
+            " ",
+            {
+              "w": "empfehlen",
+              "l": "empfehlen",
+              "g": "recommend"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mediziner",
+              "l": "der Mediziner",
+              "g": "physician"
+            },
+            " ",
+            {
+              "w": "Eckart",
+              "l": "Eckart",
+              "g": "Eckart"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "von (part of a name)"
+            },
+            " ",
+            {
+              "w": "Hirschhausen",
+              "l": "Hirschhausen",
+              "g": "Hirschhausen"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "prominentes",
+              "l": "prominent",
+              "g": "prominent"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            ",",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "geklagt",
+              "l": "klagen",
+              "g": "sued"
+            },
+            "."
+          ],
+          "en": "According to the investigation, millions of such ads have achieved billions of views in the EU and exposed users to the risk of severe financial losses. The Commission puts the damage from fraud in payment transactions for 2025 at at least 2.4 billion euros; the share attributable to social networks cannot be stated exactly. AI videos in which well-known figures falsely recommend an offer are often used. The physician Eckart von Hirschhausen, a prominent example, has sued Meta."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "im Einzelnen",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Einzelnen",
+              "l": "im Einzelnen",
+              "g": "(im Einzelnen = in detail)"
+            },
+            " ",
+            {
+              "w": "wirft",
+              "l": "vorwerfen",
+              "g": "accuses"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorwerfen",
+              "g": "(part of vorwerfen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Risiken",
+              "l": "das Risiko",
+              "g": "risks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Risikobewertung",
+              "l": "die Risikobewertung",
+              "g": "risk assessment"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "gering",
+              "l": "gering",
+              "g": "low"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "veranschlagen",
+              "l": "veranschlagen",
+              "g": "rate"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "falsche",
+              "l": "falsch",
+              "g": "fake"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erkannt",
+              "l": "erkennen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            ",",
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "leicht",
+              "l": "leicht",
+              "g": "easily"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "umgehen",
+              "l": "umgehen",
+              "g": "circumvent"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meldewege",
+              "l": "der Meldeweg",
+              "g": "reporting channels",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Verdachtsfälle",
+              "l": "der Verdachtsfall",
+              "g": "suspected cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reichten",
+              "l": "ausreichen",
+              "g": "were sufficient"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausreichen",
+              "g": "(part of ausreichen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernen",
+              "g": "removed"
+            },
+            " ",
+            {
+              "w": "zwar",
+              "l": "zwar",
+              "g": "admittedly"
+            },
+            " ",
+            {
+              "w": "gemeldete",
+              "l": "gemeldet",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "gleiche",
+              "l": "gleich",
+              "g": "identical"
+            },
+            " ",
+            {
+              "w": "Versionen",
+              "l": "die Version",
+              "g": "versions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "stay"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Frankfurt",
+              "l": "Frankfurt",
+              "g": "Frankfurt"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Eilverfahren",
+              "l": "das Eilverfahren",
+              "g": "summary proceedings"
+            },
+            " ",
+            {
+              "w": "verpflichtet",
+              "l": "verpflichten",
+              "g": "obliged"
+            },
+            ",",
+            " ",
+            {
+              "w": "sinngleiche",
+              "l": "sinngleich",
+              "g": "with the same meaning"
+            },
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Aufforderung",
+              "l": "die Aufforderung",
+              "g": "request"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "löschen",
+              "l": "löschen",
+              "g": "delete"
+            },
+            "."
+          ],
+          "en": "In detail the authority accuses Meta of rating the risks too low in its risk assessment. The measures meant to detect fake accounts are said to be too easy to circumvent, and the reporting channels for suspected cases are inadequate. Meta does remove reported videos, but almost identical versions often stay online. In 2025 a court in Frankfurt had obliged Meta, in summary proceedings, to delete videos with the same meaning even without being asked."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "wies",
+              "l": "zurückweisen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Feststellungen",
+              "l": "die Feststellung",
+              "g": "findings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "verwies",
+              "l": "verweisen",
+              "g": "pointed out"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(verweisen auf = point to)"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "159",
+              "l": "159",
+              "g": "159"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betrügerische",
+              "l": "betrügerisch",
+              "g": "fraudulent"
+            },
+            " ",
+            {
+              "w": "Anzeigen",
+              "l": "die Anzeige",
+              "g": "ads",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernen",
+              "g": "removed"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "Stellung",
+              "l": "Stellung nehmen",
+              "g": "(Stellung nehmen = comment)"
+            },
+            " ",
+            {
+              "w": "nehmen",
+              "l": "Stellung nehmen",
+              "g": "(part of Stellung nehmen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Verbesserungen",
+              "l": "die Verbesserung",
+              "g": "improvements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zusagen",
+              "l": "zusagen",
+              "g": "promise"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kommission",
+              "l": "die Kommission",
+              "g": "Commission"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "bewertet",
+              "l": "bewerten",
+              "g": "assesses"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kommt",
+              "l": "zustande kommen",
+              "g": "comes (zustande kommen = come about)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Einigung",
+              "l": "die Einigung",
+              "g": "agreement"
+            },
+            " ",
+            {
+              "w": "zustande",
+              "l": "zustande kommen",
+              "g": "(part of zustande kommen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "drohen",
+              "l": "drohen",
+              "g": "loom"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Geldbuße",
+              "l": "die Geldbuße",
+              "g": "fine"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis zu",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "bis zu",
+              "g": "(part of bis zu)"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "global"
+            },
+            " ",
+            {
+              "w": "Jahresumsatzes",
+              "l": "der Jahresumsatz",
+              "g": "annual turnover"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Zwangsmaßnahmen",
+              "l": "die Zwangsmaßnahme",
+              "g": "coercive measures",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Meta rejected the findings and pointed out that it removed more than 159 million fraudulent ads last year. The company can now comment and promise improvements, which the Commission will then assess. If no agreement is reached, a fine of up to six percent of global annual turnover and further coercive measures are possible."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was bedeutet „vorläufig“ in diesem Zusammenhang?",
+          "q_en": "What does “preliminary” mean in this context?",
+          "options": [
+            "Meta muss sofort zahlen.",
+            "Es ist noch keine endgültige Entscheidung.",
+            "Die Anzeigen sind verboten."
+          ],
+          "options_en": [
+            "Meta must pay immediately.",
+            "It is not yet a final decision.",
+            "The ads are banned."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Schadenssumme nennt die Kommission für 2025?",
+          "q_en": "What amount of damage does the Commission give for 2025?",
+          "options": [
+            "Mindestens 2,4 Milliarden Euro durch Betrug im Zahlungsverkehr",
+            "159 Millionen Euro",
+            "Sechs Milliarden Euro"
+          ],
+          "options_en": [
+            "At least 2.4 billion euros from fraud in payment transactions",
+            "159 million euros",
+            "Six billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kritisiert die Behörde an den Maßnahmen gegen falsche Konten?",
+          "q_en": "What does the authority criticise about the measures against fake accounts?",
+          "options": [
+            "Sie sind zu teuer.",
+            "Sie sind zu leicht zu umgehen.",
+            "Sie gibt es nur in Deutschland."
+          ],
+          "options_en": [
+            "They are too expensive.",
+            "They are too easy to circumvent.",
+            "They exist only in Germany."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was kann Meta jetzt tun?",
+          "q_en": "What can Meta do now?",
+          "options": [
+            "Stellung nehmen und Verbesserungen zusagen",
+            "Die Entscheidung nicht mehr anfechten",
+            "Die Kommission verklagen und sofort zahlen"
+          ],
+          "options_en": [
+            "Comment and promise improvements",
+            "No longer contest the decision",
+            "Sue the Commission and pay immediately"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

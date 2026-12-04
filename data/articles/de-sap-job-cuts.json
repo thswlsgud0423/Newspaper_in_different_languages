@@ -1,0 +1,3281 @@
+{
+  "id": "de-sap-job-cuts",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "SAP reportedly considers cutting at least 10,000 jobs",
+  "sources": [
+    {
+      "name": "Börsen-Zeitung",
+      "url": "https://www.boersen-zeitung.de/personen/bei-sap-wackeln-10-000-stellen"
+    },
+    {
+      "name": "Netzwoche",
+      "url": "https://www.netzwoche.ch/news/2026-11-30/sap-erwaegt-den-abbau-von-mehr-als-10000-stellen"
+    },
+    {
+      "name": "CIO.de",
+      "url": "https://www.cio.de/article/4254363/sap-streicht-wohl-10000-stellen.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants to"
+          },
+          " ",
+          {
+            "w": "vielleicht",
+            "l": "vielleicht",
+            "g": "perhaps"
+          },
+          " ",
+          {
+            "w": "10.000",
+            "l": "10.000",
+            "g": "10.000"
+          },
+          " ",
+          {
+            "w": "Stellen",
+            "l": "die Stelle",
+            "g": "jobs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "streichen",
+            "l": "streichen",
+            "g": "cut"
+          }
+        ],
+        "en": "SAP may cut 10,000 jobs"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "vielleicht",
+              "l": "vielleicht",
+              "g": "perhaps"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "streichen",
+              "l": "streichen",
+              "g": "cut"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachrichtenagentur",
+              "l": "die Nachrichtenagentur",
+              "g": "news agency"
+            },
+            " ",
+            {
+              "w": "Bloomberg",
+              "l": "Bloomberg",
+              "g": "Bloomberg"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10.000"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ganzen",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Welt",
+              "l": "die Welt",
+              "g": "world"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "aller",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The company SAP may want to cut many jobs. The news agency Bloomberg reports this. It is about at least 10,000 jobs around the world. That is about nine percent of all jobs."
+        },
+        {
+          "tokens": [
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "110.000",
+              "l": "110.000",
+              "g": "110.000"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Produkten",
+              "l": "das Produkt",
+              "g": "products",
+              "n": "dative plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umbau",
+              "l": "der Umbau",
+              "g": "restructuring"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gleichzeitig",
+              "l": "gleichzeitig",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "is looking for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Bereichen",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Leute",
+              "l": "die Leute",
+              "g": "people"
+            },
+            "."
+          ],
+          "en": "SAP makes software for companies and has more than 110,000 employees. The boss wants more artificial intelligence in the products. That is one reason for the restructuring. At the same time the company is looking for new people in some areas."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "entschieden",
+              "l": "entscheiden",
+              "g": "decided"
+            },
+            ".",
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "sprechen",
+              "l": "sprechen",
+              "g": "talk"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "Vermutungen",
+              "l": "die Vermutung",
+              "g": "speculation",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            ",",
+            " ",
+            {
+              "w": "denn",
+              "l": "denn",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "has to"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Vertretern",
+              "l": "der Vertreter",
+              "g": "representatives",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sprechen",
+              "l": "sprechen",
+              "g": "talk"
+            },
+            "."
+          ],
+          "en": "Nothing has been decided yet. SAP says: we do not comment on speculation. The number can still change, because the company has to talk to representatives of the employees."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Stellen könnte SAP streichen?",
+          "q_en": "How many jobs could SAP cut?",
+          "options": [
+            "Mindestens 1.000",
+            "Mindestens 10.000",
+            "Mindestens 100.000"
+          ],
+          "options_en": [
+            "At least 1,000",
+            "At least 10,000",
+            "At least 100,000"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hat darüber berichtet?",
+          "q_en": "Who reported on it?",
+          "options": [
+            "Die Firma Ford",
+            "Die Gewerkschaft IG Metall",
+            "Die Nachrichtenagentur Bloomberg"
+          ],
+          "options_en": [
+            "The company Ford",
+            "The trade union IG Metall",
+            "The news agency Bloomberg"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt SAP?",
+          "q_en": "What does SAP say?",
+          "options": [
+            "Es ist noch nichts entschieden.",
+            "Alle Stellen bleiben gleich.",
+            "Es gibt 100.000 neue Stellen."
+          ],
+          "options_en": [
+            "Nothing has been decided yet.",
+            "All jobs stay the same.",
+            "There are 100,000 new jobs."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "erwägt",
+            "l": "erwägen",
+            "g": "is considering"
+          },
+          " ",
+          {
+            "w": "Abbau",
+            "l": "der Abbau",
+            "g": "cutting"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "mindestens",
+            "l": "mindestens",
+            "g": "at least"
+          },
+          " ",
+          {
+            "w": "10.000",
+            "l": "10.000",
+            "g": "10.000"
+          },
+          " ",
+          {
+            "w": "Stellen",
+            "l": "die Stelle",
+            "g": "jobs",
+            "n": "plural"
+          }
+        ],
+        "en": "SAP considers cutting at least 10,000 jobs"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Softwarekonzern",
+              "l": "der Softwarekonzern",
+              "g": "software group"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "erwägt",
+              "l": "erwägen",
+              "g": "is considering"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Nachrichtenagentur",
+              "l": "die Nachrichtenagentur",
+              "g": "news agency"
+            },
+            " ",
+            {
+              "w": "Bloomberg",
+              "l": "Bloomberg",
+              "g": "Bloomberg"
+            },
+            ",",
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10.000"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "streichen",
+              "l": "streichen",
+              "g": "cut"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "wären",
+              "l": "sein",
+              "g": "would be"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Belegschaft",
+              "l": "die Belegschaft",
+              "g": "workforce"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritte",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Quartals",
+              "l": "das Quartal",
+              "g": "quarter",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "110.000",
+              "l": "110.000",
+              "g": "110.000"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "According to a report by the news agency Bloomberg, the software group SAP is considering cutting at least 10,000 jobs worldwide. That would be around nine percent of the workforce. At the end of the third quarter SAP had more than 110,000 employees."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are to"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Abteilungen",
+              "l": "die Abteilung",
+              "g": "departments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Vorschläge",
+              "l": "der Vorschlag",
+              "g": "proposals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Einsparungen",
+              "l": "die Einsparung",
+              "g": "savings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "give"
+            },
+            ",",
+            " ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Produktentwicklung",
+              "l": "die Produktentwicklung",
+              "g": "product development"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vertrieb",
+              "l": "der Vertrieb",
+              "g": "sales department"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "feststehen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "fest",
+              "l": "feststehen",
+              "g": "(part of feststehen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Gesprächen",
+              "l": "das Gespräch",
+              "g": "talks",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitnehmervertretern",
+              "l": "der Arbeitnehmervertreter",
+              "g": "employee representatives",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            "."
+          ],
+          "en": "According to the report, all departments are to make proposals for savings, especially in product development and sales. The number is not yet fixed and could change in talks with the employee representatives."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umbau",
+              "l": "der Umbau",
+              "g": "restructuring"
+            },
+            " ",
+            {
+              "w": "hängt",
+              "l": "zusammenhängen",
+              "g": "is connected"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Strategie",
+              "l": "die KI-Strategie",
+              "g": "AI strategy"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Konzernchef",
+              "l": "der Konzernchef",
+              "g": "group CEO"
+            },
+            " ",
+            {
+              "w": "Christian",
+              "l": "Christian",
+              "g": "Christian"
+            },
+            " ",
+            {
+              "w": "Klein",
+              "l": "Klein",
+              "g": "Klein"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammenhängen",
+              "g": "(part of zusammenhängen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "more strongly"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Produkte",
+              "l": "das Produkt",
+              "g": "products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einbauen",
+              "l": "einbauen",
+              "g": "build in"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gleichzeitig",
+              "l": "gleichzeitig",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Bereichen",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Leute",
+              "l": "die Leute",
+              "g": "people"
+            },
+            ":",
+            " ",
+            {
+              "w": "Klein",
+              "l": "Klein",
+              "g": "Klein"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "500",
+              "l": "500",
+              "g": "500"
+            },
+            " ",
+            {
+              "w": "zusätzliche",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Datenwissenschaftler",
+              "l": "der Datenwissenschaftler",
+              "g": "data scientists",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The restructuring is connected to the AI strategy of group CEO Christian Klein. SAP wants to build artificial intelligence more strongly into its products. At the same time the company needs more people in some areas: Klein named 400 to 500 additional data scientists."
+        },
+        {
+          "tokens": [
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "has been (reported speech)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kommentiert",
+              "l": "kommentieren",
+              "g": "comments on"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Spekulationen",
+              "l": "die Spekulation",
+              "g": "speculation",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10.000"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gestartet",
+              "l": "starten",
+              "g": "started"
+            },
+            ",",
+            " ",
+            {
+              "w": "meist",
+              "l": "meist",
+              "g": "mostly"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "freiwillige",
+              "l": "freiwillig",
+              "g": "voluntary"
+            },
+            " ",
+            {
+              "w": "Abgänge",
+              "l": "der Abgang",
+              "g": "departures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Umschulungen",
+              "l": "die Umschulung",
+              "g": "retraining",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "blieb",
+              "l": "bleiben",
+              "g": "stayed"
+            },
+            " ",
+            {
+              "w": "damals",
+              "l": "damals",
+              "g": "at the time"
+            },
+            " ",
+            {
+              "w": "ziemlich",
+              "l": "ziemlich",
+              "g": "fairly"
+            },
+            " ",
+            {
+              "w": "stabil",
+              "l": "stabil",
+              "g": "stable"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Klarheit",
+              "l": "die Klarheit",
+              "g": "clarity"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahreszahlen",
+              "l": "die Jahreszahl",
+              "g": "annual figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "(Ende Januar = end of January)"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            "."
+          ],
+          "en": "SAP says nothing has been decided yet and does not comment on speculation. As early as 2024 SAP started a programme for around 10,000 jobs, mostly through voluntary departures and retraining. The number of employees stayed fairly stable at the time. More clarity could come with the annual figures at the end of January."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Beschäftigte hatte SAP Ende des dritten Quartals?",
+          "q_en": "How many employees did SAP have at the end of the third quarter?",
+          "options": [
+            "Mehr als 11.000",
+            "Mehr als 110.000",
+            "Mehr als 1,1 Millionen"
+          ],
+          "options_en": [
+            "More than 11,000",
+            "More than 110,000",
+            "More than 1.1 million"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo soll vor allem gespart werden?",
+          "q_en": "Where are savings to be made above all?",
+          "options": [
+            "In der Produktentwicklung und im Vertrieb",
+            "In der Kantine und der Reinigung",
+            "Nur in Walldorf"
+          ],
+          "options_en": [
+            "In product development and sales",
+            "In the canteen and cleaning",
+            "Only in Walldorf"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele zusätzliche Datenwissenschaftler nannte Klein?",
+          "q_en": "How many additional data scientists did Klein name?",
+          "options": [
+            "40 bis 50",
+            "4.000 bis 5.000",
+            "400 bis 500"
+          ],
+          "options_en": [
+            "40 to 50",
+            "4,000 to 5,000",
+            "400 to 500"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was geschah schon 2024?",
+          "q_en": "What already happened in 2024?",
+          "options": [
+            "SAP hat 10.000 Leute eingestellt.",
+            "SAP hat ein Programm für rund 10.000 Stellen gestartet.",
+            "SAP hat seinen Sitz verlegt."
+          ],
+          "options_en": [
+            "SAP hired 10,000 people.",
+            "SAP started a programme for around 10,000 jobs.",
+            "SAP moved its headquarters."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "KI-Umbau",
+            "l": "der Umbau",
+            "g": "AI overhaul"
+          },
+          ":",
+          " ",
+          {
+            "w": "SAP",
+            "l": "SAP",
+            "g": "SAP"
+          },
+          " ",
+          {
+            "w": "erwägt",
+            "l": "erwägen",
+            "g": "is considering"
+          },
+          " ",
+          {
+            "w": "Abbau",
+            "l": "der Abbau",
+            "g": "cutting"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "mindestens",
+            "l": "mindestens",
+            "g": "at least"
+          },
+          " ",
+          {
+            "w": "10.000",
+            "l": "10.000",
+            "g": "10.000"
+          },
+          " ",
+          {
+            "w": "Stellen",
+            "l": "die Stelle",
+            "g": "jobs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "trotz",
+            "l": "trotz",
+            "g": "despite"
+          },
+          " ",
+          {
+            "w": "starker",
+            "l": "stark",
+            "g": "strong"
+          },
+          " ",
+          {
+            "w": "Zahlen",
+            "l": "die Zahl",
+            "g": "figures",
+            "n": "plural"
+          }
+        ],
+        "en": "AI overhaul: SAP considers cutting at least 10,000 jobs despite strong figures"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Softwarekonzern",
+              "l": "der Softwarekonzern",
+              "g": "software group"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "erwägt",
+              "l": "erwägen",
+              "g": "is considering"
+            },
+            ",",
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10.000"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abzubauen",
+              "l": "abbauen",
+              "g": "cut"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "berichtete",
+              "l": "berichten",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "zuerst",
+              "l": "zuerst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachrichtenagentur",
+              "l": "die Nachrichtenagentur",
+              "g": "news agency"
+            },
+            " ",
+            {
+              "w": "Bloomberg",
+              "l": "Bloomberg",
+              "g": "Bloomberg"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Börsen-Zeitung",
+              "l": "die Börsen-Zeitung",
+              "g": "Börsen-Zeitung (newspaper)"
+            },
+            " ",
+            {
+              "w": "hörte",
+              "l": "hören",
+              "g": "heard"
+            },
+            " ",
+            {
+              "w": "Ähnliches",
+              "l": "ähnlich",
+              "g": "something similar"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "informierten",
+              "l": "informiert",
+              "g": "informed"
+            },
+            " ",
+            {
+              "w": "Kreisen",
+              "l": "der Kreis",
+              "g": "circles",
+              "n": "dative plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "entspräche",
+              "l": "entsprechen",
+              "g": "would correspond to"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Belegschaft",
+              "l": "die Belegschaft",
+              "g": "workforce"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritte",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Quartals",
+              "l": "das Quartal",
+              "g": "quarter",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "110.000",
+              "l": "110.000",
+              "g": "110.000"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "stood"
+            },
+            "."
+          ],
+          "en": "The software group SAP is considering cutting at least 10,000 jobs worldwide. The news agency Bloomberg reported this first, and the Börsen-Zeitung heard similar from informed circles. That would correspond to around nine percent of the workforce, which at the end of the third quarter stood at more than 110,000 employees."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dem",
+              "l": "der",
+              "g": "(dem … zufolge = according to)"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "(dem … zufolge = according to)"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Abteilungen",
+              "l": "die Abteilung",
+              "g": "departments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufgefordert",
+              "l": "auffordern",
+              "g": "asked"
+            },
+            ",",
+            " ",
+            {
+              "w": "Sparvorschläge",
+              "l": "der Sparvorschlag",
+              "g": "savings proposals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einzureichen",
+              "l": "einreichen",
+              "g": "to submit"
+            },
+            ";",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schwerpunkt",
+              "l": "der Schwerpunkt",
+              "g": "focus"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "lies"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Produktentwicklung",
+              "l": "die Produktentwicklung",
+              "g": "product development"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Vertrieb",
+              "l": "der Vertrieb",
+              "g": "sales department"
+            },
+            ".",
+            " ",
+            {
+              "w": "Beschlossen",
+              "l": "beschließen",
+              "g": "decided"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "endgültige",
+              "l": "endgültig",
+              "g": "final"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "könne",
+              "l": "können",
+              "g": "could (reported speech)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verhandlungen",
+              "l": "die Verhandlung",
+              "g": "negotiations",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitnehmervertretern",
+              "l": "der Arbeitnehmervertreter",
+              "g": "employee representatives",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "verändern",
+              "l": "verändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mitteilen",
+              "g": "(part of mitteilen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "had been (reported speech)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Entscheidungen",
+              "l": "die Entscheidung",
+              "g": "decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefallen",
+              "l": "fallen",
+              "g": "been made"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "kommentiere",
+              "l": "kommentieren",
+              "g": "comments on (reported speech)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Spekulationen",
+              "l": "die Spekulation",
+              "g": "speculation",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "According to the report, all departments were asked to submit proposals for savings; the focus is on product development and sales. Nothing has been decided: the final number could still change in negotiations with the employee representatives. SAP said no decisions on further measures had been made and that it does not comment on speculation."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bemerkenswert",
+              "l": "bemerkenswert",
+              "g": "remarkable"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zeitpunkt",
+              "l": "der Zeitpunkt",
+              "g": "timing"
+            },
+            ",",
+            " ",
+            {
+              "w": "denn",
+              "l": "denn",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "wächst",
+              "l": "wachsen",
+              "g": "is growing"
+            },
+            " ",
+            {
+              "w": "kräftig",
+              "l": "kräftig",
+              "g": "strongly"
+            },
+            ":",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritte",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Quartal",
+              "l": "das Quartal",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umsatz",
+              "l": "der Umsatz",
+              "g": "revenue"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "10,3",
+              "l": "10,3",
+              "g": "10,3"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "bereinigte",
+              "l": "bereinigt",
+              "g": "adjusted"
+            },
+            " ",
+            {
+              "w": "operative",
+              "l": "operativ",
+              "g": "operating"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "profit"
+            },
+            " ",
+            {
+              "w": "legte",
+              "l": "zulegen",
+              "g": "increased"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "18",
+              "l": "18",
+              "g": "18"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zulegen",
+              "g": "(part of zulegen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Konzernchef",
+              "l": "der Konzernchef",
+              "g": "group CEO"
+            },
+            " ",
+            {
+              "w": "Christian",
+              "l": "Christian",
+              "g": "Christian"
+            },
+            " ",
+            {
+              "w": "Klein",
+              "l": "Klein",
+              "g": "Klein"
+            },
+            " ",
+            {
+              "w": "verfolgt",
+              "l": "verfolgen",
+              "g": "is pursuing"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            "„",
+            {
+              "w": "KI-first“-Strategie",
+              "l": "die Strategie",
+              "g": "AI-first strategy"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zugleich",
+              "l": "zugleich",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "manchen",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Bereichen",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Personal",
+              "l": "das Personal",
+              "g": "staff"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "500",
+              "l": "500",
+              "g": "500"
+            },
+            " ",
+            {
+              "w": "zusätzliche",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Datenwissenschaftler",
+              "l": "der Datenwissenschaftler",
+              "g": "data scientists",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The timing is remarkable, because SAP is growing strongly: in the third quarter revenue rose by 13 percent to 10.3 billion euros, and adjusted operating profit increased by 18 percent to around three billion euros. Group CEO Christian Klein is pursuing an “AI-first” strategy. At the same time SAP needs more staff in some areas, for example 400 to 500 additional data scientists."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Umstrukturierung",
+              "l": "die Umstrukturierung",
+              "g": "restructuring"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "10.000",
+              "l": "10.000",
+              "g": "10.000"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufgelegt",
+              "l": "auflegen",
+              "g": "launched"
+            },
+            ",",
+            " ",
+            {
+              "w": "überwiegend",
+              "l": "überwiegend",
+              "g": "mainly"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "freiwillige",
+              "l": "freiwillig",
+              "g": "voluntary"
+            },
+            " ",
+            {
+              "w": "Abgänge",
+              "l": "der Abgang",
+              "g": "departures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Umschulungen",
+              "l": "die Umschulung",
+              "g": "retraining",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Bloomberg",
+              "l": "Bloomberg",
+              "g": "Bloomberg"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dauerte",
+              "l": "dauern",
+              "g": "lasted"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ";",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "blieb",
+              "l": "bleiben",
+              "g": "stayed"
+            },
+            " ",
+            {
+              "w": "weitgehend",
+              "l": "weitgehend",
+              "g": "largely"
+            },
+            " ",
+            {
+              "w": "konstant",
+              "l": "konstant",
+              "g": "constant"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "SAP",
+              "l": "SAP",
+              "g": "SAP"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "KI-nahen",
+              "l": "KI-nah",
+              "g": "AI-related"
+            },
+            " ",
+            {
+              "w": "Bereichen",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "einstellte",
+              "l": "einstellen",
+              "g": "hired"
+            },
+            "."
+          ],
+          "en": "As early as 2024 SAP launched a restructuring for around 10,000 jobs, mainly through voluntary departures and retraining. According to Bloomberg it cost about three billion euros and lasted over a year; the number of employees stayed largely constant because SAP hired in AI-related areas."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Analyst",
+              "l": "der Analyst",
+              "g": "analyst"
+            },
+            " ",
+            {
+              "w": "Toby",
+              "l": "Toby",
+              "g": "Toby"
+            },
+            " ",
+            {
+              "w": "Ogg",
+              "l": "Ogg",
+              "g": "Ogg"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "JPMorgan",
+              "l": "JPMorgan",
+              "g": "JPMorgan"
+            },
+            " ",
+            {
+              "w": "schätzt",
+              "l": "schätzen",
+              "g": "estimates"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Abbau",
+              "l": "der Abbau",
+              "g": "cutting"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "bereinigte",
+              "l": "bereinigt",
+              "g": "adjusted"
+            },
+            " ",
+            {
+              "w": "operative",
+              "l": "operativ",
+              "g": "operating"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "profit"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "750",
+              "l": "750",
+              "g": "750"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "erhöhen",
+              "l": "erhöhen",
+              "g": "raise"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            ",",
+            " ",
+            {
+              "w": "voll",
+              "l": "voll",
+              "g": "fully"
+            },
+            " ",
+            {
+              "w": "wirksam",
+              "l": "wirksam",
+              "g": "effective"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            ".",
+            " ",
+            {
+              "w": "Klarheit",
+              "l": "die Klarheit",
+              "g": "clarity"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahreszahlen",
+              "l": "die Jahreszahl",
+              "g": "annual figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "(Ende Januar = end of January)"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            "."
+          ],
+          "en": "JPMorgan analyst Toby Ogg estimates that a cut could raise adjusted operating profit by about 750 million euros, fully effective from 2028. Clarity could come with the annual figures at the end of January."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Zahl nennt der Bericht für den möglichen Abbau?",
+          "q_en": "What number does the report give for the possible cuts?",
+          "options": [
+            "Mindestens 1.000 Stellen",
+            "Mindestens 10.000 Stellen",
+            "Mindestens 100.000 Stellen"
+          ],
+          "options_en": [
+            "At least 1,000 jobs",
+            "At least 10,000 jobs",
+            "At least 100,000 jobs"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie entwickelte sich der Umsatz im dritten Quartal?",
+          "q_en": "How did revenue develop in the third quarter?",
+          "options": [
+            "Er stieg um 13 Prozent auf 10,3 Milliarden Euro.",
+            "Er stieg um 18 Prozent auf drei Milliarden Euro.",
+            "Er sank um 13 Prozent."
+          ],
+          "options_en": [
+            "It rose 13 percent to 10.3 billion euros.",
+            "It rose 18 percent to three billion euros.",
+            "It fell 13 percent."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was geschah 2024 bei SAP?",
+          "q_en": "What happened at SAP in 2024?",
+          "options": [
+            "Eine Fusion mit Microsoft",
+            "Ein Streik in Walldorf",
+            "Ein Programm für rund 10.000 Stellen, überwiegend über freiwillige Abgänge"
+          ],
+          "options_en": [
+            "A merger with Microsoft",
+            "A strike in Walldorf",
+            "A programme for around 10,000 jobs, mainly through voluntary departures"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was schätzt der Analyst Toby Ogg?",
+          "q_en": "What does analyst Toby Ogg estimate?",
+          "options": [
+            "Einen Verlust von 750 Millionen Euro",
+            "Ein Plus von etwa 750 Millionen Euro beim Ergebnis",
+            "Dass SAP verkauft wird"
+          ],
+          "options_en": [
+            "A loss of 750 million euros",
+            "A gain of about 750 million euros in profit",
+            "That SAP will be sold"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

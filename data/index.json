@@ -1,5 +1,71 @@
 [
  {
+  "id": "de-bavaria-ai-discretion-law",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Bavaria allows AI to take part in discretionary administrative decisions",
+  "sources": [
+   "heise online",
+   "Legal Tribune Online (LTO)"
+  ],
+  "titles": {
+   "A2": "Bayern erlaubt KI bei Entscheidungen der Behörden",
+   "B1": "Bayern erlaubt KI auch bei Ermessensentscheidungen der Verwaltung",
+   "B2": "Bayern öffnet die Verwaltung für künstliche Intelligenz auch bei Ermessensentscheidungen"
+  },
+  "teaser": "Der Landtag in Bayern hat ein neues Gesetz beschlossen. In der Verwaltung darf jetzt eine künstliche Intelligenz mitentscheiden. Das gilt auch für Fälle, in denen die Behörde Spielraum hat.",
+  "size": {
+   "A2": 92,
+   "B1": 167,
+   "B2": 211
+  }
+ },
+ {
+  "id": "de-ev-share-november",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "Electric cars reach 38 percent of new registrations in November",
+  "sources": [
+   "ADAC",
+   "AUTOHAUS"
+  ],
+  "titles": {
+   "A2": "Mehr als jedes dritte neue Auto ist ein E-Auto",
+   "B1": "E-Autos erreichen im November 38 Prozent der Neuzulassungen",
+   "B2": "Elektroautos erreichen 38 Prozent: Stecker-Antriebe erstmals über der Hälfte"
+  },
+  "teaser": "Im November wurden in Deutschland 261.709 neue Autos angemeldet. Das sind 4,4 Prozent mehr als vor einem Jahr. Die Zahlen kommen vom Kraftfahrt-Bundesamt.",
+  "size": {
+   "A2": 90,
+   "B1": 140,
+   "B2": 181
+  }
+ },
+ {
+  "id": "de-meta-scam-ads-dsa",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "EU Commission: Meta does too little against scam ads on Facebook and Instagram",
+  "sources": [
+   "heise online",
+   "European Commission (Digital Strategy)"
+  ],
+  "titles": {
+   "A2": "EU wirft Meta Betrugswerbung vor",
+   "B1": "Brüssel nimmt Facebook und Instagram wegen Betrugsanzeigen ins Visier",
+   "B2": "Betrugsanzeigen: EU-Kommission sieht bei Meta einen vorläufigen Verstoß gegen das Gesetz über digitale Dienste"
+  },
+  "teaser": "Auf Facebook und Instagram gibt es viele falsche Anzeigen. Betrüger wollen damit Geld verdienen. Die EU-Kommission sagt jetzt: Meta schützt die Nutzer nicht gut genug.",
+  "size": {
+   "A2": 101,
+   "B1": 166,
+   "B2": 237
+  }
+ },
+ {
   "id": "de-supermarket-cooling-hacks",
   "lang": "de",
   "date": "2026-12-03",
@@ -207,6 +273,28 @@
   }
  },
  {
+  "id": "de-byd-top-ten",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "Chinese carmaker BYD enters the top ten brands in Germany",
+  "sources": [
+   "Vision mobility",
+   "ADAC"
+  ],
+  "titles": {
+   "A2": "BYD kommt in Deutschland in die Top Ten",
+   "B1": "BYD schafft es erstmals unter die zehn erfolgreichsten Marken",
+   "B2": "BYD erstmals unter den Top Ten: Plug-in-Hybrid Seal U treibt den Erfolg"
+  },
+  "teaser": "Die chinesische Firma BYD baut Elektroautos und Hybridautos. Im November wurden in Deutschland 7.684 neue BYD angemeldet.",
+  "size": {
+   "A2": 82,
+   "B1": 138,
+   "B2": 183
+  }
+ },
+ {
   "id": "de-eu-nudifier-ban",
   "lang": "de",
   "date": "2026-12-02",
@@ -362,6 +450,28 @@
    "A2": 113,
    "B1": 167,
    "B2": 299
+  }
+ },
+ {
+  "id": "de-pension-early-retirement-deal",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "Coalition reportedly agrees to limit penalty-free early retirement after 45 years",
+  "sources": [
+   "Volksstimme (dpa)",
+   "Personalwirtschaft"
+  ],
+  "titles": {
+   "A2": "Neuer Plan für die Rente nach 45 Jahren",
+   "B1": "Koalition schränkt abschlagsfreie Rente nach 45 Beitragsjahren ein",
+   "B2": "Rente nach 45 Beitragsjahren: Koalition einigt sich offenbar auf schrittweise Einschränkung"
+  },
+  "teaser": "Die Regierung will die Rente nach 45 Beitragsjahren ändern. Diese Menschen haben 45 Jahre in die Rentenkasse gezahlt. Heute können sie zwei Jahre früher in Rente gehen. Sie bekommen dann nicht weniger Geld.",
+  "size": {
+   "A2": 90,
+   "B1": 138,
+   "B2": 195
   }
  },
  {
@@ -730,6 +840,28 @@
   }
  },
  {
+  "id": "de-entry-level-hiring-survey",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "economy",
+  "title_en": "Survey: 29 percent of HR managers currently hire no entry-level workers",
+  "sources": [
+   "Retail-News.de",
+   "Skill-Sprinters"
+  ],
+  "titles": {
+   "A2": "Umfrage: Wer stellt noch Berufseinsteiger ein?",
+   "B1": "Umfrage: Knapp drei von zehn Personalverantwortlichen stellen keine Berufseinsteiger ein",
+   "B2": "Berufseinstieg: 29 Prozent der Personalverantwortlichen stellen keine Einsteiger ein, KI selten der Grund"
+  },
+  "teaser": "Es ist schwer, den ersten Job zu finden. Das zeigt eine Umfrage vom 1. Dezember. Das ifo Institut und die Jobplattform Stepstone haben Personalchefs gefragt. 29 von 100 sagen: Wir stellen im Moment keine Berufseinsteiger ein.",
+  "size": {
+   "A2": 101,
+   "B1": 171,
+   "B2": 229
+  }
+ },
+ {
   "id": "de-ford-cologne-plant",
   "lang": "de",
   "date": "2026-12-01",
@@ -750,6 +882,29 @@
    "A2": 79,
    "B1": 142,
    "B2": 241
+  }
+ },
+ {
+  "id": "de-wind-auction-prices",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "economy",
+  "title_en": "Onshore wind auction: prices fall, demand stays high",
+  "sources": [
+   "Bundesnetzagentur",
+   "BDEW",
+   "Solarserver"
+  ],
+  "titles": {
+   "A2": "Strom aus Wind wird billiger",
+   "B1": "Wind-Ausschreibung: Preise sinken, Nachfrage bleibt hoch",
+   "B2": "Windkraft an Land: Zuschlagswerte fallen auf 4,48 Cent, Gebote übersteigen Ausschreibung deutlich"
+  },
+  "teaser": "Die Bundesnetzagentur hat am 1. Dezember neue Zahlen gemeldet. Es ging um Windräder an Land. Firmen haben Angebote abgegeben. Sie nennen den Preis für ihren Strom. Die Firmen mit den niedrigsten Preisen gewinnen.",
+  "size": {
+   "A2": 94,
+   "B1": 140,
+   "B2": 195
   }
  },
  {
@@ -795,6 +950,29 @@
    "A2": 89,
    "B1": 150,
    "B2": 190
+  }
+ },
+ {
+  "id": "de-christmas-retail-start",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "Retailers report a weak start to the Christmas season",
+  "sources": [
+   "Lebensmittel Praxis (dpa)",
+   "NIM / NielsenIQ (Konsumklima)",
+   "Händlerbund"
+  ],
+  "titles": {
+   "A2": "Schwacher Start ins Weihnachtsgeschäft",
+   "B1": "Händler klagen über schwachen Start ins Weihnachtsgeschäft",
+   "B2": "Weihnachtsgeschäft startet schwach: Händler unzufrieden, Konsumklima bleibt tief"
+  },
+  "teaser": "Im Handel ist die Stimmung vor Weihnachten schlecht. Der Handelsverband hat etwa 250 Händler gefragt. Nur knapp jeder vierte Händler war mit dem Umsatz zufrieden. Der Black Friday hat nur wenige neue Kunden gebracht.",
+  "size": {
+   "A2": 93,
+   "B1": 162,
+   "B2": 229
   }
  },
  {
@@ -932,6 +1110,73 @@
   }
  },
  {
+  "id": "de-bundestag-budget-2027",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "economy",
+  "title_en": "Bundestag passes record 2027 budget with record borrowing",
+  "sources": [
+   "ZDFheute",
+   "Berliner Zeitung",
+   "Börsen-Zeitung"
+  ],
+  "titles": {
+   "A2": "Der Bundestag beschließt den Haushalt für 2027",
+   "B1": "Bundestag beschließt Rekordhaushalt für 2027",
+   "B2": "Bundestag verabschiedet Etat 2027: Rekordausgaben, Rekordschulden"
+  },
+  "teaser": "Der Bundestag hat den Haushalt für 2027 beschlossen. Das war am 27. November. Der Staat will 556 Milliarden Euro ausgeben. Das ist mehr als in diesem Jahr.",
+  "size": {
+   "A2": 82,
+   "B1": 161,
+   "B2": 223
+  }
+ },
+ {
+  "id": "de-data-centre-boom-bitkom",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "AI drives German data centre spending to record 23.5 billion euros",
+  "sources": [
+   "Euronews (German edition)",
+   "produktion.de"
+  ],
+  "titles": {
+   "A2": "Deutschland baut mehr Rechenzentren",
+   "B1": "Studie: Ausgaben für Rechenzentren steigen auf Rekordwert",
+   "B2": "Rechenzentren-Boom: KI treibt Investitionen auf 23,5 Milliarden Euro"
+  },
+  "teaser": "Rechenzentren sind große Hallen mit vielen Computern. Dort läuft das Internet, und auch künstliche Intelligenz (KI) braucht sie. Deutschland ist der größte Standort in Europa.",
+  "size": {
+   "A2": 95,
+   "B1": 137,
+   "B2": 195
+  }
+ },
+ {
+  "id": "de-google-belgium-data-center",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "Belgium's Wallonia halts construction of Google data center",
+  "sources": [
+   "ZDFheute (AFP)",
+   "Euronews (German edition)"
+  ],
+  "titles": {
+   "A2": "Belgien stoppt Google-Rechenzentrum",
+   "B1": "Wallonien stoppt Bau eines Google-Rechenzentrums",
+   "B2": "Baustopp in Wallonien: Streit um ein Google-Rechenzentrum und die Kühlung mit Flusswasser"
+  },
+  "teaser": "Google baut in Belgien ein großes Rechenzentrum. Dort stehen viele Computer für das Internet und für KI. Jetzt hat die Region Wallonien den Bau gestoppt.",
+  "size": {
+   "A2": 93,
+   "B1": 158,
+   "B2": 212
+  }
+ },
+ {
   "id": "de-labour-market-november",
   "lang": "de",
   "date": "2026-11-27",
@@ -974,6 +1219,97 @@
    "A2": 72,
    "B1": 147,
    "B2": 183
+  }
+ },
+ {
+  "id": "de-dm-ai-eye-check-ruling",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "Court allows dm's AI-supported eye check, with an advertising condition",
+  "sources": [
+   "ZDFheute",
+   "zm-online",
+   "Pharmazeutische Zeitung"
+  ],
+  "titles": {
+   "A2": "Gericht erlaubt Augentest mit KI bei dm",
+   "B1": "Gericht erlaubt KI-Augencheck bei dm, aber mit Auflage",
+   "B2": "Landgericht Karlsruhe: KI-Augenscreening bei dm bleibt erlaubt, die Werbung muss präzisiert werden"
+  },
+  "teaser": "Die Drogerie dm bietet einen Augentest an. Eine künstliche Intelligenz hilft dabei. Der Test kostet etwa 15 Euro.",
+  "size": {
+   "A2": 97,
+   "B1": 166,
+   "B2": 242
+  }
+ },
+ {
+  "id": "de-metal-pay-deal",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "economy",
+  "title_en": "Metal and electrical industry reaches pilot pay deal",
+  "sources": [
+   "ZDFheute",
+   "HANSA – International Maritime Journal",
+   "ARIVA.DE (dpa-AFX)"
+  ],
+  "titles": {
+   "A2": "Mehr Geld für Beschäftigte in der Metallbranche",
+   "B1": "Tarifeinigung in der Metallbranche: 4,3 Prozent mehr in zwei Stufen",
+   "B2": "Metalltarifrunde: Pilotabschluss mit 4,3 Prozent und neuer Klausel für Investitionen"
+  },
+  "teaser": "Die IG Metall und die Arbeitgeber haben sich geeinigt. Das war am 26. November in Mannheim. Der Vertrag gilt für rund 3,7 Millionen Beschäftigte.",
+  "size": {
+   "A2": 106,
+   "B1": 161,
+   "B2": 243
+  }
+ },
+ {
+  "id": "de-real-wages-q3",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "economy",
+  "title_en": "Real wages up 1.3 percent in the third quarter",
+  "sources": [
+   "netz-trends.de (Destatis figures)",
+   "Verbandsbüro (Destatis figures)"
+  ],
+  "titles": {
+   "A2": "Löhne steigen stärker als die Preise",
+   "B1": "Reallöhne steigen um 1,3 Prozent: Geringverdiener profitieren am stärksten",
+   "B2": "Reallöhne steigen im dritten Quartal um 1,3 Prozent: Geringverdiener profitieren am stärksten"
+  },
+  "teaser": "Die Löhne in Deutschland sind im Sommer gestiegen. Von Juli bis September waren sie 4,3 Prozent höher als vor einem Jahr.",
+  "size": {
+   "A2": 83,
+   "B1": 131,
+   "B2": 180
+  }
+ },
+ {
+  "id": "de-sap-job-cuts",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "SAP reportedly considers cutting at least 10,000 jobs",
+  "sources": [
+   "Börsen-Zeitung",
+   "Netzwoche",
+   "CIO.de"
+  ],
+  "titles": {
+   "A2": "SAP will vielleicht 10.000 Stellen streichen",
+   "B1": "SAP erwägt Abbau von mindestens 10.000 Stellen",
+   "B2": "KI-Umbau: SAP erwägt Abbau von mindestens 10.000 Stellen trotz starker Zahlen"
+  },
+  "teaser": "Die Firma SAP will vielleicht viele Stellen streichen. Das berichtet die Nachrichtenagentur Bloomberg. Es geht um mindestens 10.000 Stellen auf der ganzen Welt. Das sind etwa neun Prozent aller Stellen.",
+  "size": {
+   "A2": 92,
+   "B1": 147,
+   "B2": 220
   }
  },
  {
@@ -1023,6 +1359,75 @@
   }
  },
  {
+  "id": "de-electricity-monitoring-report",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "Monitoring report: household power prices fell, but new-customer prices rise again",
+  "sources": [
+   "Bundesnetzagentur",
+   "Solarserver",
+   "StromAuskunft"
+  ],
+  "titles": {
+   "A2": "Strom: erst billiger, jetzt wieder teurer",
+   "B1": "Strompreise: Haushalte zahlten weniger, doch der Trend dreht",
+   "B2": "Monitoringbericht: Haushaltsstrom war im April billiger, doch der Preisdruck kehrt zurück"
+  },
+  "teaser": "Am 25. November haben zwei Ämter einen Bericht über den Strommarkt vorgelegt. Es sind die Bundesnetzagentur und das Bundeskartellamt.",
+  "size": {
+   "A2": 99,
+   "B1": 163,
+   "B2": 200
+  }
+ },
+ {
+  "id": "de-eu-quantum-act",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "EU Commission proposes Quantum Act",
+  "sources": [
+   "Euronews (deutsch)",
+   "Netzwoche",
+   "CMS Deutschland"
+  ],
+  "titles": {
+   "A2": "Die EU will mehr Quantentechnik",
+   "B1": "Brüssel will Europas Quantenbranche stärken",
+   "B2": "Quantum Act: Brüssel will Europas Quantenbranche mit Pflichten und Geld stärken"
+  },
+  "teaser": "Die EU will bei Quantentechnik besser werden. Am 25. November hat die EU-Kommission dafür ein neues Gesetz vorgeschlagen. Es heißt Quantum Act.",
+  "size": {
+   "A2": 110,
+   "B1": 164,
+   "B2": 240
+  }
+ },
+ {
+  "id": "de-galeria-investor-deadline",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "Galeria sets 15 December deadline for binding takeover bids",
+  "sources": [
+   "TextilWirtschaft",
+   "Börsen-Zeitung",
+   "retail-news.de"
+  ],
+  "titles": {
+   "A2": "Galeria sucht einen neuen Besitzer",
+   "B1": "Galeria: Frist für Übernahmeangebote bis Mitte Dezember",
+   "B2": "Galeria: Investoren haben bis zum 15. Dezember Zeit für verbindliche Angebote"
+  },
+  "teaser": "Die Kaufhaus-Kette Galeria ist pleite. Sie hat im Oktober wieder Insolvenz angemeldet. Es ist schon das vierte Mal in sechs Jahren.",
+  "size": {
+   "A2": 86,
+   "B1": 144,
+   "B2": 193
+  }
+ },
+ {
   "id": "de-gdp-third-quarter",
   "lang": "de",
   "date": "2026-11-25",
@@ -1043,6 +1448,29 @@
    "A2": 83,
    "B1": 161,
    "B2": 250
+  }
+ },
+ {
+  "id": "de-itzbund-openproject",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "Federal IT centre replaces Jira with open-source OpenProject",
+  "sources": [
+   "BornCity",
+   "Blogspan",
+   "OpenProject (Pressemitteilung)"
+  ],
+  "titles": {
+   "A2": "Der Bund ersetzt Jira durch ein Open-Source-Programm",
+   "B1": "Bund vergibt Jira-Ersatz an OpenProject",
+   "B2": "Digitale Souveränität: ITZBund vergibt Jira-Ersatz an Open-Source-Anbieter OpenProject"
+  },
+  "teaser": "Das IT-Zentrum des Bundes (ITZBund) macht Computer-Dienste für Behörden. Es sucht ein neues Programm für Projekte und Aufgaben. Bisher nutzt es dafür Jira. Jira kommt von der Firma Atlassian.",
+  "size": {
+   "A2": 81,
+   "B1": 133,
+   "B2": 190
   }
  },
  {
@@ -1087,6 +1515,29 @@
    "A2": 96,
    "B1": 165,
    "B2": 239
+  }
+ },
+ {
+  "id": "de-eu-kids-act-states",
+  "lang": "de",
+  "date": "2026-11-24",
+  "topic": "science",
+  "title_en": "EU states back child-protection goals but doubt the Kids Act's details",
+  "sources": [
+   "netzpolitik.org",
+   "EU-Kommission (Kids Act erklärt)",
+   "t-online (dpa)"
+  ],
+  "titles": {
+   "A2": "EU-Länder streiten über Social Media für Kinder",
+   "B1": "Kids Act: EU-Länder haben Bedenken bei Altersgrenzen und Alterskontrollen",
+   "B2": "Kids Act: Mitgliedstaaten unterstützen die Ziele, zweifeln aber an der Umsetzung"
+  },
+  "teaser": "Die EU will Kinder im Internet besser schützen. Dafür gibt es einen Plan. Er heißt Kids Act. Kinder unter 13 Jahren sollen keine Konten bei sozialen Netzwerken haben. Eigene Konten soll es erst ab 15 Jahren geben.",
+  "size": {
+   "A2": 109,
+   "B1": 153,
+   "B2": 224
   }
  },
  {

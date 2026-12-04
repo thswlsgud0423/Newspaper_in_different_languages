@@ -1,0 +1,3336 @@
+{
+  "id": "de-bavaria-ai-discretion-law",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Bavaria allows AI to take part in discretionary administrative decisions",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html"
+    },
+    {
+      "name": "Legal Tribune Online (LTO)",
+      "url": "https://www.lto.de/recht/hintergruende/h/ki-verwaltung-ermessen-bayern-aendert-verwaltungsrecht-bund-kontrolle-kritik"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bayern",
+            "l": "Bayern",
+            "g": "Bavaria"
+          },
+          " ",
+          {
+            "w": "erlaubt",
+            "l": "erlauben",
+            "g": "allows"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Entscheidungen",
+            "l": "die Entscheidung",
+            "g": "decisions",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Behörden",
+            "l": "die Behörde",
+            "g": "authorities",
+            "n": "plural"
+          }
+        ],
+        "en": "Bavaria allows AI in decisions by authorities"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Landtag",
+              "l": "der Landtag",
+              "g": "state parliament"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltung",
+              "l": "die Verwaltung",
+              "g": "administration"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "mitentscheiden",
+              "l": "mitentscheiden",
+              "g": "help decide"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "Spielraum",
+              "l": "der Spielraum",
+              "g": "leeway"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            "."
+          ],
+          "en": "The state parliament in Bavaria has passed a new law. In the administration an artificial intelligence may now help decide. This also applies to cases in which the authority has room to judge."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wohl",
+              "l": "das Wohl",
+              "g": "welfare"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Kindes",
+              "l": "das Kind",
+              "g": "child",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Gefahr",
+              "l": "die Gefahr",
+              "g": "danger"
+            },
+            "?",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regierung",
+              "l": "die Regierung",
+              "g": "government"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Parteien",
+              "l": "die Partei",
+              "g": "parties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "CSU",
+              "l": "die CSU",
+              "g": "CSU (party)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Freie",
+              "l": "Freie Wähler",
+              "g": "Free (part of party name Freie Wähler)"
+            },
+            " ",
+            {
+              "w": "Wähler",
+              "l": "Freie Wähler",
+              "g": "Voters (part of party name)"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "gestimmt",
+              "l": "stimmen",
+              "g": "voted"
+            },
+            "."
+          ],
+          "en": "One example is the question: is a child's welfare in danger? The government in Bavaria names this as an example. The parties CSU and Freie Wähler voted for the law."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grünen",
+              "l": "die Grünen",
+              "g": "Greens"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (party)"
+            },
+            " ",
+            {
+              "w": "lehnen",
+              "l": "ablehnen",
+              "g": "reject"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablehnen",
+              "g": "(part of ablehnen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mehrheit",
+              "l": "die Mehrheit",
+              "g": "majority"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Betroffene",
+              "l": "der Betroffene",
+              "g": "affected people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor Gericht gehen",
+              "g": "(vor Gericht gehen = go to court)"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "gehen",
+              "l": "gehen",
+              "g": "go"
+            },
+            "."
+          ],
+          "en": "The Greens and the SPD clearly reject the law. The majority says: affected people can go to court."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "regelmäßig",
+              "l": "regelmäßig",
+              "g": "regularly"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal level"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Erlaubnis",
+              "l": "die Erlaubnis",
+              "g": "permission"
+            },
+            "."
+          ],
+          "en": "The systems have to be checked regularly. At the federal level there is no such permission yet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welches Bundesland hat das Gesetz beschlossen?",
+          "q_en": "Which state passed the law?",
+          "options": [
+            "Sachsen",
+            "Bayern",
+            "Hessen"
+          ],
+          "options_en": [
+            "Saxony",
+            "Bavaria",
+            "Hesse"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hat für das Gesetz gestimmt?",
+          "q_en": "Who voted for the law?",
+          "options": [
+            "Die Grünen und die SPD",
+            "Die AfD",
+            "Die CSU und die Freien Wähler"
+          ],
+          "options_en": [
+            "The Greens and the SPD",
+            "The AfD",
+            "The CSU and the Freie Wähler"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt die Mehrheit zu Kritik am Gesetz?",
+          "q_en": "What does the majority say about criticism of the law?",
+          "options": [
+            "Betroffene können vor Gericht gehen.",
+            "Das Gesetz wird bald gestoppt.",
+            "Nur Beamte dürfen entscheiden."
+          ],
+          "options_en": [
+            "Affected people can go to court.",
+            "The law will soon be stopped.",
+            "Only officials may decide."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bayern",
+            "l": "Bayern",
+            "g": "Bavaria"
+          },
+          " ",
+          {
+            "w": "erlaubt",
+            "l": "erlauben",
+            "g": "allows"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "auch",
+            "l": "auch",
+            "g": "also"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "in the case of"
+          },
+          " ",
+          {
+            "w": "Ermessensentscheidungen",
+            "l": "die Ermessensentscheidung",
+            "g": "discretionary decisions",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Verwaltung",
+            "l": "die Verwaltung",
+            "g": "administration"
+          }
+        ],
+        "en": "Bavaria allows AI also in discretionary decisions by the administration"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bayerische",
+              "l": "bayerisch",
+              "g": "Bavarian"
+            },
+            " ",
+            {
+              "w": "Landtag",
+              "l": "der Landtag",
+              "g": "state parliament"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fünfte",
+              "l": "fünft",
+              "g": "Fifth"
+            },
+            " ",
+            {
+              "w": "Modernisierungsgesetz",
+              "l": "das Modernisierungsgesetz",
+              "g": "Modernisation Act"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Abbau",
+              "l": "der Abbau",
+              "g": "reduction"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Bürokratie",
+              "l": "die Bürokratie",
+              "g": "red tape"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltung",
+              "l": "die Verwaltung",
+              "g": "administration"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Ermessensentscheidungen",
+              "l": "die Ermessensentscheidung",
+              "g": "discretionary decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trifft",
+              "l": "treffen",
+              "g": "makes"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "Entscheidungen",
+              "l": "die Entscheidung",
+              "g": "decisions",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Spielraum",
+              "l": "der Spielraum",
+              "g": "leeway"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesrecht",
+              "l": "das Bundesrecht",
+              "g": "federal law"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "vollautomatische",
+              "l": "vollautomatisch",
+              "g": "fully automated"
+            },
+            " ",
+            {
+              "w": "Bescheide",
+              "l": "der Bescheid",
+              "g": "official notices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Ermessen",
+              "l": "das Ermessen",
+              "g": "discretion"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            "."
+          ],
+          "en": "The Bavarian state parliament has passed the Fifth Modernisation Act, a package to cut red tape. It allows artificial intelligence in the administration to also make discretionary decisions, that is, decisions in which the authority has its own room to judge. Federal law has so far allowed fully automated notices only where there is no discretion."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Staatskanzleichef",
+              "l": "der Staatskanzleichef",
+              "g": "State Chancellery head"
+            },
+            " ",
+            {
+              "w": "Florian",
+              "l": "Florian",
+              "g": "Florian"
+            },
+            " ",
+            {
+              "w": "Herrmann",
+              "l": "Herrmann",
+              "g": "Herrmann"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "CSU",
+              "l": "die CSU",
+              "g": "CSU (party)"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Beispiele",
+              "l": "das Beispiel",
+              "g": "examples",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "öffentliche",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "gefährdet",
+              "l": "gefährdet",
+              "g": "endangered"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wohl",
+              "l": "das Wohl",
+              "g": "welfare"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Kindes",
+              "l": "das Kind",
+              "g": "child",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Gefahr",
+              "l": "die Gefahr",
+              "g": "danger"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "regelmäßig",
+              "l": "regelmäßig",
+              "g": "regularly"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Zweckmäßigkeit",
+              "l": "die Zweckmäßigkeit",
+              "g": "suitability"
+            },
+            ",",
+            " ",
+            {
+              "w": "Objektivität",
+              "l": "die Objektivität",
+              "g": "objectivity"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Wirtschaftlichkeit",
+              "l": "die Wirtschaftlichkeit",
+              "g": "cost-effectiveness"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "State Chancellery head Florian Herrmann of the CSU named as examples the question of whether public safety is endangered or whether a child's welfare is at risk. The systems are to be checked regularly for suitability, objectivity and cost-effectiveness."
+        },
+        {
+          "tokens": [
+            {
+              "w": "CSU",
+              "l": "die CSU",
+              "g": "CSU (party)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Freie",
+              "l": "Freie Wähler",
+              "g": "Free (part of party name Freie Wähler)"
+            },
+            " ",
+            {
+              "w": "Wähler",
+              "l": "Freie Wähler",
+              "g": "Voters (part of party name)"
+            },
+            " ",
+            {
+              "w": "stimmten",
+              "l": "stimmen",
+              "g": "voted"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            ",",
+            " ",
+            {
+              "w": "Grüne",
+              "l": "die Grünen",
+              "g": "Greens"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (party)"
+            },
+            " ",
+            {
+              "w": "lehnten",
+              "l": "ablehnen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablehnen",
+              "g": "(part of ablehnen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "AfD",
+              "l": "die AfD",
+              "g": "AfD (party)"
+            },
+            " ",
+            {
+              "w": "enthielt",
+              "l": "sich enthalten",
+              "g": "abstained"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Befürworter",
+              "l": "der Befürworter",
+              "g": "supporters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verweisen",
+              "l": "verweisen",
+              "g": "point"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(verweisen auf = point to)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Betroffene",
+              "l": "der Betroffene",
+              "g": "affected people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "Entscheidungen",
+              "l": "die Entscheidung",
+              "g": "decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "klagen",
+              "l": "klagen",
+              "g": "sue"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rechtsprofessor",
+              "l": "der Rechtsprofessor",
+              "g": "law professor"
+            },
+            " ",
+            {
+              "w": "Mario",
+              "l": "Mario",
+              "g": "Mario"
+            },
+            " ",
+            {
+              "w": "Martini",
+              "l": "Martini",
+              "g": "Martini"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Juni",
+              "l": "der Juni",
+              "g": "June"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticised"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "KI-Systemen",
+              "l": "das KI-System",
+              "g": "AI systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "echter",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Common",
+              "l": "Common Sense",
+              "g": "common sense (English term)"
+            },
+            " ",
+            {
+              "w": "Sense",
+              "l": "Common Sense",
+              "g": "(part of Common Sense)"
+            },
+            " ",
+            {
+              "w": "fehle",
+              "l": "fehlen",
+              "g": "is lacking (reported speech)"
+            },
+            "."
+          ],
+          "en": "CSU and Freie Wähler voted for the law, the Greens and SPD clearly rejected it, and the AfD abstained. Supporters point out that affected people can sue against decisions. Back in June, law professor Mario Martini had criticised that AI systems lack real common sense."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal level"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "vergleichbare",
+              "l": "vergleichbar",
+              "g": "comparable"
+            },
+            " ",
+            {
+              "w": "Erlaubnis",
+              "l": "die Erlaubnis",
+              "g": "permission"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            ".",
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Grundlage",
+              "l": "die Grundlage",
+              "g": "basis"
+            },
+            " ",
+            {
+              "w": "schaffen",
+              "l": "schaffen",
+              "g": "create"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kabinettsbeschluss",
+              "l": "der Kabinettsbeschluss",
+              "g": "cabinet decision"
+            },
+            " ",
+            {
+              "w": "fand",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise (tech news site)"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Innenministeriums",
+              "l": "das Innenministerium",
+              "g": "Interior Ministry"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in the case of"
+            },
+            " ",
+            {
+              "w": "Ermessen",
+              "l": "das Ermessen",
+              "g": "discretion"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "At the federal level there is no comparable permission. A federal government report of 7 October wants to create such a basis, but heise has not found a cabinet decision so far. A draft by the Interior Ministry of 27 November does not allow AI for discretionary decisions."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was bedeutet Ermessensentscheidung in dem Text?",
+          "q_en": "What does a discretionary decision mean in the text?",
+          "options": [
+            "Eine Entscheidung, bei der die Behörde Spielraum hat",
+            "Eine Entscheidung ohne jede Regel",
+            "Eine Entscheidung nur für Kinder"
+          ],
+          "options_en": [
+            "A decision in which the authority has room to judge",
+            "A decision without any rule",
+            "A decision only for children"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie verhielt sich die AfD bei der Abstimmung?",
+          "q_en": "How did the AfD behave in the vote?",
+          "options": [
+            "Sie stimmte dafür.",
+            "Sie stimmte dagegen.",
+            "Sie enthielt sich."
+          ],
+          "options_en": [
+            "It voted in favour.",
+            "It voted against.",
+            "It abstained."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was soll regelmäßig geprüft werden?",
+          "q_en": "What is to be checked regularly?",
+          "options": [
+            "Die Systeme auf Zweckmäßigkeit, Objektivität und Wirtschaftlichkeit",
+            "Die Gehälter der Beamten",
+            "Die Zahl der Behörden"
+          ],
+          "options_en": [
+            "The systems for suitability, objectivity and cost-effectiveness",
+            "The salaries of officials",
+            "The number of authorities"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was erlaubt der Entwurf des Innenministeriums vom 27. November nicht?",
+          "q_en": "What does the Interior Ministry's draft of 27 November not allow?",
+          "options": [
+            "Vollautomatische Bescheide ohne Ermessen",
+            "KI bei Ermessensentscheidungen",
+            "Rechtsschutz für Bürger"
+          ],
+          "options_en": [
+            "Fully automated notices without discretion",
+            "AI for discretionary decisions",
+            "Legal protection for citizens"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bayern",
+            "l": "Bayern",
+            "g": "Bavaria"
+          },
+          " ",
+          {
+            "w": "öffnet",
+            "l": "öffnen",
+            "g": "opens"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Verwaltung",
+            "l": "die Verwaltung",
+            "g": "administration"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "künstliche",
+            "l": "künstlich",
+            "g": "artificial"
+          },
+          " ",
+          {
+            "w": "Intelligenz",
+            "l": "die Intelligenz",
+            "g": "intelligence"
+          },
+          " ",
+          {
+            "w": "auch",
+            "l": "auch",
+            "g": "also"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "in the case of"
+          },
+          " ",
+          {
+            "w": "Ermessensentscheidungen",
+            "l": "die Ermessensentscheidung",
+            "g": "discretionary decisions",
+            "n": "plural"
+          }
+        ],
+        "en": "Bavaria opens the administration to artificial intelligence even for discretionary decisions"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bayerische",
+              "l": "bayerisch",
+              "g": "Bavarian"
+            },
+            " ",
+            {
+              "w": "Landtag",
+              "l": "der Landtag",
+              "g": "state parliament"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmen",
+              "l": "die Stimme",
+              "g": "votes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "CSU",
+              "l": "die CSU",
+              "g": "CSU (party)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Freien",
+              "l": "Freie Wähler",
+              "g": "Free (part of party name Freie Wähler)"
+            },
+            " ",
+            {
+              "w": "Wählern",
+              "l": "Freie Wähler",
+              "g": "Voters (part of party name)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fünfte",
+              "l": "fünft",
+              "g": "Fifth"
+            },
+            " ",
+            {
+              "w": "Modernisierungsgesetz",
+              "l": "das Modernisierungsgesetz",
+              "g": "Modernisation Act"
+            },
+            " ",
+            {
+              "w": "verabschiedet",
+              "l": "verabschieden",
+              "g": "passed"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Bürokratieabbau",
+              "l": "der Bürokratieabbau",
+              "g": "cutting red tape"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltung",
+              "l": "die Verwaltung",
+              "g": "administration"
+            },
+            ",",
+            " ",
+            {
+              "w": "vollautomatisierte",
+              "l": "vollautomatisiert",
+              "g": "fully automated"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "procedures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in the case of"
+            },
+            " ",
+            {
+              "w": "Ermessensentscheidungen",
+              "l": "die Ermessensentscheidung",
+              "g": "discretionary decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einzusetzen",
+              "l": "einsetzen",
+              "g": "use"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Beurteilungsspielraum",
+              "l": "der Beurteilungsspielraum",
+              "g": "room for assessment"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ".",
+            " ",
+            {
+              "w": "Grüne",
+              "l": "die Grünen",
+              "g": "Greens"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (party)"
+            },
+            " ",
+            {
+              "w": "lehnten",
+              "l": "ablehnen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ablehnen",
+              "g": "(part of ablehnen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "AfD",
+              "l": "die AfD",
+              "g": "AfD (party)"
+            },
+            " ",
+            {
+              "w": "enthielt",
+              "l": "sich enthalten",
+              "g": "abstained"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            "."
+          ],
+          "en": "With the votes of the CSU and Freie Wähler, the Bavarian state parliament has passed the Fifth Modernisation Act, a package for cutting red tape. It allows the administration to use fully automated procedures and artificial intelligence even for discretionary decisions, that is, where authorities have so far had their own room for assessment. The Greens and SPD clearly rejected the law, and the AfD abstained."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesrecht",
+              "l": "das Bundesrecht",
+              "g": "federal law"
+            },
+            " ",
+            {
+              "w": "vollautomatische",
+              "l": "vollautomatisch",
+              "g": "fully automated"
+            },
+            " ",
+            {
+              "w": "Verwaltungsakte",
+              "l": "der Verwaltungsakt",
+              "g": "administrative acts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Ermessen",
+              "l": "das Ermessen",
+              "g": "discretion"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "im Spiel sein",
+              "g": "(im Spiel sein = be involved)"
+            },
+            " ",
+            {
+              "w": "Spiel",
+              "l": "im Spiel sein",
+              "g": "(part of im Spiel sein)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nordrhein-Westfalen",
+              "l": "Nordrhein-Westfalen",
+              "g": "North Rhine-Westphalia"
+            },
+            ",",
+            " ",
+            {
+              "w": "Baden-Württemberg",
+              "l": "Baden-Württemberg",
+              "g": "Baden-Württemberg"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Hessen",
+              "l": "Hessen",
+              "g": "Hesse"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Regel",
+              "l": "die Regel",
+              "g": "rule"
+            },
+            " ",
+            {
+              "w": "übernommen",
+              "l": "übernehmen",
+              "g": "adopted"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Staatskanzleichef",
+              "l": "der Staatskanzleichef",
+              "g": "State Chancellery head"
+            },
+            " ",
+            {
+              "w": "Florian",
+              "l": "Florian",
+              "g": "Florian"
+            },
+            " ",
+            {
+              "w": "Herrmann",
+              "l": "Herrmann",
+              "g": "Herrmann"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "mögliche",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "Anwendungen",
+              "l": "die Anwendung",
+              "g": "applications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "öffentliche",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "gefährdet",
+              "l": "gefährdet",
+              "g": "endangered"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kindeswohl",
+              "l": "das Kindeswohl",
+              "g": "child welfare"
+            },
+            "."
+          ],
+          "en": "So far federal law allows fully automated administrative acts only when no discretion is involved. North Rhine-Westphalia, Baden-Württemberg and Hesse have adopted this rule, Bavaria had not. State Chancellery head Florian Herrmann named as possible applications the question of whether public safety is endangered or child welfare."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "knüpft",
+              "l": "anknüpfen",
+              "g": "ties"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einsatz",
+              "l": "der Einsatz",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anknüpfen",
+              "g": "(part of anknüpfen)"
+            },
+            " ",
+            {
+              "w": "Bedingungen",
+              "l": "die Bedingung",
+              "g": "conditions",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Vollautomatische",
+              "l": "vollautomatisch",
+              "g": "fully automated"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "regelmäßig",
+              "l": "regelmäßig",
+              "g": "regularly"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Zweckmäßigkeit",
+              "l": "die Zweckmäßigkeit",
+              "g": "suitability"
+            },
+            ",",
+            " ",
+            {
+              "w": "Objektivität",
+              "l": "die Objektivität",
+              "g": "objectivity"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Wirtschaftlichkeit",
+              "l": "die Wirtschaftlichkeit",
+              "g": "cost-effectiveness"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "überprüfen",
+              "l": "überprüfen",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzung",
+              "l": "die Nutzung",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Kontroll-",
+              "l": "die Kontrolle",
+              "g": "control"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Rechtsschutzmaßnahmen",
+              "l": "die Rechtsschutzmaßnahme",
+              "g": "legal protection measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abgesichert",
+              "l": "absichern",
+              "g": "safeguarded"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Befürworter",
+              "l": "der Befürworter",
+              "g": "supporters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verweisen",
+              "l": "verweisen",
+              "g": "point"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(verweisen auf = point to)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Betroffene",
+              "l": "der Betroffene",
+              "g": "affected people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "automatisierte",
+              "l": "automatisiert",
+              "g": "automated"
+            },
+            " ",
+            {
+              "w": "Entscheidungen",
+              "l": "die Entscheidung",
+              "g": "decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "klagen",
+              "l": "klagen",
+              "g": "sue"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kritiker",
+              "l": "der Kritiker",
+              "g": "critics",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rechtsprofessor",
+              "l": "der Rechtsprofessor",
+              "g": "law professor"
+            },
+            " ",
+            {
+              "w": "Mario",
+              "l": "Mario",
+              "g": "Mario"
+            },
+            " ",
+            {
+              "w": "Martini",
+              "l": "Martini",
+              "g": "Martini"
+            },
+            " ",
+            {
+              "w": "bemängelten",
+              "l": "bemängeln",
+              "g": "complained"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Juni",
+              "l": "der Juni",
+              "g": "June"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "KI-Systemen",
+              "l": "das KI-System",
+              "g": "AI systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "echter",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Common",
+              "l": "Common Sense",
+              "g": "common sense (English term)"
+            },
+            " ",
+            {
+              "w": "Sense",
+              "l": "Common Sense",
+              "g": "(part of Common Sense)"
+            },
+            " ",
+            {
+              "w": "fehle",
+              "l": "fehlen",
+              "g": "is lacking (reported speech)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            " ",
+            {
+              "w": "benannt",
+              "l": "benennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would (reported speech)"
+            },
+            "."
+          ],
+          "en": "The law ties the use to conditions: fully automated systems are to be checked regularly for suitability, objectivity and cost-effectiveness, and the use of AI must be safeguarded by control and legal protection measures. Supporters point out that affected people can sue against automated decisions. Critics such as law professor Mario Martini already complained in June that AI systems lack real common sense and that the limits are not named clearly enough."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Bundesebene",
+              "l": "die Bundesebene",
+              "g": "federal level"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "vergleichbare",
+              "l": "vergleichbar",
+              "g": "comparable"
+            },
+            " ",
+            {
+              "w": "Erlaubnis",
+              "l": "die Erlaubnis",
+              "g": "permission"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesregierung",
+              "l": "die Bundesregierung",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            ".",
+            " ",
+            {
+              "w": "Oktober",
+              "l": "der Oktober",
+              "g": "October"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "calls for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "allgemeine",
+              "l": "allgemein",
+              "g": "general"
+            },
+            " ",
+            {
+              "w": "Ermächtigung",
+              "l": "die Ermächtigung",
+              "g": "authorisation"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Verwaltungsverfahren",
+              "l": "das Verwaltungsverfahren",
+              "g": "administrative procedures",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kabinettsbeschluss",
+              "l": "der Kabinettsbeschluss",
+              "g": "cabinet decision"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "angepeilt",
+              "l": "anpeilen",
+              "g": "targeted"
+            },
+            ",",
+            " ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise (tech news site)"
+            },
+            " ",
+            {
+              "w": "fand",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bundesinnenministeriums",
+              "l": "das Bundesinnenministerium",
+              "g": "Federal Interior Ministry"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in the case of"
+            },
+            " ",
+            {
+              "w": "Ermessensentscheidungen",
+              "l": "die Ermessensentscheidung",
+              "g": "discretionary decisions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "jetzigen",
+              "l": "jetzig",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Form",
+              "l": "die Form",
+              "g": "form"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "At the federal level there is no comparable permission. A federal government report of 7 October calls for a general authorisation for AI in administrative procedures; a cabinet decision was targeted for the end of 2026, but heise has found none so far. A draft by the Federal Interior Ministry of 27 November does not, in its current form, allow AI for discretionary decisions."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Unter welcher Bedingung erlaubt das Bundesrecht bisher vollautomatische Verwaltungsakte?",
+          "q_en": "Under what condition does federal law so far allow fully automated administrative acts?",
+          "options": [
+            "Wenn kein Ermessen im Spiel ist",
+            "Wenn ein Gericht zustimmt",
+            "Wenn die Regierung es verlangt"
+          ],
+          "options_en": [
+            "When no discretion is involved",
+            "When a court agrees",
+            "When the government demands it"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Länder haben die Bundesregel laut Text übernommen?",
+          "q_en": "Which states adopted the federal rule, according to the text?",
+          "options": [
+            "Nur Bayern",
+            "Nordrhein-Westfalen, Baden-Württemberg und Hessen",
+            "Alle Bundesländer"
+          ],
+          "options_en": [
+            "Only Bavaria",
+            "North Rhine-Westphalia, Baden-Württemberg and Hesse",
+            "All states"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was kritisiert Mario Martini?",
+          "q_en": "What does Mario Martini criticise?",
+          "options": [
+            "Die Kosten des Gesetzes",
+            "Die Dauer der Verfahren",
+            "KI-Systemen fehle ein echter Common Sense"
+          ],
+          "options_en": [
+            "The costs of the law",
+            "The length of the procedures",
+            "AI systems lack real common sense"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was fand heise nach eigenen Angaben bisher nicht?",
+          "q_en": "What has heise, by its own account, not found so far?",
+          "options": [
+            "Einen Kabinettsbeschluss des Bundes",
+            "Eine Abstimmung im Landtag",
+            "Einen Bericht der Bundesregierung"
+          ],
+          "options_en": [
+            "A federal cabinet decision",
+            "A vote in the state parliament",
+            "A federal government report"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

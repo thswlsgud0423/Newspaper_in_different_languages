@@ -1,0 +1,3263 @@
+{
+  "id": "de-bundestag-budget-2027",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "economy",
+  "title_en": "Bundestag passes record 2027 budget with record borrowing",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://zdfheute.de/politik/deutschland/haushalt-2027-beschlossen-abstimmung-bundestag-100.html"
+    },
+    {
+      "name": "Berliner Zeitung",
+      "url": "https://berliner-zeitung.de/article/556-milliarden-euro-bundestag-stimmt-fuer-neuen-haushalt-10642982"
+    },
+    {
+      "name": "Börsen-Zeitung",
+      "url": "https://www.boersen-zeitung.de/konjunktur-politik/bundeshaushalt-2027-dreht-eine-extrarunde"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Bundestag",
+            "l": "der Bundestag",
+            "g": "Bundestag (German parliament)"
+          },
+          " ",
+          {
+            "w": "beschließt",
+            "l": "beschließen",
+            "g": "passes"
+          },
+          " ",
+          {
+            "w": "den",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Haushalt",
+            "l": "der Haushalt",
+            "g": "budget"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "2027",
+            "l": "2027",
+            "g": "2027"
+          }
+        ],
+        "en": "The Bundestag passes the budget for 2027"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (German parliament)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haushalt",
+              "l": "der Haushalt",
+              "g": "budget"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "556",
+              "l": "556",
+              "g": "556"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ausgeben",
+              "l": "ausgeben",
+              "g": "spend"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "The Bundestag has passed the budget for 2027. That was on 27 November. The state wants to spend 556 billion euros. That is more than this year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haushalt",
+              "l": "der Haushalt",
+              "g": "budget"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Schulden",
+              "l": "die Schulden",
+              "g": "debts",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "leiht",
+              "l": "leihen",
+              "g": "borrows"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "123",
+              "l": "123",
+              "g": "123"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "98",
+              "l": "98",
+              "g": "98"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "For the budget the state needs new debt. It borrows 123 billion euros. This year it was 98 billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "sinkt",
+              "l": "sinken",
+              "g": "goes down"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Steuer",
+              "l": "die Steuer",
+              "g": "tax"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Steuer",
+              "l": "die Steuer",
+              "g": "tax"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Getränke",
+              "l": "das Getränk",
+              "g": "drinks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot of"
+            },
+            " ",
+            {
+              "w": "Zucker",
+              "l": "der Zucker",
+              "g": "sugar"
+            },
+            "."
+          ],
+          "en": "From January the tax on electricity goes down. From 2028 there is a tax on drinks with a lot of sugar."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Opposition",
+              "l": "die Opposition",
+              "g": "opposition"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vielen",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Schulden",
+              "l": "die Schulden",
+              "g": "debts",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Reform",
+              "l": "die Reform",
+              "g": "reform"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einkommensteuer",
+              "l": "die Einkommensteuer",
+              "g": "income tax"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(noch nicht = not yet)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "(noch nicht = not yet)"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            "."
+          ],
+          "en": "The opposition criticises the large debts. A big reform of income tax has not been decided yet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel Geld will der Staat 2027 ausgeben?",
+          "q_en": "How much money does the state want to spend in 2027?",
+          "options": [
+            "556 Milliarden Euro",
+            "123 Milliarden Euro",
+            "98 Milliarden Euro"
+          ],
+          "options_en": [
+            "556 billion euros",
+            "123 billion euros",
+            "98 billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sinkt ab Januar?",
+          "q_en": "What goes down from January?",
+          "options": [
+            "Die Steuer auf Zucker",
+            "Die Steuer auf Strom",
+            "Die Steuer auf Autos"
+          ],
+          "options_en": [
+            "The tax on sugar",
+            "The tax on electricity",
+            "The tax on cars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ist noch nicht beschlossen?",
+          "q_en": "What has not been decided yet?",
+          "options": [
+            "Der Haushalt",
+            "Die Steuer auf Getränke",
+            "Eine Reform der Einkommensteuer"
+          ],
+          "options_en": [
+            "The budget",
+            "The tax on drinks",
+            "A reform of income tax"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bundestag",
+            "l": "der Bundestag",
+            "g": "Bundestag (German parliament)"
+          },
+          " ",
+          {
+            "w": "beschließt",
+            "l": "beschließen",
+            "g": "passes"
+          },
+          " ",
+          {
+            "w": "Rekordhaushalt",
+            "l": "der Rekordhaushalt",
+            "g": "record budget"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "2027",
+            "l": "2027",
+            "g": "2027"
+          }
+        ],
+        "en": "Bundestag passes record budget for 2027"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (German parliament)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundeshaushalt",
+              "l": "der Bundeshaushalt",
+              "g": "federal budget"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "namentlicher",
+              "l": "namentlich",
+              "g": "roll-call"
+            },
+            " ",
+            {
+              "w": "Abstimmung",
+              "l": "die Abstimmung",
+              "g": "vote"
+            },
+            " ",
+            {
+              "w": "stimmten",
+              "l": "stimmen",
+              "g": "voted"
+            },
+            " ",
+            {
+              "w": "317",
+              "l": "317",
+              "g": "317"
+            },
+            " ",
+            {
+              "w": "Abgeordnete",
+              "l": "der Abgeordnete",
+              "g": "members of parliament",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "260",
+              "l": "260",
+              "g": "260"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "against it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Koalition",
+              "l": "die Koalition",
+              "g": "coalition"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Union",
+              "l": "die Union",
+              "g": "CDU/CSU"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (Social Democratic Party)"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "klare",
+              "l": "klar",
+              "g": "clear"
+            },
+            " ",
+            {
+              "w": "Mehrheit",
+              "l": "die Mehrheit",
+              "g": "majority"
+            },
+            "."
+          ],
+          "en": "On Friday the Bundestag passed the federal budget for 2027. In a roll-call vote, 317 members voted for it and 260 against. The coalition of the CDU/CSU and SPD therefore had a clear majority."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "556",
+              "l": "556",
+              "g": "556"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ausgeben",
+              "l": "ausgeben",
+              "g": "spend"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "31",
+              "l": "31",
+              "g": "31"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "laufenden",
+              "l": "laufend",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Kredite",
+              "l": "der Kredit",
+              "g": "loans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Kernhaushalt",
+              "l": "der Kernhaushalt",
+              "g": "core budget"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "98",
+              "l": "98",
+              "g": "98"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "123",
+              "l": "123",
+              "g": "123"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "Rechnet",
+              "l": "dazurechnen",
+              "g": "add"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sondervermögen",
+              "l": "das Sondervermögen",
+              "g": "special funds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Bundeswehr",
+              "l": "die Bundeswehr",
+              "g": "armed forces"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazurechnen",
+              "g": "(part of dazurechnen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Neuverschuldung",
+              "l": "die Neuverschuldung",
+              "g": "new borrowing"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "210",
+              "l": "210",
+              "g": "210"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "The federal government wants to spend around 556 billion euros, which is about 31 billion more than in the current year. The new loans in the core budget rise from 98 to 123 billion euros. If one adds the special funds for infrastructure and the armed forces, new borrowing is above 210 billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gleichzeitig",
+              "l": "gleichzeitig",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Begleitgesetz",
+              "l": "das Begleitgesetz",
+              "g": "accompanying law"
+            },
+            " ",
+            {
+              "w": "beschlossen",
+              "l": "beschließen",
+              "g": "passed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stromsteuer",
+              "l": "die Stromsteuer",
+              "g": "electricity tax"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2,05",
+              "l": "2,05",
+              "g": "2,05"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "0,1",
+              "l": "0,1",
+              "g": "0,1"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Steuer",
+              "l": "die Steuer",
+              "g": "tax"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "heavily"
+            },
+            " ",
+            {
+              "w": "gezuckerte",
+              "l": "gezuckert",
+              "g": "sugared"
+            },
+            " ",
+            {
+              "w": "Getränke",
+              "l": "das Getränk",
+              "g": "drinks",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "alkoholische",
+              "l": "alkoholisch",
+              "g": "alcoholic"
+            },
+            " ",
+            {
+              "w": "Getränke",
+              "l": "das Getränk",
+              "g": "drinks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschuss",
+              "l": "der Zuschuss",
+              "g": "subsidy"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bundes",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rentenversicherung",
+              "l": "die Rentenversicherung",
+              "g": "pension insurance"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "gekürzt",
+              "l": "kürzen",
+              "g": "cut"
+            },
+            "."
+          ],
+          "en": "At the same time an accompanying law was passed. The electricity tax is to fall from 2.05 to 0.1 cents per kilowatt hour from January 2027. From 2028 there is a tax on heavily sugared drinks, and some alcoholic drinks become more expensive. The federal subsidy for the pension insurance is cut by three billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Opposition",
+              "l": "die Opposition",
+              "g": "opposition"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "hohe",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Verschuldung",
+              "l": "die Verschuldung",
+              "g": "debt"
+            },
+            " ",
+            {
+              "w": "scharf",
+              "l": "scharf",
+              "g": "sharply"
+            },
+            ".",
+            " ",
+            {
+              "w": "Offen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geplante",
+              "l": "geplant",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "Reform",
+              "l": "die Reform",
+              "g": "reform"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einkommensteuer",
+              "l": "die Einkommensteuer",
+              "g": "income tax"
+            },
+            ",",
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "(über die = about which)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "(über die = about which)"
+            },
+            " ",
+            {
+              "w": "Union",
+              "l": "die Union",
+              "g": "CDU/CSU"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (Social Democratic Party)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "streiten",
+              "l": "streiten",
+              "g": "argue"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "The opposition sharply criticises the high debt. The planned reform of income tax remains open; the CDU/CSU and SPD are still arguing about it. For 2028 the next gap of around 25 billion euros is already expected."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Abgeordnete stimmten gegen den Haushalt?",
+          "q_en": "How many members voted against the budget?",
+          "options": [
+            "317",
+            "123",
+            "260"
+          ],
+          "options_en": [
+            "317",
+            "123",
+            "260"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Auf wie viel Cent pro Kilowattstunde soll die Stromsteuer sinken?",
+          "q_en": "To how many cents per kilowatt hour is the electricity tax to fall?",
+          "options": [
+            "Auf 0,1 Cent",
+            "Auf 2,05 Cent",
+            "Auf 25 Cent"
+          ],
+          "options_en": [
+            "To 0.1 cents",
+            "To 2.05 cents",
+            "To 25 cents"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert mit dem Zuschuss für die Rentenversicherung?",
+          "q_en": "What happens to the subsidy for the pension insurance?",
+          "options": [
+            "Er steigt um drei Milliarden Euro.",
+            "Er wird um drei Milliarden Euro gekürzt.",
+            "Er bleibt gleich."
+          ],
+          "options_en": [
+            "It rises by three billion euros.",
+            "It is cut by three billion euros.",
+            "It stays the same."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was erwartet man für 2028?",
+          "q_en": "What is expected for 2028?",
+          "options": [
+            "Eine neue Steuerreform",
+            "Weniger Schulden",
+            "Eine Lücke von rund 25 Milliarden Euro"
+          ],
+          "options_en": [
+            "A new tax reform",
+            "Less debt",
+            "A gap of around 25 billion euros"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bundestag",
+            "l": "der Bundestag",
+            "g": "Bundestag (German parliament)"
+          },
+          " ",
+          {
+            "w": "verabschiedet",
+            "l": "verabschieden",
+            "g": "adopted"
+          },
+          " ",
+          {
+            "w": "Etat",
+            "l": "der Etat",
+            "g": "budget"
+          },
+          " ",
+          {
+            "w": "2027",
+            "l": "2027",
+            "g": "2027"
+          },
+          ":",
+          " ",
+          {
+            "w": "Rekordausgaben",
+            "l": "die Rekordausgaben",
+            "g": "record spending",
+            "n": "plural"
+          },
+          ",",
+          " ",
+          {
+            "w": "Rekordschulden",
+            "l": "die Rekordschulden",
+            "g": "record debt",
+            "n": "plural"
+          }
+        ],
+        "en": "Bundestag adopts 2027 budget: record spending, record debt"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmen",
+              "l": "die Stimme",
+              "g": "votes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Koalition",
+              "l": "die Koalition",
+              "g": "coalition"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundestag",
+              "l": "der Bundestag",
+              "g": "Bundestag (German parliament)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundeshaushalt",
+              "l": "der Bundeshaushalt",
+              "g": "federal budget"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "verabschiedet",
+              "l": "verabschieden",
+              "g": "adopted"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "namentlicher",
+              "l": "namentlich",
+              "g": "roll-call"
+            },
+            " ",
+            {
+              "w": "Abstimmung",
+              "l": "die Abstimmung",
+              "g": "vote"
+            },
+            " ",
+            {
+              "w": "votierten",
+              "l": "votieren",
+              "g": "voted"
+            },
+            " ",
+            {
+              "w": "317",
+              "l": "317",
+              "g": "317"
+            },
+            " ",
+            {
+              "w": "Abgeordnete",
+              "l": "der Abgeordnete",
+              "g": "members of parliament",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Ja",
+              "l": "ja",
+              "g": "yes"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "260",
+              "l": "260",
+              "g": "260"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Nein",
+              "l": "nein",
+              "g": "no"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Etat",
+              "l": "der Etat",
+              "g": "budget"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "vorsehen",
+              "g": "provides"
+            },
+            " ",
+            {
+              "w": "Ausgaben",
+              "l": "die Ausgabe",
+              "g": "spending",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "556",
+              "l": "556",
+              "g": "556"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorsehen",
+              "g": "(part of vorsehen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "31",
+              "l": "31",
+              "g": "31"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "laufenden",
+              "l": "laufend",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "With the votes of the coalition, the Bundestag adopted the 2027 federal budget on Friday. In a roll-call vote 317 members voted yes and 260 no. The budget provides for spending of around 556 billion euros, about 31 billion more than in the current year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Finanziert",
+              "l": "finanzieren",
+              "g": "financed"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(zu einem erheblichen Teil = to a considerable extent)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "(zu einem erheblichen Teil = to a considerable extent)"
+            },
+            " ",
+            {
+              "w": "erheblichen",
+              "l": "erheblich",
+              "g": "considerable"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "Kredite",
+              "l": "der Kredit",
+              "g": "loans",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nettokreditaufnahme",
+              "l": "die Nettokreditaufnahme",
+              "g": "net borrowing"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Kernhaushalt",
+              "l": "der Kernhaushalt",
+              "g": "core budget"
+            },
+            " ",
+            {
+              "w": "steigt",
+              "l": "steigen",
+              "g": "rises"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "98",
+              "l": "98",
+              "g": "98"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "123",
+              "l": "123",
+              "g": "123"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zählt",
+              "l": "hinzuzählen",
+              "g": "add"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sondervermögen",
+              "l": "das Sondervermögen",
+              "g": "special funds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Bundeswehr",
+              "l": "die Bundeswehr",
+              "g": "armed forces"
+            },
+            " ",
+            {
+              "w": "hinzu",
+              "l": "hinzuzählen",
+              "g": "(part of hinzuzählen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "übersteigt",
+              "l": "übersteigen",
+              "g": "exceeds"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Neuverschuldung",
+              "l": "die Neuverschuldung",
+              "g": "new borrowing"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bundes",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "210",
+              "l": "210",
+              "g": "210"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "Finanzminister",
+              "l": "der Finanzminister",
+              "g": "finance minister"
+            },
+            " ",
+            {
+              "w": "Lars",
+              "l": "Lars",
+              "g": "Lars"
+            },
+            " ",
+            {
+              "w": "Klingbeil",
+              "l": "Klingbeil",
+              "g": "Klingbeil"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "at first"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "34",
+              "l": "34",
+              "g": "34"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            "."
+          ],
+          "en": "A considerable part of this is financed through loans: net borrowing in the core budget rises from 98 to 123 billion euros. If one adds the special funds for infrastructure and the armed forces, the federal government’s new debt exceeds 210 billion euros. Finance Minister Lars Klingbeil had first had to close a gap of 34 billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Pakets",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haushaltsbegleitgesetz",
+              "l": "das Haushaltsbegleitgesetz",
+              "g": "accompanying budget law"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "senkt",
+              "l": "senken",
+              "g": "lowers"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stromsteuer",
+              "l": "die Stromsteuer",
+              "g": "electricity tax"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "everyone"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Minimum",
+              "l": "das EU-Minimum",
+              "g": "EU minimum"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "0,1",
+              "l": "0,1",
+              "g": "0,1"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ",",
+            " ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "kostet",
+              "l": "kosten",
+              "g": "costs"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Abgabe",
+              "l": "die Abgabe",
+              "g": "levy"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "zuckerhaltige",
+              "l": "zuckerhaltig",
+              "g": "sugary"
+            },
+            " ",
+            {
+              "w": "Getränke",
+              "l": "das Getränk",
+              "g": "drinks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Stufen",
+              "l": "die Stufe",
+              "g": "tiers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "35",
+              "l": "35",
+              "g": "35"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Liter",
+              "l": "der Liter",
+              "g": "litre"
+            },
+            " ",
+            {
+              "w": "erhoben",
+              "l": "erheben",
+              "g": "charged"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "alkoholische",
+              "l": "alkoholisch",
+              "g": "alcoholic"
+            },
+            " ",
+            {
+              "w": "Getränke",
+              "l": "das Getränk",
+              "g": "drinks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are (passive)"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "more heavily"
+            },
+            " ",
+            {
+              "w": "besteuert",
+              "l": "besteuern",
+              "g": "taxed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundeszuschuss",
+              "l": "der Bundeszuschuss",
+              "g": "federal subsidy"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Rentenversicherung",
+              "l": "die Rentenversicherung",
+              "g": "pension insurance"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "gekürzt",
+              "l": "kürzen",
+              "g": "cut"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entlastung",
+              "l": "die Entlastung",
+              "g": "relief"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "finanziert",
+              "l": "finanzieren",
+              "g": "financed"
+            },
+            "."
+          ],
+          "en": "Part of the package is the accompanying budget law. From January 2027 it lowers the electricity tax for everyone to the EU minimum of 0.1 cents per kilowatt hour, which costs around five billion euros. From 2028 a levy on sugary drinks is charged in three tiers from 25 to 35 cents per litre, and some alcoholic drinks are taxed more heavily. In addition, the federal subsidy to the pension insurance is cut by three billion euros. The relief on electricity is so far financed only for 2027."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Opposition",
+              "l": "die Opposition",
+              "g": "opposition"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Ökonomen",
+              "l": "der Ökonom",
+              "g": "economists",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirtschaftsweise",
+              "l": "der Wirtschaftsweise",
+              "g": "economic adviser"
+            },
+            " ",
+            {
+              "w": "Gabriel",
+              "l": "Gabriel",
+              "g": "Gabriel"
+            },
+            " ",
+            {
+              "w": "Felbermayr",
+              "l": "Felbermayr",
+              "g": "Felbermayr"
+            },
+            " ",
+            {
+              "w": "warnte",
+              "l": "warnen",
+              "g": "warned"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "kurzfristigem",
+              "l": "kurzfristig",
+              "g": "short-term"
+            },
+            " ",
+            {
+              "w": "Löcherstopfen",
+              "l": "das Löcherstopfen",
+              "g": "gap-filling"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "langfristige",
+              "l": "langfristig",
+              "g": "long-term"
+            },
+            " ",
+            {
+              "w": "Perspektive",
+              "l": "die Perspektive",
+              "g": "perspective"
+            },
+            ".",
+            " ",
+            {
+              "w": "Offen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "zudem",
+              "l": "zudem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geplante",
+              "l": "geplant",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "Einkommensteuerreform",
+              "l": "die Einkommensteuerreform",
+              "g": "income tax reform"
+            },
+            ",",
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "(über die = about which)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "(über die = about which)"
+            },
+            " ",
+            {
+              "w": "Union",
+              "l": "die Union",
+              "g": "CDU/CSU"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "SPD",
+              "l": "die SPD",
+              "g": "SPD (Social Democratic Party)"
+            },
+            " ",
+            {
+              "w": "streiten",
+              "l": "streiten",
+              "g": "argue"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2028",
+              "l": "2028",
+              "g": "2028"
+            },
+            " ",
+            {
+              "w": "zeichnet",
+              "l": "sich abzeichnen",
+              "g": "is emerging"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "sich abzeichnen",
+              "g": "(part of sich abzeichnen)"
+            },
+            ";",
+            " ",
+            {
+              "w": "Klingbeil",
+              "l": "Klingbeil",
+              "g": "Klingbeil"
+            },
+            " ",
+            {
+              "w": "kündigte",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "ankündigen",
+              "g": "(part of ankündigen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Haushalt",
+              "l": "der Haushalt",
+              "g": "budget"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "would be (reported speech)"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "schwieriger",
+              "l": "schwierig",
+              "g": "more difficult"
+            },
+            "."
+          ],
+          "en": "Criticism came from the opposition and from economists. The economic adviser Gabriel Felbermayr warned of short-term gap-filling without a long-term perspective. The planned income tax reform, over which the CDU/CSU and SPD are arguing, is also still open. For 2028 a gap of around 25 billion euros is already emerging; Klingbeil announced that the next budget would be even more difficult."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist die Nettokreditaufnahme im Kernhaushalt 2027?",
+          "q_en": "How high is net borrowing in the core budget in 2027?",
+          "options": [
+            "98 Milliarden Euro",
+            "210 Milliarden Euro",
+            "123 Milliarden Euro"
+          ],
+          "options_en": [
+            "98 billion euros",
+            "210 billion euros",
+            "123 billion euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie hoch war die Lücke, die Klingbeil zunächst schließen musste?",
+          "q_en": "How large was the gap that Klingbeil first had to close?",
+          "options": [
+            "34 Milliarden Euro",
+            "25 Milliarden Euro",
+            "5 Milliarden Euro"
+          ],
+          "options_en": [
+            "34 billion euros",
+            "25 billion euros",
+            "5 billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wofür ist die Entlastung bei der Stromsteuer bislang finanziert?",
+          "q_en": "For which period is the electricity tax relief financed so far?",
+          "options": [
+            "Für 2027 bis 2030",
+            "Nur für 2027",
+            "Nur für 2028"
+          ],
+          "options_en": [
+            "For 2027 to 2030",
+            "Only for 2027",
+            "Only for 2028"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wovor warnte Gabriel Felbermayr?",
+          "q_en": "What did Gabriel Felbermayr warn about?",
+          "options": [
+            "Vor zu niedrigen Steuern",
+            "Vor einem zu kleinen Etat",
+            "Vor kurzfristigem Löcherstopfen ohne Perspektive"
+          ],
+          "options_en": [
+            "Taxes that are too low",
+            "A budget that is too small",
+            "Short-term gap-filling without perspective"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

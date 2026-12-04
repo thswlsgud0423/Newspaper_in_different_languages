@@ -1,0 +1,3532 @@
+{
+  "id": "de-eu-quantum-act",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "EU Commission proposes Quantum Act",
+  "sources": [
+    {
+      "name": "Euronews (deutsch)",
+      "url": "https://de.euronews.com/2026/11/25/eu-startet-quantum-act-und-50-milliarden-techfonds-fur-quantenrevolution"
+    },
+    {
+      "name": "Netzwoche",
+      "url": "https://www.netzwoche.ch/news/2026-11-30/eu-kommission-legt-gesetz-zur-foerderung-der-quantenindustrie-vor"
+    },
+    {
+      "name": "CMS Deutschland",
+      "url": "https://cms.law/de/deu/legal-updates/quantum-act-und-sovereign-tech-equity-fund-der-neue-eu-rechtsrahmen-fuer-quantentechnologien-im-ueberblick"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "more"
+          },
+          " ",
+          {
+            "w": "Quantentechnik",
+            "l": "die Quantentechnik",
+            "g": "quantum technology"
+          }
+        ],
+        "en": "The EU wants more quantum technology"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Quantentechnik",
+              "l": "die Quantentechnik",
+              "g": "quantum technology"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ". ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "vorgeschlagen",
+              "l": "vorschlagen",
+              "g": "proposed"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Quantum",
+              "l": "Quantum",
+              "g": "Quantum"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "Act",
+              "g": "Act (law)"
+            },
+            "."
+          ],
+          "en": "The EU wants to get better at quantum technology. On 25 November the EU Commission proposed a new law for this. It is called the Quantum Act."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Quantencomputer",
+              "l": "der Quantencomputer",
+              "g": "quantum computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            ", ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "starke",
+              "l": "stark",
+              "g": "powerful"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "aller",
+              "l": "alle",
+              "g": "of all"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "sitzt",
+              "l": "sitzen",
+              "g": "is based"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ". ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "fehlt",
+              "l": "fehlen",
+              "g": "is missing"
+            },
+            " ",
+            {
+              "w": "privates",
+              "l": "privat",
+              "g": "private"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ". ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Start-ups",
+              "l": "das Start-up",
+              "g": "start-ups",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "1,1",
+              "l": "1,1",
+              "g": "1,1"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            "."
+          ],
+          "en": "Quantum computers are new, very powerful computers. A third of all companies for this technology are based in the EU. But private money is missing. In 2025 start-ups in the USA got about 7 billion euros, in the EU only 1.1 billion."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jedes",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Land",
+              "l": "das Land",
+              "g": "country"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zentrum",
+              "l": "das Zentrum",
+              "g": "centre"
+            },
+            " ",
+            {
+              "w": "bauen",
+              "l": "bauen",
+              "g": "set up"
+            },
+            ". ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Hilfe",
+              "l": "die Hilfe",
+              "g": "help"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Fonds",
+              "l": "der Fonds",
+              "g": "fund"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "into"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stecken",
+              "l": "stecken",
+              "g": "put"
+            },
+            ". ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(noch nicht = not yet)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "(noch nicht = not yet)"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clear"
+            },
+            "."
+          ],
+          "en": "Every EU country is supposed to set up at least one centre. There companies get help. There is also supposed to be a new fund. It is supposed to put money into companies. How much money is not yet clear."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Länder",
+              "l": "das EU-Land",
+              "g": "EU countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "darüber",
+              "l": "darüber",
+              "g": "about it"
+            },
+            " ",
+            {
+              "w": "sprechen",
+              "l": "sprechen",
+              "g": "discuss"
+            },
+            "."
+          ],
+          "en": "The law is only a proposal so far. The European Parliament and the EU countries still have to discuss it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das neue Gesetz?",
+          "q_en": "What is the new law called?",
+          "options": [
+            "Chips Act",
+            "Quantum Act",
+            "Digital Act"
+          ],
+          "options_en": [
+            "Chips Act",
+            "Quantum Act",
+            "Digital Act"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viel Geld bekamen Start-ups in der EU 2025?",
+          "q_en": "How much money did start-ups in the EU get in 2025?",
+          "options": [
+            "7 Milliarden Euro",
+            "50 Milliarden Euro",
+            "1,1 Milliarden Euro"
+          ],
+          "options_en": [
+            "7 billion euros",
+            "50 billion euros",
+            "1.1 billion euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was soll jedes EU-Land bauen?",
+          "q_en": "What is every EU country supposed to set up?",
+          "options": [
+            "Ein Zentrum für Firmen",
+            "Einen Quantencomputer",
+            "Ein neues Gesetz"
+          ],
+          "options_en": [
+            "A centre for companies",
+            "A quantum computer",
+            "A new law"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Brüssel",
+            "l": "Brüssel",
+            "g": "Brussels"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants"
+          },
+          " ",
+          {
+            "w": "Europas",
+            "l": "Europa",
+            "g": "Europe's"
+          },
+          " ",
+          {
+            "w": "Quantenbranche",
+            "l": "die Quantenbranche",
+            "g": "quantum industry"
+          },
+          " ",
+          {
+            "w": "stärken",
+            "l": "stärken",
+            "g": "strengthen"
+          }
+        ],
+        "en": "Brussels wants to strengthen Europe’s quantum industry"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Quantengesetz",
+              "l": "das Quantengesetz",
+              "g": "quantum law"
+            },
+            " ",
+            {
+              "w": "vorgelegt",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            ", ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Quantum",
+              "l": "Quantum",
+              "g": "Quantum"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "Act",
+              "g": "Act (law)"
+            },
+            ". ",
+            {
+              "w": "Bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "führenden",
+              "l": "führend",
+              "g": "leading"
+            },
+            " ",
+            {
+              "w": "Standorten",
+              "l": "der Standort",
+              "g": "locations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Quantentechnologie",
+              "l": "die Quantentechnologie",
+              "g": "quantum technology"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "belong"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            ", ",
+            {
+              "w": "Forschung",
+              "l": "die Forschung",
+              "g": "research"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "into"
+            },
+            " ",
+            {
+              "w": "marktfähige",
+              "l": "marktfähig",
+              "g": "marketable"
+            },
+            " ",
+            {
+              "w": "Produkte",
+              "l": "das Produkt",
+              "g": "products",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(to + infinitive)"
+            },
+            " ",
+            {
+              "w": "verwandeln",
+              "l": "verwandeln",
+              "g": "turn"
+            },
+            "."
+          ],
+          "en": "On 25 November the EU Commission presented the draft of a quantum law, the Quantum Act. By 2030 the EU is supposed to be among the world’s leading locations for quantum technology. The law is meant to help turn research into marketable products faster."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "gute",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "Ausgangslage",
+              "l": "die Ausgangslage",
+              "g": "starting position"
+            },
+            ": ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "aller",
+              "l": "alle",
+              "g": "of all"
+            },
+            " ",
+            {
+              "w": "Quantenfirmen",
+              "l": "die Quantenfirma",
+              "g": "quantum companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "sitzt",
+              "l": "sitzen",
+              "g": "is based"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            ". ",
+            {
+              "w": "Beim",
+              "l": "bei",
+              "g": "in terms of (beim = bei + dem)"
+            },
+            " ",
+            {
+              "w": "privaten",
+              "l": "privat",
+              "g": "private"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "zurückliegen",
+              "g": "lags"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "weit",
+              "l": "weit",
+              "g": "far"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückliegen",
+              "g": "(part of zurückliegen)"
+            },
+            ". ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "sammelten",
+              "l": "einsammeln",
+              "g": "raised"
+            },
+            " ",
+            {
+              "w": "Quanten-Start-ups",
+              "l": "das Quanten-Start-up",
+              "g": "quantum start-ups",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einsammeln",
+              "g": "(part of einsammeln)"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "1,1",
+              "l": "1,1",
+              "g": "1,1"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "The EU has a good starting position: around a third of all quantum companies worldwide are based there. But in private money it lags far behind. In 2025 quantum start-ups in the USA raised about 7 billion euros, in the EU it was only 1.1 billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jedes",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Mitgliedsland",
+              "l": "das Mitgliedsland",
+              "g": "member country"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kompetenzzentrum",
+              "l": "das Kompetenzzentrum",
+              "g": "competence centre"
+            },
+            " ",
+            {
+              "w": "einrichten",
+              "l": "einrichten",
+              "g": "set up"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            ", ",
+            {
+              "w": "Fachwissen",
+              "l": "das Fachwissen",
+              "g": "expertise"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Finanzierung",
+              "l": "die Finanzierung",
+              "g": "financing"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "gemeinsame",
+              "l": "gemeinsam",
+              "g": "common"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Quantencomputern",
+              "l": "der Quantencomputer",
+              "g": "quantum computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erleichtern",
+              "l": "erleichtern",
+              "g": "make easier"
+            },
+            ". ",
+            {
+              "w": "Geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fonds",
+              "l": "der Fonds",
+              "g": "fund"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "neben",
+              "l": "neben",
+              "g": "besides"
+            },
+            " ",
+            {
+              "w": "Quantentechnik",
+              "l": "die Quantentechnik",
+              "g": "quantum technology"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Cloud",
+              "l": "die Cloud",
+              "g": "cloud"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "abdecken",
+              "l": "abdecken",
+              "g": "cover"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            ". ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "Kapital",
+              "l": "das Kapital",
+              "g": "capital"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bekommt",
+              "l": "bekommen",
+              "g": "gets"
+            },
+            ", ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Every member country is supposed to set up at least one competence centre that helps companies with access to infrastructure, expertise and financing. A common platform is also meant to make access to quantum computers easier. A fund is also planned that is to cover chips, cloud and AI as well as quantum technology. The draft does not say how much capital it will get."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "bestimmten",
+              "l": "bestimmt",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "IT-Einkäufen",
+              "l": "der IT-Einkauf",
+              "g": "IT purchases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verschlüsselung",
+              "l": "die Verschlüsselung",
+              "g": "encryption"
+            },
+            " ",
+            {
+              "w": "verlangen",
+              "l": "verlangen",
+              "g": "demand"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "starken",
+              "l": "stark",
+              "g": "powerful"
+            },
+            " ",
+            {
+              "w": "Quantencomputern",
+              "l": "der Quantencomputer",
+              "g": "quantum computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "standhält",
+              "l": "standhalten",
+              "g": "withstands"
+            },
+            ". ",
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            ": ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rat",
+              "l": "der Rat",
+              "g": "Council"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "darüber",
+              "l": "darüber",
+              "g": "about it"
+            },
+            " ",
+            {
+              "w": "beraten",
+              "l": "beraten",
+              "g": "discuss"
+            },
+            "."
+          ],
+          "en": "In certain IT purchases, authorities are in future to demand encryption that can also withstand powerful quantum computers. The law is still only a proposal: the European Parliament and the Council of the EU have to deliberate on it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bis wann soll die EU zu den führenden Quantenstandorten gehören?",
+          "q_en": "By when is the EU supposed to be among the leading quantum locations?",
+          "options": [
+            "2028",
+            "2035",
+            "2030"
+          ],
+          "options_en": [
+            "2028",
+            "2035",
+            "2030"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viel Geld sammelten Quanten-Start-ups in der EU 2025 ein?",
+          "q_en": "How much money did quantum start-ups in the EU raise in 2025?",
+          "options": [
+            "1,1 Milliarden Euro",
+            "7 Milliarden Euro",
+            "50 Milliarden Euro"
+          ],
+          "options_en": [
+            "1.1 billion euros",
+            "7 billion euros",
+            "50 billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll jedes Mitgliedsland einrichten?",
+          "q_en": "What is every member country supposed to set up?",
+          "options": [
+            "Einen eigenen Fonds",
+            "Mindestens ein Kompetenzzentrum",
+            "Ein Rechenzentrum für KI"
+          ],
+          "options_en": [
+            "Its own fund",
+            "At least one competence centre",
+            "A data centre for AI"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie geht es mit dem Entwurf weiter?",
+          "q_en": "What happens next with the draft?",
+          "options": [
+            "Parlament und Rat beraten ihn.",
+            "Er tritt sofort in Kraft.",
+            "Er wird zurückgezogen."
+          ],
+          "options_en": [
+            "Parliament and Council discuss it.",
+            "It takes effect immediately.",
+            "It is withdrawn."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Quantum",
+            "l": "Quantum",
+            "g": "Quantum"
+          },
+          " ",
+          {
+            "w": "Act",
+            "l": "Act",
+            "g": "Act (law)"
+          },
+          ": ",
+          {
+            "w": "Brüssel",
+            "l": "Brüssel",
+            "g": "Brussels"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants"
+          },
+          " ",
+          {
+            "w": "Europas",
+            "l": "Europa",
+            "g": "Europe's"
+          },
+          " ",
+          {
+            "w": "Quantenbranche",
+            "l": "die Quantenbranche",
+            "g": "quantum industry"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "Pflichten",
+            "l": "die Pflicht",
+            "g": "obligations",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Geld",
+            "l": "das Geld",
+            "g": "money"
+          },
+          " ",
+          {
+            "w": "stärken",
+            "l": "stärken",
+            "g": "strengthen"
+          }
+        ],
+        "en": "Quantum Act: Brussels wants to strengthen Europe’s quantum industry with obligations and money"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-Kommission",
+              "l": "die EU-Kommission",
+              "g": "EU Commission"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Quantum",
+              "l": "Quantum",
+              "g": "Quantum"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "Act",
+              "g": "Act (law)"
+            },
+            " ",
+            {
+              "w": "vorgeschlagen",
+              "l": "vorschlagen",
+              "g": "proposed"
+            },
+            ", ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Gesetzgebungsakt",
+              "l": "der Gesetzgebungsakt",
+              "g": "legislative act"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Union",
+              "l": "die Union",
+              "g": "Union"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Quantentechnologien",
+              "l": "die Quantentechnologie",
+              "g": "quantum technologies",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "führenden",
+              "l": "führend",
+              "g": "leading"
+            },
+            " ",
+            {
+              "w": "Standorten",
+              "l": "der Standort",
+              "g": "locations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "belong"
+            },
+            "; ",
+            {
+              "w": "zugleich",
+              "l": "zugleich",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Abhängigkeiten",
+              "l": "die Abhängigkeit",
+              "g": "dependencies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Forschungsergebnisse",
+              "l": "das Forschungsergebnis",
+              "g": "research results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "marktreif",
+              "l": "marktreif",
+              "g": "market-ready"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "On 25 November the EU Commission proposed the Quantum Act, the Union’s first legislative act on quantum technologies. By 2030 Europe is to be among the world’s leading locations; at the same time dependencies are to fall and research results are to become market-ready faster."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausgangslage",
+              "l": "die Ausgangslage",
+              "g": "starting position"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "paradox",
+              "l": "paradox",
+              "g": "paradoxical"
+            },
+            ": ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "Quantenunternehmen",
+              "l": "das Quantenunternehmen",
+              "g": "quantum companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Sitz",
+              "l": "der Sitz",
+              "g": "headquarters"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ", ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "private",
+              "l": "privat",
+              "g": "private"
+            },
+            " ",
+            {
+              "w": "Investoren",
+              "l": "der Investor",
+              "g": "investors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "sich zurückhalten",
+              "g": "hold"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "sich zurückhalten",
+              "g": "(part of sich zurückhalten)"
+            },
+            ". ",
+            {
+              "w": "Quanten-Start-ups",
+              "l": "das Quanten-Start-up",
+              "g": "quantum start-ups",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "sammelten",
+              "l": "einsammeln",
+              "g": "raised"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einsammeln",
+              "g": "(part of einsammeln)"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "lediglich",
+              "l": "lediglich",
+              "g": "merely"
+            },
+            " ",
+            {
+              "w": "1,1",
+              "l": "1,1",
+              "g": "1,1"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            "."
+          ],
+          "en": "The starting position is paradoxical: around a third of the world’s quantum companies are based in the EU, yet private investors hold back. Quantum start-ups in the USA raised around 7 billion euros in 2025, in the EU it was merely 1.1 billion euros."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "versteht",
+              "l": "verstehen",
+              "g": "(sich verstehen als = see itself as)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Euronews",
+              "l": "Euronews",
+              "g": "Euronews"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Rahmen",
+              "l": "der Rahmen",
+              "g": "framework"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "bestehende",
+              "l": "bestehend",
+              "g": "existing"
+            },
+            " ",
+            {
+              "w": "Initiativen",
+              "l": "die Initiative",
+              "g": "initiatives",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bündelt",
+              "l": "bündeln",
+              "g": "bundles"
+            },
+            ". ",
+            {
+              "w": "Jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Mitgliedstaat",
+              "l": "der Mitgliedstaat",
+              "g": "member state"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kompetenzzentrum",
+              "l": "das Kompetenzzentrum",
+              "g": "competence centre"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufbauen",
+              "l": "aufbauen",
+              "g": "build up"
+            },
+            "; ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "gemeinsame",
+              "l": "gemeinsam",
+              "g": "common"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Quantencomputern",
+              "l": "der Quantencomputer",
+              "g": "quantum computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Simulationssoftware",
+              "l": "die Simulationssoftware",
+              "g": "simulation software"
+            },
+            " ",
+            {
+              "w": "bieten",
+              "l": "bieten",
+              "g": "offer"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geplanten",
+              "l": "geplant",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "Sovereign",
+              "l": "Sovereign",
+              "g": "Sovereign"
+            },
+            " ",
+            {
+              "w": "Tech",
+              "l": "Tech",
+              "g": "Tech"
+            },
+            " ",
+            {
+              "w": "Equity",
+              "l": "Equity",
+              "g": "Equity"
+            },
+            " ",
+            {
+              "w": "Fund",
+              "l": "Fund",
+              "g": "Fund"
+            },
+            " ",
+            {
+              "w": "schafft",
+              "l": "schaffen",
+              "g": "creates"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kommission",
+              "l": "die Kommission",
+              "g": "Commission"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rechtsgrundlage",
+              "l": "die Rechtsgrundlage",
+              "g": "legal basis"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Mitgliedstaaten",
+              "l": "der Mitgliedstaat",
+              "g": "member states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "privater",
+              "l": "privat",
+              "g": "private"
+            },
+            " ",
+            {
+              "w": "Investoren",
+              "l": "der Investor",
+              "g": "investors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bündeln",
+              "l": "bündeln",
+              "g": "pool"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "neben",
+              "l": "neben",
+              "g": "besides"
+            },
+            " ",
+            {
+              "w": "Quantentechnik",
+              "l": "die Quantentechnik",
+              "g": "quantum technology"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Halbleiter",
+              "l": "der Halbleiter",
+              "g": "semiconductors",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Cloud",
+              "l": "die Cloud",
+              "g": "cloud"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "abdecken",
+              "l": "abdecken",
+              "g": "cover"
+            },
+            "; ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Höhe",
+              "l": "die Höhe",
+              "g": "amount"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Kapitals",
+              "l": "das Kapital",
+              "g": "of capital"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "According to Euronews the draft sees itself as a framework that bundles existing initiatives. Every member state is to build at least one competence centre for companies; a common platform is to offer access to quantum computers and simulation software. For the planned Sovereign Tech Equity Fund the Commission creates a legal basis. It could pool money from the EU, the member states and private investors and cover semiconductors, cloud and AI as well as quantum technology; the draft does not state the amount of capital."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Verbindlich",
+              "l": "verbindlich",
+              "g": "binding"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "regarding"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Lieferketten",
+              "l": "die Lieferkette",
+              "g": "supply chains",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "bestimmte",
+              "l": "bestimmt",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "IT-Beschaffungen",
+              "l": "die IT-Beschaffung",
+              "g": "IT purchases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "NIS-2-Richtlinie",
+              "l": "die NIS-2-Richtlinie",
+              "g": "NIS 2 directive"
+            },
+            " ",
+            {
+              "w": "fallen",
+              "l": "fallen",
+              "g": "fall"
+            },
+            ", ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "procedure"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Post-Quanten-Kryptografie",
+              "l": "die Post-Quanten-Kryptografie",
+              "g": "post-quantum cryptography"
+            },
+            " ",
+            {
+              "w": "vorgeschrieben",
+              "l": "vorschreiben",
+              "g": "required"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "leistungsfähigen",
+              "l": "leistungsfähig",
+              "g": "powerful"
+            },
+            " ",
+            {
+              "w": "Quantencomputern",
+              "l": "der Quantencomputer",
+              "g": "quantum computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "standhalten",
+              "l": "standhalten",
+              "g": "withstand"
+            },
+            ". ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Euronews",
+              "l": "Euronews",
+              "g": "Euronews"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "risikoreiche",
+              "l": "risikoreich",
+              "g": "high-risk"
+            },
+            " ",
+            {
+              "w": "Bereiche",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "kritische",
+              "l": "kritisch",
+              "g": "critical"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "umstellen",
+              "l": "umstellen",
+              "g": "switch"
+            },
+            ", ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "übrigen",
+              "l": "übrig",
+              "g": "remaining"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "out of"
+            },
+            " ",
+            {
+              "w": "47",
+              "l": "47",
+              "g": "47"
+            },
+            " ",
+            {
+              "w": "erfassten",
+              "l": "erfasst",
+              "g": "identified"
+            },
+            " ",
+            {
+              "w": "Bauteilen",
+              "l": "das Bauteil",
+              "g": "components",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "supplier"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            "."
+          ],
+          "en": "It becomes binding on security and supply chains. For certain IT purchases by authorities covered by the NIS 2 directive, post-quantum cryptography methods that also withstand powerful quantum computers are to be required. According to Euronews, high-risk areas such as critical infrastructure are to switch by 2030, all other systems by 2035. For nine of 47 identified components there is currently no supplier from the EU."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            ", ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Parlament",
+              "l": "das Parlament",
+              "g": "Parliament"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rat",
+              "l": "der Rat",
+              "g": "Council"
+            },
+            " ",
+            {
+              "w": "beraten",
+              "l": "beraten",
+              "g": "discuss"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Branchenverband",
+              "l": "der Branchenverband",
+              "g": "industry association"
+            },
+            " ",
+            {
+              "w": "European",
+              "l": "European",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Quantum",
+              "l": "Quantum",
+              "g": "Quantum"
+            },
+            " ",
+            {
+              "w": "Industry",
+              "l": "Industry",
+              "g": "Industry"
+            },
+            " ",
+            {
+              "w": "Consortium",
+              "l": "Consortium",
+              "g": "Consortium"
+            },
+            " ",
+            {
+              "w": "begrüßte",
+              "l": "begrüßen",
+              "g": "welcomed"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwurf",
+              "l": "der Entwurf",
+              "g": "draft"
+            },
+            ", ",
+            {
+              "w": "verlangt",
+              "l": "verlangen",
+              "g": "demands"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "konkrete",
+              "l": "konkret",
+              "g": "concrete"
+            },
+            " ",
+            {
+              "w": "Zusagen",
+              "l": "die Zusage",
+              "g": "commitments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "öffentlichen",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Beschaffung",
+              "l": "die Beschaffung",
+              "g": "procurement"
+            },
+            "."
+          ],
+          "en": "It is still only a proposal that the European Parliament and the Council have to deliberate on. The industry association European Quantum Industry Consortium welcomed the draft but demands concrete commitments in public procurement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel sammelten Quanten-Start-ups in den USA 2025 ein?",
+          "q_en": "How much did quantum start-ups in the USA raise in 2025?",
+          "options": [
+            "Rund 1,1 Milliarden Euro",
+            "Rund 7 Milliarden Euro",
+            "Rund 50 Milliarden Euro"
+          ],
+          "options_en": [
+            "Around 1.1 billion euros",
+            "Around 7 billion euros",
+            "Around 50 billion euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt der Entwurf zur Größe des Sovereign Tech Equity Fund?",
+          "q_en": "What does the draft say about the size of the Sovereign Tech Equity Fund?",
+          "options": [
+            "Er soll 50 Milliarden Euro haben.",
+            "Er soll nur für Quantentechnik gelten.",
+            "Der Entwurf nennt keine Summe."
+          ],
+          "options_en": [
+            "It is to have 50 billion euros.",
+            "It is to apply only to quantum technology.",
+            "The draft names no amount."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Bei wie vielen der 47 erfassten Bauteile gibt es keinen EU-Anbieter?",
+          "q_en": "For how many of the 47 identified components is there no EU supplier?",
+          "options": [
+            "Bei neun",
+            "Bei 47",
+            "Bei keinem"
+          ],
+          "options_en": [
+            "For nine",
+            "For 47",
+            "For none"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was verlangt der Branchenverband European Quantum Industry Consortium?",
+          "q_en": "What does the industry association European Quantum Industry Consortium demand?",
+          "options": [
+            "Ein Verbot für US-Firmen",
+            "Konkrete Zusagen bei der öffentlichen Beschaffung",
+            "Eine Verschiebung bis 2035"
+          ],
+          "options_en": [
+            "A ban on US firms",
+            "Concrete commitments in public procurement",
+            "A postponement until 2035"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

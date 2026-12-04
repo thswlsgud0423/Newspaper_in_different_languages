@@ -1,0 +1,3032 @@
+{
+  "id": "de-data-centre-boom-bitkom",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "AI drives German data centre spending to record 23.5 billion euros",
+  "sources": [
+    {
+      "name": "Euronews (German edition)",
+      "url": "https://de.euronews.com/2026/11/27/deutschland-rechenzentren-nummer-eins-europa"
+    },
+    {
+      "name": "produktion.de",
+      "url": "https://www.produktion.de/wirtschaft/ki-boom-treibt-deutsche-rechenzentren-rekordinvestitionen-von-235-milliarden-euro-doch-usa-und-china-ziehen-davon/2761707"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          " ",
+          {
+            "w": "baut",
+            "l": "bauen",
+            "g": "is building"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "more"
+          },
+          " ",
+          {
+            "w": "Rechenzentren",
+            "l": "das Rechenzentrum",
+            "g": "data centres",
+            "n": "plural"
+          }
+        ],
+        "en": "Germany is building more data centres"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Hallen",
+              "l": "die Halle",
+              "g": "halls",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "vielen",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Computern",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            " ",
+            "(",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ")",
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Standort",
+              "l": "der Standort",
+              "g": "location"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            "."
+          ],
+          "en": "Data centres are large halls with many computers. The internet runs there, and artificial intelligence (AI) also needs them. Germany is the biggest location in Europe."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verband",
+              "l": "der Verband",
+              "g": "association"
+            },
+            " ",
+            {
+              "w": "Bitkom",
+              "l": "Bitkom",
+              "g": "Bitkom (digital industry association)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "ausgeben",
+              "g": "spend"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "23,5",
+              "l": "23,5",
+              "g": "23,5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausgeben",
+              "g": "(part of ausgeben)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "57",
+              "l": "57",
+              "g": "57"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "The association Bitkom has made a study. This year companies spend 23.5 billion euros on data centres. That is 57 percent more than the year before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "becomes"
+            },
+            " ",
+            {
+              "w": "wichtiger",
+              "l": "wichtig",
+              "g": "more important"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "gehört",
+              "l": "gehören",
+              "g": "belongs"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Fünftel",
+              "l": "das Fünftel",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "AI is becoming more important. This year a fifth of the capacity belongs to AI. In 2030 it should be more than a third."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot of"
+            },
+            " ",
+            {
+              "w": "größer",
+              "l": "groß",
+              "g": "bigger"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "head"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Bitkom",
+              "l": "Bitkom",
+              "g": "Bitkom (digital industry association)"
+            },
+            " ",
+            {
+              "w": "wünscht",
+              "l": "wünschen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "billigeren",
+              "l": "billig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "schnellere",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The USA and China are much bigger, though. The head of Bitkom wants cheaper electricity and faster permits."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel Geld geben Firmen 2026 für Rechenzentren aus?",
+          "q_en": "How much money do companies spend on data centres in 2026?",
+          "options": [
+            "57 Milliarden Euro",
+            "23,5 Milliarden Euro",
+            "2,5 Milliarden Euro"
+          ],
+          "options_en": [
+            "57 billion euros",
+            "23.5 billion euros",
+            "2.5 billion euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was wird in den Rechenzentren immer wichtiger?",
+          "q_en": "What is becoming more and more important in data centres?",
+          "options": [
+            "Das Fernsehen",
+            "Die Post",
+            "Die künstliche Intelligenz"
+          ],
+          "options_en": [
+            "Television",
+            "The post",
+            "Artificial intelligence"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was wünscht sich der Chef von Bitkom?",
+          "q_en": "What does the head of Bitkom want?",
+          "options": [
+            "Billigeren Strom",
+            "Weniger Computer",
+            "Höhere Steuern"
+          ],
+          "options_en": [
+            "Cheaper electricity",
+            "Fewer computers",
+            "Higher taxes"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Studie",
+            "l": "die Studie",
+            "g": "study"
+          },
+          ":",
+          " ",
+          {
+            "w": "Ausgaben",
+            "l": "die Ausgabe",
+            "g": "spending",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Rechenzentren",
+            "l": "das Rechenzentrum",
+            "g": "data centres",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Rekordwert",
+            "l": "der Rekordwert",
+            "g": "record level"
+          }
+        ],
+        "en": "Study: spending on data centres rises to a record"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausgaben",
+              "l": "die Ausgabe",
+              "g": "spending",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "57",
+              "l": "57",
+              "g": "57"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rekordwert",
+              "l": "der Rekordwert",
+              "g": "record level"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "23,5",
+              "l": "23,5",
+              "g": "23,5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Digitalverbands",
+              "l": "der Digitalverband",
+              "g": "digital association"
+            },
+            " ",
+            {
+              "w": "Bitkom",
+              "l": "Bitkom",
+              "g": "Bitkom (digital industry association)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Rechenzentrumsstandort",
+              "l": "der Rechenzentrumsstandort",
+              "g": "data centre location"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Europa",
+              "l": "Europa",
+              "g": "Europe"
+            },
+            "."
+          ],
+          "en": "Spending on data centres in Germany rises by 57 percent in 2026 to a record 23.5 billion euros. This is shown by a study by the digital association Bitkom. Germany is thus the largest data centre location in Europe."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Treiber",
+              "l": "der Treiber",
+              "g": "driver"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ihr",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Anteil",
+              "l": "der Anteil",
+              "g": "share"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "(Anteil an = share in)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "36",
+              "l": "36",
+              "g": "36"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            ",",
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            " ",
+            {
+              "w": "sogar",
+              "l": "sogar",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "The driver is artificial intelligence. Its share of the data centres’ capacity is 20 percent in 2026. By 2030 it is to rise to 36 percent, and by 2035 even to 55 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "global"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects (rechnen mit)"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "160",
+              "l": "160",
+              "g": "160"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bitkom-Präsident",
+              "l": "der Bitkom-Präsident",
+              "g": "Bitkom president"
+            },
+            " ",
+            {
+              "w": "Ralf",
+              "l": "Ralf",
+              "g": "Ralf"
+            },
+            " ",
+            {
+              "w": "Wintergerst",
+              "l": "Wintergerst",
+              "g": "Wintergerst"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ",",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "könne",
+              "l": "können",
+              "g": "can (reported speech)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "beiden",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mithalten",
+              "l": "mithalten",
+              "g": "keep up"
+            },
+            "."
+          ],
+          "en": "In the global comparison Germany remains small. For 2035 about 160 gigawatts are expected in the USA and around 90 in China, and just under ten in Germany. Bitkom president Ralf Wintergerst says Germany cannot keep up with either."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verband",
+              "l": "der Verband",
+              "g": "association"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "calls for"
+            },
+            " ",
+            {
+              "w": "günstigeren",
+              "l": "günstig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ",",
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "geeignete",
+              "l": "geeignet",
+              "g": "suitable"
+            },
+            " ",
+            {
+              "w": "Flächen",
+              "l": "die Fläche",
+              "g": "land",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "schnellere",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Genehmigungen",
+              "l": "die Genehmigung",
+              "g": "permits",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kritiker",
+              "l": "der Kritiker",
+              "g": "critics",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "weisen",
+              "l": "hinweisen",
+              "g": "point out"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "to it"
+            },
+            " ",
+            {
+              "w": "hin",
+              "l": "hinweisen",
+              "g": "(part of hinweisen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Projekte",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "außerhalb",
+              "l": "außerhalb",
+              "g": "outside"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "gebaut",
+              "l": "bauen",
+              "g": "built"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "all",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            "."
+          ],
+          "en": "The association demands cheaper electricity, more suitable land and faster permits. Critics point out that about a third of the new projects are planned or built by companies from outside the EU, mainly from the USA."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viel Prozent steigen die Ausgaben für Rechenzentren 2026?",
+          "q_en": "By how many percent does spending on data centres rise in 2026?",
+          "options": [
+            "Um 36 Prozent",
+            "Um 55 Prozent",
+            "Um 57 Prozent"
+          ],
+          "options_en": [
+            "By 36 percent",
+            "By 55 percent",
+            "By 57 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie hoch soll der KI-Anteil 2030 sein?",
+          "q_en": "How high is the AI share to be in 2030?",
+          "options": [
+            "36 Prozent",
+            "20 Prozent",
+            "55 Prozent"
+          ],
+          "options_en": [
+            "36 percent",
+            "20 percent",
+            "55 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Ralf Wintergerst?",
+          "q_en": "What does Ralf Wintergerst say?",
+          "options": [
+            "Deutschland ist größer als die USA.",
+            "Deutschland kann mit den USA und China nicht mithalten.",
+            "Es gibt zu viele Rechenzentren."
+          ],
+          "options_en": [
+            "Germany is bigger than the USA.",
+            "Germany cannot keep up with the USA and China.",
+            "There are too many data centres."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Worauf weisen Kritiker hin?",
+          "q_en": "What do critics point out?",
+          "options": [
+            "Rechenzentren sind zu klein.",
+            "Strom ist zu billig.",
+            "Ein Drittel der neuen Projekte kommt von Firmen außerhalb der EU."
+          ],
+          "options_en": [
+            "Data centres are too small.",
+            "Electricity is too cheap.",
+            "A third of the new projects come from companies outside the EU."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Rechenzentren-Boom",
+            "l": "der Rechenzentren-Boom",
+            "g": "data centre boom"
+          },
+          ":",
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "treibt",
+            "l": "treiben",
+            "g": "drives"
+          },
+          " ",
+          {
+            "w": "Investitionen",
+            "l": "die Investition",
+            "g": "investment",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "23,5",
+            "l": "23,5",
+            "g": "23,5"
+          },
+          " ",
+          {
+            "w": "Milliarden",
+            "l": "die Milliarde",
+            "g": "billion",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "Euro",
+            "l": "der Euro",
+            "g": "euros"
+          }
+        ],
+        "en": "Data centre boom: AI drives investment to 23.5 billion euros"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investment",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "erreichen",
+              "l": "erreichen",
+              "g": "reach"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Digitalverbands",
+              "l": "der Digitalverband",
+              "g": "digital association"
+            },
+            " ",
+            {
+              "w": "Bitkom",
+              "l": "Bitkom",
+              "g": "Bitkom (digital industry association)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "23,5",
+              "l": "23,5",
+              "g": "23,5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rekordwert",
+              "l": "der Rekordwert",
+              "g": "record level"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "entspricht",
+              "l": "entsprechen",
+              "g": "corresponds to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "increase"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "57",
+              "l": "57",
+              "g": "57"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is regarded"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "continues to"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "größter",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Rechenzentrumsstandort",
+              "l": "der Rechenzentrumsstandort",
+              "g": "data centre location"
+            },
+            " ",
+            {
+              "w": "Europas",
+              "l": "Europa",
+              "g": "Europe's"
+            },
+            "."
+          ],
+          "en": "According to a study by the digital association Bitkom, investment in data centres in Germany reaches a record of 23.5 billion euros in 2026. That corresponds to an increase of 57 percent. Germany thus continues to be regarded as Europe’s largest data centre location."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "wichtigster",
+              "l": "wichtig",
+              "g": "most important"
+            },
+            " ",
+            {
+              "w": "Treiber",
+              "l": "der Treiber",
+              "g": "driver"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is regarded"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ":",
+            " ",
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "(entfallen auf = account for)"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Hochleistungsrechnen",
+              "l": "das Hochleistungsrechnen",
+              "g": "high-performance computing"
+            },
+            " ",
+            {
+              "w": "entfallen",
+              "l": "entfallen",
+              "g": "account for"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "36",
+              "l": "36",
+              "g": "36"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2030",
+              "l": "2030",
+              "g": "2030"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            ".",
+            " ",
+            {
+              "w": "Insgesamt",
+              "l": "insgesamt",
+              "g": "in total"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anschlussleistung",
+              "l": "die Anschlussleistung",
+              "g": "connected capacity"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wachsen",
+              "l": "wachsen",
+              "g": "grow"
+            },
+            "."
+          ],
+          "en": "Artificial intelligence is regarded as the most important driver: AI and high-performance computing account for around 20 percent of capacity in 2026. The study expects 36 percent by 2030 and 55 percent by 2035. Overall, the connected capacity is to grow to just under ten gigawatts by 2035."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "internationalen",
+              "l": "international",
+              "g": "international"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abstand",
+              "l": "der Abstand",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "dennoch",
+              "l": "dennoch",
+              "g": "nevertheless"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            ":",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects (rechnen mit)"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2035",
+              "l": "2035",
+              "g": "2035"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "160",
+              "l": "160",
+              "g": "160"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bitkom-Präsident",
+              "l": "der Bitkom-Präsident",
+              "g": "Bitkom president"
+            },
+            " ",
+            {
+              "w": "Ralf",
+              "l": "Ralf",
+              "g": "Ralf"
+            },
+            " ",
+            {
+              "w": "Wintergerst",
+              "l": "Wintergerst",
+              "g": "Wintergerst"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "könne",
+              "l": "können",
+              "g": "can (reported speech)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Größe",
+              "l": "die Größe",
+              "g": "size"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "beiden",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mithalten",
+              "l": "mithalten",
+              "g": "keep up"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "forderte",
+              "l": "fordern",
+              "g": "called for"
+            },
+            " ",
+            {
+              "w": "günstigeren",
+              "l": "günstig",
+              "g": "cheaper"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ",",
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "geeignete",
+              "l": "geeignet",
+              "g": "suitable"
+            },
+            " ",
+            {
+              "w": "Flächen",
+              "l": "die Fläche",
+              "g": "land",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "schnellere",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "Genehmigungsverfahren",
+              "l": "das Genehmigungsverfahren",
+              "g": "permitting procedures",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "anyone who"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "zurückfällt",
+              "l": "zurückfallen",
+              "g": "falls behind"
+            },
+            ",",
+            " ",
+            {
+              "w": "falle",
+              "l": "zurückfallen",
+              "g": "falls (reported speech)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückfallen",
+              "g": "(part of zurückfallen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "(so + name = says)"
+            },
+            " ",
+            {
+              "w": "Wintergerst",
+              "l": "Wintergerst",
+              "g": "Wintergerst"
+            },
+            "."
+          ],
+          "en": "In the international comparison the gap nevertheless remains large: for the USA about 160 gigawatts are expected by 2035, for China around 90. Bitkom president Ralf Wintergerst said Germany cannot keep up with both countries in size, and called for cheaper electricity, more suitable land and much faster permitting procedures. Anyone who falls behind in infrastructure also falls behind in AI, according to Wintergerst."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kritisch",
+              "l": "kritisch",
+              "g": "critically"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "view"
+            },
+            " ",
+            {
+              "w": "Beobachter",
+              "l": "der Beobachter",
+              "g": "observers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "ander",
+              "g": "(unter anderem = among other things)"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Projekte",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "außerhalb",
+              "l": "außerhalb",
+              "g": "outside"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "gebaut",
+              "l": "bauen",
+              "g": "built"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "all",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "amerikanischen",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Cloud",
+              "l": "die Cloud",
+              "g": "Cloud"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "der Act",
+              "g": "Act"
+            },
+            " ",
+            {
+              "w": "unterliegen",
+              "l": "unterliegen",
+              "g": "are subject to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hinzu",
+              "l": "hinzukommen",
+              "g": "(part of hinzukommen)"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "hinzukommen",
+              "g": "comes in addition"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energiebedarf",
+              "l": "der Energiebedarf",
+              "g": "energy demand"
+            },
+            ":",
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "verbrauchen",
+              "l": "verbrauchen",
+              "g": "consume"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "facilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Handelsblatt",
+              "l": "das Handelsblatt",
+              "g": "Handelsblatt (newspaper)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "Terawattstunden",
+              "l": "die Terawattstunde",
+              "g": "terawatt hours",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Rechenleistung",
+              "l": "die Rechenleistung",
+              "g": "computing power"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Land",
+              "l": "das Land",
+              "g": "country"
+            },
+            " ",
+            {
+              "w": "bedeute",
+              "l": "bedeuten",
+              "g": "means (reported speech)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "automatisch",
+              "l": "automatisch",
+              "g": "automatically"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Souveränität",
+              "l": "die Souveränität",
+              "g": "sovereignty"
+            },
+            ",",
+            " ",
+            {
+              "w": "argumentieren",
+              "l": "argumentieren",
+              "g": "argue"
+            },
+            " ",
+            {
+              "w": "Kritiker",
+              "l": "der Kritiker",
+              "g": "critics",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Observers take a critical view, among other things, of the fact that about a third of the new projects are planned or built by companies from outside the EU, mainly from the USA, which are subject to the American Cloud Act. In addition there is the energy demand: in 2026 the facilities consume around 23 terawatt hours, according to Handelsblatt. More computing power in the country does not automatically mean more digital sovereignty, critics argue."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch sind die Investitionen in Rechenzentren 2026?",
+          "q_en": "How high is investment in data centres in 2026?",
+          "options": [
+            "23,5 Milliarden Euro",
+            "57 Milliarden Euro",
+            "160 Milliarden Euro"
+          ],
+          "options_en": [
+            "23.5 billion euros",
+            "57 billion euros",
+            "160 billion euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welchen KI-Anteil erwartet die Studie für 2035?",
+          "q_en": "What AI share does the study expect for 2035?",
+          "options": [
+            "36 Prozent",
+            "20 Prozent",
+            "55 Prozent"
+          ],
+          "options_en": [
+            "36 percent",
+            "20 percent",
+            "55 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was fordert Ralf Wintergerst?",
+          "q_en": "What does Ralf Wintergerst call for?",
+          "options": [
+            "Höhere Strompreise",
+            "Schnellere Genehmigungsverfahren",
+            "Weniger Rechenzentren"
+          ],
+          "options_en": [
+            "Higher electricity prices",
+            "Faster permitting procedures",
+            "Fewer data centres"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welches Problem nennen Kritiker bei neuen Projekten?",
+          "q_en": "Which problem do critics name regarding new projects?",
+          "options": [
+            "Ein Drittel kommt von Firmen außerhalb der EU.",
+            "Sie sind alle zu klein.",
+            "Sie werden nur in Bayern gebaut."
+          ],
+          "options_en": [
+            "A third come from companies outside the EU.",
+            "They are all too small.",
+            "They are only built in Bavaria."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

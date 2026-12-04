@@ -1,0 +1,3236 @@
+{
+  "id": "de-electricity-monitoring-report",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "economy",
+  "title_en": "Monitoring report: household power prices fell, but new-customer prices rise again",
+  "sources": [
+    {
+      "name": "Bundesnetzagentur",
+      "url": "https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html"
+    },
+    {
+      "name": "Solarserver",
+      "url": "https://solarserver.de/2026/11/25/strompreise-monitoringbericht-2026-zum-wettbewerb-auf-den-energiemaerkten-vorgelegt"
+    },
+    {
+      "name": "StromAuskunft",
+      "url": "https://www.stromauskunft.de/service/energienachrichten/19822316.monitoringbericht-2026-strompreise/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Strom",
+            "l": "der Strom",
+            "g": "electricity"
+          },
+          ": ",
+          {
+            "w": "erst",
+            "l": "erst",
+            "g": "only"
+          },
+          " ",
+          {
+            "w": "billiger",
+            "l": "billig",
+            "g": "cheaper"
+          },
+          ", ",
+          {
+            "w": "jetzt",
+            "l": "jetzt",
+            "g": "now"
+          },
+          " ",
+          {
+            "w": "wieder",
+            "l": "wieder",
+            "g": "again"
+          },
+          " ",
+          {
+            "w": "teurer",
+            "l": "teuer",
+            "g": "more expensive"
+          }
+        ],
+        "en": "Electricity: first cheaper, now more expensive again"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Ämter",
+              "l": "das Amt",
+              "g": "agencies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Strommarkt",
+              "l": "der Strommarkt",
+              "g": "electricity market"
+            },
+            " ",
+            {
+              "w": "vorgelegt",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundeskartellamt",
+              "l": "das Bundeskartellamt",
+              "g": "Federal Cartel Office"
+            },
+            "."
+          ],
+          "en": "On 25 November two agencies presented a report on the electricity market. They are the Federal Network Agency and the Federal Cartel Office."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Haushalte",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "(im Durchschnitt = on average)"
+            },
+            " ",
+            {
+              "w": "37,96",
+              "l": "37,96",
+              "g": "37,96"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "On 1 April 2026 electricity for households cost 37.96 cents per kilowatt hour on average. That was about 5 percent less than a year before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preis",
+              "l": "der Preis",
+              "g": "price"
+            },
+            " ",
+            {
+              "w": "fällt",
+              "l": "fallen",
+              "g": "is falling"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "further"
+            },
+            ". ",
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            ": ",
+            {
+              "w": "An",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Strombörse",
+              "l": "die Strombörse",
+              "g": "power exchange"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            " ",
+            {
+              "w": "geworden",
+              "l": "werden",
+              "g": "become"
+            },
+            ". ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Gas",
+              "l": "das Gas",
+              "g": "gas"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ", ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Iran-Konflikt",
+              "l": "der Iran-Konflikt",
+              "g": "Iran conflict"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "begann",
+              "l": "beginnen",
+              "g": "began"
+            },
+            "."
+          ],
+          "en": "But the price is not falling further. Since April prices for new customers have been rising again. The reason: electricity has become more expensive on the power exchange. Gas is also more expensive since the Iran conflict began in early 2026."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vergleichsseite",
+              "l": "die Vergleichsseite",
+              "g": "comparison website"
+            },
+            " ",
+            {
+              "w": "meldet",
+              "l": "melden",
+              "g": "reports"
+            },
+            ": ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "billigste",
+              "l": "billig",
+              "g": "cheapest"
+            },
+            " ",
+            {
+              "w": "Tarif",
+              "l": "der Tarif",
+              "g": "tariff"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "33,39",
+              "l": "33,39",
+              "g": "33,39"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "23,76",
+              "l": "23,76",
+              "g": "23,76"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            "."
+          ],
+          "en": "A comparison website reports: the cheapest tariff for new customers cost 33.39 cents on 1 December. A year before it was 23.76 cents."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat den Bericht vorgelegt?",
+          "q_en": "Who presented the report?",
+          "options": [
+            "Die Bundesnetzagentur und das Bundeskartellamt",
+            "Das Statistische Bundesamt",
+            "Die EU-Kommission"
+          ],
+          "options_en": [
+            "The Federal Network Agency and the Federal Cartel Office",
+            "The Federal Statistical Office",
+            "The EU Commission"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel kostete Haushaltsstrom am 1. April 2026 im Durchschnitt?",
+          "q_en": "How much did household electricity cost on average on 1 April 2026?",
+          "options": [
+            "23,76 Cent",
+            "33,39 Cent",
+            "37,96 Cent"
+          ],
+          "options_en": [
+            "23.76 cents",
+            "33.39 cents",
+            "37.96 cents"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was passiert seit April mit den Preisen für neue Kunden?",
+          "q_en": "What has been happening to prices for new customers since April?",
+          "options": [
+            "Sie fallen weiter.",
+            "Sie steigen wieder.",
+            "Sie bleiben gleich."
+          ],
+          "options_en": [
+            "They keep falling.",
+            "They are rising again.",
+            "They stay the same."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Strompreise",
+            "l": "der Strompreis",
+            "g": "electricity prices",
+            "n": "plural"
+          },
+          ": ",
+          {
+            "w": "Haushalte",
+            "l": "der Haushalt",
+            "g": "households",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "zahlten",
+            "l": "zahlen",
+            "g": "paid"
+          },
+          " ",
+          {
+            "w": "weniger",
+            "l": "wenig",
+            "g": "less"
+          },
+          ", ",
+          {
+            "w": "doch",
+            "l": "doch",
+            "g": "yet"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Trend",
+            "l": "der Trend",
+            "g": "trend"
+          },
+          " ",
+          {
+            "w": "dreht",
+            "l": "drehen",
+            "g": "turns"
+          }
+        ],
+        "en": "Electricity prices: households paid less, but the trend is turning"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundeskartellamt",
+              "l": "das Bundeskartellamt",
+              "g": "Federal Cartel Office"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "ihren",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Monitoringbericht",
+              "l": "der Monitoringbericht",
+              "g": "monitoring report"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "according to it"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Haushalte",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "(im Durchschnitt = on average)"
+            },
+            " ",
+            {
+              "w": "37,96",
+              "l": "37,96",
+              "g": "37,96"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "The Federal Network Agency and the Federal Cartel Office presented their 2026 monitoring report on 25 November. According to it, electricity for households cost 37.96 cents per kilowatt hour on average on 1 April. That was around 5 percent less than a year earlier."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "fall"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "fortgesetzt",
+              "l": "fortsetzen",
+              "g": "continued"
+            },
+            ". ",
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Neukunden",
+              "l": "der Neukunde",
+              "g": "new customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "dieser",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Anstieg",
+              "l": "der Anstieg",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "more strongly"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "höhere",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "Großhandelspreise",
+              "l": "der Großhandelspreis",
+              "g": "wholesale prices",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kurzfristige",
+              "l": "kurzfristig",
+              "g": "short-term"
+            },
+            " ",
+            {
+              "w": "Strompreis",
+              "l": "der Strompreis",
+              "g": "electricity price"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartalen",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gas",
+              "l": "das Gas",
+              "g": "gas"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "teurer",
+              "l": "teuer",
+              "g": "more expensive"
+            },
+            ", ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Iran-Konflikt",
+              "l": "der Iran-Konflikt",
+              "g": "Iran conflict"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "begann",
+              "l": "beginnen",
+              "g": "began"
+            },
+            "."
+          ],
+          "en": "But the decline has not continued. Since April prices for new customers have been rising again, and the report expects this rise to become stronger. The reason is higher wholesale prices: the short-term electricity price was above the previous year in the first three quarters of 2026, and gas became more expensive when the Iran conflict began in early 2026."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "schaut",
+              "l": "schauen",
+              "g": "looks"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "all",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ". ",
+            {
+              "w": "Damals",
+              "l": "damals",
+              "g": "back then"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stromerzeugung",
+              "l": "die Stromerzeugung",
+              "g": "electricity generation"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "489,4",
+              "l": "489,4",
+              "g": "489,4"
+            },
+            " ",
+            {
+              "w": "Terawattstunden",
+              "l": "die Terawattstunde",
+              "g": "terawatt hours",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Solarenergie",
+              "l": "die Solarenergie",
+              "g": "solar energy"
+            },
+            " ",
+            {
+              "w": "legte",
+              "l": "zulegen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "22",
+              "l": "22",
+              "g": "22"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zulegen",
+              "g": "(part of zulegen)"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erneuerbare",
+              "l": "erneuerbar",
+              "g": "renewable"
+            },
+            " ",
+            {
+              "w": "Energien",
+              "l": "die Energie",
+              "g": "energies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erreichten",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bruttostromverbrauchs",
+              "l": "der Bruttostromverbrauch",
+              "g": "gross electricity consumption"
+            },
+            "."
+          ],
+          "en": "The report looks mainly at 2025. Back then electricity generation rose by 2.1 percent to 489.4 terawatt hours. Solar energy grew by about 22 percent, and renewable energies reached 55 percent of gross electricity consumption."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vergleichsportal",
+              "l": "das Vergleichsportal",
+              "g": "comparison portal"
+            },
+            " ",
+            {
+              "w": "StromAuskunft",
+              "l": "StromAuskunft",
+              "g": "StromAuskunft"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "eigene",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "billigste",
+              "l": "billig",
+              "g": "cheapest"
+            },
+            " ",
+            {
+              "w": "Neukundentarif",
+              "l": "der Neukundentarif",
+              "g": "new-customer tariff"
+            },
+            " ",
+            {
+              "w": "kostete",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "33,39",
+              "l": "33,39",
+              "g": "33,39"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ", ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "23,76",
+              "l": "23,76",
+              "g": "23,76"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ". ",
+            {
+              "w": "Bundesnetzagentur-Chef",
+              "l": "der Bundesnetzagentur-Chef",
+              "g": "head of the Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "Klaus",
+              "l": "Klaus",
+              "g": "Klaus"
+            },
+            " ",
+            {
+              "w": "Müller",
+              "l": "Müller",
+              "g": "Müller"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ", ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reagierten",
+              "l": "reagieren",
+              "g": "reacted"
+            },
+            " ",
+            {
+              "w": "heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "sensibler",
+              "l": "sensibel",
+              "g": "more sensitively"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Preisänderungen",
+              "l": "die Preisänderung",
+              "g": "price changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wechsel",
+              "l": "der Wechsel",
+              "g": "switch"
+            },
+            " ",
+            {
+              "w": "sparen",
+              "l": "sparen",
+              "g": "save"
+            },
+            "."
+          ],
+          "en": "The comparison portal StromAuskunft gives its own figures: the cheapest new-customer tariff cost 33.39 cents on 1 December, a year ago it was 23.76 cents. Network Agency head Klaus Müller said customers now react more sensitively to price changes and can often save by switching."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel kostete Haushaltsstrom am 1. April 2026 im Durchschnitt?",
+          "q_en": "How much did household electricity cost on average on 1 April 2026?",
+          "options": [
+            "37,96 Cent pro Kilowattstunde",
+            "33,39 Cent pro Kilowattstunde",
+            "23,76 Cent pro Kilowattstunde"
+          ],
+          "options_en": [
+            "37.96 cents per kilowatt hour",
+            "33.39 cents per kilowatt hour",
+            "23.76 cents per kilowatt hour"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum steigen die Preise für Neukunden wieder?",
+          "q_en": "Why are prices for new customers rising again?",
+          "options": [
+            "Wegen höherer Großhandelspreise",
+            "Wegen weniger Solarstrom",
+            "Wegen niedrigerer Steuern"
+          ],
+          "options_en": [
+            "Because of higher wholesale prices",
+            "Because of less solar power",
+            "Because of lower taxes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hoch war der Anteil erneuerbarer Energien am Bruttostromverbrauch?",
+          "q_en": "How high was the share of renewables in gross electricity consumption?",
+          "options": [
+            "22 Prozent",
+            "55 Prozent",
+            "2,1 Prozent"
+          ],
+          "options_en": [
+            "22 percent",
+            "55 percent",
+            "2.1 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagte Klaus Müller über die Kunden?",
+          "q_en": "What did Klaus Müller say about customers?",
+          "options": [
+            "Sie wechseln zu selten.",
+            "Sie zahlen zu wenig.",
+            "Sie reagieren sensibler auf Preise."
+          ],
+          "options_en": [
+            "They switch too rarely.",
+            "They pay too little.",
+            "They react more sensitively to prices."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Monitoringbericht",
+            "l": "der Monitoringbericht",
+            "g": "monitoring report"
+          },
+          ": ",
+          {
+            "w": "Haushaltsstrom",
+            "l": "der Haushaltsstrom",
+            "g": "household electricity"
+          },
+          " ",
+          {
+            "w": "war",
+            "l": "sein",
+            "g": "was"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "April",
+            "l": "der April",
+            "g": "April"
+          },
+          " ",
+          {
+            "w": "billiger",
+            "l": "billig",
+            "g": "cheaper"
+          },
+          ", ",
+          {
+            "w": "doch",
+            "l": "doch",
+            "g": "yet"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Preisdruck",
+            "l": "der Preisdruck",
+            "g": "price pressure"
+          },
+          " ",
+          {
+            "w": "kehrt",
+            "l": "zurückkehren",
+            "g": "returns"
+          },
+          " ",
+          {
+            "w": "zurück",
+            "l": "zurückkehren",
+            "g": "(part of zurückkehren)"
+          }
+        ],
+        "en": "Monitoring report: household electricity was cheaper in April, but price pressure returns"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Bundeskartellamt",
+              "l": "das Bundeskartellamt",
+              "g": "Federal Cartel Office"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "25",
+              "l": "25",
+              "g": "25"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gemeinsamen",
+              "l": "gemeinsam",
+              "g": "joint"
+            },
+            " ",
+            {
+              "w": "Monitoringbericht",
+              "l": "der Monitoringbericht",
+              "g": "monitoring report"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energiemärkten",
+              "l": "der Energiemarkt",
+              "g": "energy markets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorgelegt",
+              "l": "vorlegen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "As of the"
+            },
+            " ",
+            {
+              "w": "Stichtag",
+              "l": "der Stichtag",
+              "g": "reference date"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "zahlten",
+              "l": "zahlen",
+              "g": "paid"
+            },
+            " ",
+            {
+              "w": "Haushalte",
+              "l": "der Haushalt",
+              "g": "households",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Schnitt",
+              "l": "der Schnitt",
+              "g": "(im Schnitt = on average)"
+            },
+            " ",
+            {
+              "w": "37,96",
+              "l": "37,96",
+              "g": "37,96"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ", ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            ". ",
+            {
+              "w": "Gewerbekunden",
+              "l": "der Gewerbekunde",
+              "g": "commercial customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(kommen auf = come to)"
+            },
+            " ",
+            {
+              "w": "26,99",
+              "l": "26,99",
+              "g": "26,99"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ", ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "6",
+              "l": "6",
+              "g": "6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            "."
+          ],
+          "en": "On 25 November the Federal Network Agency and the Federal Cartel Office presented the joint 2026 monitoring report on the energy markets. As of the reference date of 1 April, households paid 37.96 cents per kilowatt hour of electricity on average, around 5 percent less than a year earlier. Commercial customers came to 26.99 cents, about 6 percent less."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entlastung",
+              "l": "die Entlastung",
+              "g": "relief"
+            },
+            " ",
+            {
+              "w": "hielt",
+              "l": "anhalten",
+              "g": "lasted"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anhalten",
+              "g": "(part of anhalten)"
+            },
+            ". ",
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "steigen",
+              "l": "steigen",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Neukunden",
+              "l": "der Neukunde",
+              "g": "new customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            "; ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erwarten",
+              "l": "erwarten",
+              "g": "expect"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "höherer",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "Großhandelspreise",
+              "l": "der Großhandelspreis",
+              "g": "wholesale prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verstärkt",
+              "l": "verstärken",
+              "g": "intensifies"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kurzfristigen",
+              "l": "kurzfristig",
+              "g": "short-term"
+            },
+            " ",
+            {
+              "w": "Strompreise",
+              "l": "der Strompreis",
+              "g": "electricity prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Quartalen",
+              "l": "das Quartal",
+              "g": "quarters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "2021",
+              "l": "2021",
+              "g": "2021"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gasgroßhandelspreise",
+              "l": "der Gasgroßhandelspreis",
+              "g": "wholesale gas prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schossen",
+              "l": "hochschießen",
+              "g": "shot (up)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Beginn",
+              "l": "der Beginn",
+              "g": "start"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Iran-Konflikts",
+              "l": "der Iran-Konflikt",
+              "g": "Iran conflict"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach oben = upwards)"
+            },
+            " ",
+            {
+              "w": "oben",
+              "l": "oben",
+              "g": "(nach oben = upwards)"
+            },
+            "."
+          ],
+          "en": "The relief did not last, however. Since April prices for new customers have been rising again; the authorities expect this to intensify because of higher wholesale prices. Short-term electricity prices were also above the previous year in the first three quarters of 2026 and are still much higher than before 2021. Wholesale gas prices shot up at the start of the Iran conflict in early 2026."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "zeichnet",
+              "l": "zeichnen",
+              "g": "paints"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "picture"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Umbaus",
+              "l": "der Umbau",
+              "g": "transformation"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stromerzeugung",
+              "l": "die Stromerzeugung",
+              "g": "electricity generation"
+            },
+            " ",
+            {
+              "w": "wuchs",
+              "l": "wachsen",
+              "g": "grew"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "489,4",
+              "l": "489,4",
+              "g": "489,4"
+            },
+            " ",
+            {
+              "w": "Terawattstunden",
+              "l": "die Terawattstunde",
+              "g": "terawatt hours",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Solarerzeugung",
+              "l": "die Solarerzeugung",
+              "g": "solar generation"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "22",
+              "l": "22",
+              "g": "22"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erneuerbare",
+              "l": "erneuerbar",
+              "g": "renewable"
+            },
+            " ",
+            {
+              "w": "Energien",
+              "l": "die Energie",
+              "g": "energies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "deckten",
+              "l": "decken",
+              "g": "covered"
+            },
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bruttostromverbrauchs",
+              "l": "der Bruttostromverbrauch",
+              "g": "gross electricity consumption"
+            },
+            ". ",
+            {
+              "w": "Große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Batteriespeicher",
+              "l": "der Batteriespeicher",
+              "g": "battery storage systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gewinnen",
+              "l": "gewinnen",
+              "g": "win"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "steuerbaren",
+              "l": "steuerbar",
+              "g": "controllable"
+            },
+            " ",
+            {
+              "w": "Kapazitäten",
+              "l": "die Kapazität",
+              "g": "capacities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bedeutung",
+              "l": "die Bedeutung",
+              "g": "importance"
+            },
+            ". ",
+            {
+              "w": "Etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "6,7",
+              "l": "6,7",
+              "g": "6,7"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Stromkunden",
+              "l": "der Stromkunde",
+              "g": "electricity customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wechselten",
+              "l": "wechseln",
+              "g": "changed"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "supplier"
+            },
+            "."
+          ],
+          "en": "For 2025 the report paints a picture of the transformation: electricity generation grew by 2.1 percent to 489.4 terawatt hours, solar generation by around 22 percent, and renewable energies covered 55 percent of gross electricity consumption. Large battery storage systems are gaining importance in new controllable capacity. About 6.7 million electricity customers changed provider."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kartellamtspräsident",
+              "l": "der Kartellamtspräsident",
+              "g": "Cartel Office president"
+            },
+            " ",
+            {
+              "w": "Andreas",
+              "l": "Andreas",
+              "g": "Andreas"
+            },
+            " ",
+            {
+              "w": "Mundt",
+              "l": "Mundt",
+              "g": "Mundt"
+            },
+            " ",
+            {
+              "w": "mahnte",
+              "l": "mahnen",
+              "g": "warned"
+            },
+            ", ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "höhere",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "schwankendere",
+              "l": "schwankend",
+              "g": "more volatile"
+            },
+            " ",
+            {
+              "w": "Gaspreise",
+              "l": "der Gaspreis",
+              "g": "gas prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einstellen",
+              "l": "einstellen",
+              "g": "prepare"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vergleichsportal",
+              "l": "das Vergleichsportal",
+              "g": "comparison portal"
+            },
+            " ",
+            {
+              "w": "StromAuskunft",
+              "l": "StromAuskunft",
+              "g": "StromAuskunft"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "arbeitet",
+              "l": "arbeiten",
+              "g": "works"
+            },
+            ", ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "günstigsten",
+              "l": "günstig",
+              "g": "cheapest"
+            },
+            " ",
+            {
+              "w": "Neukundentarif",
+              "l": "der Neukundentarif",
+              "g": "new-customer tariff"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "33,39",
+              "l": "33,39",
+              "g": "33,39"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "23,76",
+              "l": "23,76",
+              "g": "23,76"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ". ",
+            {
+              "w": "Beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Zahlenreihen",
+              "l": "die Zahlenreihe",
+              "g": "data series",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beruhen",
+              "l": "beruhen",
+              "g": "are based"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "unterschiedlichen",
+              "l": "unterschiedlich",
+              "g": "different"
+            },
+            " ",
+            {
+              "w": "Methoden",
+              "l": "die Methode",
+              "g": "methods",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "vergleichbar",
+              "l": "vergleichbar",
+              "g": "comparable"
+            },
+            "."
+          ],
+          "en": "Cartel Office president Andreas Mundt warned that Germany must prepare for higher and more volatile gas prices. The comparison portal StromAuskunft, which works with its own data, gives a cheapest new-customer tariff of 33.39 cents for 1 December, after 23.76 cents the year before. The two data series are based on different methods and are not directly comparable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel zahlten Gewerbekunden zum Stichtag 1. April im Schnitt?",
+          "q_en": "How much did commercial customers pay on average as of 1 April?",
+          "options": [
+            "26,99 Cent",
+            "37,96 Cent",
+            "33,39 Cent"
+          ],
+          "options_en": [
+            "26.99 cents",
+            "37.96 cents",
+            "33.39 cents"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was erwarten die Behörden für die Preise von Neukunden?",
+          "q_en": "What do the authorities expect for new-customer prices?",
+          "options": [
+            "Sinkende Preise",
+            "Stärker steigende Preise",
+            "Unveränderte Preise"
+          ],
+          "options_en": [
+            "Falling prices",
+            "Prices rising more strongly",
+            "Unchanged prices"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wovor warnte Andreas Mundt?",
+          "q_en": "What did Andreas Mundt warn about?",
+          "options": [
+            "Vor weniger Solarstrom",
+            "Vor zu vielen Anbieterwechseln",
+            "Vor höheren und schwankenderen Gaspreisen"
+          ],
+          "options_en": [
+            "Less solar power",
+            "Too many supplier switches",
+            "Higher and more volatile gas prices"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum sind die Zahlen der Behörden und von StromAuskunft nicht direkt vergleichbar?",
+          "q_en": "Why are the authorities’ figures and StromAuskunft’s not directly comparable?",
+          "options": [
+            "Sie nutzen unterschiedliche Methoden.",
+            "Sie stammen aus verschiedenen Jahrzehnten.",
+            "Sie gelten nur für Gas."
+          ],
+          "options_en": [
+            "They use different methods.",
+            "They come from different decades.",
+            "They apply only to gas."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

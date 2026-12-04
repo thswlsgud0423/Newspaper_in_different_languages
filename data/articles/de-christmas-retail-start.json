@@ -1,0 +1,3416 @@
+{
+  "id": "de-christmas-retail-start",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "economy",
+  "title_en": "Retailers report a weak start to the Christmas season",
+  "sources": [
+    {
+      "name": "Lebensmittel Praxis (dpa)",
+      "url": "https://lebensmittelpraxis.de/handel-aktuell/zentrale-management/50579-deutscher-einzelhandel-weihnachtsgeschaeft-2026-startet-schwach.html"
+    },
+    {
+      "name": "NIM / NielsenIQ (Konsumklima)",
+      "url": "https://nielseniq.com/global/de/news-center/2026/konsumklima-konsumklima-kaum-aufhellung-vor-weihnachten/"
+    },
+    {
+      "name": "Händlerbund",
+      "url": "https://ohn.haendlerbund.de/themen/unternehmen-maerkte/stabile-geschenkbudgets-skeptische-haendler-branche"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Schwacher",
+            "l": "schwach",
+            "g": "weak"
+          },
+          " ",
+          {
+            "w": "Start",
+            "l": "der Start",
+            "g": "start"
+          },
+          " ",
+          {
+            "w": "ins",
+            "l": "in",
+            "g": "into the"
+          },
+          " ",
+          {
+            "w": "Weihnachtsgeschäft",
+            "l": "das Weihnachtsgeschäft",
+            "g": "Christmas business"
+          }
+        ],
+        "en": "Weak start to the Christmas business"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Handel",
+              "l": "der Handel",
+              "g": "retail trade"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimmung",
+              "l": "die Stimmung",
+              "g": "mood"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Weihnachten",
+              "l": "das Weihnachten",
+              "g": "Christmas"
+            },
+            " ",
+            {
+              "w": "schlecht",
+              "l": "schlecht",
+              "g": "bad"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Handelsverband",
+              "l": "der Handelsverband",
+              "g": "retail association"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Händler",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefragt",
+              "l": "fragen",
+              "g": "asked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just under"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "vierte",
+              "l": "vierte",
+              "g": "fourth"
+            },
+            " ",
+            {
+              "w": "Händler",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umsatz",
+              "l": "der Umsatz",
+              "g": "sales"
+            },
+            " ",
+            {
+              "w": "zufrieden",
+              "l": "zufrieden",
+              "g": "satisfied"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Black",
+              "l": "Black",
+              "g": "Black"
+            },
+            " ",
+            {
+              "w": "Friday",
+              "l": "Friday",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "wenige",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gebracht",
+              "l": "bringen",
+              "g": "brought"
+            },
+            "."
+          ],
+          "en": "The mood in retail before Christmas is bad. The retail association asked about 250 retailers. Only just under one in four retailers was satisfied with sales. Black Friday brought only a few new customers."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "out of"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Händlern",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "Besucher",
+              "l": "der Besucher",
+              "g": "visitors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Samstag",
+              "l": "der Samstag",
+              "g": "Saturday"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beste",
+              "l": "beste",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gut",
+              "l": "gut",
+              "g": "well"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sold"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "Spielzeug",
+              "l": "das Spielzeug",
+              "g": "toys"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bücher",
+              "l": "das Buch",
+              "g": "books",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Winterkleidung",
+              "l": "die Winterkleidung",
+              "g": "winter clothes"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gutscheine",
+              "l": "der Gutschein",
+              "g": "vouchers",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Two out of three retailers had fewer visitors than last year. Saturday was often the best day. Toys, books, winter clothes and vouchers sold well."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "vorsichtig",
+              "l": "vorsichtig",
+              "g": "cautious"
+            },
+            ".",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "unsicher",
+              "l": "unsicher",
+              "g": "unsure"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sparen",
+              "l": "sparen",
+              "g": "save"
+            },
+            " ",
+            {
+              "w": "lieber",
+              "l": "gern",
+              "g": "rather"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verband",
+              "l": "der Verband",
+              "g": "association"
+            },
+            " ",
+            {
+              "w": "glaubt",
+              "l": "glauben",
+              "g": "believes"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Umsatz",
+              "l": "der Umsatz",
+              "g": "sales"
+            },
+            ":",
+            " ",
+            {
+              "w": "129,2",
+              "l": "129,2",
+              "g": "129,2"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            "."
+          ],
+          "en": "Customers are cautious too. Many people feel unsure and prefer to save. The association still believes in more sales: 129.2 billion euros in November and December. That is two percent more than last year."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Händler hat der Handelsverband gefragt?",
+          "q_en": "How many retailers did the retail association ask?",
+          "options": [
+            "Etwa 25",
+            "Etwa 250",
+            "Etwa 2.500"
+          ],
+          "options_en": [
+            "About 25",
+            "About 250",
+            "About 2,500"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was hat der Black Friday gebracht?",
+          "q_en": "What did Black Friday bring?",
+          "options": [
+            "Nur wenige neue Kunden",
+            "Sehr viele neue Kunden",
+            "Niedrigere Preise"
+          ],
+          "options_en": [
+            "Only a few new customers",
+            "Very many new customers",
+            "Lower prices"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was wurde gut verkauft?",
+          "q_en": "What sold well?",
+          "options": [
+            "Autos",
+            "Möbel",
+            "Bücher und Gutscheine"
+          ],
+          "options_en": [
+            "Cars",
+            "Furniture",
+            "Books and vouchers"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viel Umsatz erwartet der Verband für November und Dezember?",
+          "q_en": "How much in sales does the association expect for November and December?",
+          "options": [
+            "12,9 Milliarden Euro",
+            "129,2 Milliarden Euro",
+            "292 Milliarden Euro"
+          ],
+          "options_en": [
+            "12.9 billion euros",
+            "129.2 billion euros",
+            "292 billion euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Händler",
+            "l": "der Händler",
+            "g": "retailers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "klagen",
+            "l": "klagen",
+            "g": "complain"
+          },
+          " ",
+          {
+            "w": "über",
+            "l": "über",
+            "g": "about"
+          },
+          " ",
+          {
+            "w": "schwachen",
+            "l": "schwach",
+            "g": "weak"
+          },
+          " ",
+          {
+            "w": "Start",
+            "l": "der Start",
+            "g": "start"
+          },
+          " ",
+          {
+            "w": "ins",
+            "l": "in",
+            "g": "into the"
+          },
+          " ",
+          {
+            "w": "Weihnachtsgeschäft",
+            "l": "das Weihnachtsgeschäft",
+            "g": "Christmas business"
+          }
+        ],
+        "en": "Retailers complain about a weak start to the Christmas business"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weihnachtsgeschäft",
+              "l": "das Weihnachtsgeschäft",
+              "g": "Christmas business"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Einzelhandel",
+              "l": "der Einzelhandel",
+              "g": "retail"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "schwach",
+              "l": "schwach",
+              "g": "weak"
+            },
+            " ",
+            {
+              "w": "gestartet",
+              "l": "starten",
+              "g": "started"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Umfrage",
+              "l": "die Umfrage",
+              "g": "survey"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Handelsverbands",
+              "l": "der Handelsverband",
+              "g": "retail association"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            "(",
+            {
+              "w": "HDE",
+              "l": "HDE",
+              "g": "HDE (German Retail Association)"
+            },
+            ")",
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Händlern",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "dative plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Advent",
+              "l": "der Advent",
+              "g": "Advent"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just under"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "vierte",
+              "l": "vierte",
+              "g": "fourth"
+            },
+            " ",
+            {
+              "w": "Händler",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "his/her own"
+            },
+            " ",
+            {
+              "w": "Umsätzen",
+              "l": "der Umsatz",
+              "g": "sales",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zufrieden",
+              "l": "zufrieden",
+              "g": "satisfied"
+            },
+            ",",
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "unzufrieden",
+              "l": "unzufrieden",
+              "g": "dissatisfied"
+            },
+            "."
+          ],
+          "en": "The Christmas business in German retail has got off to a weak start. This is shown by a survey of the German Retail Association (HDE) among around 250 retailers. In the week before the first Advent only just under one in four retailers was satisfied with sales, and 55 percent were dissatisfied."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Black",
+              "l": "Black",
+              "g": "Black"
+            },
+            " ",
+            {
+              "w": "Friday",
+              "l": "Friday",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Black",
+              "l": "Black",
+              "g": "Black"
+            },
+            " ",
+            {
+              "w": "Week",
+              "l": "Week",
+              "g": "Week"
+            },
+            " ",
+            {
+              "w": "brachten",
+              "l": "bringen",
+              "g": "brought"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "wenige",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "zusätzliche",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umsätze",
+              "l": "der Umsatz",
+              "g": "sales",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "leicht",
+              "l": "leicht",
+              "g": "slightly"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "schwach",
+              "l": "schwach",
+              "g": "weak"
+            },
+            " ",
+            {
+              "w": "gewesen",
+              "l": "sein",
+              "g": "been"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "thirds"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Händler",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "meldeten",
+              "l": "melden",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "Besucher",
+              "l": "der Besucher",
+              "g": "visitors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gut",
+              "l": "gut",
+              "g": "well"
+            },
+            " ",
+            {
+              "w": "liefen",
+              "l": "laufen",
+              "g": "did well"
+            },
+            " ",
+            {
+              "w": "Haushaltswaren",
+              "l": "die Haushaltswaren",
+              "g": "household goods",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Winterkleidung",
+              "l": "die Winterkleidung",
+              "g": "winter clothes"
+            },
+            ",",
+            " ",
+            {
+              "w": "Spielzeug",
+              "l": "das Spielzeug",
+              "g": "toys"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bücher",
+              "l": "das Buch",
+              "g": "books",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gutscheine",
+              "l": "der Gutschein",
+              "g": "vouchers",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Black Friday and Black Week brought only a few additional customers. Sales were only slightly above the previous year, which had already been weak. Two thirds of retailers reported fewer visitors than the year before. Household goods, winter clothing, toys, books and vouchers sold well."
+        },
+        {
+          "tokens": [
+            {
+              "w": "HDE-Chef",
+              "l": "der Chef",
+              "g": "HDE chief"
+            },
+            " ",
+            {
+              "w": "Stefan",
+              "l": "Stefan",
+              "g": "Stefan"
+            },
+            " ",
+            {
+              "w": "Genth",
+              "l": "Genth",
+              "g": "Genth"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            "„",
+            {
+              "w": "Licht",
+              "l": "das Licht",
+              "g": "light"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Schatten",
+              "l": "der Schatten",
+              "g": "shadow"
+            },
+            "“.",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "were (reported speech)"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "politischen",
+              "l": "politisch",
+              "g": "political"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "verunsichert",
+              "l": "verunsichern",
+              "g": "unsettled"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would"
+            },
+            " ",
+            {
+              "w": "lieber",
+              "l": "gern",
+              "g": "rather"
+            },
+            " ",
+            {
+              "w": "sparen",
+              "l": "sparen",
+              "g": "save"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dazu",
+              "l": "dazu",
+              "g": "with this"
+            },
+            " ",
+            {
+              "w": "passt",
+              "l": "passen",
+              "g": "fits"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konsumklima",
+              "l": "das Konsumklima",
+              "g": "consumer climate"
+            },
+            ":",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Nürnberger",
+              "l": "Nürnberger",
+              "g": "Nuremberg"
+            },
+            " ",
+            {
+              "w": "Institut",
+              "l": "das Institut",
+              "g": "institute"
+            },
+            " ",
+            {
+              "w": "NIM",
+              "l": "NIM",
+              "g": "NIM"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "minus",
+              "l": "minus",
+              "g": "minus"
+            },
+            " ",
+            {
+              "w": "30,2",
+              "l": "30,2",
+              "g": "30,2"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "dative plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "0,7",
+              "l": "0,7",
+              "g": "0,7"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "before"
+            },
+            "."
+          ],
+          "en": "HDE chief Stefan Genth spoke of “light and shadow”. Many people were unsettled by the political situation and would rather save, he said. This fits the consumer climate: the Nuremberg institute NIM expects a value of minus 30.2 points for December, only 0.7 points more than before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verband",
+              "l": "der Verband",
+              "g": "association"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "129,2",
+              "l": "129,2",
+              "g": "129,2"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "Umsatz",
+              "l": "der Umsatz",
+              "g": "sales"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ",",
+            " ",
+            {
+              "w": "nominal",
+              "l": "nominal",
+              "g": "nominal"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vorjahr",
+              "l": "das Vorjahr",
+              "g": "previous year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hoffnung",
+              "l": "die Hoffnung",
+              "g": "hope"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "give"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Weihnachten",
+              "l": "das Weihnachten",
+              "g": "Christmas"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nikolaustag",
+              "l": "der Nikolaustag",
+              "g": "St. Nicholas Day"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächsten",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            "."
+          ],
+          "en": "The association nevertheless expects 129.2 billion euros in sales in November and December, two percent more than the year before in nominal terms. The days before and after Christmas and St. Nicholas Day next week give hope."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Händler waren in der Woche vor dem ersten Advent unzufrieden?",
+          "q_en": "How many retailers were dissatisfied in the week before the first Advent?",
+          "options": [
+            "23 Prozent",
+            "55 Prozent",
+            "15 Prozent"
+          ],
+          "options_en": [
+            "23 percent",
+            "55 percent",
+            "15 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt Stefan Genth?",
+          "q_en": "What does Stefan Genth say?",
+          "options": [
+            "Das Geschäft läuft sehr gut.",
+            "Es gibt „Licht und Schatten“.",
+            "Die Händler sollen die Preise senken."
+          ],
+          "options_en": [
+            "Business is going very well.",
+            "There is “light and shadow”.",
+            "Retailers should cut prices."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum halten sich laut HDE viele Kunden zurück?",
+          "q_en": "According to the HDE, why are many customers holding back?",
+          "options": [
+            "Sie sind verunsichert und sparen lieber.",
+            "Sie kaufen nur noch online.",
+            "Die Läden öffnen zu spät."
+          ],
+          "options_en": [
+            "They are unsettled and prefer to save.",
+            "They only buy online now.",
+            "The shops open too late."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welchen Umsatz erwartet der HDE im November und Dezember?",
+          "q_en": "What sales does the HDE expect in November and December?",
+          "options": [
+            "12,9 Milliarden Euro",
+            "1.292 Milliarden Euro",
+            "129,2 Milliarden Euro"
+          ],
+          "options_en": [
+            "12.9 billion euros",
+            "1,292 billion euros",
+            "129.2 billion euros"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Weihnachtsgeschäft",
+            "l": "das Weihnachtsgeschäft",
+            "g": "Christmas business"
+          },
+          " ",
+          {
+            "w": "startet",
+            "l": "starten",
+            "g": "starts"
+          },
+          " ",
+          {
+            "w": "schwach",
+            "l": "schwach",
+            "g": "weak"
+          },
+          ":",
+          " ",
+          {
+            "w": "Händler",
+            "l": "der Händler",
+            "g": "retailers",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "unzufrieden",
+            "l": "unzufrieden",
+            "g": "dissatisfied"
+          },
+          ",",
+          " ",
+          {
+            "w": "Konsumklima",
+            "l": "das Konsumklima",
+            "g": "consumer climate"
+          },
+          " ",
+          {
+            "w": "bleibt",
+            "l": "bleiben",
+            "g": "stays"
+          },
+          " ",
+          {
+            "w": "tief",
+            "l": "tief",
+            "g": "low"
+          }
+        ],
+        "en": "Christmas business starts weakly: retailers dissatisfied, consumer climate stays low"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutsche",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Einzelhandel",
+              "l": "der Einzelhandel",
+              "g": "retail"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "gedämpften",
+              "l": "gedämpft",
+              "g": "subdued"
+            },
+            " ",
+            {
+              "w": "Erwartungen",
+              "l": "die Erwartung",
+              "g": "expectations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "entscheidende",
+              "l": "entscheidend",
+              "g": "decisive"
+            },
+            " ",
+            {
+              "w": "Phase",
+              "l": "die Phase",
+              "g": "phase"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Weihnachtsgeschäfts",
+              "l": "das Weihnachtsgeschäft",
+              "g": "Christmas business",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "gegangen",
+              "l": "gehen",
+              "g": "gone"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Umfrage",
+              "l": "die Umfrage",
+              "g": "survey"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Handelsverbands",
+              "l": "der Handelsverband",
+              "g": "retail association"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            "(",
+            {
+              "w": "HDE",
+              "l": "HDE",
+              "g": "HDE (German Retail Association)"
+            },
+            ")",
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Händlern",
+              "l": "der Händler",
+              "g": "retailers",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Advent",
+              "l": "der Advent",
+              "g": "Advent"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just under"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umsätzen",
+              "l": "der Umsatz",
+              "g": "sales",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zufrieden",
+              "l": "zufrieden",
+              "g": "satisfied"
+            },
+            ",",
+            " ",
+            {
+              "w": "55",
+              "l": "55",
+              "g": "55"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "äußerten",
+              "l": "äußern",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "unzufrieden",
+              "l": "unzufrieden",
+              "g": "dissatisfied"
+            },
+            "."
+          ],
+          "en": "German retail has entered the decisive phase of the Christmas business with subdued expectations. According to a survey by the German Retail Association (HDE) among around 250 retailers, only just under a quarter were satisfied with sales in the week before the first Advent, while 55 percent said they were dissatisfied."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Black",
+              "l": "Black",
+              "g": "Black"
+            },
+            " ",
+            {
+              "w": "Friday",
+              "l": "Friday",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Black",
+              "l": "Black",
+              "g": "Black"
+            },
+            " ",
+            {
+              "w": "Week",
+              "l": "Week",
+              "g": "Week"
+            },
+            " ",
+            {
+              "w": "hätten",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "kaum",
+              "l": "kaum",
+              "g": "hardly"
+            },
+            " ",
+            {
+              "w": "zusätzliche",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Kundschaft",
+              "l": "die Kundschaft",
+              "g": "customers"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Läden",
+              "l": "der Laden",
+              "g": "shops",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gebracht",
+              "l": "bringen",
+              "g": "brought"
+            },
+            ",",
+            " ",
+            {
+              "w": "hieß",
+              "l": "heißen",
+              "g": "(es hieß = it was said)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umsätze",
+              "l": "der Umsatz",
+              "g": "sales",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "geringfügig",
+              "l": "geringfügig",
+              "g": "marginally"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ohnehin",
+              "l": "ohnehin",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "schwachen",
+              "l": "schwach",
+              "g": "weak"
+            },
+            " ",
+            {
+              "w": "Vorjahresniveau",
+              "l": "das Vorjahresniveau",
+              "g": "previous year's level"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Drittel",
+              "l": "das Drittel",
+              "g": "thirds"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Befragten",
+              "l": "der Befragte",
+              "g": "respondents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "meldeten",
+              "l": "melden",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "sinkende",
+              "l": "sinkend",
+              "g": "falling"
+            },
+            " ",
+            {
+              "w": "Besucherzahlen",
+              "l": "die Besucherzahl",
+              "g": "visitor numbers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "zeigten",
+              "l": "zeigen",
+              "g": "proved to be"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weihnachtsgeschäft",
+              "l": "das Weihnachtsgeschäft",
+              "g": "Christmas business"
+            },
+            " ",
+            {
+              "w": "zufrieden",
+              "l": "zufrieden",
+              "g": "satisfied"
+            },
+            ",",
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "bewerteten",
+              "l": "bewerten",
+              "g": "rated"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "negativ",
+              "l": "negativ",
+              "g": "negatively"
+            },
+            "."
+          ],
+          "en": "Black Friday and Black Week had hardly brought any additional customers into the shops, it was said. Sales were only marginally above the already weak level of the previous year, and two thirds of respondents reported falling visitor numbers. Since the beginning of November only 15 percent have been satisfied with the Christmas business, while more than 60 percent rated it negatively."
+        },
+        {
+          "tokens": [
+            {
+              "w": "HDE-Hauptgeschäftsführer",
+              "l": "der Hauptgeschäftsführer",
+              "g": "HDE chief executive"
+            },
+            " ",
+            {
+              "w": "Stefan",
+              "l": "Stefan",
+              "g": "Stefan"
+            },
+            " ",
+            {
+              "w": "Genth",
+              "l": "Genth",
+              "g": "Genth"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            "„",
+            {
+              "w": "Licht",
+              "l": "das Licht",
+              "g": "light"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Schatten",
+              "l": "der Schatten",
+              "g": "shadow"
+            },
+            "“",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "not a"
+            },
+            " ",
+            {
+              "w": "gute",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "Vergleichsbasis",
+              "l": "die Vergleichsbasis",
+              "g": "basis for comparison"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kaufzurückhaltung",
+              "l": "die Kaufzurückhaltung",
+              "g": "reluctance to buy"
+            },
+            " ",
+            {
+              "w": "führte",
+              "l": "zurückführen",
+              "g": "attributed"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(zurückführen auf = attribute to)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "schlechte",
+              "l": "schlecht",
+              "g": "poor"
+            },
+            " ",
+            {
+              "w": "Verbraucherstimmung",
+              "l": "die Verbraucherstimmung",
+              "g": "consumer mood"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückführen",
+              "g": "(part of zurückführen)"
+            },
+            ":",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "were (reported speech)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "politischen",
+              "l": "politisch",
+              "g": "political"
+            },
+            " ",
+            {
+              "w": "Lage",
+              "l": "die Lage",
+              "g": "situation"
+            },
+            " ",
+            {
+              "w": "verunsichert",
+              "l": "verunsichern",
+              "g": "unsettled"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sparten",
+              "l": "sparen",
+              "g": "saved (reported speech)"
+            },
+            " ",
+            {
+              "w": "lieber",
+              "l": "gern",
+              "g": "rather"
+            },
+            "."
+          ],
+          "en": "HDE chief executive Stefan Genth spoke of “light and shadow” and said 2025 was not a good basis for comparison. He attributed the reluctance to buy to the poor consumer mood: many people were unsettled by the political situation and preferred to save."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dazu",
+              "l": "dazu",
+              "g": "with this"
+            },
+            " ",
+            {
+              "w": "passen",
+              "l": "passen",
+              "g": "fit"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Nürnberger",
+              "l": "Nürnberger",
+              "g": "Nuremberg"
+            },
+            " ",
+            {
+              "w": "Instituts",
+              "l": "das Institut",
+              "g": "institute",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Marktentscheidungen",
+              "l": "die Marktentscheidung",
+              "g": "market decisions",
+              "n": "plural"
+            },
+            " ",
+            "(",
+            {
+              "w": "NIM",
+              "l": "NIM",
+              "g": "NIM"
+            },
+            "):",
+            " ",
+            {
+              "w": "Sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Konsumklima",
+              "l": "das Konsumklima",
+              "g": "consumer climate"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "minus",
+              "l": "minus",
+              "g": "minus"
+            },
+            " ",
+            {
+              "w": "30,2",
+              "l": "30,2",
+              "g": "30,2"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "dative plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "rise"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "0,7",
+              "l": "0,7",
+              "g": "0,7"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "dative plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "niedrig",
+              "l": "niedrig",
+              "g": "low"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anschaffungsneigung",
+              "l": "die Anschaffungsneigung",
+              "g": "propensity to buy"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "minus",
+              "l": "minus",
+              "g": "minus"
+            },
+            " ",
+            {
+              "w": "11,5",
+              "l": "11,5",
+              "g": "11,5"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "5,5",
+              "l": "5,5",
+              "g": "5,5"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "niedriger",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor einem Jahr = a year ago)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            ",",
+            " ",
+            {
+              "w": "während",
+              "l": "während",
+              "g": "while"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sparneigung",
+              "l": "die Sparneigung",
+              "g": "propensity to save"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "15,6",
+              "l": "15,6",
+              "g": "15,6"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sank",
+              "l": "sinken",
+              "g": "fell"
+            },
+            ".",
+            " ",
+            {
+              "w": "NIM-Experte",
+              "l": "der Experte",
+              "g": "NIM expert"
+            },
+            " ",
+            {
+              "w": "Rolf",
+              "l": "Rolf",
+              "g": "Rolf"
+            },
+            " ",
+            {
+              "w": "Bürkl",
+              "l": "Bürkl",
+              "g": "Bürkl"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            "„",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "guten",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "Vorzeichen",
+              "l": "das Vorzeichen",
+              "g": "omen",
+              "n": "plural"
+            },
+            "“",
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weihnachtsgeschäft",
+              "l": "das Weihnachtsgeschäft",
+              "g": "Christmas business"
+            },
+            "."
+          ],
+          "en": "The figures from the Nuremberg Institute for Market Decisions (NIM) fit this: its consumer climate for December stands at minus 30.2 points, a rise of 0.7 points but still low. The propensity to buy, at minus 11.5 points, is 5.5 points lower than a year ago, while the propensity to save fell to 15.6 points. NIM expert Rolf Bürkl called this “not a good omen” for the Christmas business."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "HDE",
+              "l": "HDE",
+              "g": "HDE (German Retail Association)"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "dennoch",
+              "l": "dennoch",
+              "g": "nevertheless"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "129,2",
+              "l": "129,2",
+              "g": "129,2"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "Umsatz",
+              "l": "der Umsatz",
+              "g": "sales"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ",",
+            " ",
+            {
+              "w": "nominal",
+              "l": "nominal",
+              "g": "nominal"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "inklusive",
+              "l": "inklusive",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "Preissteigerungen",
+              "l": "die Preissteigerung",
+              "g": "price increases",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongest"
+            },
+            " ",
+            {
+              "w": "Umsätze",
+              "l": "der Umsatz",
+              "g": "sales",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erwartet",
+              "l": "erwarten",
+              "g": "expects"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verband",
+              "l": "der Verband",
+              "g": "association"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Weihnachten",
+              "l": "das Weihnachten",
+              "g": "Christmas"
+            },
+            "."
+          ],
+          "en": "The HDE nevertheless expects sales of 129.2 billion euros in November and December, two percent more than in 2025 in nominal terms and including price increases. The association expects the strongest sales in the days before and after Christmas."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Händler waren seit Anfang November mit dem Weihnachtsgeschäft zufrieden?",
+          "q_en": "How many retailers have been satisfied with the Christmas business since early November?",
+          "options": [
+            "15 Prozent",
+            "23 Prozent",
+            "55 Prozent"
+          ],
+          "options_en": [
+            "15 percent",
+            "23 percent",
+            "55 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie liegt die Anschaffungsneigung im Vergleich zum Vorjahr?",
+          "q_en": "How does the propensity to buy compare with the previous year?",
+          "options": [
+            "Unverändert",
+            "5,5 Punkte höher",
+            "5,5 Punkte niedriger"
+          ],
+          "options_en": [
+            "Unchanged",
+            "5.5 points higher",
+            "5.5 points lower"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wer nannte die Lage „keine guten Vorzeichen“ für Weihnachten?",
+          "q_en": "Who called the situation “not a good omen” for Christmas?",
+          "options": [
+            "Stefan Genth",
+            "Rolf Bürkl",
+            "Karin Prien"
+          ],
+          "options_en": [
+            "Stefan Genth",
+            "Rolf Bürkl",
+            "Karin Prien"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Womit rechnet der HDE für November und Dezember?",
+          "q_en": "What does the HDE expect for November and December?",
+          "options": [
+            "Mit zwei Prozent weniger Umsatz",
+            "Mit gleichem Umsatz wie 2025",
+            "Mit 129,2 Milliarden Euro, nominal zwei Prozent mehr"
+          ],
+          "options_en": [
+            "Two percent less in sales",
+            "The same sales as in 2025",
+            "129.2 billion euros, two percent more in nominal terms"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

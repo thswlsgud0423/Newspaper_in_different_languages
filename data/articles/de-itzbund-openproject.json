@@ -1,0 +1,2901 @@
+{
+  "id": "de-itzbund-openproject",
+  "lang": "de",
+  "date": "2026-11-25",
+  "topic": "science",
+  "title_en": "Federal IT centre replaces Jira with open-source OpenProject",
+  "sources": [
+    {
+      "name": "BornCity",
+      "url": "https://borncity.com/news/itzbund-vergibt-jira-alternative-openproject-erhaelt-auftrag-ueber-48-monate/"
+    },
+    {
+      "name": "Blogspan",
+      "url": "https://www.blogspan.net/?p=104367"
+    },
+    {
+      "name": "OpenProject (Pressemitteilung)",
+      "url": "https://www.openproject.org/de/presse/pressemitteilung-openproject-itzbund-jira/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Bund",
+            "l": "der Bund",
+            "g": "federal government"
+          },
+          " ",
+          {
+            "w": "ersetzt",
+            "l": "ersetzen",
+            "g": "replaces"
+          },
+          " ",
+          {
+            "w": "Jira",
+            "l": "Jira",
+            "g": "Jira"
+          },
+          " ",
+          {
+            "w": "durch",
+            "l": "durch",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "ein",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "Open-Source-Programm",
+            "l": "das Programm",
+            "g": "open-source program"
+          }
+        ],
+        "en": "The federal government replaces Jira with an open-source program"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IT-Zentrum",
+              "l": "das Zentrum",
+              "g": "IT centre"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bundes",
+              "l": "der Bund",
+              "g": "federal government",
+              "n": "genitive"
+            },
+            " ",
+            "(",
+            {
+              "w": "ITZBund",
+              "l": "das ITZBund",
+              "g": "ITZBund (federal IT centre)"
+            },
+            ")",
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            " ",
+            {
+              "w": "Computer-Dienste",
+              "l": "der Dienst",
+              "g": "computer services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Behörden",
+              "l": "die Behörde",
+              "g": "authorities",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "is looking for"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Projekte",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Aufgaben",
+              "l": "die Aufgabe",
+              "g": "tasks",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nutzt",
+              "l": "nutzen",
+              "g": "uses"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            ".",
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Atlassian",
+              "l": "Atlassian",
+              "g": "Atlassian"
+            },
+            "."
+          ],
+          "en": "The IT centre of the federal government (ITZBund) provides computer services for authorities. It is looking for a new program for projects and tasks. So far it uses Jira for this. Jira comes from the company Atlassian."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "bekommt",
+              "l": "bekommen",
+              "g": "gets"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berliner",
+              "l": "Berliner",
+              "g": "Berlin"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "OpenProject",
+              "l": "OpenProject",
+              "g": "OpenProject"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auftrag",
+              "l": "der Auftrag",
+              "g": "contract"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ihr",
+              "l": "ihr",
+              "g": "Its"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Open",
+              "l": "Open",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Source",
+              "l": "Source",
+              "g": "source"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "means"
+            },
+            ":",
+            " ",
+            {
+              "w": "Jeder",
+              "l": "jeder",
+              "g": "anyone"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programmcode",
+              "l": "der Programmcode",
+              "g": "program code"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "see"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vertrag",
+              "l": "der Vertrag",
+              "g": "contract"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is valid"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Now the Berlin company OpenProject gets the contract. Its program is open source. That means: anyone can see the program code. The contract is valid for four years."
+        },
+        {
+          "tokens": [
+            {
+              "w": "OpenProject",
+              "l": "OpenProject",
+              "g": "OpenProject"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "with the"
+            },
+            " ",
+            {
+              "w": "Umzug",
+              "l": "der Umzug",
+              "g": "move"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Schulungen",
+              "l": "die Schulung",
+              "g": "training",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abhängig",
+              "l": "abhängig",
+              "g": "dependent"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auftrag",
+              "l": "der Auftrag",
+              "g": "contract"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "bid"
+            },
+            "."
+          ],
+          "en": "OpenProject also helps with the move away from Jira and with training. The federal government wants to be less dependent on big companies. There was only one bid for the contract."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Firma bekommt den Auftrag?",
+          "q_en": "Which company gets the contract?",
+          "options": [
+            "Atlassian",
+            "OpenProject",
+            "SAP"
+          ],
+          "options_en": [
+            "Atlassian",
+            "OpenProject",
+            "SAP"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie lange gilt der Vertrag?",
+          "q_en": "How long is the contract valid?",
+          "options": [
+            "Vier Jahre",
+            "Ein Jahr",
+            "Zehn Jahre"
+          ],
+          "options_en": [
+            "Four years",
+            "One year",
+            "Ten years"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was heißt Open Source?",
+          "q_en": "What does open source mean?",
+          "options": [
+            "Man darf es nur in Berlin nutzen.",
+            "Das Programm ist sehr alt.",
+            "Jeder kann den Programmcode sehen."
+          ],
+          "options_en": [
+            "You may only use it in Berlin.",
+            "The program is very old.",
+            "Anyone can see the program code."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Bund",
+            "l": "der Bund",
+            "g": "federal government"
+          },
+          " ",
+          {
+            "w": "vergibt",
+            "l": "vergeben",
+            "g": "awards"
+          },
+          " ",
+          {
+            "w": "Jira-Ersatz",
+            "l": "der Ersatz",
+            "g": "Jira replacement"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "an",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "OpenProject",
+            "l": "OpenProject",
+            "g": "OpenProject"
+          }
+        ],
+        "en": "Federal government awards Jira replacement to OpenProject"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnikzentrum",
+              "l": "das Informationstechnikzentrum",
+              "g": "Information Technology Centre"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            "(",
+            {
+              "w": "ITZBund",
+              "l": "das ITZBund",
+              "g": "ITZBund (federal IT centre)"
+            },
+            ")",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auftrag",
+              "l": "der Auftrag",
+              "g": "contract"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Open-Source-Programm",
+              "l": "das Programm",
+              "g": "open-source program"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Aufgabenverwaltung",
+              "l": "die Aufgabenverwaltung",
+              "g": "task management"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berliner",
+              "l": "Berliner",
+              "g": "Berlin"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "OpenProject",
+              "l": "OpenProject",
+              "g": "OpenProject"
+            },
+            " ",
+            {
+              "w": "vergeben",
+              "l": "vergeben",
+              "g": "awarded"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "bisherige",
+              "l": "bisherig",
+              "g": "existing"
+            },
+            " ",
+            {
+              "w": "Jira-Umgebungen",
+              "l": "die Umgebung",
+              "g": "Jira environments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesverwaltung",
+              "l": "die Bundesverwaltung",
+              "g": "federal administration"
+            },
+            " ",
+            {
+              "w": "ersetzen",
+              "l": "ersetzen",
+              "g": "replace"
+            },
+            "."
+          ],
+          "en": "The Federal Information Technology Centre (ITZBund) has awarded the contract for an open-source task-management program to the Berlin company OpenProject. The software is to replace existing Jira environments in the federal administration."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rahmenvertrag",
+              "l": "der Rahmenvertrag",
+              "g": "framework contract"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "48",
+              "l": "48",
+              "g": "48"
+            },
+            " ",
+            {
+              "w": "Monate",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "umfasst",
+              "l": "umfassen",
+              "g": "includes"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bereitstellung",
+              "l": "die Bereitstellung",
+              "g": "provision"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Umzug",
+              "l": "der Umzug",
+              "g": "move"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            ",",
+            " ",
+            {
+              "w": "Schulungen",
+              "l": "die Schulung",
+              "g": "training",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Weiterentwicklung",
+              "l": "die Weiterentwicklung",
+              "g": "further development"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Obergrenze",
+              "l": "die Obergrenze",
+              "g": "upper limit"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "1.450",
+              "l": "1.450",
+              "g": "1.450"
+            },
+            " ",
+            {
+              "w": "Instanzen",
+              "l": "die Instanz",
+              "g": "instances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "150.776",
+              "l": "150.776",
+              "g": "150.776"
+            },
+            " ",
+            {
+              "w": "Personenstunden",
+              "l": "die Personenstunde",
+              "g": "person-hours",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Betrieben",
+              "l": "betreiben",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "grundsätzlich",
+              "l": "grundsätzlich",
+              "g": "in principle"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "ITZBund",
+              "l": "das ITZBund",
+              "g": "ITZBund (federal IT centre)"
+            },
+            "."
+          ],
+          "en": "The framework contract runs for 48 months. It includes providing the software, the move away from Jira, training, support and further development. The upper limit is 1,450 instances and 150,776 person-hours. The software is in principle to be run in the infrastructure of the ITZBund."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "diesen",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "tender"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "eingehen",
+              "g": "came in"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "bid"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "eingehen",
+              "g": "(part of eingehen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zwar",
+              "l": "zwar",
+              "g": "and indeed"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "OpenProject",
+              "l": "OpenProject",
+              "g": "OpenProject"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Teile",
+              "l": "der Teil",
+              "g": "parts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Dienstleistungen",
+              "l": "die Dienstleistung",
+              "g": "services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Cloudogu",
+              "l": "Cloudogu",
+              "g": "Cloudogu"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ISO",
+              "l": "ISO",
+              "g": "ISO"
+            },
+            " ",
+            {
+              "w": "Public",
+              "l": "Public",
+              "g": "Public"
+            },
+            " ",
+            {
+              "w": "Services",
+              "l": "Services",
+              "g": "Services"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wiki-Ersatz",
+              "l": "der Ersatz",
+              "g": "wiki replacement"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            "."
+          ],
+          "en": "Only one bid was received for this part of the tender, and it came from OpenProject. Two further parts for services went to Cloudogu and ISO Public Services. A part for a wiki replacement is still open."
+        },
+        {
+          "tokens": [
+            {
+              "w": "OpenProject-Mitgründer",
+              "l": "der Mitgründer",
+              "g": "OpenProject co-founder"
+            },
+            " ",
+            {
+              "w": "Niels",
+              "l": "Niels",
+              "g": "Niels"
+            },
+            " ",
+            {
+              "w": "Lindenthal",
+              "l": "Lindenthal",
+              "g": "Lindenthal"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            " ",
+            "„",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Meilenstein",
+              "l": "der Meilenstein",
+              "g": "milestone"
+            },
+            "“.",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "digital",
+              "l": "digital",
+              "g": "digitally"
+            },
+            " ",
+            {
+              "w": "souveräner",
+              "l": "souverän",
+              "g": "more sovereign"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einzelnen",
+              "l": "einzeln",
+              "g": "individual"
+            },
+            " ",
+            {
+              "w": "Herstellern",
+              "l": "der Hersteller",
+              "g": "vendors",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "abhängen",
+              "l": "abhängen",
+              "g": "depend"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "beendet",
+              "l": "beenden",
+              "g": "ends"
+            },
+            " ",
+            {
+              "w": "Atlassian",
+              "l": "Atlassian",
+              "g": "Atlassian"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            " ",
+            {
+              "w": "Data",
+              "l": "Data",
+              "g": "Data"
+            },
+            " ",
+            {
+              "w": "Center",
+              "l": "Center",
+              "g": "Center"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "März",
+              "l": "der März",
+              "g": "March"
+            },
+            " ",
+            {
+              "w": "2029",
+              "l": "2029",
+              "g": "2029"
+            },
+            "."
+          ],
+          "en": "OpenProject co-founder Niels Lindenthal calls the award “a major milestone”. The federal government wants to become more digitally sovereign and depend less on individual vendors. In addition, Atlassian will end support for Jira Data Center in March 2029."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie lange läuft der Rahmenvertrag?",
+          "q_en": "How long does the framework contract run?",
+          "options": [
+            "12 Monate",
+            "24 Monate",
+            "48 Monate"
+          ],
+          "options_en": [
+            "12 months",
+            "24 months",
+            "48 months"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Angebote gab es für diesen Teil der Ausschreibung?",
+          "q_en": "How many bids were there for this part of the tender?",
+          "options": [
+            "Nur eins",
+            "Zehn",
+            "Zwei"
+          ],
+          "options_en": [
+            "Only one",
+            "Ten",
+            "Two"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo soll die Software grundsätzlich betrieben werden?",
+          "q_en": "Where is the software in principle to be run?",
+          "options": [
+            "Bei OpenProject in Berlin",
+            "In der Infrastruktur des ITZBund",
+            "In der Cloud von Atlassian"
+          ],
+          "options_en": [
+            "At OpenProject in Berlin",
+            "In the ITZBund infrastructure",
+            "In Atlassian's cloud"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was tut Atlassian im März 2029?",
+          "q_en": "What does Atlassian do in March 2029?",
+          "options": [
+            "Es beendet den Support für Jira Data Center.",
+            "Es verschenkt Jira.",
+            "Es verkauft seine Firma."
+          ],
+          "options_en": [
+            "It ends support for Jira Data Center.",
+            "It gives Jira away.",
+            "It sells its company."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Digitale",
+            "l": "digital",
+            "g": "digital"
+          },
+          " ",
+          {
+            "w": "Souveränität",
+            "l": "die Souveränität",
+            "g": "sovereignty"
+          },
+          ":",
+          " ",
+          {
+            "w": "ITZBund",
+            "l": "das ITZBund",
+            "g": "ITZBund (federal IT centre)"
+          },
+          " ",
+          {
+            "w": "vergibt",
+            "l": "vergeben",
+            "g": "awards"
+          },
+          " ",
+          {
+            "w": "Jira-Ersatz",
+            "l": "der Ersatz",
+            "g": "Jira replacement"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "an",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Open-Source-Anbieter",
+            "l": "der Anbieter",
+            "g": "open-source provider"
+          },
+          " ",
+          {
+            "w": "OpenProject",
+            "l": "OpenProject",
+            "g": "OpenProject"
+          }
+        ],
+        "en": "Digital sovereignty: ITZBund awards Jira replacement to open-source provider OpenProject"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Informationstechnikzentrum",
+              "l": "das Informationstechnikzentrum",
+              "g": "Information Technology Centre"
+            },
+            " ",
+            {
+              "w": "Bund",
+              "l": "der Bund",
+              "g": "federal government"
+            },
+            " ",
+            "(",
+            {
+              "w": "ITZBund",
+              "l": "das ITZBund",
+              "g": "ITZBund (federal IT centre)"
+            },
+            ")",
+            " ",
+            {
+              "w": "setzt",
+              "l": "setzen",
+              "g": "relies"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltung",
+              "l": "die Verwaltung",
+              "g": "management"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Projekten",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Aufgaben",
+              "l": "die Aufgabe",
+              "g": "tasks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(setzen auf = rely on)"
+            },
+            " ",
+            {
+              "w": "Open",
+              "l": "Open",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Source",
+              "l": "Source",
+              "g": "source"
+            },
+            ".",
+            " ",
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "tender"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Open-Source-Ersatz",
+              "l": "der Ersatz",
+              "g": "open-source replacement"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Atlassians",
+              "l": "Atlassian",
+              "g": "Atlassian's",
+              "n": "genitive"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            " ",
+            {
+              "w": "vorsieht",
+              "l": "vorsehen",
+              "g": "provides"
+            },
+            ",",
+            " ",
+            {
+              "w": "erhielt",
+              "l": "erhalten",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berliner",
+              "l": "Berliner",
+              "g": "Berlin"
+            },
+            " ",
+            {
+              "w": "OpenProject",
+              "l": "OpenProject",
+              "g": "OpenProject"
+            },
+            " ",
+            {
+              "w": "GmbH",
+              "l": "die GmbH",
+              "g": "limited company"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "bekanntgeben",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vergabe",
+              "l": "die Vergabe",
+              "g": "award"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekanntgeben",
+              "g": "(part of bekanntgeben)"
+            },
+            "."
+          ],
+          "en": "In future the Federal Information Technology Centre (ITZBund) will rely on open source for managing projects and tasks. The award for the part of the tender that provides an open-source replacement for Atlassian's Jira went to the Berlin-based OpenProject GmbH. The company announced the award on 23 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rahmenvertrag",
+              "l": "der Rahmenvertrag",
+              "g": "framework contract"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Laufzeit",
+              "l": "die Laufzeit",
+              "g": "term"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "Jahren",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "umfasst",
+              "l": "umfassen",
+              "g": "includes"
+            },
+            " ",
+            {
+              "w": "Bereitstellung",
+              "l": "die Bereitstellung",
+              "g": "provision"
+            },
+            ",",
+            " ",
+            {
+              "w": "Migration",
+              "l": "die Migration",
+              "g": "migration"
+            },
+            " ",
+            {
+              "w": "bestehender",
+              "l": "bestehend",
+              "g": "existing"
+            },
+            " ",
+            {
+              "w": "Jira-Umgebungen",
+              "l": "die Umgebung",
+              "g": "Jira environments",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Schulung",
+              "l": "die Schulung",
+              "g": "training"
+            },
+            ",",
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Weiterentwicklung",
+              "l": "die Weiterentwicklung",
+              "g": "further development"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gedeckelt",
+              "l": "deckeln",
+              "g": "capped"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "1.450",
+              "l": "1.450",
+              "g": "1.450"
+            },
+            " ",
+            {
+              "w": "Instanzen",
+              "l": "die Instanz",
+              "g": "instances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "150.776",
+              "l": "150.776",
+              "g": "150.776"
+            },
+            " ",
+            {
+              "w": "Personenstunden",
+              "l": "die Personenstunde",
+              "g": "person-hours",
+              "n": "plural"
+            },
+            ";",
+            " ",
+            {
+              "w": "betrieben",
+              "l": "betreiben",
+              "g": "operated"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Software",
+              "l": "die Software",
+              "g": "software"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Infrastruktur",
+              "l": "die Infrastruktur",
+              "g": "infrastructure"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "ITZBund",
+              "l": "das ITZBund",
+              "g": "ITZBund (federal IT centre)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Verlangt",
+              "l": "verlangen",
+              "g": "required"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "anderer",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterstützung",
+              "l": "die Unterstützung",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "komplexer",
+              "l": "komplex",
+              "g": "complex"
+            },
+            " ",
+            {
+              "w": "Jira-Installationen",
+              "l": "die Installation",
+              "g": "Jira installations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ScriptRunner",
+              "l": "ScriptRunner",
+              "g": "ScriptRunner"
+            },
+            "."
+          ],
+          "en": "The framework agreement has a term of four years and covers provision, migration of existing Jira environments, training, support and further development. It is capped at 1,450 instances and 150,776 person-hours; the software is to be operated in the ITZBund infrastructure. Among other things, support for complex Jira installations with ScriptRunner was required."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wettbewerb",
+              "l": "der Wettbewerb",
+              "g": "competition"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "kaum",
+              "l": "kaum",
+              "g": "hardly"
+            },
+            ":",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "EU-Vergabedatenbank",
+              "l": "die Vergabedatenbank",
+              "g": "EU procurement database"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "eingehen",
+              "g": "came in"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "diesen",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "bid"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "eingehen",
+              "g": "(part of eingehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Dienstleistungsteilen",
+              "l": "der Dienstleistungsteil",
+              "g": "service parts",
+              "n": "dative plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Cloudogu",
+              "l": "Cloudogu",
+              "g": "Cloudogu"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ISO",
+              "l": "ISO",
+              "g": "ISO"
+            },
+            " ",
+            {
+              "w": "Public",
+              "l": "Public",
+              "g": "Public"
+            },
+            " ",
+            {
+              "w": "Services",
+              "l": "Services",
+              "g": "Services"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went"
+            },
+            ",",
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "jeweils",
+              "l": "jeweils",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidder"
+            },
+            ",",
+            " ",
+            {
+              "w": "während",
+              "l": "während",
+              "g": "while"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Teil",
+              "l": "der Teil",
+              "g": "part"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wiki-Ersatz",
+              "l": "der Ersatz",
+              "g": "wiki replacement"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ".",
+            " ",
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auftragswert",
+              "l": "der Auftragswert",
+              "g": "contract value"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vergabeunterlagen",
+              "l": "die Vergabeunterlagen",
+              "g": "procurement documents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "There was hardly any competition: according to the EU procurement database only one bid was received for this part. Two service parts, which went to Cloudogu and ISO Public Services, also each had only one bidder, while the part for a wiki replacement is still without an award. The procurement documents do not state the contract value."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Hintergrund",
+              "l": "der Hintergrund",
+              "g": "background"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ziel",
+              "l": "das Ziel",
+              "g": "goal"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Souveränität",
+              "l": "die Souveränität",
+              "g": "sovereignty"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Bundesverwaltung",
+              "l": "die Bundesverwaltung",
+              "g": "federal administration"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "stärken",
+              "l": "stärken",
+              "g": "strengthen"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Abhängigkeiten",
+              "l": "die Abhängigkeit",
+              "g": "dependencies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "proprietären",
+              "l": "proprietär",
+              "g": "proprietary"
+            },
+            " ",
+            {
+              "w": "Anbietern",
+              "l": "der Anbieter",
+              "g": "vendors",
+              "n": "dative plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "verringern",
+              "l": "verringern",
+              "g": "reduce"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Atlassian",
+              "l": "Atlassian",
+              "g": "Atlassian"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Support",
+              "l": "der Support",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Jira",
+              "l": "Jira",
+              "g": "Jira"
+            },
+            " ",
+            {
+              "w": "Data",
+              "l": "Data",
+              "g": "Data"
+            },
+            " ",
+            {
+              "w": "Center",
+              "l": "Center",
+              "g": "Center"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "März",
+              "l": "der März",
+              "g": "March"
+            },
+            " ",
+            {
+              "w": "2029",
+              "l": "2029",
+              "g": "2029"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "beenden",
+              "l": "beenden",
+              "g": "end"
+            },
+            ".",
+            " ",
+            {
+              "w": "OpenProject-Geschäftsführer",
+              "l": "der Geschäftsführer",
+              "g": "OpenProject managing director"
+            },
+            " ",
+            {
+              "w": "Niels",
+              "l": "Niels",
+              "g": "Niels"
+            },
+            " ",
+            {
+              "w": "Lindenthal",
+              "l": "Lindenthal",
+              "g": "Lindenthal"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            "„",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Meilenstein",
+              "l": "der Meilenstein",
+              "g": "milestone"
+            },
+            "“",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "betonte",
+              "l": "betonen",
+              "g": "stressed"
+            },
+            ",",
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Souveränität",
+              "l": "die Souveränität",
+              "g": "sovereignty"
+            },
+            " ",
+            {
+              "w": "brauche",
+              "l": "brauchen",
+              "g": "requires (reported speech)"
+            },
+            " ",
+            "„",
+            {
+              "w": "leistungsfähige",
+              "l": "leistungsfähig",
+              "g": "powerful"
+            },
+            ",",
+            " ",
+            {
+              "w": "sichere",
+              "l": "sicher",
+              "g": "secure"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "praxistaugliche",
+              "l": "praxistauglich",
+              "g": "practical"
+            },
+            " ",
+            {
+              "w": "Alternativen",
+              "l": "die Alternative",
+              "g": "alternatives",
+              "n": "plural"
+            },
+            "“."
+          ],
+          "en": "The background is the aim of strengthening the digital sovereignty of the federal administration and reducing dependencies on proprietary vendors. In addition, Atlassian has announced that it will end support for Jira Data Center in March 2029. OpenProject managing director Niels Lindenthal spoke of a “major milestone” and stressed that digital sovereignty requires “powerful, secure and practical alternatives”."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Obergrenze gilt für den Rahmenvertrag?",
+          "q_en": "What upper limit applies to the framework agreement?",
+          "options": [
+            "145 Instanzen und 15.076 Personenstunden",
+            "1.450 Instanzen und 150.776 Personenstunden",
+            "14.500 Instanzen und 15.076 Personenstunden"
+          ],
+          "options_en": [
+            "145 instances and 15,076 person-hours",
+            "1,450 instances and 150,776 person-hours",
+            "14,500 instances and 15,076 person-hours"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ist über den Auftragswert bekannt?",
+          "q_en": "What is known about the contract value?",
+          "options": [
+            "Er beträgt fünf Millionen Euro.",
+            "Die Vergabeunterlagen nennen ihn nicht.",
+            "Er beträgt eine Milliarde Euro."
+          ],
+          "options_en": [
+            "It is five million euros.",
+            "The procurement documents do not state it.",
+            "It is one billion euros."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was gilt für den Teil mit dem Wiki-Ersatz?",
+          "q_en": "What applies to the part with the wiki replacement?",
+          "options": [
+            "Cloudogu bekam ihn.",
+            "Er wurde gestrichen.",
+            "Er ist noch ohne Zuschlag."
+          ],
+          "options_en": [
+            "Cloudogu got it.",
+            "It was cancelled.",
+            "It is still without an award."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagte Niels Lindenthal?",
+          "q_en": "What did Niels Lindenthal say?",
+          "options": [
+            "Das sei ein großer Meilenstein.",
+            "Der Vertrag sei zu teuer.",
+            "Jira sei besser."
+          ],
+          "options_en": [
+            "It was a major milestone.",
+            "The contract was too expensive.",
+            "Jira was better."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

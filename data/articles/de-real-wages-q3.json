@@ -1,0 +1,2892 @@
+{
+  "id": "de-real-wages-q3",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "economy",
+  "title_en": "Real wages up 1.3 percent in the third quarter",
+  "sources": [
+    {
+      "name": "netz-trends.de (Destatis figures)",
+      "url": "https://www.netz-trends.de/realloehne-drittes-quartal-2026/"
+    },
+    {
+      "name": "Verbandsbüro (Destatis figures)",
+      "url": "https://www.verbandsbuero.de/realloehne-2026-kaufkraft/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Löhne",
+            "l": "der Lohn",
+            "g": "wages",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "stärker",
+            "l": "stark",
+            "g": "more strongly"
+          },
+          " ",
+          {
+            "w": "als",
+            "l": "als",
+            "g": "than"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Preise",
+            "l": "der Preis",
+            "g": "prices",
+            "n": "plural"
+          }
+        ],
+        "en": "Wages rise more strongly than prices"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Löhne",
+              "l": "der Lohn",
+              "g": "wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Sommer",
+              "l": "der Sommer",
+              "g": "summer"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            ".",
+            " ",
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "From"
+            },
+            " ",
+            {
+              "w": "Juli",
+              "l": "der Juli",
+              "g": "July"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "September",
+              "l": "September",
+              "g": "September"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "4,3",
+              "l": "4,3",
+              "g": "4,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "höher",
+              "l": "hoch",
+              "g": "higher"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "Wages in Germany rose in the summer. From July to September they were 4.3 percent higher than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "But"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,9",
+              "l": "2,9",
+              "g": "2,9"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Darum",
+              "l": "darum",
+              "g": "That is why"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "1,3",
+              "l": "1,3",
+              "g": "1,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Kaufkraft",
+              "l": "die Kaufkraft",
+              "g": "buying power"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "That"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "means"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "They"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "a little"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "kaufen",
+              "l": "kaufen",
+              "g": "buy"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "But prices also rose, by 2.9 percent. That is why people have only 1.3 percent more buying power. That means: they can buy a little more than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "wenig",
+              "l": "wenig",
+              "g": "little"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ihr",
+              "l": "ihr",
+              "g": "Their"
+            },
+            " ",
+            {
+              "w": "Lohn",
+              "l": "der Lohn",
+              "g": "pay"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "6,6",
+              "l": "6,6",
+              "g": "6,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "gestiegen",
+              "l": "steigen",
+              "g": "risen"
+            },
+            "."
+          ],
+          "en": "People with little money get the most extra. Their pay has risen by 6.6 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "Also"
+            },
+            " ",
+            {
+              "w": "Auszubildende",
+              "l": "der Auszubildende",
+              "g": "trainees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Minijobber",
+              "l": "der Minijobber",
+              "g": "mini-jobbers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ":",
+            " ",
+            {
+              "w": "5,6",
+              "l": "5,6",
+              "g": "5,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "The"
+            },
+            " ",
+            {
+              "w": "Statistische",
+              "l": "statistisch",
+              "g": "Statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "reported"
+            },
+            "."
+          ],
+          "en": "Trainees and mini-jobbers also get more: 5.6 percent. The Federal Statistical Office reported the figures on 26 November."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel stiegen die Löhne im Sommer?",
+          "q_en": "How much did wages rise in the summer?",
+          "options": [
+            "2,9 Prozent",
+            "4,3 Prozent",
+            "6,6 Prozent"
+          ],
+          "options_en": [
+            "2.9 percent",
+            "4.3 percent",
+            "6.6 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viel stiegen die Preise?",
+          "q_en": "How much did prices rise?",
+          "options": [
+            "2,9 Prozent",
+            "1,3 Prozent",
+            "5,6 Prozent"
+          ],
+          "options_en": [
+            "2.9 percent",
+            "1.3 percent",
+            "5.6 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer bekommt am meisten mehr Lohn?",
+          "q_en": "Who gets the biggest pay rise?",
+          "options": [
+            "Menschen mit viel Geld",
+            "Menschen mit wenig Geld",
+            "Alle gleich viel"
+          ],
+          "options_en": [
+            "People with a lot of money",
+            "People with little money",
+            "Everyone the same"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Reallöhne",
+            "l": "der Reallohn",
+            "g": "real wages",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "by"
+          },
+          " ",
+          {
+            "w": "1,3",
+            "l": "1,3",
+            "g": "1,3"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          },
+          ":",
+          " ",
+          {
+            "w": "Geringverdiener",
+            "l": "der Geringverdiener",
+            "g": "low earners",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "profitieren",
+            "l": "profitieren",
+            "g": "benefit"
+          },
+          " ",
+          {
+            "w": "am",
+            "l": "an",
+            "g": "on the"
+          },
+          " ",
+          {
+            "w": "stärksten",
+            "l": "stark",
+            "g": "most"
+          }
+        ],
+        "en": "Real wages rise by 1.3 percent: low earners benefit most"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Reallöhne",
+              "l": "der Reallohn",
+              "g": "real wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritte",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Quartal",
+              "l": "das Quartal",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "1,3",
+              "l": "1,3",
+              "g": "1,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahresquartal",
+              "l": "das Vorjahresquartal",
+              "g": "same quarter last year"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "This"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Statistische",
+              "l": "statistisch",
+              "g": "Statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamt",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "mitgeteilt",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            "."
+          ],
+          "en": "Real wages in Germany were 1.3 percent above the same quarter last year in the third quarter of 2026. The Federal Statistical Office announced this on 26 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Reallöhne",
+              "l": "der Reallohn",
+              "g": "real wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Löhne",
+              "l": "der Lohn",
+              "g": "wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Abzug",
+              "l": "der Abzug",
+              "g": "deduction"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preissteigerung",
+              "l": "die Preissteigerung",
+              "g": "price increase"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nominallöhne",
+              "l": "der Nominallohn",
+              "g": "nominal wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "4,3",
+              "l": "4,3",
+              "g": "4,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherpreise",
+              "l": "der Verbraucherpreis",
+              "g": "consumer prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,9",
+              "l": "2,9",
+              "g": "2,9"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Deshalb",
+              "l": "deshalb",
+              "g": "Therefore"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "gain"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "with that"
+            },
+            " ",
+            {
+              "w": "real",
+              "l": "real",
+              "g": "in real terms"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "a little"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "leisten",
+              "l": "sich leisten",
+              "g": "afford"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "ago"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "Real wages are wages after deducting price increases. Nominal wages rose by 4.3 percent, consumer prices by 2.9 percent. Therefore a gain remains in the end. With that, employees can afford a little more in real terms than a year ago."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "wuchsen",
+              "l": "wachsen",
+              "g": "grew"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verdienste",
+              "l": "der Verdienst",
+              "g": "earnings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "Vollzeitbeschäftigten",
+              "l": "der Vollzeitbeschäftigte",
+              "g": "full-time employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "untersten",
+              "l": "unterst",
+              "g": "lowest"
+            },
+            " ",
+            {
+              "w": "Fünftel",
+              "l": "das Fünftel",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einkommen",
+              "l": "das Einkommen",
+              "g": "incomes",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "They"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "nominal",
+              "l": "nominal",
+              "g": "in nominal terms"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "6,6",
+              "l": "6,6",
+              "g": "6,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "obersten",
+              "l": "oberst",
+              "g": "top"
+            },
+            " ",
+            {
+              "w": "Fünftel",
+              "l": "das Fünftel",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "3,4",
+              "l": "3,4",
+              "g": "3,4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auszubildende",
+              "l": "der Auszubildende",
+              "g": "trainees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "geringfügig",
+              "l": "geringfügig",
+              "g": "marginally"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employed",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "5,6",
+              "l": "5,6",
+              "g": "5,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Earnings grew most among full-time employees in the lowest fifth of incomes: they rose by 6.6 percent in nominal terms. In the top fifth it was 3.4 percent. Trainees and marginally employed people came to 5.6 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berechnung",
+              "l": "die Berechnung",
+              "g": "calculation"
+            },
+            " ",
+            {
+              "w": "fließen",
+              "l": "einfließen",
+              "g": "are included"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Sonderzahlungen",
+              "l": "die Sonderzahlung",
+              "g": "special payments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Boni",
+              "l": "der Bonus",
+              "g": "bonuses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einfließen",
+              "g": "(part of einfließen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Regional",
+              "l": "regional",
+              "g": "Regionally"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "Unterschiede",
+              "l": "der Unterschied",
+              "g": "differences",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Hessen",
+              "l": "Hessen",
+              "g": "Hesse"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Reallöhne",
+              "l": "der Reallohn",
+              "g": "real wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,8",
+              "l": "0,8",
+              "g": "0,8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energieversorgung",
+              "l": "die Energieversorgung",
+              "g": "energy supply"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Löhne",
+              "l": "der Lohn",
+              "g": "wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "6,7",
+              "l": "6,7",
+              "g": "6,7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Special payments such as bonuses are also included in the calculation. There are regional differences: in Hesse real wages rose by 2.6 percent, in Bavaria by only 0.8 percent. Wages in energy supply rose by 6.7 percent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel höher lagen die Reallöhne im dritten Quartal?",
+          "q_en": "How much higher were real wages in the third quarter?",
+          "options": [
+            "1,3 Prozent",
+            "2,9 Prozent",
+            "4,3 Prozent"
+          ],
+          "options_en": [
+            "1.3 percent",
+            "2.9 percent",
+            "4.3 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sind Reallöhne?",
+          "q_en": "What are real wages?",
+          "options": [
+            "Löhne ohne Steuern",
+            "Löhne nach Abzug der Preissteigerung",
+            "Löhne nur für Vollzeitkräfte"
+          ],
+          "options_en": [
+            "Wages without taxes",
+            "Wages after deducting price increases",
+            "Wages for full-time staff only"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer verdiente nominal am meisten mehr?",
+          "q_en": "Who earned the most extra in nominal terms?",
+          "options": [
+            "Das oberste Fünftel",
+            "Alle gleich",
+            "Das unterste Fünftel"
+          ],
+          "options_en": [
+            "The top fifth",
+            "Everyone equally",
+            "The lowest fifth"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wo stiegen die Reallöhne um nur 0,8 Prozent?",
+          "q_en": "Where did real wages rise by only 0.8 percent?",
+          "options": [
+            "In Bayern",
+            "In Hessen",
+            "In Berlin"
+          ],
+          "options_en": [
+            "In Bavaria",
+            "In Hesse",
+            "In Berlin"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Reallöhne",
+            "l": "der Reallohn",
+            "g": "real wages",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "steigen",
+            "l": "steigen",
+            "g": "rise"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "dritten",
+            "l": "dritte",
+            "g": "third"
+          },
+          " ",
+          {
+            "w": "Quartal",
+            "l": "das Quartal",
+            "g": "quarter"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "by"
+          },
+          " ",
+          {
+            "w": "1,3",
+            "l": "1,3",
+            "g": "1,3"
+          },
+          " ",
+          {
+            "w": "Prozent",
+            "l": "das Prozent",
+            "g": "percent"
+          },
+          ":",
+          " ",
+          {
+            "w": "Geringverdiener",
+            "l": "der Geringverdiener",
+            "g": "low earners",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "profitieren",
+            "l": "profitieren",
+            "g": "benefit"
+          },
+          " ",
+          {
+            "w": "am",
+            "l": "an",
+            "g": "on the"
+          },
+          " ",
+          {
+            "w": "stärksten",
+            "l": "stark",
+            "g": "most"
+          }
+        ],
+        "en": "Real wages rise by 1.3 percent in the third quarter: low earners benefit most"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "dritten",
+              "l": "dritte",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "Quartal",
+              "l": "das Quartal",
+              "g": "quarter"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Kaufkraft",
+              "l": "die Kaufkraft",
+              "g": "buying power"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "earlier"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "According to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Statistischen",
+              "l": "statistisch",
+              "g": "Statistical"
+            },
+            " ",
+            {
+              "w": "Bundesamts",
+              "l": "das Bundesamt",
+              "g": "Federal Office"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            ",",
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Reallöhne",
+              "l": "der Reallohn",
+              "g": "real wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "1,3",
+              "l": "1,3",
+              "g": "1,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorjahresquartal",
+              "l": "das Vorjahresquartal",
+              "g": "same quarter last year"
+            },
+            "."
+          ],
+          "en": "Employees in Germany had more buying power in the third quarter of 2026 than a year earlier. According to figures from the Federal Statistical Office, published on 26 November, real wages were 1.3 percent above the same quarter of the previous year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Möglich",
+              "l": "möglich",
+              "g": "Possible"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nominallöhne",
+              "l": "der Nominallohn",
+              "g": "nominal wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "4,3",
+              "l": "4,3",
+              "g": "4,3"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherpreise",
+              "l": "der Verbraucherpreis",
+              "g": "consumer prices",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,9",
+              "l": "2,9",
+              "g": "2,9"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "zulegten",
+              "l": "zulegen",
+              "g": "increased"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Teuerung",
+              "l": "die Teuerung",
+              "g": "price rise"
+            },
+            " ",
+            {
+              "w": "blieb",
+              "l": "bleiben",
+              "g": "stayed"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thereby"
+            },
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lohnzuwachs",
+              "l": "der Lohnzuwachs",
+              "g": "wage growth"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückbleiben",
+              "g": "(part of zurückbleiben)"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nominallöhnen",
+              "l": "der Nominallohn",
+              "g": "nominal wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Sonderzahlungen",
+              "l": "die Sonderzahlung",
+              "g": "special payments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Boni",
+              "l": "der Bonus",
+              "g": "bonuses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "enthalten",
+              "l": "enthalten",
+              "g": "included"
+            },
+            "."
+          ],
+          "en": "This was possible because nominal wages rose clearly faster, by 4.3 percent, than consumer prices, which increased by 2.9 percent. Price rises thereby stayed behind wage growth. Special payments such as bonuses are included in nominal wages."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "Particularly"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "profitierten",
+              "l": "profitieren",
+              "g": "benefited"
+            },
+            " ",
+            {
+              "w": "Geringverdiener",
+              "l": "der Geringverdiener",
+              "g": "low earners",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vollzeitbeschäftigten",
+              "l": "der Vollzeitbeschäftigte",
+              "g": "full-time employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "untersten",
+              "l": "unterst",
+              "g": "lowest"
+            },
+            " ",
+            {
+              "w": "Fünftel",
+              "l": "das Fünftel",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verdienste",
+              "l": "der Verdienst",
+              "g": "earnings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stieg",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einkommen",
+              "l": "das Einkommen",
+              "g": "income"
+            },
+            " ",
+            {
+              "w": "nominal",
+              "l": "nominal",
+              "g": "in nominal terms"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "6,6",
+              "l": "6,6",
+              "g": "6,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "obersten",
+              "l": "oberst",
+              "g": "top"
+            },
+            " ",
+            {
+              "w": "Fünftel",
+              "l": "das Fünftel",
+              "g": "fifth"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "3,4",
+              "l": "3,4",
+              "g": "3,4"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auszubildende",
+              "l": "der Auszubildende",
+              "g": "trainees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "geringfügig",
+              "l": "geringfügig",
+              "g": "marginally"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employed",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "5,6",
+              "l": "5,6",
+              "g": "5,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "ebenfalls",
+              "l": "ebenfalls",
+              "g": "likewise"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "average"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Energieversorgung",
+              "l": "die Energieversorgung",
+              "g": "energy supply"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Löhne",
+              "l": "der Lohn",
+              "g": "wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "6,7",
+              "l": "6,7",
+              "g": "6,7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Low earners benefited particularly strongly: among full-time employees in the lowest fifth of earnings, income rose by 6.6 percent in nominal terms, in the top fifth by only 3.4 percent. Trainees and marginally employed people were likewise above average at 5.6 percent. In energy supply wages rose by 6.7 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Regional",
+              "l": "regional",
+              "g": "Regionally"
+            },
+            " ",
+            {
+              "w": "fiel",
+              "l": "ausfallen",
+              "g": "turned out"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "picture"
+            },
+            " ",
+            {
+              "w": "unterschiedlich",
+              "l": "unterschiedlich",
+              "g": "different"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausfallen",
+              "g": "(part of ausfallen)"
+            },
+            ":",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Hessen",
+              "l": "Hessen",
+              "g": "Hesse"
+            },
+            " ",
+            {
+              "w": "legten",
+              "l": "zulegen",
+              "g": "rose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Reallöhne",
+              "l": "der Reallohn",
+              "g": "real wages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2,6",
+              "l": "2,6",
+              "g": "2,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zulegen",
+              "g": "(part of zulegen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "0,8",
+              "l": "0,8",
+              "g": "0,8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "obwohl",
+              "l": "obwohl",
+              "g": "although"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "beiden",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Ländern",
+              "l": "das Land",
+              "g": "states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "jeweils",
+              "l": "jeweils",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "3,0",
+              "l": "3,0",
+              "g": "3,0"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "stiegen",
+              "l": "steigen",
+              "g": "rose"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unterschied",
+              "l": "der Unterschied",
+              "g": "difference"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "lies"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nominallöhnen",
+              "l": "der Nominallohn",
+              "g": "nominal wages",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "They"
+            },
+            " ",
+            {
+              "w": "wuchsen",
+              "l": "wachsen",
+              "g": "grew"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Hessen",
+              "l": "Hessen",
+              "g": "Hesse"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "5,6",
+              "l": "5,6",
+              "g": "5,6"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Bayern",
+              "l": "Bayern",
+              "g": "Bavaria"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "3,8",
+              "l": "3,8",
+              "g": "3,8"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "On"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ".",
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "steigt",
+              "l": "steigen",
+              "g": "rises"
+            },
+            " ",
+            {
+              "w": "zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gesetzliche",
+              "l": "gesetzlich",
+              "g": "statutory"
+            },
+            " ",
+            {
+              "w": "Mindestlohn",
+              "l": "der Mindestlohn",
+              "g": "minimum wage"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "14,60",
+              "l": "14,60",
+              "g": "14,60"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Regionally the picture turned out differently: in Hesse real wages rose by 2.6 percent, in Bavaria by only 0.8 percent, although prices rose by 3.0 percent in both states. XX On 1 January 2027 the statutory minimum wage also rises to 14.60 euros."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum stiegen die Reallöhne?",
+          "q_en": "Why did real wages rise?",
+          "options": [
+            "Weil die Preise sanken",
+            "Weil die Nominallöhne schneller stiegen als die Preise",
+            "Weil der Mindestlohn sank"
+          ],
+          "options_en": [
+            "Because prices fell",
+            "Because nominal wages rose faster than prices",
+            "Because the minimum wage fell"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie stark stiegen die Löhne im obersten Fünftel nominal?",
+          "q_en": "How much did wages in the top fifth rise in nominal terms?",
+          "options": [
+            "3,4 Prozent",
+            "6,6 Prozent",
+            "5,6 Prozent"
+          ],
+          "options_en": [
+            "3.4 percent",
+            "6.6 percent",
+            "5.6 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was gilt laut Text ab dem 1. Januar 2027?",
+          "q_en": "What applies from 1 January 2027 according to the text?",
+          "options": [
+            "Ein Mindestlohn von 13,90 Euro",
+            "Ein Mindestlohn von 14,60 Euro",
+            "Kein Mindestlohn"
+          ],
+          "options_en": [
+            "A minimum wage of 13.90 euros",
+            "A minimum wage of 14.60 euros",
+            "No minimum wage"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch war die Teuerung in Hessen und Bayern?",
+          "q_en": "How high was price inflation in Hesse and Bavaria?",
+          "options": [
+            "Je 3,0 Prozent",
+            "In Hessen 2,6, in Bayern 0,8 Prozent",
+            "Je 1,3 Prozent"
+          ],
+          "options_en": [
+            "3.0 percent each",
+            "2.6 in Hesse, 0.8 in Bavaria",
+            "1.3 percent each"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

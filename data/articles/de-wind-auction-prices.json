@@ -1,0 +1,3025 @@
+{
+  "id": "de-wind-auction-prices",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "economy",
+  "title_en": "Onshore wind auction: prices fall, demand stays high",
+  "sources": [
+    {
+      "name": "Bundesnetzagentur",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html"
+    },
+    {
+      "name": "BDEW",
+      "url": "https://www.bdew.de/energie/wind-an-land-ausschreibung-erneut-ueberzeichnet/"
+    },
+    {
+      "name": "Solarserver",
+      "url": "https://www.solarserver.de/2026/12/01/ausschreibung-wind-an-land-kosten-fuer-windstrom-sinken-weiter/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Strom",
+            "l": "der Strom",
+            "g": "electricity"
+          },
+          " ",
+          {
+            "w": "aus",
+            "l": "aus",
+            "g": "from"
+          },
+          " ",
+          {
+            "w": "Wind",
+            "l": "der Wind",
+            "g": "wind"
+          },
+          " ",
+          {
+            "w": "wird",
+            "l": "werden",
+            "g": "is"
+          },
+          " ",
+          {
+            "w": "billiger",
+            "l": "billig",
+            "g": "cheaper"
+          }
+        ],
+        "en": "Electricity from wind is getting cheaper"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "reported"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "(es ging um = it was about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es ging um = it was about)"
+            },
+            " ",
+            {
+              "w": "Windräder",
+              "l": "das Windrad",
+              "g": "wind turbines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Land",
+              "l": "das Land",
+              "g": "country"
+            },
+            ". ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abgegeben",
+              "l": "abgeben",
+              "g": "submitted"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "name"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preis",
+              "l": "der Preis",
+              "g": "price"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ihren",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "niedrigsten",
+              "l": "niedrig",
+              "g": "lowest"
+            },
+            " ",
+            {
+              "w": "Preisen",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gewinnen",
+              "l": "gewinnen",
+              "g": "win"
+            },
+            "."
+          ],
+          "en": "The Federal Network Agency reported new figures on 1 December. It was about wind turbines on land. Companies submitted bids. They name the price for their electricity. The companies with the lowest prices win."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gab = there were)"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there were)"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "490",
+              "l": "490",
+              "g": "490"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "5.833",
+              "l": "5.833",
+              "g": "5.833"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Gesucht",
+              "l": "suchen",
+              "g": "sought"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "2.495",
+              "l": "2.495",
+              "g": "2.495"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "228",
+              "l": "228",
+              "g": "228"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "There were many bids: 490 bids with 5,833 megawatts. But only 2,495 megawatts were sought. 228 bids won a contract."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preis",
+              "l": "der Preis",
+              "g": "price"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "(im Durchschnitt = on average)"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            ", ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "4,48",
+              "l": "4,48",
+              "g": "4,48"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "6,06",
+              "l": "6,06",
+              "g": "6,06"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            "."
+          ],
+          "en": "The price fell on average, to 4.48 cents per kilowatt hour. In November 2025 it was still 6.06 cents."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Menge",
+              "l": "die Menge",
+              "g": "amount"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            ", ",
+            {
+              "w": "nämlich",
+              "l": "nämlich",
+              "g": "namely"
+            },
+            " ",
+            {
+              "w": "586",
+              "l": "586",
+              "g": "586"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there were)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Runde",
+              "l": "die Runde",
+              "g": "round"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "Platz",
+              "l": "der Platz",
+              "g": "space"
+            },
+            "."
+          ],
+          "en": "The largest amount went to Lower Saxony, namely 586 megawatts. This year there were more bids than space in every round."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Gebote gab es?",
+          "q_en": "How many bids were there?",
+          "options": [
+            "228",
+            "490",
+            "2.495"
+          ],
+          "options_en": [
+            "228",
+            "490",
+            "2,495"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch war der durchschnittliche Preis?",
+          "q_en": "How high was the average price?",
+          "options": [
+            "6,06 Cent",
+            "4,79 Cent",
+            "4,48 Cent"
+          ],
+          "options_en": [
+            "6.06 cents",
+            "4.79 cents",
+            "4.48 cents"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wohin ging die größte Menge?",
+          "q_en": "Where did the largest amount go?",
+          "options": [
+            "Nach Niedersachsen",
+            "Nach Bayern",
+            "Nach Hessen"
+          ],
+          "options_en": [
+            "To Lower Saxony",
+            "To Bavaria",
+            "To Hesse"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Wind-Ausschreibung",
+            "l": "die Wind-Ausschreibung",
+            "g": "wind auction"
+          },
+          ": ",
+          {
+            "w": "Preise",
+            "l": "der Preis",
+            "g": "prices",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "sinken",
+            "l": "sinken",
+            "g": "fall"
+          },
+          ", ",
+          {
+            "w": "Nachfrage",
+            "l": "die Nachfrage",
+            "g": "demand"
+          },
+          " ",
+          {
+            "w": "bleibt",
+            "l": "bleiben",
+            "g": "remains"
+          },
+          " ",
+          {
+            "w": "hoch",
+            "l": "hoch",
+            "g": "high"
+          }
+        ],
+        "en": "Wind auction: prices fall, demand stays high"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "auction (tender)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Windkraft",
+              "l": "die Windkraft",
+              "g": "wind power"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Land",
+              "l": "das Land",
+              "g": "country"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Interesse",
+              "l": "das Interesse",
+              "g": "interest"
+            },
+            " ",
+            {
+              "w": "erneut",
+              "l": "erneut",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "great"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "meldete",
+              "l": "melden",
+              "g": "reported"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "490",
+              "l": "490",
+              "g": "490"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "5.833",
+              "l": "5.833",
+              "g": "5.833"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "eingegangen",
+              "l": "eingehen",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ". ",
+            {
+              "w": "Ausgeschrieben",
+              "l": "ausschreiben",
+              "g": "put out to tender"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "2.495",
+              "l": "2.495",
+              "g": "2.495"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "doppelt",
+              "l": "doppelt",
+              "g": "twice"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "(so hoch = as high)"
+            },
+            " ",
+            {
+              "w": "hoch",
+              "l": "hoch",
+              "g": "high"
+            },
+            "."
+          ],
+          "en": "Interest was again high in the auction for onshore wind power as of 1 November. The Federal Network Agency reported on 1 December that 490 bids totalling 5,833 megawatts had been received. 2,495 megawatts were put out to tender, so the bids were more than twice as high."
+        },
+        {
+          "tokens": [
+            {
+              "w": "228",
+              "l": "228",
+              "g": "228"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bekamen",
+              "l": "bekommen",
+              "g": "got"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            ", ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "2.518",
+              "l": "2.518",
+              "g": "2.518"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "procedure"
+            },
+            " ",
+            {
+              "w": "ausgeschlossen",
+              "l": "ausschließen",
+              "g": "excluded"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werte",
+              "l": "der Wert",
+              "g": "values",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "liegen",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "zwischen",
+              "l": "zwischen",
+              "g": "between"
+            },
+            " ",
+            {
+              "w": "3,75",
+              "l": "3,75",
+              "g": "3,75"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "4,74",
+              "l": "4,74",
+              "g": "4,74"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            "."
+          ],
+          "en": "228 bids received a contract, totalling 2,518 megawatts. 23 bids were excluded from the procedure. The values lay between 3.75 and 4.74 cents per kilowatt hour."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Durchschnitt",
+              "l": "der Durchschnitt",
+              "g": "(im Durchschnitt = on average)"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschlagswert",
+              "l": "der Zuschlagswert",
+              "g": "award value"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "4,48",
+              "l": "4,48",
+              "g": "4,48"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Runde",
+              "l": "die Runde",
+              "g": "round"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before it"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "4,79",
+              "l": "4,79",
+              "g": "4,79"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ", ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "6,06",
+              "l": "6,06",
+              "g": "6,06"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "innerhalb",
+              "l": "innerhalb",
+              "g": "within"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahres",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "1,5",
+              "l": "1,5",
+              "g": "1,5"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "gesunken",
+              "l": "sinken",
+              "g": "fallen"
+            },
+            "."
+          ],
+          "en": "On average the award value was 4.48 cents per kilowatt hour. In the previous round it was 4.79 cents, in November 2025 still 6.06 cents. So the value has fallen by more than 1.5 cents within a year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "Zuschläge",
+              "l": "der Zuschlag",
+              "g": "awards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            " (",
+            {
+              "w": "586",
+              "l": "586",
+              "g": "586"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "), ",
+            {
+              "w": "Nordrhein-Westfalen",
+              "l": "Nordrhein-Westfalen",
+              "g": "North Rhine-Westphalia"
+            },
+            " (",
+            {
+              "w": "481",
+              "l": "481",
+              "g": "481"
+            },
+            ") ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Schleswig-Holstein",
+              "l": "Schleswig-Holstein",
+              "g": "Schleswig-Holstein"
+            },
+            " (",
+            {
+              "w": "446",
+              "l": "446",
+              "g": "446"
+            },
+            "). ",
+            {
+              "w": "Behördenpräsident",
+              "l": "der Behördenpräsident",
+              "g": "agency president"
+            },
+            " ",
+            {
+              "w": "Klaus",
+              "l": "Klaus",
+              "g": "Klaus"
+            },
+            " ",
+            {
+              "w": "Müller",
+              "l": "Müller",
+              "g": "Müller"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ", ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "across"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "had been (reported speech)"
+            },
+            " ",
+            {
+              "w": "jede",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "auction (tender)"
+            },
+            " ",
+            {
+              "w": "überzeichnet",
+              "l": "überzeichnen",
+              "g": "oversubscribed"
+            },
+            " ",
+            {
+              "w": "gewesen",
+              "l": "sein",
+              "g": "been"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "means"
+            },
+            ": ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gab = there were)"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there were)"
+            },
+            " ",
+            {
+              "w": "immer",
+              "l": "immer",
+              "g": "always"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "Platz",
+              "l": "der Platz",
+              "g": "space"
+            },
+            "."
+          ],
+          "en": "Most awards went to Lower Saxony (586 megawatts), North Rhine-Westphalia (481) and Schleswig-Holstein (446). Agency president Klaus Müller said that across the whole of 2026 every auction was oversubscribed. That means there were always more bids than space."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel Windleistung war ausgeschrieben?",
+          "q_en": "How much wind capacity was put out to tender?",
+          "options": [
+            "2.495 Megawatt",
+            "5.833 Megawatt",
+            "2.518 Megawatt"
+          ],
+          "options_en": [
+            "2,495 megawatts",
+            "5,833 megawatts",
+            "2,518 megawatts"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie hoch war der durchschnittliche Zuschlagswert?",
+          "q_en": "How high was the average award value?",
+          "options": [
+            "4,79 Cent",
+            "6,06 Cent",
+            "4,48 Cent"
+          ],
+          "options_en": [
+            "4.79 cents",
+            "6.06 cents",
+            "4.48 cents"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Gebote wurden vom Verfahren ausgeschlossen?",
+          "q_en": "How many bids were excluded from the procedure?",
+          "options": [
+            "23",
+            "228",
+            "490"
+          ],
+          "options_en": [
+            "23",
+            "228",
+            "490"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagte Klaus Müller über das Jahr 2026?",
+          "q_en": "What did Klaus Müller say about 2026?",
+          "options": [
+            "Die Preise stiegen in jeder Runde.",
+            "Jede Ausschreibung war überzeichnet.",
+            "Es gab zu wenige Windräder."
+          ],
+          "options_en": [
+            "Prices rose in every round.",
+            "Every auction was oversubscribed.",
+            "There were too few wind turbines."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Windkraft",
+            "l": "die Windkraft",
+            "g": "wind power"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "an",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "Land",
+            "l": "das Land",
+            "g": "country"
+          },
+          ": ",
+          {
+            "w": "Zuschlagswerte",
+            "l": "der Zuschlagswert",
+            "g": "award values",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "fallen",
+            "l": "fallen",
+            "g": "fall"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "4,48",
+            "l": "4,48",
+            "g": "4,48"
+          },
+          " ",
+          {
+            "w": "Cent",
+            "l": "der Cent",
+            "g": "cents"
+          },
+          ", ",
+          {
+            "w": "Gebote",
+            "l": "das Gebot",
+            "g": "bids",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "übersteigen",
+            "l": "übersteigen",
+            "g": "exceed"
+          },
+          " ",
+          {
+            "w": "Ausschreibung",
+            "l": "die Ausschreibung",
+            "g": "auction (tender)"
+          },
+          " ",
+          {
+            "w": "deutlich",
+            "l": "deutlich",
+            "g": "clearly"
+          }
+        ],
+        "en": "Onshore wind: award values fall to 4.48 cents, bids clearly exceed the tender"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "auction (tender)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Windenergie",
+              "l": "die Windenergie",
+              "g": "wind energy"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Land",
+              "l": "das Land",
+              "g": "country"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Gebotstermin",
+              "l": "der Gebotstermin",
+              "g": "bid deadline"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "erneut",
+              "l": "erneut",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "überzeichnet",
+              "l": "überzeichnen",
+              "g": "oversubscribed"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "been"
+            },
+            ". ",
+            {
+              "w": "Wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "mitteilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            ", ",
+            {
+              "w": "gingen",
+              "l": "eingehen",
+              "g": "came in"
+            },
+            " ",
+            {
+              "w": "490",
+              "l": "490",
+              "g": "490"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gesamtmenge",
+              "l": "die Gesamtmenge",
+              "g": "total volume"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "5.833",
+              "l": "5.833",
+              "g": "5.833"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "eingehen",
+              "g": "(part of eingehen)"
+            },
+            ", ",
+            {
+              "w": "ausgeschrieben",
+              "l": "ausschreiben",
+              "g": "put out to tender"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "2.495",
+              "l": "2.495",
+              "g": "2.495"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachfrage",
+              "l": "die Nachfrage",
+              "g": "demand"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "doppelt",
+              "l": "doppelt",
+              "g": "twice"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "(so hoch = as high)"
+            },
+            " ",
+            {
+              "w": "hoch",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angebot",
+              "l": "das Angebot",
+              "g": "supply"
+            },
+            "."
+          ],
+          "en": "The auction for onshore wind energy with the bid deadline of 1 November was again clearly oversubscribed. As the Federal Network Agency announced on 1 December, 490 bids with a total volume of 5,833 megawatts were received, while 2,495 megawatts were put out to tender. Demand was thus more than twice as high as the supply."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            " ",
+            {
+              "w": "erhielten",
+              "l": "erhalten",
+              "g": "received"
+            },
+            " ",
+            {
+              "w": "228",
+              "l": "228",
+              "g": "228"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "2.518",
+              "l": "2.518",
+              "g": "2.518"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "; ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "procedure"
+            },
+            " ",
+            {
+              "w": "ausgeschlossen",
+              "l": "ausschließen",
+              "g": "excluded"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "mengengewichtete",
+              "l": "mengengewichtet",
+              "g": "volume-weighted"
+            },
+            " ",
+            {
+              "w": "durchschnittliche",
+              "l": "durchschnittlich",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "Zuschlagswert",
+              "l": "der Zuschlagswert",
+              "g": "award value"
+            },
+            " ",
+            {
+              "w": "sank",
+              "l": "sinken",
+              "g": "fell"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "4,48",
+              "l": "4,48",
+              "g": "4,48"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Runde",
+              "l": "die Runde",
+              "g": "round"
+            },
+            " ",
+            {
+              "w": "davor",
+              "l": "davor",
+              "g": "before it"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "4,79",
+              "l": "4,79",
+              "g": "4,79"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "gelegen",
+              "l": "liegen",
+              "g": "stood"
+            },
+            ", ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "6,06",
+              "l": "6,06",
+              "g": "6,06"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " – ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rückgang",
+              "l": "der Rückgang",
+              "g": "fall"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "1,5",
+              "l": "1,5",
+              "g": "1,5"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            " ",
+            {
+              "w": "binnen",
+              "l": "binnen",
+              "g": "within"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Jahres",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            "."
+          ],
+          "en": "228 bids with a total of 2,518 megawatts received an award; the agency excluded 23 bids from the procedure. The volume-weighted average award value fell to 4.48 cents per kilowatt hour. In the previous round it had been 4.79 cents, in November 2025 6.06 cents – a fall of more than 1.5 cents within a year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solcher",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Ausschreibungen",
+              "l": "die Ausschreibung",
+              "g": "auctions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "name"
+            },
+            " ",
+            {
+              "w": "Betreiber",
+              "l": "der Betreiber",
+              "g": "operators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            "; ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "günstigsten",
+              "l": "günstig",
+              "g": "cheapest"
+            },
+            " ",
+            {
+              "w": "Gebote",
+              "l": "das Gebot",
+              "g": "bids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erhalten",
+              "l": "erhalten",
+              "g": "receive"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zuschlag",
+              "l": "der Zuschlag",
+              "g": "award"
+            },
+            ", ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ausgeschriebene",
+              "l": "ausschreiben",
+              "g": "tendered"
+            },
+            " ",
+            {
+              "w": "Menge",
+              "l": "die Menge",
+              "g": "amount"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ". ",
+            {
+              "w": "Niedrigere",
+              "l": "niedrig",
+              "g": "lower"
+            },
+            " ",
+            {
+              "w": "Zuschlagswerte",
+              "l": "der Zuschlagswert",
+              "g": "award values",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bedeuten",
+              "l": "bedeuten",
+              "g": "mean"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erfolgreichen",
+              "l": "erfolgreich",
+              "g": "successful"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidders",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "Vergütung",
+              "l": "die Vergütung",
+              "g": "remuneration"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Kilowattstunde",
+              "l": "die Kilowattstunde",
+              "g": "kilowatt hour"
+            },
+            " ",
+            {
+              "w": "kalkulieren",
+              "l": "kalkulieren",
+              "g": "calculate"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werte",
+              "l": "der Wert",
+              "g": "values",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Zuschläge",
+              "l": "der Zuschlag",
+              "g": "awards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reichten",
+              "l": "reichen",
+              "g": "ranged"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "3,75",
+              "l": "3,75",
+              "g": "3,75"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "4,74",
+              "l": "4,74",
+              "g": "4,74"
+            },
+            " ",
+            {
+              "w": "Cent",
+              "l": "der Cent",
+              "g": "cents"
+            },
+            "."
+          ],
+          "en": "In such auctions operators state a value per kilowatt hour; the cheapest bids receive the award until the tendered volume is reached. Lower award values mean that the successful bidders are calculating with less remuneration per kilowatt hour. The values of the awards ranged from 3.75 to 4.74 cents."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Regional",
+              "l": "regional",
+              "g": "regionally"
+            },
+            " ",
+            {
+              "w": "gingen",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größten",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Mengen",
+              "l": "die Menge",
+              "g": "volumes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "586",
+              "l": "586",
+              "g": "586"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "47",
+              "l": "47",
+              "g": "47"
+            },
+            " ",
+            {
+              "w": "Zuschlägen",
+              "l": "der Zuschlag",
+              "g": "awards",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "gefolgt",
+              "l": "folgen",
+              "g": "followed"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Nordrhein-Westfalen",
+              "l": "Nordrhein-Westfalen",
+              "g": "North Rhine-Westphalia"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "481",
+              "l": "481",
+              "g": "481"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "68",
+              "l": "68",
+              "g": "68"
+            },
+            " ",
+            {
+              "w": "Zuschlägen",
+              "l": "der Zuschlag",
+              "g": "awards",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Schleswig-Holstein",
+              "l": "Schleswig-Holstein",
+              "g": "Schleswig-Holstein"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "446",
+              "l": "446",
+              "g": "446"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "24",
+              "l": "24",
+              "g": "24"
+            },
+            " ",
+            {
+              "w": "Zuschlägen",
+              "l": "der Zuschlag",
+              "g": "awards",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Behördenpräsident",
+              "l": "der Behördenpräsident",
+              "g": "agency president"
+            },
+            " ",
+            {
+              "w": "Klaus",
+              "l": "Klaus",
+              "g": "Klaus"
+            },
+            " ",
+            {
+              "w": "Müller",
+              "l": "Müller",
+              "g": "Müller"
+            },
+            " ",
+            {
+              "w": "hob",
+              "l": "hervorheben",
+              "g": "stressed"
+            },
+            " ",
+            {
+              "w": "hervor",
+              "l": "hervorheben",
+              "g": "(part of hervorheben)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "across"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gesamte",
+              "l": "gesamt",
+              "g": "entire"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "betrachtet",
+              "l": "betrachten",
+              "g": "viewed"
+            },
+            " ",
+            {
+              "w": "jede",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Ausschreibung",
+              "l": "die Ausschreibung",
+              "g": "auction (tender)"
+            },
+            " ",
+            {
+              "w": "überzeichnet",
+              "l": "überzeichnen",
+              "g": "oversubscribed"
+            },
+            " ",
+            {
+              "w": "gewesen",
+              "l": "sein",
+              "g": "been"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "had been (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "are considered"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "vorläufig",
+              "l": "vorläufig",
+              "g": "preliminary"
+            },
+            "."
+          ],
+          "en": "Regionally the largest volumes went to Lower Saxony with 586 megawatts in 47 awards, followed by North Rhine-Westphalia with 481 megawatts in 68 awards and Schleswig-Holstein with 446 megawatts in 24 awards. Agency president Klaus Müller stressed that, viewed across the whole of 2026, every auction had been oversubscribed. The figures are considered preliminary."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Megawatt wurden insgesamt geboten?",
+          "q_en": "How many megawatts were bid in total?",
+          "options": [
+            "2.495",
+            "2.518",
+            "5.833"
+          ],
+          "options_en": [
+            "2,495",
+            "2,518",
+            "5,833"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie hoch lag der Zuschlagswert im November 2025?",
+          "q_en": "How high was the award value in November 2025?",
+          "options": [
+            "6,06 Cent",
+            "4,79 Cent",
+            "4,48 Cent"
+          ],
+          "options_en": [
+            "6.06 cents",
+            "4.79 cents",
+            "4.48 cents"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bedeuten niedrigere Zuschlagswerte laut Text?",
+          "q_en": "What do lower award values mean according to the text?",
+          "options": [
+            "Es gibt weniger Windräder.",
+            "Die Bieter kalkulieren mit weniger Vergütung.",
+            "Die Gebote wurden ausgeschlossen."
+          ],
+          "options_en": [
+            "There are fewer wind turbines.",
+            "The bidders calculate with less remuneration.",
+            "The bids were excluded."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "In welchem Land gab es die meisten Zuschläge?",
+          "q_en": "In which state were there the most awards?",
+          "options": [
+            "Niedersachsen",
+            "Schleswig-Holstein",
+            "Nordrhein-Westfalen"
+          ],
+          "options_en": [
+            "Lower Saxony",
+            "Schleswig-Holstein",
+            "North Rhine-Westphalia"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}
