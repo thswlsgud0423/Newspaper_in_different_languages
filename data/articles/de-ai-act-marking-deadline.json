@@ -1,0 +1,3140 @@
+{
+  "id": "de-ai-act-marking-deadline",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "EU AI Act: marking deadline for older generative AI systems ends on 2 December",
+  "sources": [
+    {
+      "name": "Born City",
+      "url": "https://borncity.com/news/ki-verordnung-kennzeichnungspflicht-fuer-generierte-inhalte-gilt-ab-2-dezember/"
+    },
+    {
+      "name": "windweiss.de (law firm)",
+      "url": "https://www.windweiss.de/aktuelles/ki-kennzeichnung-2-dezember/"
+    },
+    {
+      "name": "Computerwoche (background, 3 Aug 2026)",
+      "url": "https://www.computerwoche.de/article/4204445/ki-kennzeichnungspflicht-das-gilt-jetzt.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Frist",
+            "l": "die Frist",
+            "g": "deadline"
+          },
+          ":",
+          " ",
+          {
+            "w": "KI-Inhalte",
+            "l": "der KI-Inhalt",
+            "g": "AI content"
+          },
+          " ",
+          {
+            "w": "müssen",
+            "l": "müssen",
+            "g": "must"
+          },
+          " ",
+          {
+            "w": "markiert",
+            "l": "markieren",
+            "g": "marked"
+          },
+          " ",
+          {
+            "w": "werden",
+            "l": "werden",
+            "g": "are"
+          }
+        ],
+        "en": "New deadline: AI content must be marked"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "betrifft",
+              "l": "betreffen",
+              "g": "affects"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "KI-Programme",
+              "l": "das KI-Programm",
+              "g": "AI programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "anbieten",
+              "l": "anbieten",
+              "g": "offer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            " ",
+            {
+              "w": "Texte",
+              "l": "der Text",
+              "g": "texts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Ton",
+              "l": "der Ton",
+              "g": "sound"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Since 2 December a new deadline applies in the EU. It affects companies that offer AI programs. These programs make texts, pictures, sound or videos."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "markieren",
+              "l": "markieren",
+              "g": "mark"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "erkennen",
+              "l": "erkennen",
+              "g": "recognise"
+            },
+            ":",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "works"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wasserzeichen",
+              "l": "das Wasserzeichen",
+              "g": "watermark"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "versteckten",
+              "l": "versteckt",
+              "g": "hidden"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datei",
+              "l": "die Datei",
+              "g": "file"
+            },
+            "."
+          ],
+          "en": "The companies must mark the results. A computer should recognise: this came from an AI. That works, for example, with a watermark or with hidden data in the file."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ",",
+            " ",
+            {
+              "w": "welche",
+              "l": "welch",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "nehmen",
+              "l": "nehmen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            ".",
+            " ",
+            {
+              "w": "Normale",
+              "l": "normal",
+              "g": "normal"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Bearbeiten",
+              "l": "bearbeiten",
+              "g": "editing"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "markieren",
+              "l": "markieren",
+              "g": "mark"
+            },
+            "."
+          ],
+          "en": "The law does not say which technology must be used. Normal programs for editing do not have to mark anything."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "applies"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Programme",
+              "l": "das KI-Programm",
+              "g": "AI programs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Markt",
+              "l": "der Markt",
+              "g": "market"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            ".",
+            " ",
+            {
+              "w": "Neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Extra-Zeit",
+              "l": "die Extra-Zeit",
+              "g": "extra time"
+            },
+            "."
+          ],
+          "en": "The deadline applies to AI programs that were already on the market before 2 August 2026. New programs did not get extra time."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was müssen die Firmen markieren?",
+          "q_en": "What must the companies mark?",
+          "options": [
+            "Die Ergebnisse der KI",
+            "Ihre Preise",
+            "Ihre Mitarbeiter"
+          ],
+          "options_en": [
+            "The results of the AI",
+            "Their prices",
+            "Their employees"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie kann man KI-Inhalte markieren?",
+          "q_en": "How can AI content be marked?",
+          "options": [
+            "Mit einem Brief",
+            "Mit einem Wasserzeichen",
+            "Mit einem Anruf"
+          ],
+          "options_en": [
+            "With a letter",
+            "With a watermark",
+            "With a phone call"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Für welche Programme gilt die Frist?",
+          "q_en": "For which programs does the deadline apply?",
+          "options": [
+            "Nur für Programme aus China",
+            "Für Programme, die schon vor dem 2. August 2026 auf dem Markt waren",
+            "Für alle Handys"
+          ],
+          "options_en": [
+            "Only for programs from China",
+            "For programs that were on the market before 2 August 2026",
+            "For all phones"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "EU",
+            "l": "die EU",
+            "g": "EU"
+          },
+          ":",
+          " ",
+          {
+            "w": "Frist",
+            "l": "die Frist",
+            "g": "deadline"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Kennzeichnung",
+            "l": "die Kennzeichnung",
+            "g": "labelling"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "KI-Inhalten",
+            "l": "der KI-Inhalt",
+            "g": "AI content"
+          },
+          " ",
+          {
+            "w": "endet",
+            "l": "enden",
+            "g": "ends"
+          }
+        ],
+        "en": "EU: deadline for labelling AI content ends"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "wichtige",
+              "l": "wichtig",
+              "g": "important"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "der Act",
+              "g": "Act"
+            },
+            " ",
+            {
+              "w": "abgelaufen",
+              "l": "ablaufen",
+              "g": "expired"
+            },
+            ".",
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "generativer",
+              "l": "generativ",
+              "g": "generative"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Programmen",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Texte",
+              "l": "der Text",
+              "g": "texts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Ton",
+              "l": "der Ton",
+              "g": "sound"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erzeugen",
+              "l": "erzeugen",
+              "g": "produce"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "maschinenlesbar",
+              "l": "maschinenlesbar",
+              "g": "machine-readable"
+            },
+            " ",
+            {
+              "w": "kennzeichnen",
+              "l": "kennzeichnen",
+              "g": "label"
+            },
+            "."
+          ],
+          "en": "On 2 December an important deadline of the AI Act ran out in the EU. Providers of generative AI, that is, of programs that produce texts, images, sound or videos, must now mark their results in a machine-readable way."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "betrifft",
+              "l": "betreffen",
+              "g": "affects"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Markt",
+              "l": "der Markt",
+              "g": "market"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neuere",
+              "l": "neu",
+              "g": "newer"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "es gab=there was"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "es gab=there was"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Übergangszeit",
+              "l": "die Übergangszeit",
+              "g": "transition period"
+            },
+            ";",
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "markieren",
+              "l": "markieren",
+              "g": "mark"
+            },
+            ".",
+            " ",
+            {
+              "w": "Welche",
+              "l": "welch",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ",",
+            " ",
+            {
+              "w": "schreibt",
+              "l": "vorschreiben",
+              "g": "prescribes"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetz",
+              "l": "das Gesetz",
+              "g": "law"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorschreiben",
+              "g": "part of vorschreiben"
+            },
+            ".",
+            " ",
+            {
+              "w": "Möglich",
+              "l": "möglich",
+              "g": "possible"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Wasserzeichen",
+              "l": "das Wasserzeichen",
+              "g": "watermark"
+            },
+            ",",
+            " ",
+            {
+              "w": "Metadaten",
+              "l": "die Metadaten",
+              "g": "metadata",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "methods",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The deadline concerns systems that were already on the market before 2 August 2026. For newer systems there was no transition period; they had to mark from the start. The law does not prescribe which technology the providers use. Watermarks, metadata or other methods are possible."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Markierung",
+              "l": "die Markierung",
+              "g": "marking"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "wirksam",
+              "l": "wirksam",
+              "g": "effective"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zuverlässig",
+              "l": "zuverlässig",
+              "g": "reliable"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "erhalten",
+              "l": "erhalten",
+              "g": "preserved"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Datei",
+              "l": "die Datei",
+              "g": "file"
+            },
+            " ",
+            {
+              "w": "komprimiert",
+              "l": "komprimieren",
+              "g": "compressed"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "hochgeladen",
+              "l": "hochladen",
+              "g": "uploaded"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "becomes"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ausgenommen",
+              "l": "ausnehmen",
+              "g": "exempt"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "einfache",
+              "l": "einfach",
+              "g": "simple"
+            },
+            " ",
+            {
+              "w": "Bearbeitungswerkzeuge",
+              "l": "das Bearbeitungswerkzeug",
+              "g": "editing tools",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inhalt",
+              "l": "der Inhalt",
+              "g": "content"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "wesentlich",
+              "l": "wesentlich",
+              "g": "substantially"
+            },
+            " ",
+            {
+              "w": "verändern",
+              "l": "verändern",
+              "g": "change"
+            },
+            "."
+          ],
+          "en": "The marking is meant to be effective and reliable and to remain, for example, even when a file is compressed or uploaded again. Simple editing tools that do not change the content substantially are exempt."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "benutzen",
+              "l": "benutzen",
+              "g": "use"
+            },
+            ",",
+            " ",
+            {
+              "w": "bringt",
+              "l": "bringen",
+              "g": "brings"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Kennzeichnungspflicht",
+              "l": "die Kennzeichnungspflicht",
+              "g": "labelling duty"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Deepfakes",
+              "l": "der Deepfake",
+              "g": "deepfakes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Herstellung",
+              "l": "die Herstellung",
+              "g": "production"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "offenlegen",
+              "l": "offenlegen",
+              "g": "disclose"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "zuständige",
+              "l": "zuständig",
+              "g": "responsible"
+            },
+            " ",
+            {
+              "w": "Behörde",
+              "l": "die Behörde",
+              "g": "authority"
+            },
+            "."
+          ],
+          "en": "For companies that only use AI, December brings no new marking duty. For deepfakes, however, they have had to disclose the artificial production since 2 August. In Germany the Federal Network Agency is the responsible authority."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was endete am 2. Dezember?",
+          "q_en": "What ended on 2 December?",
+          "options": [
+            "Eine Frist des AI Act für die Markierung",
+            "Ein Streik",
+            "Eine Messe"
+          ],
+          "options_en": [
+            "A deadline of the AI Act for marking",
+            "A strike",
+            "A fair"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Für welche Systeme galt eine Übergangszeit?",
+          "q_en": "For which systems did a transition period apply?",
+          "options": [
+            "Für Systeme, die nach dem 2. August 2026 starteten",
+            "Für Systeme, die vor dem 2. August 2026 auf dem Markt waren",
+            "Für alle Systeme"
+          ],
+          "options_en": [
+            "For systems launched after 2 August 2026",
+            "For systems that were on the market before 2 August 2026",
+            "For all systems"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Technik schreibt das Gesetz vor?",
+          "q_en": "Which technology does the law prescribe?",
+          "options": [
+            "Nur Wasserzeichen",
+            "Nur Metadaten",
+            "Keine bestimmte"
+          ],
+          "options_en": [
+            "Only watermarks",
+            "Only metadata",
+            "No particular one"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wer ist in Deutschland zuständig?",
+          "q_en": "Who is responsible in Germany?",
+          "options": [
+            "Die Bundesnetzagentur",
+            "Die Bahn",
+            "Das Finanzamt"
+          ],
+          "options_en": [
+            "The Federal Network Agency",
+            "The railway",
+            "The tax office"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "AI",
+            "l": "AI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "Act",
+            "l": "der Act",
+            "g": "Act"
+          },
+          ":",
+          " ",
+          {
+            "w": "Übergangsfrist",
+            "l": "die Übergangsfrist",
+            "g": "transition period"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Markierung",
+            "l": "die Markierung",
+            "g": "marking"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "KI-Inhalten",
+            "l": "der KI-Inhalt",
+            "g": "AI content"
+          },
+          " ",
+          {
+            "w": "ist",
+            "l": "sein",
+            "g": "is"
+          },
+          " ",
+          {
+            "w": "abgelaufen",
+            "l": "ablaufen",
+            "g": "expired"
+          }
+        ],
+        "en": "AI Act: transition period for marking AI content has expired"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übergangsfrist",
+              "l": "die Übergangsfrist",
+              "g": "transition period"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kennzeichnungspflicht",
+              "l": "die Kennzeichnungspflicht",
+              "g": "labelling duty"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "Artikel",
+              "l": "der Artikel",
+              "g": "Article"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Absatz",
+              "l": "der Absatz",
+              "g": "paragraph"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "Act",
+              "l": "der Act",
+              "g": "Act"
+            },
+            " ",
+            {
+              "w": "abgelaufen",
+              "l": "ablaufen",
+              "g": "expired"
+            },
+            ".",
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "generativer",
+              "l": "generativ",
+              "g": "generative"
+            },
+            " ",
+            {
+              "w": "KI-Systeme",
+              "l": "das KI-System",
+              "g": "AI systems",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Verkehr",
+              "l": "der Verkehr",
+              "g": "circulation (in Verkehr bringen = place on the market)"
+            },
+            " ",
+            {
+              "w": "gebracht",
+              "l": "bringen",
+              "g": "placed"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "synthetische",
+              "l": "synthetisch",
+              "g": "synthetic"
+            },
+            " ",
+            {
+              "w": "Ausgaben",
+              "l": "die Ausgabe",
+              "g": "outputs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "Audio",
+              "l": "das Audio",
+              "g": "audio"
+            },
+            ",",
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Videos",
+              "l": "das Video",
+              "g": "videos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Texte",
+              "l": "der Text",
+              "g": "texts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "nun",
+              "l": "nun",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "maschinenlesbar",
+              "l": "maschinenlesbar",
+              "g": "machine-readable"
+            },
+            " ",
+            {
+              "w": "markieren",
+              "l": "markieren",
+              "g": "mark"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "künstlich",
+              "l": "künstlich",
+              "g": "artificially"
+            },
+            " ",
+            {
+              "w": "erzeugt",
+              "l": "erzeugen",
+              "g": "produces"
+            },
+            " ",
+            {
+              "w": "erkennbar",
+              "l": "erkennbar",
+              "g": "recognisable"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            "."
+          ],
+          "en": "With 2 December 2026 the transition period for the marking duty under Article 50(2) of the AI Act has expired in the EU. Providers of generative AI systems that were placed on the market before 2 August 2026 must now mark synthetic outputs, that is audio, images, videos and texts, in a machine-readable way and make them recognisable as artificially generated."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Markt",
+              "l": "der Markt",
+              "g": "market"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came"
+            },
+            ",",
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Schonfrist",
+              "l": "die Schonfrist",
+              "g": "grace period"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesetzgeber",
+              "l": "der Gesetzgeber",
+              "g": "legislator"
+            },
+            " ",
+            {
+              "w": "schreibt",
+              "l": "vorschreiben",
+              "g": "prescribes"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "bestimmte",
+              "l": "bestimmt",
+              "g": "particular"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorschreiben",
+              "g": "part of vorschreiben"
+            },
+            ":",
+            " ",
+            {
+              "w": "Denkbar",
+              "l": "denkbar",
+              "g": "conceivable"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Herkunftsangaben",
+              "l": "die Herkunftsangabe",
+              "g": "provenance information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datei",
+              "l": "die Datei",
+              "g": "file"
+            },
+            ",",
+            " ",
+            {
+              "w": "Metadaten",
+              "l": "die Metadaten",
+              "g": "metadata",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Wasserzeichen",
+              "l": "das Wasserzeichen",
+              "g": "watermark"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lösungen",
+              "l": "die Lösung",
+              "g": "solutions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "wirksam",
+              "l": "wirksam",
+              "g": "effective"
+            },
+            ",",
+            " ",
+            {
+              "w": "interoperabel",
+              "l": "interoperabel",
+              "g": "interoperable"
+            },
+            ",",
+            " ",
+            {
+              "w": "robust",
+              "l": "robust",
+              "g": "robust"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zuverlässig",
+              "l": "zuverlässig",
+              "g": "reliable"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            ";",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Herkunftsinformation",
+              "l": "die Herkunftsinformation",
+              "g": "provenance information"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "Kompression",
+              "l": "die Kompression",
+              "g": "compression"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "erneutes",
+              "l": "erneut",
+              "g": "repeated"
+            },
+            " ",
+            {
+              "w": "Hochladen",
+              "l": "das Hochladen",
+              "g": "uploading"
+            },
+            " ",
+            {
+              "w": "überstehen",
+              "l": "überstehen",
+              "g": "survive"
+            },
+            "."
+          ],
+          "en": "Systems that came onto the market only after 2 August had no grace period. The legislator prescribes no particular technology: provenance information in the file, metadata or digital watermarks are conceivable. The solutions are to be effective, interoperable, robust and reliable; the provenance information must survive, for example, compression or re-uploading."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ausnahmen",
+              "l": "die Ausnahme",
+              "g": "exceptions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "es gibt=there are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "es gibt=there are"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Werkzeuge",
+              "l": "das Werkzeug",
+              "g": "tools",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "lediglich",
+              "l": "lediglich",
+              "g": "merely"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "üblichen",
+              "l": "üblich",
+              "g": "usual"
+            },
+            " ",
+            {
+              "w": "Bearbeitung",
+              "l": "die Bearbeitung",
+              "g": "editing"
+            },
+            " ",
+            {
+              "w": "unterstützen",
+              "l": "unterstützen",
+              "g": "support"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Eingabedaten",
+              "l": "die Eingabedaten",
+              "g": "input data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "wesentlich",
+              "l": "wesentlich",
+              "g": "substantially"
+            },
+            " ",
+            {
+              "w": "verändern",
+              "l": "verändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "sind zu unterscheiden=must be distinguished"
+            },
+            " ",
+            {
+              "w": "unterscheiden",
+              "l": "unterscheiden",
+              "g": "distinguish"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflichten",
+              "l": "die Pflicht",
+              "g": "duties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Betreiber",
+              "l": "der Betreiber",
+              "g": "deployers",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "whoever"
+            },
+            " ",
+            {
+              "w": "Deepfakes",
+              "l": "der Deepfake",
+              "g": "deepfakes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einsetzt",
+              "l": "einsetzen",
+              "g": "uses"
+            },
+            ",",
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Herkunft",
+              "l": "die Herkunft",
+              "g": "origin"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "August",
+              "l": "der August",
+              "g": "August"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "offenlegen",
+              "l": "offenlegen",
+              "g": "disclose"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "KI-Werkzeuge",
+              "l": "das KI-Werkzeug",
+              "g": "AI tools",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "klären",
+              "l": "klären",
+              "g": "clarify"
+            },
+            ",",
+            " ",
+            {
+              "w": "welche",
+              "l": "welch",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "Rolle",
+              "l": "die Rolle",
+              "g": "role"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "rechtlich",
+              "l": "rechtlich",
+              "g": "legally"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            "."
+          ],
+          "en": "There are exceptions for tools that merely support usual editing or do not substantially change the input data. The duties for deployers must be distinguished from the deadline: whoever uses deepfakes has had to disclose their artificial origin clearly since 2 August. Companies that only use AI tools must first clarify what legal role they have, however."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Verstöße",
+              "l": "der Verstoß",
+              "g": "violations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Transparenzpflichten",
+              "l": "die Transparenzpflicht",
+              "g": "transparency duties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "cites"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Computerwoche",
+              "l": "die Computerwoche",
+              "g": "Computerwoche (magazine)"
+            },
+            " ",
+            {
+              "w": "Bußgelder",
+              "l": "das Bußgeld",
+              "g": "fines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "part of bis zu=up to"
+            },
+            " ",
+            {
+              "w": "15",
+              "l": "15",
+              "g": "15"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "weltweiten",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "Jahresumsatzes",
+              "l": "der Jahresumsatz",
+              "g": "annual turnover"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zuständig",
+              "l": "zuständig",
+              "g": "responsible"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bundesnetzagentur",
+              "l": "die Bundesnetzagentur",
+              "g": "Federal Network Agency"
+            },
+            ".",
+            " ",
+            {
+              "w": "Praktisch",
+              "l": "praktisch",
+              "g": "in practice"
+            },
+            " ",
+            {
+              "w": "relevanter",
+              "l": "relevant",
+              "g": "more relevant"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "wettbewerbsrechtliche",
+              "l": "wettbewerbsrechtlich",
+              "g": "competition-law"
+            },
+            " ",
+            {
+              "w": "Risiken",
+              "l": "das Risiko",
+              "g": "risks",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "Abmahnungen",
+              "l": "die Abmahnung",
+              "g": "cease-and-desist letters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Mitbewerber",
+              "l": "der Mitbewerber",
+              "g": "competitors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Verbände",
+              "l": "der Verband",
+              "g": "associations",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "For violations of the transparency duties Computerwoche cites fines of up to 15 million euros or three percent of worldwide annual turnover. In Germany the Federal Network Agency is responsible. More relevant in practice, however, are risks under competition law, such as cease-and-desist letters from competitors or associations."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Für welche Anbieter lief die Frist am 2. Dezember ab?",
+          "q_en": "For which providers did the deadline run out on 2 December?",
+          "options": [
+            "Für Anbieter, die ihr System vor dem 2. August 2026 auf den Markt gebracht haben",
+            "Für alle Anbieter weltweit",
+            "Nur für Social-Media-Firmen"
+          ],
+          "options_en": [
+            "For providers that placed their system on the market before 2 August 2026",
+            "For all providers worldwide",
+            "Only for social-media firms"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Technik schreibt der AI Act vor?",
+          "q_en": "Which technology does the AI Act prescribe?",
+          "options": [
+            "Ausschließlich Wasserzeichen",
+            "Keine bestimmte Technik",
+            "Nur sichtbare Logos"
+          ],
+          "options_en": [
+            "Exclusively watermarks",
+            "No particular technology",
+            "Only visible logos"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Seit wann müssen Betreiber Deepfakes offenlegen?",
+          "q_en": "Since when must deployers disclose deepfakes?",
+          "options": [
+            "Seit dem 2. August",
+            "Seit dem 2. Dezember",
+            "Erst ab 2027"
+          ],
+          "options_en": [
+            "Since 2 August",
+            "Since 2 December",
+            "Only from 2027"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Behörde ist in Deutschland zuständig?",
+          "q_en": "Which authority is responsible in Germany?",
+          "options": [
+            "Das Kraftfahrt-Bundesamt",
+            "Die Bundesnetzagentur",
+            "Das Statistische Bundesamt"
+          ],
+          "options_en": [
+            "The Federal Motor Transport Authority",
+            "The Federal Network Agency",
+            "The Federal Statistical Office"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

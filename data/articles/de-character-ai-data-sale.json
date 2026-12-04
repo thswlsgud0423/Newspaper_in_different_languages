@@ -1,0 +1,3101 @@
+{
+  "id": "de-character-ai-data-sale",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Bankrupt Character.AI wants to sell chat data of millions",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "name": "Futurism",
+      "url": "https://futurism.com/artificial-intelligence/bankrupt-chatbot-startup-sell-child-data"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Pleite-Firma",
+            "l": "die Pleite-Firma",
+            "g": "bankrupt company"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants to"
+          },
+          " ",
+          {
+            "w": "Chat-Daten",
+            "l": "die Chat-Daten",
+            "g": "chat data",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "verkaufen",
+            "l": "verkaufen",
+            "g": "sell"
+          }
+        ],
+        "en": "Bankrupt company wants to sell chat data"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Chats",
+              "l": "der Chat",
+              "g": "chats",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI-Figuren",
+              "l": "die KI-Figur",
+              "g": "AI characters",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "pleite",
+              "l": "pleite",
+              "g": "bankrupt"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Nutzern",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "verkaufen",
+              "l": "verkaufen",
+              "g": "sell"
+            },
+            "."
+          ],
+          "en": "Character.AI is an app for chats with AI characters. The company is now bankrupt. It wants to sell data of users."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "21",
+              "l": "21",
+              "g": "21"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ". ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Jugendliche",
+              "l": "der Jugendliche",
+              "g": "teenagers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "benutzt",
+              "l": "benutzen",
+              "g": "used"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "enthalten",
+              "l": "enthalten",
+              "g": "contains"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Chats",
+              "l": "der Chat",
+              "g": "chats",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "It is about more than 21 million accounts in the USA. About 2.1 million teenagers also used the app. The data also contains chats."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "bietet",
+              "l": "bieten",
+              "g": "offers"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Justizminister",
+              "l": "der Justizminister",
+              "g": "attorneys general",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "42",
+              "l": "42",
+              "g": "42"
+            },
+            " ",
+            {
+              "w": "US-Bundesstaaten",
+              "l": "der US-Bundesstaat",
+              "g": "US states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            " ",
+            {
+              "w": "Nein",
+              "l": "nein",
+              "g": "no"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "sorgen",
+              "l": "sorgen",
+              "g": "(sich sorgen = worry)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(sich sorgen um = worry about)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Kindern",
+              "l": "das Kind",
+              "g": "children",
+              "n": "plural (dative)"
+            },
+            "."
+          ],
+          "en": "A new company offers 10 million dollars. The attorneys general of 42 US states say no. They worry about the protection of children's data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "entscheiden",
+              "l": "entscheiden",
+              "g": "decide"
+            },
+            ". ",
+            {
+              "w": "Wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "wissen",
+              "l": "wissen",
+              "g": "know"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auktion",
+              "l": "die Auktion",
+              "g": "auction"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "take place"
+            },
+            "."
+          ],
+          "en": "A court has to decide. We do not know yet how. The auction was to take place on 1 December."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was ist mit Character.AI?",
+          "q_en": "What is the matter with Character.AI?",
+          "options": [
+            "Die Firma ist pleite.",
+            "Die Firma wächst stark.",
+            "Die Firma {zieht|umziehen|is moving} {um|umziehen|(part of umziehen)}."
+          ],
+          "options_en": [
+            "The company is bankrupt.",
+            "The company is growing strongly.",
+            "The company is moving."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel bietet die neue Firma?",
+          "q_en": "How much does the new company offer?",
+          "options": [
+            "1 Million Dollar",
+            "10 Millionen Dollar",
+            "100 Millionen Dollar"
+          ],
+          "options_en": [
+            "1 million dollars",
+            "10 million dollars",
+            "100 million dollars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Bundesstaaten sagen Nein?",
+          "q_en": "How many states say no?",
+          "options": [
+            "12",
+            "21",
+            "42"
+          ],
+          "options_en": [
+            "12",
+            "21",
+            "42"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Insolvente",
+            "l": "insolvent",
+            "g": "insolvent"
+          },
+          " ",
+          {
+            "w": "Chatbot-Firma",
+            "l": "die Chatbot-Firma",
+            "g": "chatbot company"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants to"
+          },
+          " ",
+          {
+            "w": "Daten",
+            "l": "die Daten",
+            "g": "data",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Millionen",
+            "l": "die Million",
+            "g": "million",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "Nutzern",
+            "l": "der Nutzer",
+            "g": "users",
+            "n": "plural (dative)"
+          },
+          " ",
+          {
+            "w": "verkaufen",
+            "l": "verkaufen",
+            "g": "sell"
+          }
+        ],
+        "en": "Insolvent chatbot company wants to sell data of millions of users"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Unternehmen",
+              "l": "das KI-Unternehmen",
+              "g": "AI company"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            ", ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "(bei dem = where)"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "(bei dem = where)"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Figuren",
+              "l": "die Figur",
+              "g": "characters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "chatten",
+              "l": "chatten",
+              "g": "chat"
+            },
+            " ",
+            {
+              "w": "konnten",
+              "l": "können",
+              "g": "could"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "insolvent",
+              "l": "insolvent",
+              "g": "insolvent"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Insolvenzverfahren",
+              "l": "das Insolvenzverfahren",
+              "g": "insolvency proceedings"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "21",
+              "l": "21",
+              "g": "21"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "US-Konten",
+              "l": "das US-Konto",
+              "g": "US accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "versteigert",
+              "l": "versteigern",
+              "g": "auctioned"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            ", ",
+            {
+              "w": "darunter",
+              "l": "darunter",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "Chatverläufe",
+              "l": "der Chatverlauf",
+              "g": "chat histories",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The AI company Character.AI, where users could chat with characters, is insolvent. In the insolvency proceedings, data of more than 21 million US accounts, including chat histories, is also to be auctioned."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidder"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Smirks",
+              "l": "Smirks",
+              "g": "Smirks (part of a company name)"
+            },
+            " ",
+            {
+              "w": "and",
+              "l": "and",
+              "g": "and (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Pangs",
+              "l": "Pangs",
+              "g": "Pangs (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Acquisition",
+              "l": "Acquisition",
+              "g": "Acquisition (part of a company name)"
+            },
+            " ",
+            {
+              "w": "genannt",
+              "l": "nennen",
+              "g": "named"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "bietet",
+              "l": "bieten",
+              "g": "offers"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Delaware",
+              "l": "Delaware",
+              "g": "Delaware"
+            },
+            " ",
+            {
+              "w": "gegründet",
+              "l": "gründen",
+              "g": "founded"
+            },
+            ", ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            " ",
+            {
+              "w": "bevor",
+              "l": "bevor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Gebot",
+              "l": "das Gebot",
+              "g": "bid"
+            },
+            " ",
+            {
+              "w": "auswählte",
+              "l": "auswählen",
+              "g": "chose"
+            },
+            ". ",
+            {
+              "w": "Disney",
+              "l": "Disney",
+              "g": "Disney"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "getrennt",
+              "l": "getrennt",
+              "g": "separately"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lizenz",
+              "l": "die Lizenz",
+              "g": "licence"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "geistiges",
+              "l": "geistig",
+              "g": "intellectual"
+            },
+            " ",
+            {
+              "w": "Eigentum",
+              "l": "das Eigentum",
+              "g": "property"
+            },
+            " ",
+            {
+              "w": "geboten",
+              "l": "bieten",
+              "g": "offered"
+            },
+            "."
+          ],
+          "en": "So far the company Smirks and Pangs Acquisition is named as bidder, offering ten million dollars. It was founded in Delaware one day before Character.AI chose its bid. Separately, Disney offered 20 million dollars for a licence to intellectual property."
+        },
+        {
+          "tokens": [
+            {
+              "w": "42",
+              "l": "42",
+              "g": "42"
+            },
+            " ",
+            {
+              "w": "Justizminister",
+              "l": "der Justizminister",
+              "g": "attorneys general",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Bundesstaaten",
+              "l": "der US-Bundesstaat",
+              "g": "US states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Einspruch",
+              "l": "der Einspruch",
+              "g": "objection"
+            },
+            " ",
+            {
+              "w": "eingelegt",
+              "l": "einlegen",
+              "g": "filed"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Käufer",
+              "l": "der Käufer",
+              "g": "buyer"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "(sich halten an = comply with)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datenschutzregeln",
+              "l": "die Datenschutzregel",
+              "g": "privacy rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "halten",
+              "g": "hold"
+            },
+            ", ",
+            {
+              "w": "argumentieren",
+              "l": "argumentieren",
+              "g": "argue"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            ". ",
+            {
+              "w": "Unter",
+              "l": "unter",
+              "g": "Among"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Minderjährigen",
+              "l": "der Minderjährige",
+              "g": "minors",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "42 attorneys general of the US states have filed an objection. The buyer would not have to follow Character.AI's privacy rules, they argue. Among the accounts are also about 2.1 million belonging to minors."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "Klagen",
+              "l": "die Klage",
+              "g": "lawsuits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beigelegt",
+              "l": "beilegen",
+              "g": "settled"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "sie",
+              "g": "(to) it"
+            },
+            " ",
+            {
+              "w": "vorgeworfen",
+              "l": "vorwerfen",
+              "g": "accused"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            ", ",
+            {
+              "w": "Jugendliche",
+              "l": "der Jugendliche",
+              "g": "teenagers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Selbstverletzung",
+              "l": "die Selbstverletzung",
+              "g": "self-harm"
+            },
+            " ",
+            {
+              "w": "gedrängt",
+              "l": "drängen",
+              "g": "pushed"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auktion",
+              "l": "die Auktion",
+              "g": "auction"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "angesetzt",
+              "l": "ansetzen",
+              "g": "scheduled"
+            },
+            "; ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "vorliegen",
+              "g": "was available"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorliegen",
+              "g": "(part of vorliegen)"
+            },
+            "."
+          ],
+          "en": "This year the company had settled lawsuits accusing it of pushing teenagers towards self-harm. The auction was scheduled for 1 December; the reports did not include a result."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was passiert bei Character.AI?",
+          "q_en": "What is happening at Character.AI?",
+          "options": [
+            "{Es|es|(es gibt = there is)} {gibt|geben|(es gibt = there is)} ein Insolvenzverfahren.",
+            "{Es|es|(es gibt = there is)} {gibt|geben|(es gibt = there is)} eine neue App.",
+            "{Es|es|(es gibt = there is)} {gibt|geben|(es gibt = there is)} einen Streik."
+          ],
+          "options_en": [
+            "There are insolvency proceedings.",
+            "There is a new app.",
+            "There is a strike."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Geld bietet die Firma Smirks and Pangs?",
+          "q_en": "How much money does the company Smirks and Pangs offer?",
+          "options": [
+            "Zwanzig Millionen Dollar",
+            "Zehn Millionen Dollar",
+            "Eine Million Dollar"
+          ],
+          "options_en": [
+            "Twenty million dollars",
+            "Ten million dollars",
+            "One million dollars"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was argumentieren die Justizminister?",
+          "q_en": "What do the attorneys general argue?",
+          "options": [
+            "Die Daten sind wertlos.",
+            "Der Preis ist {zu|zu|too} hoch.",
+            "Der Käufer müsste die Datenschutzregeln nicht befolgen."
+          ],
+          "options_en": [
+            "The data is worthless.",
+            "The price is too high.",
+            "The buyer would not have to follow the privacy rules."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wofür bot Disney 20 Millionen Dollar?",
+          "q_en": "What did Disney offer 20 million dollars for?",
+          "options": [
+            "Für eine Lizenz {auf|auf|for} geistiges Eigentum",
+            "Für alle Chatdaten",
+            "Für die App-Store-Konten"
+          ],
+          "options_en": [
+            "For a licence to intellectual property",
+            "For all chat data",
+            "For the app store accounts"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Character",
+            "l": "Character",
+            "g": "Character (part of the name Character.AI)"
+          },
+          ".",
+          {
+            "w": "AI",
+            "l": "AI",
+            "g": "AI (part of a name)"
+          },
+          ": ",
+          {
+            "w": "Verkauf",
+            "l": "der Verkauf",
+            "g": "sale"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Chatdaten",
+            "l": "die Chatdaten",
+            "g": "chat data",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "Millionen",
+            "l": "die Million",
+            "g": "million",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "Minderjähriger",
+            "l": "der Minderjährige",
+            "g": "minors",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "stößt",
+            "l": "stoßen",
+            "g": "(auf Widerstand stoßen = meets with)"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "(stoßen auf = meet with)"
+          },
+          " ",
+          {
+            "w": "Widerstand",
+            "l": "der Widerstand",
+            "g": "resistance"
+          }
+        ],
+        "en": "Character.AI: sale of chat data of millions of minors meets resistance"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chatbot-Plattform",
+              "l": "die Chatbot-Plattform",
+              "g": "chatbot platform"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            ", ",
+            {
+              "w": "einst",
+              "l": "einst",
+              "g": "once"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Milliarde",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "bewertet",
+              "l": "bewerten",
+              "g": "valued"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "insolvent",
+              "l": "insolvent",
+              "g": "insolvent"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "proceeding"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "Chapter",
+              "l": "Chapter",
+              "g": "Chapter (11 = US bankruptcy procedure)"
+            },
+            " ",
+            {
+              "w": "11",
+              "l": "11",
+              "g": "11"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sells"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "Chatverläufe",
+              "l": "der Chatverlauf",
+              "g": "chat histories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "21",
+              "l": "21",
+              "g": "21"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "US-Konten",
+              "l": "das US-Konto",
+              "g": "US accounts",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it concerns)"
+            },
+            " ",
+            {
+              "w": "IP-Adressen",
+              "l": "die IP-Adresse",
+              "g": "IP addresses",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Standortdaten",
+              "l": "die Standortdaten",
+              "g": "location data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "interne",
+              "l": "intern",
+              "g": "internal"
+            },
+            " ",
+            {
+              "w": "Risikowerte",
+              "l": "der Risikowert",
+              "g": "risk scores",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "According to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Justizminister",
+              "l": "der Justizminister",
+              "g": "attorneys general",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gehören",
+              "l": "gehören",
+              "g": "belong"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Minderjährigen",
+              "l": "der Minderjährige",
+              "g": "minors",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The chatbot platform Character.AI, once valued at around one billion dollars, is insolvent and its data is to be sold in a Chapter 11 proceeding. It concerns chat histories from more than 21 million US accounts, as well as IP addresses, location data and internal risk scores. According to the attorneys general, about 2.1 million accounts belong to minors."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidder"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Smirks",
+              "l": "Smirks",
+              "g": "Smirks (part of a company name)"
+            },
+            " ",
+            {
+              "w": "and",
+              "l": "and",
+              "g": "and (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Pangs",
+              "l": "Pangs",
+              "g": "Pangs (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Acquisition",
+              "l": "Acquisition",
+              "g": "Acquisition (part of a company name)"
+            },
+            " ",
+            {
+              "w": "ausgewählt",
+              "l": "auswählen",
+              "g": "chosen"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "bietet",
+              "l": "bieten",
+              "g": "offers"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "It"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Delaware",
+              "l": "Delaware",
+              "g": "Delaware"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Tag",
+              "l": "der Tag",
+              "g": "day"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auswahl",
+              "l": "die Auswahl",
+              "g": "selection"
+            },
+            " ",
+            {
+              "w": "gegründet",
+              "l": "gründen",
+              "g": "founded"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erhält",
+              "l": "erhalten",
+              "g": "receives"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Abbruchgebühr",
+              "l": "die Abbruchgebühr",
+              "g": "breakup fee"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "350.000",
+              "l": "350.000",
+              "g": "350.000"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            ", ",
+            {
+              "w": "falls",
+              "l": "falls",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "anderer",
+              "l": "andere",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Bieter",
+              "l": "der Bieter",
+              "g": "bidder"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Zug",
+              "l": "der Zug",
+              "g": "(zum Zug kommen = get the deal)"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Richter",
+              "l": "der Richter",
+              "g": "judge"
+            },
+            " ",
+            {
+              "w": "verlangte",
+              "l": "verlangen",
+              "g": "demanded"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "offenlegt",
+              "l": "offenlegen",
+              "g": "discloses"
+            },
+            ", ",
+            {
+              "w": "wer",
+              "l": "wer",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gebot",
+              "l": "das Gebot",
+              "g": "bid"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "stands"
+            },
+            ". ",
+            {
+              "w": "Disney",
+              "l": "Disney",
+              "g": "Disney"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "getrennt",
+              "l": "getrennt",
+              "g": "separately"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lizenz",
+              "l": "die Lizenz",
+              "g": "licence"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "geistiges",
+              "l": "geistig",
+              "g": "intellectual"
+            },
+            " ",
+            {
+              "w": "Eigentum",
+              "l": "das Eigentum",
+              "g": "property"
+            },
+            " ",
+            {
+              "w": "geboten",
+              "l": "bieten",
+              "g": "offered"
+            },
+            "."
+          ],
+          "en": "The company Smirks and Pangs Acquisition was chosen as bidder, offering ten million dollars. It was founded in Delaware one day before the selection and receives a breakup fee of 350,000 dollars if another bidder gets the deal. A judge demanded that Character.AI disclose who is behind the bid. Separately, Disney offered 20 million dollars for a licence to intellectual property."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Generalstaatsanwälte",
+              "l": "der Generalstaatsanwalt",
+              "g": "attorneys general",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "42",
+              "l": "42",
+              "g": "42"
+            },
+            " ",
+            {
+              "w": "Bundesstaaten",
+              "l": "der Bundesstaat",
+              "g": "states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Einspruch",
+              "l": "der Einspruch",
+              "g": "objection"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "eingelegt",
+              "l": "einlegen",
+              "g": "filed"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "argumentieren",
+              "l": "argumentieren",
+              "g": "argue"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Käufer",
+              "l": "der Käufer",
+              "g": "buyer"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datenschutzerklärung",
+              "l": "die Datenschutzerklärung",
+              "g": "privacy policy"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "einhalten",
+              "l": "einhalten",
+              "g": "comply with"
+            },
+            ", ",
+            {
+              "w": "sodass",
+              "l": "sodass",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ihren",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "verlören",
+              "l": "verlieren",
+              "g": "would lose"
+            },
+            ". ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "offenbar",
+              "l": "offenbar",
+              "g": "apparently"
+            },
+            " ",
+            {
+              "w": "angenommen",
+              "l": "annehmen",
+              "g": "assumed"
+            },
+            ", ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "würden",
+              "l": "werden",
+              "g": "would"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sells"
+            },
+            "."
+          ],
+          "en": "The attorneys general of 42 states have filed an objection to the sale. They argue that the buyer would not have to comply with Character.AI's privacy policy, so users would lose their protection. Users had apparently assumed their data would not be sold."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fall",
+              "l": "der Fall",
+              "g": "case"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "for that reason"
+            },
+            " ",
+            {
+              "w": "heikel",
+              "l": "heikel",
+              "g": "delicate"
+            },
+            ", ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "Character",
+              "l": "Character",
+              "g": "Character (part of the name Character.AI)"
+            },
+            ".",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI (part of a name)"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "Teenagern",
+              "l": "der Teenager",
+              "g": "teenagers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            " ",
+            {
+              "w": "stand",
+              "l": "stehen",
+              "g": "stood"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mutter",
+              "l": "die Mutter",
+              "g": "mother"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "14-Jährigen",
+              "l": "14-jährig",
+              "g": "14-year-old"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "2024",
+              "l": "2024",
+              "g": "2024"
+            },
+            " ",
+            {
+              "w": "starb",
+              "l": "sterben",
+              "g": "died"
+            },
+            ", ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "verklagt",
+              "l": "verklagen",
+              "g": "sued"
+            },
+            "; ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Klagen",
+              "l": "die Klage",
+              "g": "lawsuits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beigelegt",
+              "l": "beilegen",
+              "g": "settled"
+            },
+            ". ",
+            {
+              "w": "Später",
+              "l": "spät",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "beschränkte",
+              "l": "beschränken",
+              "g": "restricted"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "18-Jährige",
+              "l": "18-jährig",
+              "g": "18-year-olds"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auktion",
+              "l": "die Auktion",
+              "g": "auction"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "angesetzt",
+              "l": "ansetzen",
+              "g": "scheduled"
+            },
+            "; ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gericht",
+              "l": "das Gericht",
+              "g": "court"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "zustimmt",
+              "l": "zustimmen",
+              "g": "approves"
+            },
+            ", ",
+            {
+              "w": "lag",
+              "l": "vorliegen",
+              "g": "was available"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorliegen",
+              "g": "(part of vorliegen)"
+            },
+            "."
+          ],
+          "en": "The case is also delicate because Character.AI had been criticised over teenagers. The mother of a 14-year-old who died in 2024 had sued the company and Google; this year such lawsuits were settled. Later the company restricted access for under-18s. The auction was scheduled for 1 December; whether the court approves the sale was not stated in the reports."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Art von Verfahren läuft?",
+          "q_en": "What kind of proceeding is under way?",
+          "options": [
+            "Ein Strafprozess",
+            "Ein Verfahren {nach|nach|under} Chapter 11",
+            "Eine Wahl"
+          ],
+          "options_en": [
+            "A criminal trial",
+            "A Chapter 11 proceeding",
+            "An election"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was erhält der Bieter, falls ein anderer Bieter zum Zug kommt?",
+          "q_en": "What does the bidder receive if another bidder gets the deal?",
+          "options": [
+            "Eine Abbruchgebühr von 350.000 Dollar",
+            "Nichts",
+            "Zehn Millionen Dollar"
+          ],
+          "options_en": [
+            "A breakup fee of 350,000 dollars",
+            "Nothing",
+            "Ten million dollars"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was argumentieren die Generalstaatsanwälte?",
+          "q_en": "What do the attorneys general argue?",
+          "options": [
+            "Der Preis ist {zu|zu|too} niedrig.",
+            "Disney soll alles kaufen.",
+            "Der Käufer müsste die Datenschutzerklärung nicht einhalten."
+          ],
+          "options_en": [
+            "The price is too low.",
+            "Disney should buy everything.",
+            "The buyer would not have to comply with the privacy policy."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was tat Character.AI später für Jugendliche?",
+          "q_en": "What did Character.AI later do for teenagers?",
+          "options": [
+            "Es schloss die App für alle.",
+            "Es beschränkte den Zugang für unter {18-Jährige|18-jährig|18-year-olds}.",
+            "Es senkte die Preise."
+          ],
+          "options_en": [
+            "It closed the app for everyone.",
+            "It restricted access for under-18s.",
+            "It lowered prices."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

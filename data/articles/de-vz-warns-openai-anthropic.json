@@ -1,0 +1,3029 @@
+{
+  "id": "de-vz-warns-openai-anthropic",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "Consumer advice centre sends warning letters to OpenAI and Anthropic",
+  "sources": [
+    {
+      "name": "Verbraucherzentrale Niedersachsen (press release)",
+      "url": "https://www.verbraucherzentrale-niedersachsen.de/node/127562"
+    },
+    {
+      "name": "beck-aktuell",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/abmahnung-anthropic-openai-verbraucherschutz-agb-klauseln-verstoss-2026-11-30"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Warnung",
+            "l": "die Warnung",
+            "g": "warning"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "an",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "OpenAI",
+            "l": "OpenAI",
+            "g": "OpenAI"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          }
+        ],
+        "en": "Warning to OpenAI and Anthropic"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre (an organisation that helps customers)"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has (auxiliary verb)"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "KI-Firmen",
+              "l": "die KI-Firma",
+              "g": "AI companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Warnung",
+              "l": "die Warnung",
+              "g": "warning"
+            },
+            " ",
+            {
+              "w": "geschickt",
+              "l": "schicken",
+              "g": "sent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heißen",
+              "l": "heißen",
+              "g": "are called"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Claude",
+              "l": "Claude",
+              "g": "Claude"
+            },
+            "."
+          ],
+          "en": "The consumer advice centre of Lower Saxony has sent a warning to two AI companies. The companies are called OpenAI and Anthropic. They make ChatGPT and Claude."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Steuern",
+              "l": "die Steuer",
+              "g": "taxes",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "in the opinion of"
+            },
+            " ",
+            {
+              "w": "Meinung",
+              "l": "die Meinung",
+              "g": "opinion"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Verbraucherschützer",
+              "l": "der Verbraucherschützer",
+              "g": "consumer advocates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlaubt",
+              "g": "allowed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ganzen",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Preis",
+              "l": "der Preis",
+              "g": "price"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "see"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "eigenem",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Willen",
+              "l": "der Wille",
+              "g": "will"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "find"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherschützer",
+              "l": "der Verbraucherschützer",
+              "g": "consumer advocates"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "richtig",
+              "l": "richtig",
+              "g": "right"
+            },
+            "."
+          ],
+          "en": "Anthropic shows the prices without taxes. In the opinion of the consumer advocates that is not allowed. Customers must see the whole price. Also the company may change prices at its own will. The consumer advocates do not find that right."
+        },
+        {
+          "tokens": [
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "Plus",
+              "g": "Plus"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Bereiche",
+              "l": "der Bereich",
+              "g": "areas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zusammenlegen",
+              "l": "zusammenlegen",
+              "g": "merge"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "der Token",
+              "g": "tokens (small pieces of text)",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "rechnen",
+              "l": "rechnen",
+              "g": "count"
+            },
+            ",",
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "any more"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Nachrichten",
+              "l": "die Nachricht",
+              "g": "messages",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "vielleicht",
+              "l": "vielleicht",
+              "g": "maybe"
+            },
+            " ",
+            {
+              "w": "öfter",
+              "l": "oft",
+              "g": "more often"
+            },
+            " ",
+            {
+              "w": "extra",
+              "l": "extra",
+              "g": "extra"
+            },
+            " ",
+            {
+              "w": "bezahlen",
+              "l": "bezahlen",
+              "g": "pay"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kündigen",
+              "l": "das Kündigen",
+              "g": "cancelling"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "kompliziert",
+              "l": "kompliziert",
+              "g": "complicated"
+            },
+            "."
+          ],
+          "en": "OpenAI wants to merge two areas in ChatGPT Plus. Also one is to count in tokens, no longer by messages. Customers may then have to pay extra more often. Cancelling is also said to be too complicated."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Warnung",
+              "l": "die Warnung",
+              "g": "warning"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "not yet"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Klage",
+              "l": "die Klage",
+              "g": "lawsuit"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "rät",
+              "l": "raten",
+              "g": "advises"
+            },
+            ":",
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Rechnung",
+              "l": "die Rechnung",
+              "g": "bill"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            "."
+          ],
+          "en": "A warning is not yet a lawsuit. The consumer advice centre advises: customers should check their bill."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat die Warnung geschickt?",
+          "q_en": "Who sent the warning?",
+          "options": [
+            "Die Verbraucherzentrale Niedersachsen",
+            "Die Bundesregierung",
+            "Google"
+          ],
+          "options_en": [
+            "The consumer advice centre of Lower Saxony",
+            "The federal government",
+            "Google"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kritisiert sie bei Anthropic?",
+          "q_en": "What does it criticise at Anthropic?",
+          "options": [
+            "Die Firma ist zu klein.",
+            "Die Preise sind ohne Steuern angegeben.",
+            "Claude ist zu langsam."
+          ],
+          "options_en": [
+            "The company is too small.",
+            "The prices are shown without taxes.",
+            "Claude is too slow."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie soll bei ChatGPT Plus künftig gezählt werden?",
+          "q_en": "How is usage to be counted in future at ChatGPT Plus?",
+          "options": [
+            "Nach Nachrichten",
+            "Nach Tokens",
+            "Nach Stunden"
+          ],
+          "options_en": [
+            "By messages",
+            "By tokens",
+            "By hours"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Verbraucherschützer",
+            "l": "der Verbraucherschützer",
+            "g": "consumer advocates",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "mahnen",
+            "l": "abmahnen",
+            "g": "warn formally"
+          },
+          " ",
+          {
+            "w": "OpenAI",
+            "l": "OpenAI",
+            "g": "OpenAI"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          },
+          " ",
+          {
+            "w": "ab",
+            "l": "abmahnen",
+            "g": "(part of abmahnen)"
+          }
+        ],
+        "en": "Consumer advocates formally warn OpenAI and Anthropic"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has (auxiliary verb)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "irischen",
+              "l": "irisch",
+              "g": "Irish"
+            },
+            " ",
+            {
+              "w": "Gesellschaften",
+              "l": "die Gesellschaft",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "abgemahnt",
+              "l": "abmahnen",
+              "g": "formally warned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Abmahnung",
+              "l": "die Abmahnung",
+              "g": "formal warning letter"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "demands"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auffordern",
+              "g": "(part of auffordern)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Verhalten",
+              "l": "das Verhalten",
+              "g": "behaviour"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Warnung",
+              "l": "die Warnung",
+              "g": "warning"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekannt",
+              "g": "known"
+            },
+            "."
+          ],
+          "en": "The consumer advice centre of Lower Saxony has formally warned the Irish companies of OpenAI and Anthropic. With a formal warning letter one demands that a company change a behaviour. The warning became known on 26 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it (the organisation)"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Punkte",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Claude-Abos",
+              "l": "das Abo",
+              "g": "Claude subscriptions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are shown"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Steuern",
+              "l": "die Steuer",
+              "g": "taxes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            ",",
+            " ",
+            {
+              "w": "obwohl",
+              "l": "obwohl",
+              "g": "although"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesamtpreis",
+              "l": "der Gesamtpreis",
+              "g": "total price"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "see"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "ihren",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Geschäftsbedingungen",
+              "l": "die Geschäftsbedingung",
+              "g": "terms and conditions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Angebote",
+              "l": "das Angebot",
+              "g": "plans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Belieben",
+              "l": "das Belieben",
+              "g": "discretion"
+            },
+            " ",
+            {
+              "w": "ändern",
+              "l": "ändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "halten",
+              "g": "considers"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "(halten für = consider)"
+            },
+            " ",
+            {
+              "w": "unzulässig",
+              "l": "unzulässig",
+              "g": "impermissible"
+            },
+            "."
+          ],
+          "en": "At Anthropic it criticises two points: the prices for Claude subscriptions are shown online without taxes, although customers have to see the total price. Also the company may, according to its terms and conditions, change prices and plans at its discretion. The consumer advice centre considers that impermissible."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "geplante",
+              "l": "geplant",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "Änderungen",
+              "l": "die Änderung",
+              "g": "changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "Plus",
+              "g": "Plus"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chat-",
+              "l": "der Chat",
+              "g": "chat"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Work-Bereich",
+              "l": "der Work-Bereich",
+              "g": "work area"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are to"
+            },
+            " ",
+            {
+              "w": "zusammengeführt",
+              "l": "zusammenführen",
+              "g": "be merged"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbrauch",
+              "l": "der Verbrauch",
+              "g": "usage"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "der Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Nachrichten",
+              "l": "die Nachricht",
+              "g": "messages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemessen",
+              "l": "messen",
+              "g": "measured"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzung",
+              "l": "die Nutzung",
+              "g": "usage"
+            },
+            " ",
+            {
+              "w": "auswirkt",
+              "l": "auswirken",
+              "g": "affects"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kündigung",
+              "l": "die Kündigung",
+              "g": "cancellation"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Abos",
+              "l": "das Abo",
+              "g": "subscriptions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "kompliziert",
+              "l": "kompliziert",
+              "g": "complicated"
+            },
+            "."
+          ],
+          "en": "At OpenAI it is about planned changes to ChatGPT Plus. The chat and work areas are to be merged, and usage is to be measured in tokens instead of messages. It remains unclear how that affects usage. The cancellation of subscriptions is also said to be too complicated."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Abmahnung",
+              "l": "die Abmahnung",
+              "g": "formal warning letter"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "not yet"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Klage",
+              "l": "die Klage",
+              "g": "lawsuit"
+            },
+            ".",
+            " ",
+            {
+              "w": "Beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "geäußert",
+              "l": "äußern",
+              "g": "commented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "Rechnungen",
+              "l": "die Rechnung",
+              "g": "bills",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Tarife",
+              "l": "der Tarif",
+              "g": "plans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            "."
+          ],
+          "en": "A formal warning letter is not yet a lawsuit. Neither company has commented yet, according to the reports. Customers should check bills and plans."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wen hat die Verbraucherzentrale Niedersachsen abgemahnt?",
+          "q_en": "Whom did the consumer advice centre of Lower Saxony formally warn?",
+          "options": [
+            "Google und Microsoft",
+            "OpenAI und Anthropic",
+            "Meta und Amazon"
+          ],
+          "options_en": [
+            "Google and Microsoft",
+            "OpenAI and Anthropic",
+            "Meta and Amazon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was kritisiert sie bei den Preisen von Claude?",
+          "q_en": "What does it criticise about Claude's prices?",
+          "options": [
+            "Sie sind zu hoch.",
+            "Sie sind ohne Steuern angegeben.",
+            "Sie sind nur auf Englisch."
+          ],
+          "options_en": [
+            "They are too high.",
+            "They are shown without taxes.",
+            "They are only in English."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was soll bei ChatGPT Plus künftig in Tokens gemessen werden?",
+          "q_en": "What is to be measured in tokens at ChatGPT Plus in future?",
+          "options": [
+            "Der Preis",
+            "Die Kündigungsfrist",
+            "Der Verbrauch"
+          ],
+          "options_en": [
+            "The price",
+            "The notice period",
+            "The usage"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Abmahnung",
+            "l": "die Abmahnung",
+            "g": "formal warning letter"
+          },
+          " ",
+          {
+            "w": "wegen",
+            "l": "wegen",
+            "g": "over"
+          },
+          " ",
+          {
+            "w": "KI-Abos",
+            "l": "das KI-Abo",
+            "g": "AI subscriptions",
+            "n": "plural"
+          },
+          ":",
+          " ",
+          {
+            "w": "Verbraucherschützer",
+            "l": "der Verbraucherschützer",
+            "g": "consumer advocates",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "nehmen",
+            "l": "nehmen",
+            "g": "take (ins Visier nehmen = take aim at)"
+          },
+          " ",
+          {
+            "w": "OpenAI",
+            "l": "OpenAI",
+            "g": "OpenAI"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          },
+          " ",
+          {
+            "w": "ins",
+            "l": "in",
+            "g": "(ins Visier nehmen = take aim at)"
+          },
+          " ",
+          {
+            "w": "Visier",
+            "l": "das Visier",
+            "g": "(ins Visier nehmen = take aim at)"
+          }
+        ],
+        "en": "Warning letters over AI subscriptions: consumer advocates take aim at OpenAI and Anthropic"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "Niedersachsen",
+              "l": "Niedersachsen",
+              "g": "Lower Saxony"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has (auxiliary verb)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "irischen",
+              "l": "irisch",
+              "g": "Irish"
+            },
+            " ",
+            {
+              "w": "Tochtergesellschaften",
+              "l": "die Tochtergesellschaft",
+              "g": "subsidiaries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "abgemahnt",
+              "l": "abmahnen",
+              "g": "formally warned"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verträge",
+              "l": "der Vertrag",
+              "g": "contracts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Verbrauchern",
+              "l": "der Verbraucher",
+              "g": "consumers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "conclude"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Organisation",
+              "l": "die Organisation",
+              "g": "organisation"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "mehreren",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Punkten",
+              "l": "der Punkt",
+              "g": "points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Verstöße",
+              "l": "der Verstoß",
+              "g": "violations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Verbraucherrecht",
+              "l": "das Verbraucherrecht",
+              "g": "consumer law"
+            },
+            "."
+          ],
+          "en": "The consumer advice centre of Lower Saxony has formally warned the Irish subsidiaries of Anthropic and OpenAI, which conclude the contracts with consumers in the EU. The organisation sees violations of consumer law in several points."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "angeben",
+              "g": "states"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abo-Preise",
+              "l": "der Abo-Preis",
+              "g": "subscription prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Claude",
+              "l": "Claude",
+              "g": "Claude"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Steuern",
+              "l": "die Steuer",
+              "g": "taxes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "angeben",
+              "g": "(part of angeben)"
+            },
+            ",",
+            " ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Ansicht",
+              "l": "die Ansicht",
+              "g": "view"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Verbraucherschützer",
+              "l": "der Verbraucherschützer",
+              "g": "consumer advocates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflicht",
+              "l": "die Pflicht",
+              "g": "obligation"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Angabe",
+              "l": "die Angabe",
+              "g": "stating"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Gesamtpreises",
+              "l": "der Gesamtpreis",
+              "g": "total price"
+            },
+            " ",
+            {
+              "w": "verstößt",
+              "l": "verstoßen",
+              "g": "violates"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hinzu",
+              "l": "hinzu",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Klausel",
+              "l": "die Klausel",
+              "g": "clause"
+            },
+            ",",
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Preise",
+              "l": "der Preis",
+              "g": "prices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Pläne",
+              "l": "der Plan",
+              "g": "plans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Ermessen",
+              "l": "das Ermessen",
+              "g": "discretion"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Unternehmens",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "geändert",
+              "l": "ändern",
+              "g": "changed"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solche",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "einseitige",
+              "l": "einseitig",
+              "g": "one-sided"
+            },
+            " ",
+            {
+              "w": "Änderung",
+              "l": "die Änderung",
+              "g": "change"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "klar",
+              "l": "klar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "benannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "Gründe",
+              "l": "der Grund",
+              "g": "reasons",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "unzulässig",
+              "l": "unzulässig",
+              "g": "impermissible"
+            },
+            "."
+          ],
+          "en": "Anthropic states the subscription prices for Claude without taxes, which, in the view of the consumer advocates, violates the obligation to state the total price. In addition there is a clause under which prices and plans may be changed at the company's discretion. Such a one-sided change without clearly named reasons is impermissible."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "richtet",
+              "l": "richten",
+              "g": "is directed"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geplante",
+              "l": "geplant",
+              "g": "planned"
+            },
+            " ",
+            {
+              "w": "Zusammenführung",
+              "l": "die Zusammenführung",
+              "g": "merging"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Chat-",
+              "l": "der Chat",
+              "g": "chat"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Work-Bereich",
+              "l": "der Work-Bereich",
+              "g": "work area"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Plus-Abo",
+              "l": "das Plus-Abo",
+              "g": "Plus subscription"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bündelung",
+              "l": "die Bündelung",
+              "g": "pooling"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Kontingente",
+              "l": "das Kontingent",
+              "g": "quotas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "ChatGPT",
+              "l": "ChatGPT",
+              "g": "ChatGPT"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programmierwerkzeug",
+              "l": "das Programmierwerkzeug",
+              "g": "coding tool"
+            },
+            " ",
+            {
+              "w": "Codex",
+              "l": "Codex",
+              "g": "Codex"
+            },
+            ".",
+            " ",
+            {
+              "w": "Weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbrauch",
+              "l": "der Verbrauch",
+              "g": "usage"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "der Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Nachrichten",
+              "l": "die Nachricht",
+              "g": "messages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemessen",
+              "l": "messen",
+              "g": "measured"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is to"
+            },
+            ",",
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            ",",
+            " ",
+            {
+              "w": "welche",
+              "l": "welcher",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "Folgen",
+              "l": "die Folge",
+              "g": "consequences",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "häufiger",
+              "l": "häufig",
+              "g": "more often"
+            },
+            " ",
+            {
+              "w": "kostenpflichtige",
+              "l": "kostenpflichtig",
+              "g": "paid"
+            },
+            " ",
+            {
+              "w": "Credits",
+              "l": "der Credit",
+              "g": "credits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kaufen",
+              "l": "kaufen",
+              "g": "buy"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "moreover"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kündigung",
+              "l": "die Kündigung",
+              "g": "cancellation"
+            },
+            " ",
+            {
+              "w": "unnötig",
+              "l": "unnötig",
+              "g": "unnecessarily"
+            },
+            " ",
+            {
+              "w": "kompliziert",
+              "l": "kompliziert",
+              "g": "complicated"
+            },
+            "."
+          ],
+          "en": "At OpenAI the criticism is directed against the planned merging of the chat and work areas in the Plus subscription and against the pooling of the quotas of ChatGPT and the coding tool Codex. Because usage is to be measured in tokens instead of messages in future, it remains unclear what consequences that has for customers; they could have to buy paid credits more often. Moreover, cancellation is unnecessarily complicated."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            " ",
+            {
+              "w": "Brandenburg",
+              "l": "Brandenburg",
+              "g": "Brandenburg"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "OpenAI",
+              "l": "OpenAI",
+              "g": "OpenAI"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Juli",
+              "l": "der Juli",
+              "g": "July"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Preisanpassungsklausel",
+              "l": "die Preisanpassungsklausel",
+              "g": "price adjustment clause"
+            },
+            " ",
+            {
+              "w": "abgemahnt",
+              "l": "abmahnen",
+              "g": "formally warned"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "später",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "geklagt",
+              "l": "klagen",
+              "g": "sued"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "verbindliche",
+              "l": "verbindlich",
+              "g": "binding"
+            },
+            " ",
+            {
+              "w": "Unterlassungserklärung",
+              "l": "die Unterlassungserklärung",
+              "g": "cease-and-desist declaration"
+            },
+            " ",
+            {
+              "w": "abgegeben",
+              "l": "abgeben",
+              "g": "submitted"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Fristen",
+              "l": "die Frist",
+              "g": "deadlines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "give"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichte",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "aktuellen",
+              "l": "aktuell",
+              "g": "current"
+            },
+            " ",
+            {
+              "w": "Fall",
+              "l": "der Fall",
+              "g": "case"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "rät",
+              "l": "raten",
+              "g": "advises"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbraucherzentrale",
+              "l": "die Verbraucherzentrale",
+              "g": "consumer advice centre"
+            },
+            ",",
+            " ",
+            {
+              "w": "Rechnungen",
+              "l": "die Rechnung",
+              "g": "bills",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "gebuchte",
+              "l": "buchen",
+              "g": "booked"
+            },
+            " ",
+            {
+              "w": "Tarife",
+              "l": "der Tarif",
+              "g": "plans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "Belege",
+              "l": "der Beleg",
+              "g": "receipts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufzubewahren",
+              "l": "aufbewahren",
+              "g": "to keep"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "gezahltes",
+              "l": "zahlen",
+              "g": "paid"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "zurückzufordern",
+              "l": "zurückfordern",
+              "g": "to reclaim"
+            },
+            "."
+          ],
+          "en": "The consumer advice centre of Brandenburg had already formally warned OpenAI in July because of a price adjustment clause and later sued because no binding cease-and-desist declaration was submitted. The reports give no deadlines in the current case. The consumer advice centre advises customers to check bills and booked plans, to keep receipts and to reclaim overpaid money."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Gegen wen richtet sich die Abmahnung formal?",
+          "q_en": "Against whom is the warning formally directed?",
+          "options": [
+            "Gegen die deutschen Büros",
+            "Gegen die irischen Tochtergesellschaften",
+            "Gegen die US-Regierung"
+          ],
+          "options_en": [
+            "Against the German offices",
+            "Against the Irish subsidiaries",
+            "Against the US government"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ist laut Verbraucherschützern bei den Claude-Preisen das Problem?",
+          "q_en": "According to the consumer advocates, what is the problem with Claude prices?",
+          "options": [
+            "Sie sind ohne Steuern angegeben.",
+            "Sie ändern sich täglich.",
+            "Sie sind in Euro."
+          ],
+          "options_en": [
+            "They are shown without taxes.",
+            "They change daily.",
+            "They are in euros."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bleibt bei OpenAIs Tokens unklar?",
+          "q_en": "What remains unclear about OpenAI's tokens?",
+          "options": [
+            "Wer sie erfunden hat",
+            "Welche Folgen die Messung für die Kunden hat",
+            "Wo sie gespeichert werden"
+          ],
+          "options_en": [
+            "Who invented them",
+            "What consequences the measurement has for customers",
+            "Where they are stored"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was hatte die Verbraucherzentrale Brandenburg getan?",
+          "q_en": "What had the Brandenburg consumer advice centre done?",
+          "options": [
+            "Sie hat OpenAI verklagt, nachdem sie es im Juli abgemahnt hatte.",
+            "Sie hat Anthropic gekauft.",
+            "Sie hat ChatGPT verboten."
+          ],
+          "options_en": [
+            "It sued OpenAI after having warned it formally in July.",
+            "It bought Anthropic.",
+            "It banned ChatGPT."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

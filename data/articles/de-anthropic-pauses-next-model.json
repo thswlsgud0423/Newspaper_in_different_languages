@@ -1,0 +1,3361 @@
+{
+  "id": "de-anthropic-pauses-next-model",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Anthropic delays its next model and calls for laws",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "KI-Firma",
+            "l": "die KI-Firma",
+            "g": "AI company"
+          },
+          " ",
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          },
+          " ",
+          {
+            "w": "wartet",
+            "l": "warten",
+            "g": "waits"
+          },
+          " ",
+          {
+            "w": "mit",
+            "l": "mit",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "dem",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "neuen",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Modell",
+            "l": "das Modell",
+            "g": "model"
+          }
+        ],
+        "en": "AI company Anthropic waits with its new model"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Firma",
+              "l": "die KI-Firma",
+              "g": "AI company"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "takes"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Pause",
+              "l": "die Pause",
+              "g": "break"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "spät",
+              "g": "later"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "That"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "spät",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            "."
+          ],
+          "en": "The AI company Anthropic is taking a break. The next big AI model comes later. The training is supposed to start only in January. That is at least six weeks later than planned."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "sicherer",
+              "l": "sicher",
+              "g": "safer"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            ". ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "More"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Dario",
+              "l": "Dario",
+              "g": "Dario"
+            },
+            " ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "langen",
+              "l": "lang",
+              "g": "long"
+            },
+            " ",
+            {
+              "w": "Text",
+              "l": "der Text",
+              "g": "text"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "geschrieben",
+              "l": "schreiben",
+              "g": "written"
+            },
+            "."
+          ],
+          "en": "The company wants to make its technology safer. More than 100 employees now work on safety. The boss is called Dario Amodei. He wrote a long text on the internet."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "möchte",
+              "l": "möchten",
+              "g": "would like"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Gesetze",
+              "l": "das Gesetz",
+              "g": "laws",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Staat",
+              "l": "der Staat",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "gefährliche",
+              "l": "gefährlich",
+              "g": "dangerous"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "stoppen",
+              "l": "stoppen",
+              "g": "stop"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "sofort",
+              "l": "sofort",
+              "g": "straight away"
+            },
+            " ",
+            {
+              "w": "helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "bauen",
+              "l": "bauen",
+              "g": "build"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "warten",
+              "l": "warten",
+              "g": "wait"
+            },
+            "."
+          ],
+          "en": "Amodei also wants new laws. The state should be able to stop dangerous AI. A new AI should not help to build the next AI straight away. One should wait for a while first."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Manche",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Leute",
+              "l": "die Leute",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kritisieren",
+              "l": "kritisieren",
+              "g": "criticise"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wartezeit",
+              "l": "die Wartezeit",
+              "g": "waiting time"
+            },
+            ". ",
+            {
+              "w": "Andere",
+              "l": "andere",
+              "g": "others"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "in the past"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "strenge",
+              "l": "streng",
+              "g": "strict"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gearbeitet",
+              "l": "arbeiten",
+              "g": "worked"
+            },
+            "."
+          ],
+          "en": "Some people criticise the waiting time. Others say: the company worked against strict rules in the past."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann soll das Training des neuen Modells beginnen?",
+          "q_en": "When is the training of the new model supposed to start?",
+          "options": [
+            "Im Januar",
+            "Im November",
+            "Im Sommer"
+          ],
+          "options_en": [
+            "In January",
+            "In November",
+            "In summer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Mitarbeiter arbeiten jetzt an Sicherheit?",
+          "q_en": "How many employees now work on safety?",
+          "options": [
+            "Etwa 10",
+            "{Mehr|mehr|More} {als|als|than} 100",
+            "{Mehr|mehr|More} {als|als|than} 1.000"
+          ],
+          "options_en": [
+            "About 10",
+            "More than 100",
+            "More than 1,000"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer ist Dario Amodei?",
+          "q_en": "Who is Dario Amodei?",
+          "options": [
+            "Ein Politiker",
+            "Ein Journalist",
+            "Der Chef von Anthropic"
+          ],
+          "options_en": [
+            "A politician",
+            "A journalist",
+            "The boss of Anthropic"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          },
+          " ",
+          {
+            "w": "verschiebt",
+            "l": "verschieben",
+            "g": "delays"
+          },
+          " ",
+          {
+            "w": "sein",
+            "l": "sein",
+            "g": "be"
+          },
+          " ",
+          {
+            "w": "nächstes",
+            "l": "nächst",
+            "g": "next"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "fordert",
+            "l": "fordern",
+            "g": "demands"
+          },
+          " ",
+          {
+            "w": "Gesetze",
+            "l": "das Gesetz",
+            "g": "laws",
+            "n": "plural"
+          }
+        ],
+        "en": "Anthropic delays its next AI model and calls for laws"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Unternehmen",
+              "l": "das KI-Unternehmen",
+              "g": "AI company"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "verschiebt",
+              "l": "verschieben",
+              "g": "delays"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "seines",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "nächsten",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Modells",
+              "l": "das Modell",
+              "g": "model's"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "This"
+            },
+            " ",
+            {
+              "w": "teilte",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "Dario",
+              "l": "Dario",
+              "g": "Dario"
+            },
+            " ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Montag",
+              "l": "der Montag",
+              "g": "Monday"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Essay",
+              "l": "der Essay",
+              "g": "essay"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mitteilen",
+              "g": "(part of mitteilen)"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Grund",
+              "l": "der Grund",
+              "g": "reason"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "bessere",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "Kontrolle",
+              "l": "die Kontrolle",
+              "g": "control"
+            },
+            " ",
+            {
+              "w": "ihres",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Verhaltens",
+              "l": "das Verhalten",
+              "g": "behaviour"
+            },
+            "."
+          ],
+          "en": "The AI company Anthropic is delaying the training of its next model by at least six weeks, from November to January. CEO Dario Amodei announced this on Monday in an essay. As the reason he names the security of the models and better control of their behaviour."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "More"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "technische",
+              "l": "technisch",
+              "g": "technical"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wechseln",
+              "l": "wechseln",
+              "g": "move"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Teams",
+              "l": "das Team",
+              "g": "teams",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Überwachung",
+              "l": "die Überwachung",
+              "g": "monitoring"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Spitzenmodell",
+              "l": "das Spitzenmodell",
+              "g": "top model"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lang",
+              "l": "lang",
+              "g": "long"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ", ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(um … zu = in order to)"
+            },
+            " ",
+            {
+              "w": "künftige",
+              "l": "künftig",
+              "g": "future"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "verbessern",
+              "l": "verbessern",
+              "g": "improve"
+            },
+            ". ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "names"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Experiment",
+              "l": "das Experiment",
+              "g": "experiment"
+            },
+            ". ",
+            {
+              "w": "Einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "konkreten",
+              "l": "konkret",
+              "g": "specific"
+            },
+            " ",
+            {
+              "w": "Zwischenfall",
+              "l": "der Zwischenfall",
+              "g": "incident"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Anlass",
+              "l": "der Anlass",
+              "g": "trigger"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Worten",
+              "l": "das Wort",
+              "g": "words",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "More than 100 technical employees are moving to teams for safety and monitoring. In addition, Anthropic wants to wait two weeks after training a new top model before using it to improve future models. Amodei calls this an experiment. According to him, there was no specific incident behind it."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "From"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Politik",
+              "l": "die Politik",
+              "g": "politics"
+            },
+            " ",
+            {
+              "w": "verlangt",
+              "l": "verlangen",
+              "g": "demands"
+            },
+            " ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "Staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Risiken",
+              "l": "das Risiko",
+              "g": "risks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stoppen",
+              "l": "stoppen",
+              "g": "stop"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "too"
+            },
+            " ",
+            {
+              "w": "mächtig",
+              "l": "mächtig",
+              "g": "powerful"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "become"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "schlägt",
+              "l": "vorschlagen",
+              "g": "proposes"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorschlagen",
+              "g": "(part of vorschlagen)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Tage",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wartet",
+              "l": "warten",
+              "g": "waits"
+            },
+            ", ",
+            {
+              "w": "bevor",
+              "l": "bevor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "stärkeres",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ", ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "entwickeln",
+              "l": "entwickeln",
+              "g": "develop"
+            },
+            "."
+          ],
+          "en": "From politicians Amodei demands rules: state bodies should check risks and be able to stop models that become too powerful. He also proposes waiting 60 to 90 days before a much stronger model may help to develop further models."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kritiker",
+              "l": "der Kritiker",
+              "g": "critics",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kritisieren",
+              "l": "kritisieren",
+              "g": "criticise"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Fristen",
+              "l": "die Frist",
+              "g": "time limits",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Andere",
+              "l": "andere",
+              "g": "others"
+            },
+            " ",
+            {
+              "w": "erinnern",
+              "l": "erinnern",
+              "g": "remind"
+            },
+            " ",
+            {
+              "w": "daran",
+              "l": "daran",
+              "g": "of it"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "in the past"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kalifornien",
+              "l": "Kalifornien",
+              "g": "California"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "strenge",
+              "l": "streng",
+              "g": "strict"
+            },
+            " ",
+            {
+              "w": "Vorab-Regeln",
+              "l": "die Vorab-Regel",
+              "g": "advance rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gearbeitet",
+              "l": "arbeiten",
+              "g": "worked"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "spokesperson"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haltung",
+              "l": "die Haltung",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verändert",
+              "l": "verändern",
+              "g": "changed"
+            },
+            "."
+          ],
+          "en": "Critics criticise these time limits. Others remind us that Anthropic worked against strict advance rules in California in the past. A spokesperson said the company's position had changed over the years."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Um wie viel verschiebt Anthropic das Training?",
+          "q_en": "By how much does Anthropic delay the training?",
+          "options": [
+            "Um mindestens sechs Wochen",
+            "Um ein Jahr",
+            "Um zwei Tage"
+          ],
+          "options_en": [
+            "By at least six weeks",
+            "By a year",
+            "By two days"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was war {nach|nach|according to} Amodeis Worten der Anlass?",
+          "q_en": "According to Amodei, what was the trigger?",
+          "options": [
+            "Ein Hackerangriff",
+            "Ein konkreter Zwischenfall {gab|geben|(es gab = there was)} {es|es|(es gab = there was)} nicht",
+            "Ein neues Gesetz"
+          ],
+          "options_en": [
+            "A hacker attack",
+            "There was no specific incident",
+            "A new law"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie lange soll man laut Vorschlag warten, bevor ein viel stärkeres Modell beim Entwickeln neuer Modelle helfen darf?",
+          "q_en": "According to the proposal, how long should one wait before a much stronger model may help develop new models?",
+          "options": [
+            "Eine Woche",
+            "Ein Jahr",
+            "60 bis 90 Tage"
+          ],
+          "options_en": [
+            "One week",
+            "One year",
+            "60 to 90 days"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Woran erinnern Kritiker?",
+          "q_en": "What do critics remind us of?",
+          "options": [
+            "Anthropic hat früher gegen strenge Vorab-Regeln gearbeitet.",
+            "Anthropic hat sein Modell schon veröffentlicht.",
+            "Anthropic ist pleite."
+          ],
+          "options_en": [
+            "Anthropic worked against strict advance rules in the past.",
+            "Anthropic has already released its model.",
+            "Anthropic is bankrupt."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Anthropic",
+            "l": "Anthropic",
+            "g": "Anthropic"
+          },
+          " ",
+          {
+            "w": "bremst",
+            "l": "bremsen",
+            "g": "hits the brakes"
+          },
+          ": ",
+          {
+            "w": "Training",
+            "l": "das Training",
+            "g": "training"
+          },
+          " ",
+          {
+            "w": "des",
+            "l": "der",
+            "g": "of the"
+          },
+          " ",
+          {
+            "w": "nächsten",
+            "l": "nächst",
+            "g": "next"
+          },
+          " ",
+          {
+            "w": "Modells",
+            "l": "das Modell",
+            "g": "model's"
+          },
+          " ",
+          {
+            "w": "verschoben",
+            "l": "verschieben",
+            "g": "delayed"
+          },
+          ", ",
+          {
+            "w": "Amodei",
+            "l": "Amodei",
+            "g": "Amodei"
+          },
+          " ",
+          {
+            "w": "fordert",
+            "l": "fordern",
+            "g": "demands"
+          },
+          " ",
+          {
+            "w": "staatliche",
+            "l": "staatlich",
+            "g": "state"
+          },
+          " ",
+          {
+            "w": "Prüfung",
+            "l": "die Prüfung",
+            "g": "testing"
+          }
+        ],
+        "en": "Anthropic hits the brakes: training of next model delayed, Amodei calls for state testing"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vortraining",
+              "l": "das Vortraining",
+              "g": "pre-training"
+            },
+            " ",
+            {
+              "w": "seines",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "nächsten",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Modells",
+              "l": "das Modell",
+              "g": "model's"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "verschieben",
+              "l": "verschieben",
+              "g": "delay"
+            },
+            ", ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            ". ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "Dario",
+              "l": "Dario",
+              "g": "Dario"
+            },
+            " ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "begründete",
+              "l": "begründen",
+              "g": "justified"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Essay",
+              "l": "der Essay",
+              "g": "essay"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "with it"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "ihrer",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Modellgewichte",
+              "l": "das Modellgewicht",
+              "g": "model weights",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualität",
+              "l": "die Qualität",
+              "g": "quality"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausrichtung",
+              "l": "die Ausrichtung",
+              "g": "alignment"
+            },
+            " ",
+            {
+              "w": "verbessern",
+              "l": "verbessern",
+              "g": "improve"
+            },
+            " ",
+            {
+              "w": "wolle",
+              "l": "wollen",
+              "g": "wanted (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "konkreten",
+              "l": "konkret",
+              "g": "specific"
+            },
+            " ",
+            {
+              "w": "Sicherheitsvorfall",
+              "l": "der Sicherheitsvorfall",
+              "g": "security incident"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Auslöser",
+              "l": "der Auslöser",
+              "g": "trigger"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "seinen",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Anthropic has announced that it will delay the pre-training of its next model by at least six weeks, from November to January. In an essay, CEO Dario Amodei justified the step by saying the company wanted to improve the protection of its model weights and the quality of alignment. According to him there was no specific security incident as a trigger."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "More"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "technische",
+              "l": "technisch",
+              "g": "technical"
+            },
+            " ",
+            {
+              "w": "Beschäftigte",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Betrieb",
+              "l": "der Betrieb",
+              "g": "operations"
+            },
+            " ",
+            {
+              "w": "wechseln",
+              "l": "wechseln",
+              "g": "move"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Projekten",
+              "l": "das Projekt",
+              "g": "projects",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Ausrichtung",
+              "l": "die Ausrichtung",
+              "g": "alignment"
+            },
+            ", ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Überwachung",
+              "l": "die Überwachung",
+              "g": "monitoring"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "andere",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "Schwachstellen",
+              "l": "die Schwachstelle",
+              "g": "vulnerabilities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beheben",
+              "l": "beheben",
+              "g": "fix"
+            },
+            ", ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "abgeschottete",
+              "l": "abgeschottet",
+              "g": "isolated"
+            },
+            " ",
+            {
+              "w": "Rechencluster",
+              "l": "der Rechencluster",
+              "g": "compute clusters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aufbauen",
+              "l": "aufbauen",
+              "g": "build up"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Trainingsdaten",
+              "l": "die Trainingsdaten",
+              "g": "training data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bereinigen",
+              "l": "bereinigen",
+              "g": "clean up"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Experiment",
+              "l": "das Experiment",
+              "g": "experiment"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Spitzenmodells",
+              "l": "das Spitzenmodell",
+              "g": "top model"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "warten",
+              "l": "warten",
+              "g": "wait"
+            },
+            ", ",
+            {
+              "w": "bevor",
+              "l": "bevor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dieses",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Forschung",
+              "l": "die Forschung",
+              "g": "research"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "künftige",
+              "l": "künftig",
+              "g": "future"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "genutzt",
+              "l": "nutzen",
+              "g": "used"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            "."
+          ],
+          "en": "More than 100 technical employees from training and operations are moving to projects for alignment, security and monitoring. Among other things, the company wants to fix vulnerabilities, build especially isolated compute clusters and clean up training data. As an experiment, after training a new top model it wants to wait two weeks before that model is used for research on future models."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "From"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Politik",
+              "l": "die Politik",
+              "g": "politics"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "demands"
+            },
+            " ",
+            {
+              "w": "Amodei",
+              "l": "Amodei",
+              "g": "Amodei"
+            },
+            " ",
+            {
+              "w": "verbindliche",
+              "l": "verbindlich",
+              "g": "binding"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Staatliche",
+              "l": "staatlich",
+              "g": "state"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Risiken",
+              "l": "das Risiko",
+              "g": "risks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bewerten",
+              "l": "bewerten",
+              "g": "assess"
+            },
+            ", ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorschreiben",
+              "l": "vorschreiben",
+              "g": "prescribe"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwicklung",
+              "l": "die Entwicklung",
+              "g": "development"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einsatz",
+              "l": "der Einsatz",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "untersagen",
+              "l": "untersagen",
+              "g": "prohibit"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "bestimmte",
+              "l": "bestimmt",
+              "g": "certain"
+            },
+            " ",
+            {
+              "w": "Fähigkeitsschwellen",
+              "l": "die Fähigkeitsschwelle",
+              "g": "capability thresholds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erreichen",
+              "l": "erreichen",
+              "g": "reach"
+            },
+            ", ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "mitwachsen",
+              "l": "mitwachsen",
+              "g": "grow along"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wartefrist",
+              "l": "die Wartefrist",
+              "g": "waiting period"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            ", ",
+            {
+              "w": "bevor",
+              "l": "bevor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "stärkeres",
+              "l": "stark",
+              "g": "stronger"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "verwendet",
+              "l": "verwenden",
+              "g": "used"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ", ",
+            {
+              "w": "künftige",
+              "l": "künftig",
+              "g": "future"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "verbessern",
+              "l": "verbessern",
+              "g": "improve"
+            },
+            "."
+          ],
+          "en": "From politicians Amodei demands binding rules. State bodies should be able to assess risks, prescribe tests and prohibit the development or use of models that reach certain capability thresholds without safety and protection growing with them. In addition, a waiting period of 60 to 90 days should apply before a clearly stronger model may be used to improve future models."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorschläge",
+              "l": "der Vorschlag",
+              "g": "proposals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stoßen",
+              "l": "stoßen",
+              "g": "(auf Kritik stoßen = meet with)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(stoßen auf = meet with)"
+            },
+            " ",
+            {
+              "w": "Kritik",
+              "l": "die Kritik",
+              "g": "criticism"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vertreter",
+              "l": "der Vertreter",
+              "g": "representative"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Organisation",
+              "l": "die Organisation",
+              "g": "organisation"
+            },
+            " ",
+            {
+              "w": "CivAI",
+              "l": "CivAI",
+              "g": "CivAI (organisation)"
+            },
+            " ",
+            {
+              "w": "kritisiert",
+              "l": "kritisieren",
+              "g": "criticises"
+            },
+            " ",
+            {
+              "w": "sowohl",
+              "l": "sowohl",
+              "g": "(sowohl ... als auch = both ... and)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zusage",
+              "l": "die Zusage",
+              "g": "pledge"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "14",
+              "l": "14",
+              "g": "14"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(sowohl … als auch = both … and)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "(sowohl … als auch = both … and)"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorschlag",
+              "l": "der Vorschlag",
+              "g": "proposal"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "60",
+              "l": "60",
+              "g": "60"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Tagen",
+              "l": "der Tag",
+              "g": "days",
+              "n": "plural (dative)"
+            },
+            ". ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is (passive)"
+            },
+            " ",
+            {
+              "w": "daran",
+              "l": "daran",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "erinnert",
+              "l": "erinnern",
+              "g": "reminds"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Anthropic",
+              "l": "Anthropic",
+              "g": "Anthropic"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kalifornien",
+              "l": "Kalifornien",
+              "g": "California"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "breite",
+              "l": "breit",
+              "g": "broad"
+            },
+            " ",
+            {
+              "w": "Durchsetzung",
+              "l": "die Durchsetzung",
+              "g": "enforcement"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Eintritt",
+              "l": "der Eintritt",
+              "g": "occurrence"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schadens",
+              "l": "der Schaden",
+              "g": "harm"
+            },
+            " ",
+            {
+              "w": "gearbeitet",
+              "l": "arbeiten",
+              "g": "worked"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "spokesperson"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "explained"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haltung",
+              "l": "die Haltung",
+              "g": "position"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Unternehmens",
+              "l": "das Unternehmen",
+              "g": "company's"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Lauf",
+              "l": "der Lauf",
+              "g": "course"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geändert",
+              "l": "ändern",
+              "g": "changed"
+            },
+            "."
+          ],
+          "en": "The proposals meet with criticism. A representative of the organisation CivAI criticises both the pledge of 14 days and the proposal of 60 to 90 days. It is also pointed out that Anthropic in California worked against broad enforcement before harm occurs. A spokesperson explained that the company's position had changed over the years."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wohin wechseln mehr {als|als|than} 100 Beschäftigte?",
+          "q_en": "Where are more than 100 employees moving to?",
+          "options": [
+            "In den Vertrieb",
+            "Zu Projekten für Sicherheit und Überwachung",
+            "Zu einer anderen Firma"
+          ],
+          "options_en": [
+            "To sales",
+            "To projects for security and monitoring",
+            "To another company"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie lange will Anthropic nach dem Training eines neuen Spitzenmodells warten?",
+          "q_en": "How long does Anthropic want to wait after training a new top model?",
+          "options": [
+            "Zwei Wochen",
+            "Zwei Monate",
+            "Zwei Jahre"
+          ],
+          "options_en": [
+            "Two weeks",
+            "Two months",
+            "Two years"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sollen staatliche Stellen {nach|nach|according to} Amodeis Forderung können?",
+          "q_en": "According to Amodei's demand, what should state bodies be able to do?",
+          "options": [
+            "Modelle selbst bauen",
+            "Preise festlegen",
+            "Entwicklung oder Einsatz riskanter Modelle untersagen"
+          ],
+          "options_en": [
+            "Build models themselves",
+            "Set prices",
+            "Prohibit development or use of risky models"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Woran wird in der Kritik erinnert?",
+          "q_en": "What is pointed out in the criticism?",
+          "options": [
+            "{An|an|(erinnern an = remind of)} ein früheres Gesetz in Texas",
+            "Anthropic hat in Kalifornien gegen breite Durchsetzung vor einem Schaden gearbeitet",
+            "{An|an|(erinnern an = remind of)} einen Hackerangriff"
+          ],
+          "options_en": [
+            "A former law in Texas",
+            "Anthropic worked in California against broad enforcement before harm occurs",
+            "A hacker attack"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

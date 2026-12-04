@@ -1,0 +1,3307 @@
+{
+  "id": "de-nvidia-gpu-tracking",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Nvidia tightens export compliance and requires GPU location checks for overseas cloud providers",
+  "sources": [
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/culture/nvidia-expands-export-controls-gpu-tracking"
+    },
+    {
+      "name": "Let’s Data Science",
+      "url": "https://letsdatascience.com/news/nvidia-expands-national-security-and-export-control-complian-a89db903"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Nvidia",
+            "l": "Nvidia",
+            "g": "Nvidia"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants"
+          },
+          " ",
+          {
+            "w": "seine",
+            "l": "sein",
+            "g": "its"
+          },
+          " ",
+          {
+            "w": "Chips",
+            "l": "der Chip",
+            "g": "chips",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "besser",
+            "l": "gut",
+            "g": "better"
+          },
+          " ",
+          {
+            "w": "kontrollieren",
+            "l": "kontrollieren",
+            "g": "check"
+          }
+        ],
+        "en": "Nvidia wants to control its chips better"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "baut",
+              "l": "bauen",
+              "g": "builds"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "gute",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "KI-Chips",
+              "l": "der KI-Chip",
+              "g": "AI chips",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Länder",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wollen",
+              "l": "wollen",
+              "g": "want"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "kaufen",
+              "l": "kaufen",
+              "g": "buy"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "erlauben",
+              "l": "erlauben",
+              "g": "allow"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            ".",
+            " ",
+            {
+              "w": "Darum",
+              "l": "darum",
+              "g": "that is why"
+            },
+            " ",
+            {
+              "w": "kontrolliert",
+              "l": "kontrollieren",
+              "g": "controls"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            "."
+          ],
+          "en": "Nvidia builds very good AI chips. Many countries want to buy them. But the USA does not allow every sale. That is why Nvidia now controls more."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "es gibt=there is"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "es gibt=there is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Fleet",
+              "l": "Fleet",
+              "g": "Fleet"
+            },
+            " ",
+            {
+              "w": "Intelligence",
+              "l": "Intelligence",
+              "g": "Intelligence"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are located"
+            },
+            ".",
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "außerhalb",
+              "l": "außerhalb",
+              "g": "outside"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "vermieten",
+              "l": "vermieten",
+              "g": "rent out"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "benutzen",
+              "l": "benutzen",
+              "g": "use"
+            },
+            "."
+          ],
+          "en": "There is a programme. It is called Fleet Intelligence. It shows where the chips are. Companies outside the USA that rent out chips over the internet must use the programme."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "has existed"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "part of gibt es"
+            },
+            " ",
+            {
+              "w": "seit",
+              "l": "seit",
+              "g": "since"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "erfasst",
+              "l": "erfassen",
+              "g": "covers"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100.000",
+              "l": "100.000",
+              "g": "100,000"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "helfen",
+              "l": "helfen",
+              "g": "help"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Prüfungen",
+              "l": "die Prüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Regierung",
+              "l": "die US-Regierung",
+              "g": "US government"
+            },
+            "."
+          ],
+          "en": "The programme has existed since 2025. It already covers more than 100,000 chips. The data help with checks by the US government."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "is looking for"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Person",
+              "l": "die Person",
+              "g": "person"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einhaltung",
+              "l": "die Einhaltung",
+              "g": "compliance"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "she or he"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Firmenchef",
+              "l": "der Firmenchef",
+              "g": "company CEO"
+            },
+            " ",
+            {
+              "w": "berichten",
+              "l": "berichten",
+              "g": "report"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "gesagt",
+              "l": "sagen",
+              "g": "said"
+            },
+            "."
+          ],
+          "en": "Nvidia is also looking for a new person for compliance with the rules. She or he is to report directly to the company’s CEO. Nvidia said this on 30 November."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das Programm?",
+          "q_en": "What is the programme called?",
+          "options": [
+            "Fleet Intelligence",
+            "Ergo",
+            "Aure"
+          ],
+          "options_en": [
+            "Fleet Intelligence",
+            "Ergo",
+            "Aure"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Seit wann gibt es das Programm?",
+          "q_en": "Since when has the programme existed?",
+          "options": [
+            "Seit 2020",
+            "Seit 2025",
+            "Seit dieser Woche"
+          ],
+          "options_en": [
+            "Since 2020",
+            "Since 2025",
+            "Since this week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Chips erfasst es schon?",
+          "q_en": "How many chips does it already cover?",
+          "options": [
+            "Etwa 1.000",
+            "Etwa 10.000",
+            "Mehr als 100.000"
+          ],
+          "options_en": [
+            "About 1,000",
+            "About 10,000",
+            "More than 100,000"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wem soll die neue Person berichten?",
+          "q_en": "Whom is the new person to report to?",
+          "options": [
+            "Dem Firmenchef",
+            "Einem Kunden",
+            "Der Presse"
+          ],
+          "options_en": [
+            "The CEO",
+            "A customer",
+            "The press"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Nvidia",
+            "l": "Nvidia",
+            "g": "Nvidia"
+          },
+          " ",
+          {
+            "w": "verschärft",
+            "l": "verschärfen",
+            "g": "tightens"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Kontrollen",
+            "l": "die Kontrolle",
+            "g": "checks",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "seine",
+            "l": "sein",
+            "g": "its"
+          },
+          " ",
+          {
+            "w": "KI-Chips",
+            "l": "der KI-Chip",
+            "g": "AI chips",
+            "n": "plural"
+          }
+        ],
+        "en": "Nvidia tightens controls on its AI chips"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Exportkontrolle",
+              "l": "die Exportkontrolle",
+              "g": "export control"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nationale",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "auszubauen",
+              "l": "ausbauen",
+              "g": "to expand"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "beschränken",
+              "l": "beschränken",
+              "g": "restrict"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongest"
+            },
+            " ",
+            {
+              "w": "KI-Chips",
+              "l": "der KI-Chip",
+              "g": "AI chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "manche",
+              "l": "mancher",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Länder",
+              "l": "das Land",
+              "g": "countries",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "falsche",
+              "l": "falsch",
+              "g": "wrong"
+            },
+            " ",
+            {
+              "w": "Orte",
+              "l": "der Ort",
+              "g": "places",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelangen",
+              "l": "gelangen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "On 30 November Nvidia announced that it would expand its programmes for export control and national security. The USA restricts the sale of the strongest AI chips to some countries, and Nvidia wants to show that the chips do not end up in the wrong places."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kern",
+              "l": "der Kern",
+              "g": "core"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "Fleet",
+              "l": "Fleet",
+              "g": "Fleet"
+            },
+            " ",
+            {
+              "w": "Intelligence",
+              "l": "Intelligence",
+              "g": "Intelligence"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "eingeführt",
+              "l": "einführen",
+              "g": "introduced"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "außerhalb",
+              "l": "außerhalb",
+              "g": "outside"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "Rechenleistung",
+              "l": "die Rechenleistung",
+              "g": "computing power"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Grafikprozessoren",
+              "l": "der Grafikprozessor",
+              "g": "graphics processors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Cloud",
+              "l": "die Cloud",
+              "g": "cloud"
+            },
+            " ",
+            {
+              "w": "vermieten",
+              "l": "vermieten",
+              "g": "rent out"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "cites"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Neoclouds",
+              "l": "die Neocloud",
+              "g": "neoclouds",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "programme"
+            },
+            " ",
+            {
+              "w": "prüft",
+              "l": "prüfen",
+              "g": "checks"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "welche",
+              "l": "welch",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "reflexive"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "handeln",
+              "g": "is about"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are located"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100.000",
+              "l": "100.000",
+              "g": "100,000"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Rechenzentren",
+              "l": "das Rechenzentrum",
+              "g": "data centres",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "erfasst",
+              "l": "erfassen",
+              "g": "covers"
+            },
+            "."
+          ],
+          "en": "At the core is the programme Fleet Intelligence, which Nvidia introduced in 2025. Providers outside the USA that rent out computing power with graphics processors over the cloud must use it in future. They are called neoclouds. The programme checks which chips they are and where they are located. More than 100,000 chips in data centres are already covered."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Prüfungen",
+              "l": "die Prüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Behörde",
+              "l": "die US-Behörde",
+              "g": "US agency"
+            },
+            " ",
+            {
+              "w": "BIS",
+              "l": "BIS",
+              "g": "BIS"
+            },
+            " ",
+            {
+              "w": "unterstützen",
+              "l": "unterstützen",
+              "g": "support"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "continue to"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "vor Ort=on site"
+            },
+            " ",
+            {
+              "w": "Ort",
+              "l": "der Ort",
+              "g": "vor Ort=on site"
+            },
+            " ",
+            {
+              "w": "kontrollieren",
+              "l": "kontrollieren",
+              "g": "check"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "gelieferte",
+              "l": "liefern",
+              "g": "delivered"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erlaubten",
+              "l": "erlauben",
+              "g": "permitted"
+            },
+            " ",
+            {
+              "w": "Orten",
+              "l": "der Ort",
+              "g": "places",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            "."
+          ],
+          "en": "The data are also meant to support checks by the US agency BIS. In addition Nvidia wants to keep checking on site whether delivered chips stay in the permitted places."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dazu",
+              "l": "dazukommen",
+              "g": "part of dazukommen"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "dazukommen",
+              "g": "come in addition"
+            },
+            " ",
+            {
+              "w": "Änderungen",
+              "l": "die Änderung",
+              "g": "changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Führung",
+              "l": "die Führung",
+              "g": "management"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuer",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Chief",
+              "l": "Chief",
+              "g": "chief"
+            },
+            " ",
+            {
+              "w": "Compliance",
+              "l": "die Compliance",
+              "g": "compliance"
+            },
+            " ",
+            {
+              "w": "Officer",
+              "l": "Officer",
+              "g": "officer"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Konzernchef",
+              "l": "der Konzernchef",
+              "g": "CEO"
+            },
+            " ",
+            {
+              "w": "Jensen",
+              "l": "Jensen",
+              "g": "Jensen"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltungsrat",
+              "l": "der Verwaltungsrat",
+              "g": "board"
+            },
+            " ",
+            {
+              "w": "berichten",
+              "l": "berichten",
+              "g": "report"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "prüft",
+              "l": "prüfen",
+              "g": "checks"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "externe",
+              "l": "extern",
+              "g": "external"
+            },
+            " ",
+            {
+              "w": "Kandidaten",
+              "l": "der Kandidat",
+              "g": "candidates",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wann",
+              "l": "wann",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflicht",
+              "l": "die Pflicht",
+              "g": "obligation"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Neoclouds",
+              "l": "die Neocloud",
+              "g": "neoclouds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beginnt",
+              "l": "beginnen",
+              "g": "begins"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "welche",
+              "l": "welch",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Strafen",
+              "l": "die Strafe",
+              "g": "penalties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "drohen",
+              "l": "drohen",
+              "g": "threaten"
+            },
+            ",",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "gesagt",
+              "l": "sagen",
+              "g": "said"
+            },
+            "."
+          ],
+          "en": "There are also changes in management: a new chief compliance officer is to report directly to CEO Jensen Huang and the board. Nvidia is still considering external candidates. When the obligation for neoclouds begins and what penalties threaten, Nvidia has not said."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer muss Fleet Intelligence nutzen?",
+          "q_en": "Who must use Fleet Intelligence?",
+          "options": [
+            "Alle Spieler von Videospielen",
+            "Neoclouds außerhalb der USA",
+            "Nur Nvidia-Mitarbeiter"
+          ],
+          "options_en": [
+            "All video-game players",
+            "Neoclouds outside the USA",
+            "Only Nvidia employees"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was prüft das Programm?",
+          "q_en": "What does the programme check?",
+          "options": [
+            "Die Temperatur der Chips",
+            "Den Preis der Chips",
+            "Welche Chips es sind und wo sie stehen"
+          ],
+          "options_en": [
+            "The temperature of the chips",
+            "The price of the chips",
+            "Which chips they are and where they are"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wem soll der neue Chief Compliance Officer berichten?",
+          "q_en": "Whom is the new chief compliance officer to report to?",
+          "options": [
+            "Jensen Huang und dem Verwaltungsrat",
+            "Der BIS",
+            "Den Neoclouds"
+          ],
+          "options_en": [
+            "Jensen Huang and the board",
+            "The BIS",
+            "The neoclouds"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat Nvidia nicht gesagt?",
+          "q_en": "What did Nvidia not say?",
+          "options": [
+            "Wann die Pflicht beginnt",
+            "Dass es das Programm seit 2025 gibt",
+            "Wie viele Chips erfasst sind"
+          ],
+          "options_en": [
+            "When the obligation begins",
+            "That the programme has existed since 2025",
+            "How many chips are covered"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Nvidia",
+            "l": "Nvidia",
+            "g": "Nvidia"
+          },
+          " ",
+          {
+            "w": "weitet",
+            "l": "ausweiten",
+            "g": "expands"
+          },
+          " ",
+          {
+            "w": "Exportkontrollen",
+            "l": "die Exportkontrolle",
+            "g": "export controls",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "aus",
+            "l": "aus",
+            "g": "from"
+          },
+          ":",
+          " ",
+          {
+            "w": "Standortprüfung",
+            "l": "die Standortprüfung",
+            "g": "location check"
+          },
+          " ",
+          {
+            "w": "wird",
+            "l": "werden",
+            "g": "becomes"
+          },
+          " ",
+          {
+            "w": "Pflicht",
+            "l": "die Pflicht",
+            "g": "obligation"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Neoclouds",
+            "l": "die Neocloud",
+            "g": "neoclouds",
+            "n": "plural"
+          }
+        ],
+        "en": "Nvidia expands export controls: location checks become mandatory for neoclouds"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "30",
+              "l": "30",
+              "g": "30"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Ausweitung",
+              "l": "die Ausweitung",
+              "g": "expansion"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "nationale",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Exportkontrolle",
+              "l": "die Exportkontrolle",
+              "g": "export control"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ".",
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ankündigung",
+              "l": "die Ankündigung",
+              "g": "announcement"
+            },
+            " ",
+            {
+              "w": "kurz",
+              "l": "kurz",
+              "g": "shortly"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Auftritt",
+              "l": "der Auftritt",
+              "g": "appearance"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Konzernchef",
+              "l": "der Konzernchef",
+              "g": "CEO"
+            },
+            " ",
+            {
+              "w": "Jensen",
+              "l": "Jensen",
+              "g": "Jensen"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "US-Kongress",
+              "l": "der US-Kongress",
+              "g": "US Congress"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "Abgeordnete",
+              "l": "der Abgeordnete",
+              "g": "lawmakers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "examine"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            " ",
+            {
+              "w": "getan",
+              "l": "tun",
+              "g": "done"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "um … zu=in order to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "um … zu=in order to"
+            },
+            " ",
+            {
+              "w": "verhindern",
+              "l": "verhindern",
+              "g": "prevent"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "fortschrittliche",
+              "l": "fortschrittlich",
+              "g": "advanced"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "gelangen",
+              "l": "gelangen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "On 30 November Nvidia announced an expansion of its national security and export control programmes. According to reports, the announcement came shortly before an appearance by CEO Jensen Huang in the US Congress, where lawmakers are examining whether the company has done enough to prevent advanced chips from reaching China."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Zentrum",
+              "l": "das Zentrum",
+              "g": "centre"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "Fleet",
+              "l": "Fleet",
+              "g": "Fleet"
+            },
+            " ",
+            {
+              "w": "Intelligence",
+              "l": "Intelligence",
+              "g": "Intelligence"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Standortprüfung",
+              "l": "die Standortprüfung",
+              "g": "location check"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "eingeführt",
+              "l": "einführen",
+              "g": "introduced"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Unternehmens",
+              "l": "das Unternehmen",
+              "g": "of the company"
+            },
+            " ",
+            {
+              "w": "erfasst",
+              "l": "erfassen",
+              "g": "covers"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "100.000",
+              "l": "100.000",
+              "g": "100,000"
+            },
+            " ",
+            {
+              "w": "Rechenzentrums-Chips",
+              "l": "der Rechenzentrums-Chip",
+              "g": "data-centre chips",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Tendenz",
+              "l": "die Tendenz",
+              "g": "trend"
+            },
+            " ",
+            {
+              "w": "steigend",
+              "l": "steigend",
+              "g": "rising"
+            },
+            ".",
+            " ",
+            {
+              "w": "Künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "Neoclouds",
+              "l": "die Neocloud",
+              "g": "neoclouds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "außerhalb",
+              "l": "außerhalb",
+              "g": "outside"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "Anbieter",
+              "l": "der Anbieter",
+              "g": "providers",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "GPU-Rechenleistung",
+              "l": "die GPU-Rechenleistung",
+              "g": "GPU computing power"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Cloud",
+              "l": "die Cloud",
+              "g": "cloud"
+            },
+            " ",
+            {
+              "w": "vermieten",
+              "l": "vermieten",
+              "g": "rent out"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "Identität",
+              "l": "die Identität",
+              "g": "identity"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Standort",
+              "l": "der Standort",
+              "g": "location"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "belegen",
+              "l": "belegen",
+              "g": "prove"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Prüfungen",
+              "l": "die Prüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Exportbehörde",
+              "l": "die US-Exportbehörde",
+              "g": "US export agency"
+            },
+            " ",
+            {
+              "w": "BIS",
+              "l": "BIS",
+              "g": "BIS"
+            },
+            " ",
+            {
+              "w": "erleichtern",
+              "l": "erleichtern",
+              "g": "make easier"
+            },
+            "."
+          ],
+          "en": "At the centre is Fleet Intelligence, a location-verification tool that Nvidia introduced in 2025. According to the company it covers more than 100,000 data-centre chips, and the number is growing. In future, neoclouds outside the USA, that is, providers that rent out GPU computing power over the cloud, must use the tool. It is meant to prove the identity and location of the chips and to make audits by the US export agency BIS easier."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zusätzlich",
+              "l": "zusätzlich",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "weiterhin",
+              "l": "weiterhin",
+              "g": "continue to"
+            },
+            " ",
+            {
+              "w": "Kontrollen",
+              "l": "die Kontrolle",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lieferung",
+              "l": "die Lieferung",
+              "g": "delivery"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Kunden",
+              "l": "der Kunde",
+              "g": "customers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "vor Ort=on site"
+            },
+            " ",
+            {
+              "w": "Ort",
+              "l": "der Ort",
+              "g": "vor Ort=on site"
+            },
+            " ",
+            {
+              "w": "durchführen",
+              "l": "durchführen",
+              "g": "carry out"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Fernzugriffsregeln",
+              "l": "die Fernzugriffsregel",
+              "g": "remote-access rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "US-Handelsministeriums",
+              "l": "das US-Handelsministerium",
+              "g": "of the US Commerce Department"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "umsetzen",
+              "l": "umsetzen",
+              "g": "implement"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuer",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Chief",
+              "l": "Chief",
+              "g": "chief"
+            },
+            " ",
+            {
+              "w": "Compliance",
+              "l": "die Compliance",
+              "g": "compliance"
+            },
+            " ",
+            {
+              "w": "Officer",
+              "l": "Officer",
+              "g": "officer"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltungsrat",
+              "l": "der Verwaltungsrat",
+              "g": "board"
+            },
+            " ",
+            {
+              "w": "berichten",
+              "l": "berichten",
+              "g": "report"
+            },
+            ";",
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "is looking for"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "externe",
+              "l": "extern",
+              "g": "external"
+            },
+            " ",
+            {
+              "w": "Kandidaten",
+              "l": "der Kandidat",
+              "g": "candidates",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sicherheitschef",
+              "l": "der Sicherheitschef",
+              "g": "security chief"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuer",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Vizepräsident",
+              "l": "der Vizepräsident",
+              "g": "vice president"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "nationale",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "leiten",
+              "l": "leiten",
+              "g": "lead"
+            },
+            "."
+          ],
+          "en": "In addition Nvidia wants to keep carrying out checks on customers’ premises after delivery and to implement the new remote-access rules of the US Commerce Department worldwide. A new chief compliance officer is to report to Huang and the board; Nvidia is looking for external candidates. The security chief will also report directly to Huang in future, and a new vice president is to lead a national security team."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "betonte",
+              "l": "betonen",
+              "g": "stressed"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nationalen",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kernpriorität",
+              "l": "die Kernpriorität",
+              "g": "core priority"
+            },
+            ".",
+            " ",
+            {
+              "w": "Offen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "remains"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "einiges",
+              "l": "einiges",
+              "g": "several things"
+            },
+            ":",
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "named"
+            },
+            " ",
+            {
+              "w": "weder",
+              "l": "weder",
+              "g": "neither"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Starttermin",
+              "l": "der Starttermin",
+              "g": "start date"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflicht",
+              "l": "die Pflicht",
+              "g": "obligation"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "nor"
+            },
+            " ",
+            {
+              "w": "Sanktionen",
+              "l": "die Sanktion",
+              "g": "penalties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Frist",
+              "l": "die Frist",
+              "g": "deadline"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Besetzung",
+              "l": "die Besetzung",
+              "g": "filling (of a post)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Stelle",
+              "l": "die Stelle",
+              "g": "post"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Darstellung",
+              "l": "die Darstellung",
+              "g": "account"
+            },
+            " ",
+            {
+              "w": "stammt",
+              "l": "stammen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            ";",
+            " ",
+            {
+              "w": "unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Belege",
+              "l": "der Beleg",
+              "g": "evidence",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirkung",
+              "l": "die Wirkung",
+              "g": "effect"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "es gibt=there is"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "es gibt=there is"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Huang stressed that protecting US national security was a core priority. Several things remain open, however: Nvidia named neither a start date for the obligation nor penalties or a deadline for filling the new post. The account comes from the company itself; there is so far no independent evidence of the effect of the measures."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wozu dient Fleet Intelligence?",
+          "q_en": "What is Fleet Intelligence used for?",
+          "options": [
+            "Zum Training von Sprachmodellen",
+            "Zur Prüfung von Identität und Standort der Chips",
+            "Zum Verkauf gebrauchter Chips"
+          ],
+          "options_en": [
+            "For training language models",
+            "For checking the identity and location of the chips",
+            "For selling used chips"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Für wen wird die Nutzung Pflicht?",
+          "q_en": "For whom does use become mandatory?",
+          "options": [
+            "Für alle Käufer in den USA",
+            "Für Privatpersonen",
+            "Für Neoclouds außerhalb der USA"
+          ],
+          "options_en": [
+            "For all buyers in the USA",
+            "For private individuals",
+            "For neoclouds outside the USA"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was nannte Nvidia nicht?",
+          "q_en": "What did Nvidia not name?",
+          "options": [
+            "Einen Starttermin für die Pflicht",
+            "Den Namen des Konzernchefs",
+            "Das Jahr der Einführung von Fleet Intelligence"
+          ],
+          "options_en": [
+            "A start date for the obligation",
+            "The name of the CEO",
+            "The year Fleet Intelligence was introduced"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wem soll der neue Chief Compliance Officer berichten?",
+          "q_en": "Whom is the new chief compliance officer to report to?",
+          "options": [
+            "Dem US-Kongress",
+            "Huang und dem Verwaltungsrat",
+            "Der Presse"
+          ],
+          "options_en": [
+            "The US Congress",
+            "Huang and the board",
+            "The press"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

@@ -22,6 +22,28 @@
   }
  },
  {
+  "id": "de-cognition-funding",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "AI coding startup Cognition valued at 78 billion dollars",
+  "sources": [
+   "PYMNTS",
+   "Investing.com (Reuters/Bloomberg report)"
+  ],
+  "titles": {
+   "A2": "KI-Startup Cognition wird 78 Milliarden Dollar wert",
+   "B1": "Cognition sammelt über drei Milliarden Dollar ein: Bewertung verdreifacht sich",
+   "B2": "KI-Programmierer Cognition: 78 Milliarden Dollar Bewertung nach dritter Runde in einem Jahr"
+  },
+  "teaser": "Die Firma Cognition ist ein KI-Startup aus den USA. Sie hat neues Geld bekommen. Es sind mehr als drei Milliarden Dollar. Das hat die Firma am 3. Dezember gesagt.",
+  "size": {
+   "A2": 106,
+   "B1": 157,
+   "B2": 189
+  }
+ },
+ {
   "id": "de-ev-share-november",
   "lang": "de",
   "date": "2026-12-03",
@@ -63,6 +85,28 @@
    "A2": 101,
    "B1": 166,
    "B2": 237
+  }
+ },
+ {
+  "id": "de-mistral-crashtral-physics",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Mistral unveils Crashtral, an AI model for vehicle crash simulation",
+  "sources": [
+   "Semafor",
+   "The Decoder"
+  ],
+  "titles": {
+   "A2": "Mistral zeigt KI für Auto-Unfälle am Computer",
+   "B1": "Mistral stellt KI-Modell für Crashtests am Computer vor",
+   "B2": "Crashtral: Mistral überträgt Sprachmodell-Technik auf die Physik von Autounfällen"
+  },
+  "teaser": "Die französische Firma Mistral hat ein neues KI-Modell gezeigt. Es heißt Crashtral. Es berechnet, wie sich ein Auto bei einem Unfall verformt.",
+  "size": {
+   "A2": 101,
+   "B1": 135,
+   "B2": 214
   }
  },
  {
@@ -250,6 +294,29 @@
   }
  },
  {
+  "id": "de-ai-act-marking-deadline",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "EU AI Act: marking deadline for older generative AI systems ends on 2 December",
+  "sources": [
+   "Born City",
+   "windweiss.de (law firm)",
+   "Computerwoche (background, 3 Aug 2026)"
+  ],
+  "titles": {
+   "A2": "Neue Frist: KI-Inhalte müssen markiert werden",
+   "B1": "EU: Frist für die Kennzeichnung von KI-Inhalten endet",
+   "B2": "AI Act: Übergangsfrist für die Markierung von KI-Inhalten ist abgelaufen"
+  },
+  "teaser": "Seit dem 2. Dezember gilt eine neue Frist in der EU. Sie betrifft Firmen, die KI-Programme anbieten. Diese Programme machen Texte, Bilder, Ton oder Videos.",
+  "size": {
+   "A2": 91,
+   "B1": 145,
+   "B2": 197
+  }
+ },
+ {
   "id": "de-buffett-dies",
   "lang": "de",
   "date": "2026-12-02",
@@ -381,6 +448,50 @@
    "A2": 86,
    "B1": 167,
    "B2": 210
+  }
+ },
+ {
+  "id": "de-gemini-4-live-glasses",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Google's Gemini 4 Live answers by voice in under half a second",
+  "sources": [
+   "heise online",
+   "Google (company blog)"
+  ],
+  "titles": {
+   "A2": "Google: Die KI-Stimme antwortet schneller",
+   "B1": "Google zeigt schnellere KI-Sprachmodelle und Smart Glasses",
+   "B2": "Gemini 4 Live: Googles Sprach-KI antwortet in unter einer halben Sekunde"
+  },
+  "teaser": "Google hat neue KI-Modelle für Sprache. Man spricht mit der KI, und sie antwortet mit ihrer Stimme. Ein Modell heißt Gemini 4 Live.",
+  "size": {
+   "A2": 81,
+   "B1": 137,
+   "B2": 197
+  }
+ },
+ {
+  "id": "de-instagram-ai-labels",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Instagram stops recommending unlabelled realistic AI images",
+  "sources": [
+   "TechCrunch",
+   "Interesting Engineering"
+  ],
+  "titles": {
+   "A2": "Instagram will mehr Klarheit bei KI-Bildern",
+   "B1": "Instagram empfiehlt unmarkierte KI-Bilder nicht mehr",
+   "B2": "Instagram nimmt nicht gekennzeichnete KI-Fotos aus den Empfehlungen heraus"
+  },
+  "teaser": "Instagram hat neue Regeln für KI-Bilder. Das hat die Firma am 2. Dezember gesagt. Ein KI-Bild kann echt aussehen. Dann muss man ein Label setzen.",
+  "size": {
+   "A2": 90,
+   "B1": 132,
+   "B2": 185
   }
  },
  {
@@ -795,6 +906,51 @@
   }
  },
  {
+  "id": "de-ai-skin-cancer-apps",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Study: none of ten AI skin cancer apps meets the minimum standards",
+  "sources": [
+   "Dataconomy DE",
+   "Berliner Zeitung"
+  ],
+  "titles": {
+   "A2": "Hautkrebs-Apps im Test: Keine ist gut genug",
+   "B1": "Studie: Hautkrebs-Apps erfüllen Mindestwerte nicht",
+   "B2": "Keine von zehn KI-Apps erkennt Hautkrebs zuverlässig genug"
+  },
+  "teaser": "Viele Menschen nutzen Apps auf dem Handy. Manche Apps sollen Hautkrebs erkennen. Man macht ein Foto von einem Fleck auf der Haut. Die App sagt dann: gefährlich oder nicht gefährlich.",
+  "size": {
+   "A2": 104,
+   "B1": 169,
+   "B2": 241
+  }
+ },
+ {
+  "id": "de-amazon-ergo-open-model",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Amazon releases Ergo, its first open-weights AI model, and a new inference chip",
+  "sources": [
+   "t3n",
+   "Reuters (via Investing.com)",
+   "Amazon (company announcement)"
+  ],
+  "titles": {
+   "A2": "Amazon zeigt ein neues offenes KI-Modell",
+   "B1": "Amazon bringt sein erstes offenes KI-Modell: Ergo",
+   "B2": "Amazon schließt eine Lücke bei offenen Modellen: Ergo und der Inferenz-Chip Trainium3SR"
+  },
+  "teaser": "Amazon hat ein neues KI-Modell gezeigt. Es heißt Ergo. Das Modell ist „offen“. Das heißt: Man kann es herunterladen und auf dem eigenen Computer benutzen.",
+  "size": {
+   "A2": 97,
+   "B1": 162,
+   "B2": 212
+  }
+ },
+ {
   "id": "de-berlinale-dafoe-jury",
   "lang": "de",
   "date": "2026-12-01",
@@ -815,6 +971,50 @@
    "A2": 101,
    "B1": 118,
    "B2": 203
+  }
+ },
+ {
+  "id": "de-cellgemma-cell-responses",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
+  "sources": [
+   "Google (company blog, press-release style)",
+   "Interesting Engineering"
+  ],
+  "titles": {
+   "A2": "Neue KI sagt Reaktionen von Zellen voraus",
+   "B1": "DeepMind veröffentlicht KI-Modell für Zellreaktionen auf Medikamente",
+   "B2": "CellGemma: Offenes KI-Modell sagt Reaktionen von Zellen auf Wirkstoffe voraus"
+  },
+  "teaser": "Google DeepMind hat ein neues KI-Modell veröffentlicht. Es heißt CellGemma. Das Modell sagt voraus, wie menschliche Zellen auf Medikamente reagieren.",
+  "size": {
+   "A2": 109,
+   "B1": 156,
+   "B2": 233
+  }
+ },
+ {
+  "id": "de-character-ai-data-sale",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Bankrupt Character.AI wants to sell chat data of millions",
+  "sources": [
+   "TechCrunch",
+   "Futurism"
+  ],
+  "titles": {
+   "A2": "Pleite-Firma will Chat-Daten verkaufen",
+   "B1": "Insolvente Chatbot-Firma will Daten von Millionen Nutzern verkaufen",
+   "B2": "Character.AI: Verkauf von Chatdaten Millionen Minderjähriger stößt auf Widerstand"
+  },
+  "teaser": "Character.AI ist eine App für Chats mit KI-Figuren. Die Firma ist jetzt pleite. Sie will Daten von Nutzern verkaufen.",
+  "size": {
+   "A2": 84,
+   "B1": 134,
+   "B2": 213
   }
  },
  {
@@ -885,6 +1085,28 @@
   }
  },
  {
+  "id": "de-nvidia-huang-hearing",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Nvidia CEO Huang defends China chip sales before US Congress",
+  "sources": [
+   "TechCrunch",
+   "heise online"
+  ],
+  "titles": {
+   "A2": "Nvidia-Chef spricht vor dem US-Kongress",
+   "B1": "Nvidia-Chef Huang verteidigt Chip-Verkäufe nach China",
+   "B2": "Anhörung im Kongress: Nvidia-Chef Huang verteidigt seine China-Strategie"
+  },
+  "teaser": "Jensen Huang ist der Chef von Nvidia. Die Firma baut starke Chips für künstliche Intelligenz. Am 1. Dezember sprach Huang vor dem US-Kongress.",
+  "size": {
+   "A2": 103,
+   "B1": 145,
+   "B2": 239
+  }
+ },
+ {
   "id": "de-wind-auction-prices",
   "lang": "de",
   "date": "2026-12-01",
@@ -928,6 +1150,28 @@
    "A2": 42,
    "B1": 108,
    "B2": 138
+  }
+ },
+ {
+  "id": "de-anthropic-pauses-next-model",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Anthropic delays its next model and calls for laws",
+  "sources": [
+   "TechCrunch",
+   "Al Jazeera"
+  ],
+  "titles": {
+   "A2": "KI-Firma Anthropic wartet mit dem neuen Modell",
+   "B1": "Anthropic verschiebt sein nächstes KI-Modell und fordert Gesetze",
+   "B2": "Anthropic bremst: Training des nächsten Modells verschoben, Amodei fordert staatliche Prüfung"
+  },
+  "teaser": "Die KI-Firma Anthropic macht eine Pause. Das nächste große KI-Modell kommt später. Das Training soll erst im Januar beginnen. Das sind mindestens sechs Wochen später als geplant.",
+  "size": {
+   "A2": 100,
+   "B1": 160,
+   "B2": 221
   }
  },
  {
@@ -1042,6 +1286,28 @@
   }
  },
  {
+  "id": "de-nvidia-gpu-tracking",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "Nvidia tightens export compliance and requires GPU location checks for overseas cloud providers",
+  "sources": [
+   "Interesting Engineering",
+   "Let’s Data Science"
+  ],
+  "titles": {
+   "A2": "Nvidia will seine Chips besser kontrollieren",
+   "B1": "Nvidia verschärft die Kontrollen für seine KI-Chips",
+   "B2": "Nvidia weitet Exportkontrollen aus: Standortprüfung wird Pflicht für Neoclouds"
+  },
+  "teaser": "Nvidia baut sehr gute KI-Chips. Viele Länder wollen sie kaufen. Aber die USA erlauben nicht jeden Verkauf. Darum kontrolliert Nvidia jetzt mehr.",
+  "size": {
+   "A2": 95,
+   "B1": 154,
+   "B2": 214
+  }
+ },
+ {
   "id": "de-supplier-job-cuts",
   "lang": "de",
   "date": "2026-11-30",
@@ -1107,6 +1373,28 @@
    "A2": 85,
    "B1": 141,
    "B2": 232
+  }
+ },
+ {
+  "id": "de-samsung-humanoid-ces",
+  "lang": "de",
+  "date": "2026-11-29",
+  "topic": "science",
+  "title_en": "Samsung to show its first humanoid robot at CES in January",
+  "sources": [
+   "Reuters (via Khaleej Times)",
+   "The Korea Times"
+  ],
+  "titles": {
+   "A2": "Samsung plant einen Roboter mit Menschen-Form",
+   "B1": "Samsung will im Januar seinen ersten Humanoiden zeigen",
+   "B2": "Samsung bereitet Debüt seines ersten humanoiden Roboters vor"
+  },
+  "teaser": "Samsung baut einen Roboter. Er sieht aus wie ein Mensch. So einen Roboter nennt man humanoid. Der Vorstand hat einen Prototyp gesehen.",
+  "size": {
+   "A2": 88,
+   "B1": 154,
+   "B2": 208
   }
  },
  {
@@ -1200,6 +1488,28 @@
   }
  },
  {
+  "id": "de-malicious-ai-models-hugging-face",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "Researchers find malware hidden in AI models on Hugging Face",
+  "sources": [
+   "Malspark (security researchers' report)",
+   "Startup Fortune"
+  ],
+  "titles": {
+   "A2": "Gefährliche KI-Modelle im Netz",
+   "B1": "Schadsoftware in lokalen KI-Modellen entdeckt",
+   "B2": "Vergiftete KI-Modelle auf Hugging Face: Trojaner versteckt in Modelldateien"
+  },
+  "teaser": "Viele Menschen laden KI-Modelle aus dem Netz herunter. Sie nutzen die Modelle dann auf dem eigenen Computer. Eine Seite dafür heißt Hugging Face.",
+  "size": {
+   "A2": 85,
+   "B1": 141,
+   "B2": 188
+  }
+ },
+ {
   "id": "de-sap-github-incident",
   "lang": "de",
   "date": "2026-11-27",
@@ -1219,6 +1529,30 @@
    "A2": 72,
    "B1": 147,
    "B2": 183
+  }
+ },
+ {
+  "id": "de-deepl-aure-v2",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "DeepL presents Aure v2, a faster speech-to-speech translation model",
+  "sources": [
+   "Born City",
+   "Unite.AI",
+   "t3n (on the first Aure model)",
+   "DeepL (press release)"
+  ],
+  "titles": {
+   "A2": "DeepL zeigt eine schnellere Übersetzungs-KI",
+   "B1": "DeepL stellt Aure v2 vor: Übersetzung von Sprache zu Sprache in einem Schritt",
+   "B2": "Aure v2: DeepL halbiert die Verzögerung bei der Sprachübersetzung"
+  },
+  "teaser": "Die Firma DeepL kommt aus Köln. Sie hat ein neues KI-Modell vorgestellt. Es heißt Aure v2. Das Modell übersetzt gesprochene Sprache direkt in eine andere Sprache.",
+  "size": {
+   "A2": 99,
+   "B1": 161,
+   "B2": 228
   }
  },
  {
@@ -1310,6 +1644,28 @@
    "A2": 92,
    "B1": 147,
    "B2": 220
+  }
+ },
+ {
+  "id": "de-vz-warns-openai-anthropic",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "Consumer advice centre sends warning letters to OpenAI and Anthropic",
+  "sources": [
+   "Verbraucherzentrale Niedersachsen (press release)",
+   "beck-aktuell"
+  ],
+  "titles": {
+   "A2": "Warnung an OpenAI und Anthropic",
+   "B1": "Verbraucherschützer mahnen OpenAI und Anthropic ab",
+   "B2": "Abmahnung wegen KI-Abos: Verbraucherschützer nehmen OpenAI und Anthropic ins Visier"
+  },
+  "teaser": "Die Verbraucherzentrale Niedersachsen hat zwei KI-Firmen eine Warnung geschickt. Die Firmen heißen OpenAI und Anthropic. Sie machen ChatGPT und Claude.",
+  "size": {
+   "A2": 100,
+   "B1": 138,
+   "B2": 186
   }
  },
  {

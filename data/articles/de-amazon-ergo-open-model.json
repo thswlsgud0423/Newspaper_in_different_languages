@@ -1,0 +1,3352 @@
+{
+  "id": "de-amazon-ergo-open-model",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Amazon releases Ergo, its first open-weights AI model, and a new inference chip",
+  "sources": [
+    {
+      "name": "t3n",
+      "url": "https://t3n.de/news/amazon-open-weights-modell-ergo-1776417/"
+    },
+    {
+      "name": "Reuters (via Investing.com)",
+      "url": "https://investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340"
+    },
+    {
+      "name": "Amazon (company announcement)",
+      "url": "https://www.aboutamazon.com/md/news/aws/aws-trainium3sr-ai-inference-chip"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Amazon",
+            "l": "Amazon",
+            "g": "Amazon"
+          },
+          " ",
+          {
+            "w": "zeigt",
+            "l": "zeigen",
+            "g": "shows"
+          },
+          " ",
+          {
+            "w": "ein",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "neues",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "offenes",
+            "l": "offen",
+            "g": "open"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          }
+        ],
+        "en": "Amazon shows a new open AI model"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "shown"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            "„",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            "“.",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            ":",
+            " ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "herunterladen",
+              "l": "herunterladen",
+              "g": "download"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            " ",
+            {
+              "w": "benutzen",
+              "l": "benutzen",
+              "g": "use"
+            },
+            "."
+          ],
+          "en": "Amazon has shown a new AI model. It is called Ergo. The model is “open”. That means: you can download it and use it on your own computer."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "part of vor allem=above all"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Programmieren",
+              "l": "das Programmieren",
+              "g": "programming"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "lange",
+              "l": "lang",
+              "g": "long"
+            },
+            " ",
+            {
+              "w": "Aufgaben",
+              "l": "die Aufgabe",
+              "g": "tasks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "vielen",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Schritten",
+              "l": "der Schritt",
+              "g": "steps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lösen",
+              "l": "lösen",
+              "g": "solve"
+            },
+            ".",
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beste",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            " ",
+            {
+              "w": "getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            "."
+          ],
+          "en": "Ergo helps above all with programming. It can also solve long tasks in many steps. Amazon says: Ergo is the best open model from the USA. Amazon tested that itself."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Chip",
+              "l": "der Chip",
+              "g": "chip"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Trainium3SR",
+              "l": "Trainium3SR",
+              "g": "Trainium3SR"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chip",
+              "l": "der Chip",
+              "g": "chip"
+            },
+            " ",
+            {
+              "w": "antwortet",
+              "l": "antworten",
+              "g": "answers"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "schreibt",
+              "l": "schreiben",
+              "g": "writes"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "part of bis zu=up to"
+            },
+            " ",
+            {
+              "w": "2.200",
+              "l": "2.200",
+              "g": "2,200"
+            },
+            " ",
+            {
+              "w": "Textstücke",
+              "l": "das Textstück",
+              "g": "pieces of text",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            "."
+          ],
+          "en": "Amazon also has a new chip. It is called Trainium3SR. With the chip the AI answers much faster. Ergo then writes up to 2,200 pieces of text per second."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            ".",
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "möchte",
+              "l": "mögen",
+              "g": "wants"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Auswahl",
+              "l": "die Auswahl",
+              "g": "choice"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "give"
+            },
+            "."
+          ],
+          "en": "Today many open models come from China. Amazon wants to offer more choice from the USA."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das neue Modell von Amazon?",
+          "q_en": "What is Amazon’s new model called?",
+          "options": [
+            "Dots",
+            "Ergo",
+            "Aure"
+          ],
+          "options_en": [
+            "Dots",
+            "Ergo",
+            "Aure"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wobei hilft Ergo vor allem?",
+          "q_en": "What does Ergo mainly help with?",
+          "options": [
+            "Beim Programmieren",
+            "Beim Kochen",
+            "Beim Reisen"
+          ],
+          "options_en": [
+            "Programming",
+            "Cooking",
+            "Travelling"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie heißt der neue Chip?",
+          "q_en": "What is the new chip called?",
+          "options": [
+            "Trainium4",
+            "Fleet",
+            "Trainium3SR"
+          ],
+          "options_en": [
+            "Trainium4",
+            "Fleet",
+            "Trainium3SR"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Woher kommen heute viele offene Modelle?",
+          "q_en": "Where do many open models come from today?",
+          "options": [
+            "Aus Japan",
+            "Aus Brasilien",
+            "Aus China"
+          ],
+          "options_en": [
+            "Japan",
+            "Brazil",
+            "China"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Amazon",
+            "l": "Amazon",
+            "g": "Amazon"
+          },
+          " ",
+          {
+            "w": "bringt",
+            "l": "bringen",
+            "g": "brings"
+          },
+          " ",
+          {
+            "w": "sein",
+            "l": "sein",
+            "g": "its"
+          },
+          " ",
+          {
+            "w": "erstes",
+            "l": "erst",
+            "g": "first"
+          },
+          " ",
+          {
+            "w": "offenes",
+            "l": "offen",
+            "g": "open"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          ":",
+          " ",
+          {
+            "w": "Ergo",
+            "l": "Ergo",
+            "g": "Ergo"
+          }
+        ],
+        "en": "Amazon launches its first open AI model: Ergo"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konferenz",
+              "l": "die Konferenz",
+              "g": "conference"
+            },
+            " ",
+            {
+              "w": "re:Invent",
+              "l": "re:Invent",
+              "g": "re:Invent"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Las",
+              "l": "Las",
+              "g": "Las"
+            },
+            " ",
+            {
+              "w": "Vegas",
+              "l": "Vegas",
+              "g": "Vegas"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "erstes",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "eigenes",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Open-Weights-Modell",
+              "l": "das Open-Weights-Modell",
+              "g": "open-weights model"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "1.0",
+              "l": "1.0",
+              "g": "1.0"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "schwierige",
+              "l": "schwierig",
+              "g": "difficult"
+            },
+            " ",
+            {
+              "w": "Programmieraufgaben",
+              "l": "die Programmieraufgabe",
+              "g": "programming tasks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gedacht",
+              "l": "denken",
+              "g": "meant"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Schritte",
+              "l": "der Schritt",
+              "g": "steps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "selbstständig",
+              "l": "selbstständig",
+              "g": "on their own"
+            },
+            " ",
+            {
+              "w": "erledigen",
+              "l": "erledigen",
+              "g": "complete"
+            },
+            "."
+          ],
+          "en": "At the re:Invent conference in Las Vegas, Amazon presented its first own open-weights model. Ergo 1.0 is meant for difficult programming tasks and for AI agents that complete several steps on their own."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Open-Weights-Modell",
+              "l": "das Open-Weights-Modell",
+              "g": "open-weights model"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelldaten",
+              "l": "die Modelldaten",
+              "g": "model data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "herunterladen",
+              "l": "herunterladen",
+              "g": "download"
+            },
+            ",",
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "eigener",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Hardware",
+              "l": "die Hardware",
+              "g": "hardware"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "let"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "anpassen",
+              "l": "anpassen",
+              "g": "adapt"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "is available"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "part of gibt es"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "Amazons",
+              "l": "Amazon",
+              "g": "Amazon’s"
+            },
+            " ",
+            {
+              "w": "Cloud-Dienst",
+              "l": "der Cloud-Dienst",
+              "g": "cloud service"
+            },
+            " ",
+            {
+              "w": "Bedrock",
+              "l": "Bedrock",
+              "g": "Bedrock"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Eingabe-Tokens",
+              "l": "das Eingabe-Token",
+              "g": "input tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            " ",
+            {
+              "w": "kosten",
+              "l": "kosten",
+              "g": "cost"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Ausgabe-Tokens",
+              "l": "das Ausgabe-Token",
+              "g": "output tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Dollar",
+              "l": "der Dollar",
+              "g": "dollars"
+            },
+            "."
+          ],
+          "en": "With an open-weights model you can download the model data, run it on your own hardware and adapt it with your own data. Ergo is available on Hugging Face. It also runs through Amazon’s cloud service Bedrock, where a million input tokens cost one dollar and a million output tokens three dollars."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Amazons",
+              "l": "Amazon",
+              "g": "Amazon’s"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stärkste",
+              "l": "stark",
+              "g": "strongest"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ".",
+            " ",
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "chinesischen",
+              "l": "chinesisch",
+              "g": "Chinese"
+            },
+            " ",
+            {
+              "w": "Konkurrenten",
+              "l": "der Konkurrent",
+              "g": "competitors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Kimi",
+              "l": "Kimi",
+              "g": "Kimi"
+            },
+            " ",
+            {
+              "w": "K3.1",
+              "l": "K3.1",
+              "g": "K3.1"
+            },
+            " ",
+            {
+              "w": "Pro",
+              "l": "Pro",
+              "g": "Pro"
+            },
+            " ",
+            {
+              "w": "vorn",
+              "l": "vorn",
+              "g": "ahead"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "besten",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "geschlossenen",
+              "l": "geschlossen",
+              "g": "closed"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            "."
+          ],
+          "en": "According to Amazon’s own tests, Ergo is the strongest open model from the USA. Of the Chinese competitors only Kimi K3.1 Pro is ahead. The best closed models remain clearly better, though."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dazu",
+              "l": "dazukommen",
+              "g": "part of dazukommen"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "dazukommen",
+              "g": "comes in addition"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Chip",
+              "l": "der Chip",
+              "g": "chip"
+            },
+            " ",
+            {
+              "w": "Trainium3SR",
+              "l": "Trainium3SR",
+              "g": "Trainium3SR"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Inferenz",
+              "l": "die Inferenz",
+              "g": "inference"
+            },
+            " ",
+            {
+              "w": "gebaut",
+              "l": "bauen",
+              "g": "built"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ",",
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "that is"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beantworten",
+              "l": "beantworten",
+              "g": "answering"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Anfragen",
+              "l": "die Anfrage",
+              "g": "requests",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Trainium3",
+              "l": "Trainium3",
+              "g": "Trainium3"
+            },
+            " ",
+            {
+              "w": "erzeugt",
+              "l": "erzeugen",
+              "g": "produces"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kombination",
+              "l": "die Kombination",
+              "g": "combination"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Chip",
+              "l": "der Chip",
+              "g": "chip"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "part of bis zu=up to"
+            },
+            " ",
+            {
+              "w": "2.200",
+              "l": "2.200",
+              "g": "2,200"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Amazon-Manager",
+              "l": "der Amazon-Manager",
+              "g": "Amazon manager"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "wolle",
+              "l": "wollen",
+              "g": "wanted (reported speech)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "amerikanisches",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Amazons",
+              "l": "Amazon",
+              "g": "Amazon’s"
+            },
+            " ",
+            {
+              "w": "Ruf",
+              "l": "der Ruf",
+              "g": "reputation"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "offenes",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "anbiete",
+              "l": "anbieten",
+              "g": "offered (subjunctive)"
+            },
+            "."
+          ],
+          "en": "In addition there is the new chip Trainium3SR, which is built for inference, that is, for answering requests. On Trainium3, Ergo produces over 400 tokens per second; combined with the new chip it is supposed to reach up to 2,200. An Amazon manager said the company wanted to close a gap because no American company with Amazon’s reputation offered an open model."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo wurde Ergo vorgestellt?",
+          "q_en": "Where was Ergo presented?",
+          "options": [
+            "Auf der Konferenz re:Invent",
+            "Auf der CES",
+            "Auf einer Bahnmesse"
+          ],
+          "options_en": [
+            "At the re:Invent conference",
+            "At CES",
+            "At a railway fair"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kostet eine Million Eingabe-Tokens bei Bedrock?",
+          "q_en": "What does a million input tokens cost on Bedrock?",
+          "options": [
+            "Zehn Dollar",
+            "Nichts",
+            "Einen Dollar"
+          ],
+          "options_en": [
+            "Ten dollars",
+            "Nothing",
+            "One dollar"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Welcher chinesische Konkurrent liegt laut Amazons Tests vorn?",
+          "q_en": "Which Chinese competitor is ahead according to Amazon’s tests?",
+          "options": [
+            "Qwen",
+            "Kimi K3.1 Pro",
+            "DeepSeek"
+          ],
+          "options_en": [
+            "Qwen",
+            "Kimi K3.1 Pro",
+            "DeepSeek"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wofür ist Trainium3SR gebaut?",
+          "q_en": "What is Trainium3SR built for?",
+          "options": [
+            "Für Videospiele",
+            "Für Inferenz",
+            "Für Handys"
+          ],
+          "options_en": [
+            "Video games",
+            "Inference",
+            "Phones"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Amazon",
+            "l": "Amazon",
+            "g": "Amazon"
+          },
+          " ",
+          {
+            "w": "schließt",
+            "l": "schließen",
+            "g": "closes"
+          },
+          " ",
+          {
+            "w": "eine",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "Lücke",
+            "l": "die Lücke",
+            "g": "gap"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "offenen",
+            "l": "offen",
+            "g": "open"
+          },
+          " ",
+          {
+            "w": "Modellen",
+            "l": "das Modell",
+            "g": "models",
+            "n": "plural"
+          },
+          ":",
+          " ",
+          {
+            "w": "Ergo",
+            "l": "Ergo",
+            "g": "Ergo"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Inferenz-Chip",
+            "l": "der Inferenz-Chip",
+            "g": "inference chip"
+          },
+          " ",
+          {
+            "w": "Trainium3SR",
+            "l": "Trainium3SR",
+            "g": "Trainium3SR"
+          }
+        ],
+        "en": "Amazon closes a gap in open models: Ergo and the inference chip Trainium3SR"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Konferenz",
+              "l": "die Konferenz",
+              "g": "conference"
+            },
+            " ",
+            {
+              "w": "re:Invent",
+              "l": "re:Invent",
+              "g": "re:Invent"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Las",
+              "l": "Las",
+              "g": "Las"
+            },
+            " ",
+            {
+              "w": "Vegas",
+              "l": "Vegas",
+              "g": "Vegas"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "1.0",
+              "l": "1.0",
+              "g": "1.0"
+            },
+            " ",
+            {
+              "w": "erstmals",
+              "l": "erstmals",
+              "g": "for the first time"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "eigenes",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Open-Weights-Modell",
+              "l": "das Open-Weights-Modell",
+              "g": "open-weights model"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "anspruchsvolle",
+              "l": "anspruchsvoll",
+              "g": "demanding"
+            },
+            " ",
+            {
+              "w": "Programmieraufgaben",
+              "l": "die Programmieraufgabe",
+              "g": "programming tasks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "lange",
+              "l": "lang",
+              "g": "long"
+            },
+            " ",
+            {
+              "w": "Arbeitsabläufe",
+              "l": "der Arbeitsablauf",
+              "g": "workflows",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gedacht",
+              "l": "denken",
+              "g": "meant"
+            },
+            ",",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Schritte",
+              "l": "der Schritt",
+              "g": "steps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "selbstständig",
+              "l": "selbstständig",
+              "g": "on their own"
+            },
+            " ",
+            {
+              "w": "erledigen",
+              "l": "erledigen",
+              "g": "complete"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gewichte",
+              "l": "das Gewicht",
+              "g": "weights",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "bereitstehen",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Download",
+              "l": "der Download",
+              "g": "download"
+            },
+            " ",
+            {
+              "w": "bereit",
+              "l": "bereitstehen",
+              "g": "part of bereitstehen"
+            },
+            ";",
+            " ",
+            {
+              "w": "zusätzlich",
+              "l": "zusätzlich",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Cloud-Dienst",
+              "l": "der Cloud-Dienst",
+              "g": "cloud service"
+            },
+            " ",
+            {
+              "w": "Bedrock",
+              "l": "Bedrock",
+              "g": "Bedrock"
+            },
+            "."
+          ],
+          "en": "At its re:Invent conference in Las Vegas, Amazon presented its first own open-weights model, Ergo 1.0. It is meant for demanding programming tasks and long workflows in which AI agents complete several steps on their own. The weights are available for download on Hugging Face; in addition the model runs through the cloud service Bedrock."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Reuters",
+              "l": "Reuters",
+              "g": "Reuters"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "derzeit",
+              "l": "derzeit",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "chinesischen",
+              "l": "chinesisch",
+              "g": "Chinese"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dominiert",
+              "l": "dominieren",
+              "g": "dominated"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Manager",
+              "l": "der Manager",
+              "g": "manager"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chipsparte",
+              "l": "die Chipsparte",
+              "g": "chip division"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "explained"
+            },
+            ",",
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "amerikanisches",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Amazons",
+              "l": "Amazon",
+              "g": "Amazon’s"
+            },
+            " ",
+            {
+              "w": "Reputation",
+              "l": "die Reputation",
+              "g": "reputation"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "solches",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "angeboten",
+              "l": "anbieten",
+              "g": "offered"
+            },
+            ";",
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Lücke",
+              "l": "die Lücke",
+              "g": "gap"
+            },
+            " ",
+            {
+              "w": "wolle",
+              "l": "wollen",
+              "g": "wanted (reported speech)"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            ".",
+            " ",
+            {
+              "w": "AWS-Manager",
+              "l": "der AWS-Manager",
+              "g": "AWS executive"
+            },
+            " ",
+            {
+              "w": "Peter",
+              "l": "Peter",
+              "g": "Peter"
+            },
+            " ",
+            {
+              "w": "DeSantis",
+              "l": "DeSantis",
+              "g": "DeSantis"
+            },
+            " ",
+            {
+              "w": "räumte",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einräumen",
+              "g": "part of einräumen"
+            },
+            ",",
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "had been"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zeit",
+              "l": "die Zeit",
+              "g": "time"
+            },
+            " ",
+            {
+              "w": "lang",
+              "l": "lang",
+              "g": "eine Zeit lang=for a while"
+            },
+            " ",
+            {
+              "w": "still",
+              "l": "still",
+              "g": "quiet"
+            },
+            " ",
+            {
+              "w": "geblieben",
+              "l": "bleiben",
+              "g": "stayed"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kündigte",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Basismodelle",
+              "l": "das Basismodell",
+              "g": "foundation models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "ankündigen",
+              "g": "part of ankündigen"
+            },
+            "."
+          ],
+          "en": "According to Reuters, open models are currently dominated by Chinese companies. A manager from the chip division explained that no American company with Amazon’s reputation had offered such a model so far; the company wanted to close that gap. AWS executive Peter DeSantis admitted that Amazon had been quiet for a while and announced further foundation models."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Leistungsangaben",
+              "l": "die Leistungsangabe",
+              "g": "performance figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammen",
+              "l": "stammen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            ".",
+            " ",
+            {
+              "w": "Demnach",
+              "l": "demnach",
+              "g": "according to this"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beste",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "offene",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            ";",
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "chinesischen",
+              "l": "chinesisch",
+              "g": "Chinese"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Kimi",
+              "l": "Kimi",
+              "g": "Kimi"
+            },
+            " ",
+            {
+              "w": "K3.1",
+              "l": "K3.1",
+              "g": "K3.1"
+            },
+            " ",
+            {
+              "w": "Pro",
+              "l": "Pro",
+              "g": "Pro"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Moonshot",
+              "l": "Moonshot",
+              "g": "Moonshot"
+            },
+            " ",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "vorn",
+              "l": "vorn",
+              "g": "ahead"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einigen",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Anwendungen",
+              "l": "die Anwendung",
+              "g": "applications",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ältere",
+              "l": "alt",
+              "g": "older"
+            },
+            " ",
+            {
+              "w": "Versionen",
+              "l": "die Version",
+              "g": "versions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "GPT-5.5",
+              "l": "GPT-5.5",
+              "g": "GPT-5.5"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Opus",
+              "l": "Opus",
+              "g": "Opus"
+            },
+            " ",
+            {
+              "w": "4.8",
+              "l": "4.8",
+              "g": "4.8"
+            },
+            " ",
+            {
+              "w": "übertreffen",
+              "l": "übertreffen",
+              "g": "beat"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongest"
+            },
+            " ",
+            {
+              "w": "proprietären",
+              "l": "proprietär",
+              "g": "proprietary"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "deutlich",
+              "l": "deutlich",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "voraus",
+              "l": "voraus",
+              "g": "ahead"
+            },
+            "."
+          ],
+          "en": "The performance figures come from Amazon itself. According to them, Ergo is the best open model from the USA; among the Chinese models only Moonshot AI’s Kimi K3.1 Pro is ahead. In some applications it is said to beat older versions of GPT-5.5 and Opus 4.8, but the strongest proprietary models remain clearly ahead."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Trainium3",
+              "l": "Trainium3",
+              "g": "Trainium3"
+            },
+            " ",
+            {
+              "w": "erzeugt",
+              "l": "erzeugen",
+              "g": "produces"
+            },
+            " ",
+            {
+              "w": "Ergo",
+              "l": "Ergo",
+              "g": "Ergo"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "Ausgabe-Tokens",
+              "l": "das Ausgabe-Token",
+              "g": "output tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Inferenz-Chip",
+              "l": "der Inferenz-Chip",
+              "g": "inference chip"
+            },
+            " ",
+            {
+              "w": "Trainium3SR",
+              "l": "Trainium3SR",
+              "g": "Trainium3SR"
+            },
+            " ",
+            {
+              "w": "trägt",
+              "l": "tragen",
+              "g": "carries"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "memory"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chip",
+              "l": "der Chip",
+              "g": "chip"
+            },
+            ",",
+            " ",
+            {
+              "w": "sodass",
+              "l": "sodass",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Chipgruppe",
+              "l": "die Chipgruppe",
+              "g": "group of chips"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gesamte",
+              "l": "gesamt",
+              "g": "entire"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "aufnehmen",
+              "l": "aufnehmen",
+              "g": "hold"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            ";",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Kombination",
+              "l": "die Kombination",
+              "g": "combination"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Trainium3",
+              "l": "Trainium3",
+              "g": "Trainium3"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "cites"
+            },
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "part of bis zu=up to"
+            },
+            " ",
+            {
+              "w": "2.200",
+              "l": "2.200",
+              "g": "2,200"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kapazität",
+              "l": "die Kapazität",
+              "g": "capacity"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächsten",
+              "l": "nächst",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Monaten",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wachsen",
+              "l": "wachsen",
+              "g": "grow"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "zweite",
+              "l": "zweit",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "Jahreshälfte",
+              "l": "die Jahreshälfte",
+              "g": "half of the year"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "kündigte",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            " ",
+            {
+              "w": "Amazon",
+              "l": "Amazon",
+              "g": "Amazon"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Trainium4",
+              "l": "Trainium4",
+              "g": "Trainium4"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "ankündigen",
+              "g": "part of ankündigen"
+            },
+            ",",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zehnfacher",
+              "l": "zehnfach",
+              "g": "tenfold"
+            },
+            " ",
+            {
+              "w": "Rechenleistung",
+              "l": "die Rechenleistung",
+              "g": "computing power"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "Trainium3",
+              "l": "Trainium3",
+              "g": "Trainium3"
+            },
+            "."
+          ],
+          "en": "On Trainium3, Ergo produces over 400 output tokens per second. The new inference chip Trainium3SR carries more memory directly on the chip, so that a group of chips can hold the entire model; combined with Trainium3, Amazon cites up to 2,200 tokens per second. Capacity is to grow over the coming months. For the second half of 2027 Amazon also announced Trainium4, with ten times the computing power of Trainium3."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum bietet Amazon laut einem Manager ein offenes Modell an?",
+          "q_en": "Why does Amazon offer an open model, according to a manager?",
+          "options": [
+            "Um eine Lücke bei US-Anbietern zu schließen",
+            "Um Chips zu verkaufen, die niemand will",
+            "Weil China es verlangt hat"
+          ],
+          "options_en": [
+            "To close a gap among US providers",
+            "To sell chips nobody wants",
+            "Because China demanded it"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welches Modell liegt laut Amazons Tests unter den chinesischen Modellen vorn?",
+          "q_en": "Which model is ahead among Chinese models according to Amazon’s tests?",
+          "options": [
+            "Qwen",
+            "DeepSeek",
+            "Kimi K3.1 Pro"
+          ],
+          "options_en": [
+            "Qwen",
+            "DeepSeek",
+            "Kimi K3.1 Pro"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Tokens pro Sekunde nennt Amazon höchstens für Ergo mit Trainium3SR?",
+          "q_en": "What maximum number of tokens per second does Amazon cite for Ergo with Trainium3SR?",
+          "options": [
+            "400",
+            "2.200",
+            "22.000"
+          ],
+          "options_en": [
+            "400",
+            "2,200",
+            "22,000"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann soll Trainium4 verfügbar sein?",
+          "q_en": "When is Trainium4 to be available?",
+          "options": [
+            "Schon im Dezember 2026",
+            "In der zweiten Jahreshälfte 2027",
+            "Erst 2030"
+          ],
+          "options_en": [
+            "Already in December 2026",
+            "In the second half of 2027",
+            "Not until 2030"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

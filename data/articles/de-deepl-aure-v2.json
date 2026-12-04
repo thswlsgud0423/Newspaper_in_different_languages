@@ -1,0 +1,3488 @@
+{
+  "id": "de-deepl-aure-v2",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "DeepL presents Aure v2, a faster speech-to-speech translation model",
+  "sources": [
+    {
+      "name": "Born City",
+      "url": "https://borncity.com/news/deepl-aure-v2-sprachuebersetzung-mit-50-prozent-weniger-latenz/"
+    },
+    {
+      "name": "Unite.AI",
+      "url": "https://www.unite.ai/de/deepl-launches-aure-v2-with-end-to-end-speech-translation/"
+    },
+    {
+      "name": "t3n (on the first Aure model)",
+      "url": "https://t3n.de/news/ki-stimmen-mit-emotionen-deepl-stellt-neues-modell-aure-vor-1772684/"
+    },
+    {
+      "name": "DeepL (press release)",
+      "url": "https://www.deepl.com/de/press-release/aure-v2"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "DeepL",
+            "l": "DeepL",
+            "g": "DeepL"
+          },
+          " ",
+          {
+            "w": "zeigt",
+            "l": "zeigen",
+            "g": "shows"
+          },
+          " ",
+          {
+            "w": "eine",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "schnellere",
+            "l": "schnell",
+            "g": "faster"
+          },
+          " ",
+          {
+            "w": "Übersetzungs-KI",
+            "l": "die Übersetzungs-KI",
+            "g": "translation AI"
+          }
+        ],
+        "en": "DeepL shows a faster translation AI"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Köln",
+              "l": "Köln",
+              "g": "Cologne"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "übersetzt",
+              "l": "übersetzen",
+              "g": "translates"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "sprechen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            "."
+          ],
+          "en": "The company DeepL comes from Cologne. It has presented a new AI model. It is called Aure v2. The model translates spoken language directly into another language."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Früher",
+              "l": "früher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "es gab=there were"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "es gab=there were"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Schritte",
+              "l": "der Schritt",
+              "g": "steps",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Erst",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "schreibt",
+              "l": "aufschreiben",
+              "g": "writes"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Text",
+              "l": "der Text",
+              "g": "text"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "aufschreiben",
+              "g": "part of aufschreiben"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "übersetzt",
+              "l": "übersetzen",
+              "g": "translates"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ihn",
+              "l": "er",
+              "g": "it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ihn",
+              "l": "er",
+              "g": "it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "does"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "alles",
+              "l": "alles",
+              "g": "everything"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            "."
+          ],
+          "en": "Before, there were three steps: first the AI writes the text down. Then it translates it. Then it speaks it. Now the new model does everything in one step."
+        },
+        {
+          "tokens": [
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wartezeit",
+              "l": "die Wartezeit",
+              "g": "waiting time"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "nur noch=only now"
+            },
+            " ",
+            {
+              "w": "halb",
+              "l": "halb",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "lang",
+              "l": "lang",
+              "g": "long"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "hört",
+              "l": "hören",
+              "g": "hear"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wörter",
+              "l": "das Wort",
+              "g": "words",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "3,3",
+              "l": "3,3",
+              "g": "3.3"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "DeepL says: the waiting time is only half as long now. With English you hear half of the words after 3.3 seconds."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "knows"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Beispiel",
+              "l": "das Beispiel",
+              "g": "example"
+            },
+            " ",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ",",
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Japanisch",
+              "l": "das Japanisch",
+              "g": "Japanese"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "numbers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "es gibt=there are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "es gibt=there are"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "The model knows six languages, for example German, English and Japanese. The numbers come from DeepL itself. There are no independent tests yet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das neue Modell?",
+          "q_en": "What is the new model called?",
+          "options": [
+            "Aure v2",
+            "Ergo",
+            "Fleet"
+          ],
+          "options_en": [
+            "Aure v2",
+            "Ergo",
+            "Fleet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht das Modell?",
+          "q_en": "What does the model do?",
+          "options": [
+            "Es malt Bilder",
+            "Es übersetzt gesprochene Sprache",
+            "Es schreibt Programme"
+          ],
+          "options_en": [
+            "It paints pictures",
+            "It translates spoken language",
+            "It writes programs"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Schritte braucht das neue Modell?",
+          "q_en": "How many steps does the new model need?",
+          "options": [
+            "Drei",
+            "Zwei",
+            "Einen"
+          ],
+          "options_en": [
+            "Three",
+            "Two",
+            "One"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wer hat die Zahlen gemessen?",
+          "q_en": "Who measured the numbers?",
+          "options": [
+            "Eine Universität",
+            "DeepL selbst",
+            "Google"
+          ],
+          "options_en": [
+            "A university",
+            "DeepL itself",
+            "Google"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "DeepL",
+            "l": "DeepL",
+            "g": "DeepL"
+          },
+          " ",
+          {
+            "w": "stellt",
+            "l": "stellen",
+            "g": "(part of vorstellen)"
+          },
+          " ",
+          {
+            "w": "Aure",
+            "l": "Aure",
+            "g": "Aure"
+          },
+          " ",
+          {
+            "w": "v2",
+            "l": "v2",
+            "g": "v2"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vor",
+            "g": "before"
+          },
+          ":",
+          " ",
+          {
+            "w": "Übersetzung",
+            "l": "die Übersetzung",
+            "g": "translation"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Sprache",
+            "l": "die Sprache",
+            "g": "language"
+          },
+          " ",
+          {
+            "w": "zu",
+            "l": "zu",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Sprache",
+            "l": "die Sprache",
+            "g": "language"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "einem",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "Schritt",
+            "l": "der Schritt",
+            "g": "step"
+          }
+        ],
+        "en": "DeepL presents Aure v2: speech-to-speech translation in one step"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kölner",
+              "l": "Kölner",
+              "g": "Cologne-based"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gipfel",
+              "l": "der Gipfel",
+              "g": "summit"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tokio",
+              "l": "Tokio",
+              "g": "Tokyo"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Sprachmodell",
+              "l": "das Sprachmodell",
+              "g": "language model"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "übersetzt",
+              "l": "übersetzen",
+              "g": "translates"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "sprechen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "sprechen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            ",",
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Umweg",
+              "l": "der Umweg",
+              "g": "detour"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Text",
+              "l": "der Text",
+              "g": "text"
+            },
+            "."
+          ],
+          "en": "On 26 November, at a summit in Tokyo, the Cologne company DeepL presented its new voice model Aure v2. It translates spoken language directly into spoken language, without a detour via text."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Frühere",
+              "l": "früh",
+              "g": "earlier"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "brauchten",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Stufen",
+              "l": "die Stufe",
+              "g": "stages",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Spracherkennung",
+              "l": "die Spracherkennung",
+              "g": "speech recognition"
+            },
+            ",",
+            " ",
+            {
+              "w": "Textübersetzung",
+              "l": "die Textübersetzung",
+              "g": "text translation"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sprachausgabe",
+              "l": "die Sprachausgabe",
+              "g": "speech output"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "fasst",
+              "l": "zusammenfassen",
+              "g": "combines"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammenfassen",
+              "g": "part of zusammenfassen"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Reinforcement",
+              "l": "Reinforcement",
+              "g": "Reinforcement"
+            },
+            " ",
+            {
+              "w": "Learning",
+              "l": "Learning",
+              "g": "Learning"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "beigebracht",
+              "l": "beibringen",
+              "g": "taught"
+            },
+            ",",
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "entscheiden",
+              "l": "entscheiden",
+              "g": "decide"
+            },
+            ",",
+            " ",
+            {
+              "w": "wann",
+              "l": "wann",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            " ",
+            {
+              "w": "gehört",
+              "l": "hören",
+              "g": "heard"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "um … zu=in order to"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzung",
+              "l": "die Übersetzung",
+              "g": "translation"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "um … zu=in order to"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            "."
+          ],
+          "en": "Earlier systems needed three stages: speech recognition, text translation and speech output. Aure v2 combines them in one model. With reinforcement learning DeepL taught the model to decide itself when it has heard enough to begin translating."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "mittlere",
+              "l": "mittler",
+              "g": "median"
+            },
+            " ",
+            {
+              "w": "Verzögerung",
+              "l": "die Verzögerung",
+              "g": "delay"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "nur noch=only now"
+            },
+            " ",
+            {
+              "w": "halb",
+              "l": "halb",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Englischen",
+              "l": "das Englische",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "hört",
+              "l": "hören",
+              "g": "hear"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übersetzten",
+              "l": "übersetzen",
+              "g": "translated"
+            },
+            " ",
+            {
+              "w": "Wörter",
+              "l": "das Wort",
+              "g": "words",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "3,3",
+              "l": "3,3",
+              "g": "3.3"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Japanischen",
+              "l": "das Japanische",
+              "g": "Japanese"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "3,7",
+              "l": "3,7",
+              "g": "3.7"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Englisch–Japanisch",
+              "l": "Englisch–Japanisch",
+              "g": "English–Japanese"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "32",
+              "l": "32",
+              "g": "32"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "errors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "Googles",
+              "l": "Google",
+              "g": "Google’s"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini"
+            },
+            " ",
+            {
+              "w": "3.5",
+              "l": "3.5",
+              "g": "3.5"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "Live",
+              "g": "Live"
+            },
+            " ",
+            {
+              "w": "Translate",
+              "l": "Translate",
+              "g": "Translate"
+            },
+            "."
+          ],
+          "en": "According to DeepL the median delay is only half as large as with the first Aure. In English you hear half of the translated words after 3.3 seconds, in Japanese after 3.7 seconds. For English–Japanese the model is said to make 32 percent fewer errors than Google’s Gemini 3.5 Live Translate."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "numbers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammen",
+              "l": "stammen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "internen",
+              "l": "intern",
+              "g": "internal"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            ";",
+            " ",
+            {
+              "w": "unabhängig",
+              "l": "unabhängig",
+              "g": "independently"
+            },
+            " ",
+            {
+              "w": "überprüft",
+              "l": "überprüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Start",
+              "l": "der Start",
+              "g": "launch"
+            },
+            " ",
+            {
+              "w": "unterstützt",
+              "l": "unterstützen",
+              "g": "supports"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "darunter",
+              "l": "darunter",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ",",
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Koreanisch",
+              "l": "das Koreanisch",
+              "g": "Korean"
+            },
+            ".",
+            " ",
+            {
+              "w": "Italienisch",
+              "l": "das Italienisch",
+              "g": "Italian"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Portugiesisch",
+              "l": "das Portugiesisch",
+              "g": "Portuguese"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            " ",
+            {
+              "w": "vorerst",
+              "l": "vorerst",
+              "g": "for now"
+            },
+            ".",
+            " ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "nutzt",
+              "l": "nutzen",
+              "g": "uses"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "Voice",
+              "l": "Voice",
+              "g": "Voice"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Online-Meetings",
+              "l": "das Online-Meeting",
+              "g": "online meetings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "persönliche",
+              "l": "persönlich",
+              "g": "personal"
+            },
+            " ",
+            {
+              "w": "Gespräche",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The figures come from internal DeepL tests; they have not been independently checked. At launch Aure v2 supports six languages, including German, English and Korean. Italian and Portuguese are missing for now. The model is used in DeepL Voice for online meetings and personal conversations."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wo hat DeepL Aure v2 vorgestellt?",
+          "q_en": "Where did DeepL present Aure v2?",
+          "options": [
+            "In Köln",
+            "In Tokio",
+            "In Las Vegas"
+          ],
+          "options_en": [
+            "In Cologne",
+            "In Tokyo",
+            "In Las Vegas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was lernte das Modell durch Reinforcement Learning?",
+          "q_en": "What did the model learn through reinforcement learning?",
+          "options": [
+            "Wann es mit der Übersetzung beginnen soll",
+            "Wie man Bilder malt",
+            "Wie man Preise berechnet"
+          ],
+          "options_en": [
+            "When it should begin translating",
+            "How to paint pictures",
+            "How to calculate prices"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel weniger Fehler bei Englisch–Japanisch gegenüber Gemini 3.5 Live Translate?",
+          "q_en": "How many fewer errors for English–Japanese compared with Gemini 3.5 Live Translate?",
+          "options": [
+            "10 Prozent",
+            "50 Prozent",
+            "32 Prozent"
+          ],
+          "options_en": [
+            "10 percent",
+            "50 percent",
+            "32 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Welche Sprachen fehlen zum Start?",
+          "q_en": "Which languages are missing at launch?",
+          "options": [
+            "Deutsch und Englisch",
+            "Italienisch und Portugiesisch",
+            "Japanisch und Koreanisch"
+          ],
+          "options_en": [
+            "German and English",
+            "Italian and Portuguese",
+            "Japanese and Korean"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Aure",
+            "l": "Aure",
+            "g": "Aure"
+          },
+          " ",
+          {
+            "w": "v2",
+            "l": "v2",
+            "g": "v2"
+          },
+          ":",
+          " ",
+          {
+            "w": "DeepL",
+            "l": "DeepL",
+            "g": "DeepL"
+          },
+          " ",
+          {
+            "w": "halbiert",
+            "l": "halbieren",
+            "g": "halves"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Verzögerung",
+            "l": "die Verzögerung",
+            "g": "delay"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "der",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Sprachübersetzung",
+            "l": "die Sprachübersetzung",
+            "g": "speech translation"
+          }
+        ],
+        "en": "Aure v2: DeepL halves the delay in speech translation"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kölner",
+              "l": "Kölner",
+              "g": "Cologne-based"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "seinem",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Unmute",
+              "l": "Unmute",
+              "g": "Unmute"
+            },
+            " ",
+            {
+              "w": "Summit",
+              "l": "der Summit",
+              "g": "Summit"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tokio",
+              "l": "Tokio",
+              "g": "Tokyo"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "sprechen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "einzigen",
+              "l": "einzig",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Durchgang",
+              "l": "der Durchgang",
+              "g": "pass"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "sprechen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            " ",
+            {
+              "w": "übersetzt",
+              "l": "übersetzen",
+              "g": "translates"
+            },
+            ".",
+            " ",
+            {
+              "w": "Klassische",
+              "l": "klassisch",
+              "g": "classic"
+            },
+            " ",
+            {
+              "w": "Systeme",
+              "l": "das System",
+              "g": "systems",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verketten",
+              "l": "verketten",
+              "g": "chain"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "by contrast"
+            },
+            " ",
+            {
+              "w": "Spracherkennung",
+              "l": "die Spracherkennung",
+              "g": "speech recognition"
+            },
+            ",",
+            " ",
+            {
+              "w": "Textübersetzung",
+              "l": "die Textübersetzung",
+              "g": "text translation"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sprachsynthese",
+              "l": "die Sprachsynthese",
+              "g": "speech synthesis"
+            },
+            "."
+          ],
+          "en": "On 26 November, at its first Unmute Summit in Tokyo, the Cologne company DeepL presented the model Aure v2, which translates spoken language directly into spoken language in a single pass. Classic systems, by contrast, chain speech recognition, text translation and speech synthesis."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorgängermodell",
+              "l": "das Vorgängermodell",
+              "g": "predecessor model"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "11",
+              "l": "11",
+              "g": "11"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            ",",
+            " ",
+            {
+              "w": "passte",
+              "l": "anpassen",
+              "g": "adapted"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übersetzte",
+              "l": "übersetzen",
+              "g": "translated"
+            },
+            " ",
+            {
+              "w": "Stimme",
+              "l": "die Stimme",
+              "g": "voice"
+            },
+            " ",
+            {
+              "w": "laufend",
+              "l": "laufend",
+              "g": "continuously"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anpassen",
+              "g": "part of anpassen"
+            },
+            " ",
+            {
+              "w": "Tonfall",
+              "l": "der Tonfall",
+              "g": "tone"
+            },
+            ",",
+            " ",
+            {
+              "w": "Betonung",
+              "l": "die Betonung",
+              "g": "emphasis"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Tempo",
+              "l": "das Tempo",
+              "g": "pace"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sprecher",
+              "l": "der Sprecher",
+              "g": "speakers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schwerpunkt",
+              "l": "der Schwerpunkt",
+              "g": "focus"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geschwindigkeit",
+              "l": "die Geschwindigkeit",
+              "g": "speed"
+            },
+            ":",
+            " ",
+            {
+              "w": "Mithilfe",
+              "l": "mithilfe",
+              "g": "with the help"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Reinforcement",
+              "l": "Reinforcement",
+              "g": "Reinforcement"
+            },
+            " ",
+            {
+              "w": "Learning",
+              "l": "Learning",
+              "g": "Learning"
+            },
+            " ",
+            {
+              "w": "lernte",
+              "l": "lernen",
+              "g": "learned"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            ",",
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "bestimmen",
+              "l": "bestimmen",
+              "g": "determine"
+            },
+            ",",
+            " ",
+            {
+              "w": "wann",
+              "l": "wann",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            " ",
+            {
+              "w": "Kontext",
+              "l": "der Kontext",
+              "g": "context"
+            },
+            " ",
+            {
+              "w": "gehört",
+              "l": "hören",
+              "g": "heard"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "in order to"
+            },
+            " ",
+            {
+              "w": "loszulegen",
+              "l": "loslegen",
+              "g": "to get started"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Deutschen",
+              "l": "das Deutsche",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Japanischen",
+              "l": "das Japanische",
+              "g": "Japanese"
+            },
+            " ",
+            {
+              "w": "schwierig",
+              "l": "schwierig",
+              "g": "difficult"
+            },
+            ",",
+            " ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "wichtige",
+              "l": "wichtig",
+              "g": "important"
+            },
+            " ",
+            {
+              "w": "Informationen",
+              "l": "die Information",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Satzende",
+              "l": "das Satzende",
+              "g": "end of the sentence"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "appear"
+            },
+            "."
+          ],
+          "en": "The predecessor Aure, which DeepL had presented on 11 November, continuously adapted the translated voice to the speakers’ tone, emphasis and pace. With Aure v2 the focus is on speed: using reinforcement learning, the model learned to decide for itself when it has heard enough context to start. That is especially difficult in German and Japanese because important information often comes at the end of the sentence."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "sinkt",
+              "l": "sinken",
+              "g": "falls"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "mittlere",
+              "l": "mittler",
+              "g": "median"
+            },
+            " ",
+            {
+              "w": "Verzögerung",
+              "l": "die Verzögerung",
+              "g": "delay"
+            },
+            " ",
+            {
+              "w": "gegenüber",
+              "l": "gegenüber",
+              "g": "compared with"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Englischen",
+              "l": "das Englische",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "3,3",
+              "l": "3,3",
+              "g": "3.3"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übersetzten",
+              "l": "übersetzen",
+              "g": "translated"
+            },
+            " ",
+            {
+              "w": "Wörter",
+              "l": "das Wort",
+              "g": "words",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "part of sind zu hören=can be heard"
+            },
+            " ",
+            {
+              "w": "hören",
+              "l": "hören",
+              "g": "heard"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Japanischen",
+              "l": "das Japanische",
+              "g": "Japanese"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "3,7",
+              "l": "3,7",
+              "g": "3.7"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "internen",
+              "l": "intern",
+              "g": "internal"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einminütigen",
+              "l": "einminütig",
+              "g": "one-minute"
+            },
+            " ",
+            {
+              "w": "Aufnahmen",
+              "l": "die Aufnahme",
+              "g": "recordings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "echter",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "language"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Sprachpaaren",
+              "l": "das Sprachpaar",
+              "g": "language pairs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualität",
+              "l": "die Qualität",
+              "g": "quality"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "above"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Konkurrenzsystemen",
+              "l": "das Konkurrenzsystem",
+              "g": "competing systems",
+              "n": "plural"
+            },
+            ";",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Englisch–Japanisch",
+              "l": "Englisch–Japanisch",
+              "g": "English–Japanese"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "32",
+              "l": "32",
+              "g": "32"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "Fehler",
+              "l": "der Fehler",
+              "g": "errors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Googles",
+              "l": "Google",
+              "g": "Google’s"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini"
+            },
+            " ",
+            {
+              "w": "3.5",
+              "l": "3.5",
+              "g": "3.5"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "Live",
+              "g": "Live"
+            },
+            " ",
+            {
+              "w": "Translate",
+              "l": "Translate",
+              "g": "Translate"
+            },
+            "."
+          ],
+          "en": "According to DeepL the median delay falls by 50 percent compared with Aure. In English, half of the translated words are audible after 3.3 seconds, in Japanese after 3.7 seconds. In an internal test with one-minute recordings of real speech in ten language pairs, the quality was above that of six competing systems; for English–Japanese there were 32 percent fewer errors than with Google’s Gemini 3.5 Live Translate."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Einschränkungen",
+              "l": "die Einschränkung",
+              "g": "limitations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "call"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichte",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ebenfalls",
+              "l": "ebenfalls",
+              "g": "also"
+            },
+            ":",
+            " ",
+            {
+              "w": "Alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Werte",
+              "l": "der Wert",
+              "g": "values",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammen",
+              "l": "stammen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            ",",
+            " ",
+            {
+              "w": "unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Prüfungen",
+              "l": "die Prüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "echten",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Gesprächen",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "abweichen",
+              "l": "abweichen",
+              "g": "differ"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Start",
+              "l": "der Start",
+              "g": "launch"
+            },
+            " ",
+            {
+              "w": "beherrscht",
+              "l": "beherrschen",
+              "g": "masters"
+            },
+            " ",
+            {
+              "w": "Aure",
+              "l": "Aure",
+              "g": "Aure"
+            },
+            " ",
+            {
+              "w": "v2",
+              "l": "v2",
+              "g": "v2"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            "(",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ",",
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            ",",
+            " ",
+            {
+              "w": "Französisch",
+              "l": "das Französisch",
+              "g": "French"
+            },
+            ",",
+            " ",
+            {
+              "w": "Spanisch",
+              "l": "das Spanisch",
+              "g": "Spanish"
+            },
+            ",",
+            " ",
+            {
+              "w": "Japanisch",
+              "l": "das Japanisch",
+              "g": "Japanese"
+            },
+            ",",
+            " ",
+            {
+              "w": "Koreanisch",
+              "l": "das Koreanisch",
+              "g": "Korean"
+            },
+            "),",
+            " ",
+            {
+              "w": "Italienisch",
+              "l": "das Italienisch",
+              "g": "Italian"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Portugiesisch",
+              "l": "das Portugiesisch",
+              "g": "Portuguese"
+            },
+            " ",
+            {
+              "w": "fehlen",
+              "l": "fehlen",
+              "g": "are missing"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "you"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Born",
+              "l": "Born",
+              "g": "Born"
+            },
+            " ",
+            {
+              "w": "City",
+              "l": "City",
+              "g": "City"
+            },
+            " ",
+            {
+              "w": "manuell",
+              "l": "manuell",
+              "g": "manually"
+            },
+            " ",
+            {
+              "w": "wählen",
+              "l": "wählen",
+              "g": "choose"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "DeepL",
+              "l": "DeepL",
+              "g": "DeepL"
+            },
+            " ",
+            {
+              "w": "Voice",
+              "l": "Voice",
+              "g": "Voice"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "API",
+              "l": "die API",
+              "g": "API"
+            },
+            "."
+          ],
+          "en": "The reports also mention limitations: all values come from DeepL, independent checks are missing, and in real conversations they may differ. At launch Aure v2 handles six languages (German, English, French, Spanish, Japanese, Korean); Italian and Portuguese are still missing. According to Born City the languages must be chosen manually. The model runs in DeepL Voice and through the API."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was war beim Vorgänger Aure besonders?",
+          "q_en": "What was special about the predecessor Aure?",
+          "options": [
+            "Es passte die Stimme laufend an Tonfall und Tempo an",
+            "Es konnte nur Text übersetzen",
+            "Es war ein Bildmodell"
+          ],
+          "options_en": [
+            "It continuously adapted the voice to tone and pace",
+            "It could only translate text",
+            "It was an image model"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist das Timing im Deutschen und Japanischen schwierig?",
+          "q_en": "Why is timing difficult in German and Japanese?",
+          "options": [
+            "Weil es dort keine Verben gibt",
+            "Weil wichtige Informationen oft am Satzende stehen",
+            "Weil die Sprachen zu leise sind"
+          ],
+          "options_en": [
+            "Because there are no verbs there",
+            "Because important information is often at the end of the sentence",
+            "Because the languages are too quiet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Sprachpaare umfasste DeepLs interner Test?",
+          "q_en": "How many language pairs did DeepL’s internal test include?",
+          "options": [
+            "Zwei",
+            "Sechs",
+            "Zehn"
+          ],
+          "options_en": [
+            "Two",
+            "Six",
+            "Ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie ist der Stand der Überprüfung der Zahlen?",
+          "q_en": "What is the status of verification of the figures?",
+          "options": [
+            "Sie sind unabhängig bestätigt",
+            "Sie stammen von DeepL, unabhängige Prüfungen fehlen",
+            "Sie wurden von Google geprüft"
+          ],
+          "options_en": [
+            "They are independently confirmed",
+            "They come from DeepL, independent checks are missing",
+            "They were checked by Google"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

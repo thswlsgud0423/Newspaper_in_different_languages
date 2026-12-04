@@ -1,0 +1,3524 @@
+{
+  "id": "de-cellgemma-cell-responses",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Google DeepMind releases CellGemma to predict how cells respond to drugs",
+  "sources": [
+    {
+      "name": "Google (company blog, press-release style)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/google-cellgemma-cancer-drug-discovery"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "sagt",
+            "l": "voraussagen",
+            "g": "predicts"
+          },
+          " ",
+          {
+            "w": "Reaktionen",
+            "l": "die Reaktion",
+            "g": "reactions",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Zellen",
+            "l": "die Zelle",
+            "g": "cells",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "voraus",
+            "l": "voraussagen",
+            "g": "(part of voraussagen)"
+          }
+        ],
+        "en": "New AI predicts reactions of cells"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "DeepMind",
+              "l": "DeepMind",
+              "g": "DeepMind"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "CellGemma",
+              "l": "CellGemma",
+              "g": "CellGemma"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "voraussagen",
+              "g": "predicts"
+            },
+            " ",
+            {
+              "w": "voraus",
+              "l": "voraussagen",
+              "g": "(part of voraussagen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "menschliche",
+              "l": "menschlich",
+              "g": "human"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reagieren",
+              "l": "reagieren",
+              "g": "react"
+            },
+            "."
+          ],
+          "en": "Google DeepMind has published a new AI model. It is called CellGemma. The model predicts how human cells react to medicines."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "done"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dabei",
+              "l": "dabei",
+              "g": "in doing so"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "20.000",
+              "l": "20.000",
+              "g": "20,000"
+            },
+            " ",
+            {
+              "w": "Gene",
+              "l": "das Gen",
+              "g": "genes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "15.000",
+              "l": "15.000",
+              "g": "15,000"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gene",
+              "l": "das Gen",
+              "g": "genes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Baupläne",
+              "l": "der Bauplan",
+              "g": "blueprints",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The team has done more than a million tests on the computer. In doing so it checked almost 20,000 genes and about 15,000 medicines. Genes are blueprints in the cells."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Labor",
+              "l": "das Labor",
+              "g": "lab"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einigen",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Medikamenten",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Schilddrüsenkrebs",
+              "l": "der Schilddrüsenkrebs",
+              "g": "thyroid cancer"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Eiweiß",
+              "l": "das Eiweiß",
+              "g": "protein"
+            },
+            " ",
+            {
+              "w": "namens",
+              "l": "namens",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "GPNMB",
+              "l": "GPNMB",
+              "g": "GPNMB"
+            },
+            ".",
+            " ",
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "afterwards"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "besondere",
+              "l": "besonder",
+              "g": "special"
+            },
+            " ",
+            {
+              "w": "Abwehrzellen",
+              "l": "die Abwehrzelle",
+              "g": "immune cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Krebszellen",
+              "l": "die Krebszelle",
+              "g": "cancer cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zerstört",
+              "l": "zerstören",
+              "g": "destroyed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "worked"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Then there was a test in the lab. With some medicines, the cells from thyroid cancer had more of a protein called GPNMB. Afterwards special immune cells destroyed the cancer cells. Without the medicines this did not work."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tieren",
+              "l": "das Tier",
+              "g": "animals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "klappt",
+              "l": "klappen",
+              "g": "works"
+            },
+            ",",
+            " ",
+            {
+              "w": "weiß",
+              "l": "wissen",
+              "g": "knows"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "frei",
+              "l": "frei",
+              "g": "freely"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "einzigen",
+              "l": "einzig",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Grafikkarte",
+              "l": "die Grafikkarte",
+              "g": "graphics card"
+            },
+            "."
+          ],
+          "en": "That was an early test. Whether it works in animals or people is not yet known. The model is freely available. It runs on a single graphics card."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was sagt CellGemma voraus?",
+          "q_en": "What does CellGemma predict?",
+          "options": [
+            "Das Wetter",
+            "Wie Zellen auf Medikamente reagieren",
+            "Wie Proteine aussehen"
+          ],
+          "options_en": [
+            "The weather",
+            "How cells react to medicines",
+            "What proteins look like"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Tests am Computer hat das Team gemacht?",
+          "q_en": "How many computer tests did the team do?",
+          "options": [
+            "Mehr als eine Million",
+            "Etwa hundert",
+            "Genau zehn"
+          ],
+          "options_en": [
+            "More than a million",
+            "About a hundred",
+            "Exactly ten"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist noch nicht bekannt?",
+          "q_en": "What is not yet known?",
+          "options": [
+            "Ob das Modell frei verfügbar ist",
+            "Ob es !bei/bei/in Tieren und Menschen klappt",
+            "Ob es im Labor einen Test gab"
+          ],
+          "options_en": [
+            "Whether the model is freely available",
+            "Whether it works in animals and people",
+            "Whether there was a lab test"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "DeepMind",
+            "l": "DeepMind",
+            "g": "DeepMind"
+          },
+          " ",
+          {
+            "w": "veröffentlicht",
+            "l": "veröffentlichen",
+            "g": "published"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Zellreaktionen",
+            "l": "die Zellreaktion",
+            "g": "cell responses",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Medikamente",
+            "l": "das Medikament",
+            "g": "medicines",
+            "n": "plural"
+          }
+        ],
+        "en": "DeepMind publishes AI model for cell responses to medicines"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "DeepMind",
+              "l": "DeepMind",
+              "g": "DeepMind"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "CellGemma",
+              "l": "CellGemma",
+              "g": "CellGemma"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "vorhersagt",
+              "l": "vorhersagen",
+              "g": "predicts"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "menschliche",
+              "l": "menschlich",
+              "g": "human"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Behandlungen",
+              "l": "die Behandlung",
+              "g": "treatments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reagieren",
+              "l": "reagieren",
+              "g": "react"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dazu",
+              "l": "dazu",
+              "g": "among them"
+            },
+            " ",
+            {
+              "w": "zählen",
+              "l": "zählen",
+              "g": "count"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Botenstoffe",
+              "l": "der Botenstoff",
+              "g": "messenger substances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Immunsystems",
+              "l": "das Immunsystem",
+              "g": "immune system"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Eingriffe",
+              "l": "der Eingriff",
+              "g": "interventions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ins",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Erbgut",
+              "l": "das Erbgut",
+              "g": "genome"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Genschere",
+              "l": "die Genschere",
+              "g": "gene scissors"
+            },
+            " ",
+            {
+              "w": "CRISPR",
+              "l": "CRISPR",
+              "g": "CRISPR"
+            },
+            "."
+          ],
+          "en": "Google DeepMind has published the AI model CellGemma, which predicts how human cells respond to treatments. These include medicines, messenger substances of the immune system and interventions in the genome with the gene scissors CRISPR."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "564",
+              "l": "564",
+              "g": "564"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Zellzuständen",
+              "l": "der Zellzustand",
+              "g": "cell states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sechstel",
+              "l": "das Sechstel",
+              "g": "sixth"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorgängermodell",
+              "l": "das Vorgängermodell",
+              "g": "predecessor model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Parametern",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "In"
+            },
+            " ",
+            {
+              "w": "allen",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "32",
+              "l": "32",
+              "g": "32"
+            },
+            " ",
+            {
+              "w": "Vergleichstests",
+              "l": "der Vergleichstest",
+              "g": "comparison tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schlug",
+              "l": "schlagen",
+              "g": "beat"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorhersage",
+              "l": "die Vorhersage",
+              "g": "prediction"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Durchschnitts",
+              "l": "der Durchschnitt",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "According to Google, the model was trained on more than 564 million cell states. It is about a sixth as big as the predecessor model with 27 billion parameters. In all 32 comparison tests it beat the prediction of the average of the cells."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Praxistest",
+              "l": "der Praxistest",
+              "g": "practical test"
+            },
+            " ",
+            {
+              "w": "durchsuchte",
+              "l": "durchsuchen",
+              "g": "searched"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "virtueller",
+              "l": "virtuell",
+              "g": "virtual"
+            },
+            " ",
+            {
+              "w": "Versuche",
+              "l": "der Versuch",
+              "g": "experiments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "20.000",
+              "l": "20.000",
+              "g": "20,000"
+            },
+            " ",
+            {
+              "w": "Gene",
+              "l": "das Gen",
+              "g": "genes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "15.000",
+              "l": "15.000",
+              "g": "15,000"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Wegen",
+              "l": "der Weg",
+              "g": "ways",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Eiweißstoff",
+              "l": "der Eiweißstoff",
+              "g": "protein"
+            },
+            " ",
+            {
+              "w": "GPNMB",
+              "l": "GPNMB",
+              "g": "GPNMB"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Tumorzellen",
+              "l": "die Tumorzelle",
+              "g": "tumour cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "erhöhen",
+              "l": "erhöhen",
+              "g": "raise"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Schilddrüsenkrebs",
+              "l": "der Schilddrüsenkrebs",
+              "g": "thyroid cancer"
+            },
+            " ",
+            {
+              "w": "steigerten",
+              "l": "steigern",
+              "g": "increased"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorgeschlagenen",
+              "l": "vorschlagen",
+              "g": "proposed"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "tatsächlich",
+              "l": "tatsächlich",
+              "g": "indeed"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "GPNMB-Menge",
+              "l": "die GPNMB-Menge",
+              "g": "GPNMB level"
+            },
+            ".",
+            " ",
+            {
+              "w": "Vorbehandelte",
+              "l": "vorbehandelt",
+              "g": "pretreated"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "konnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "danach",
+              "l": "danach",
+              "g": "afterwards"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "CAR-T-Zellen",
+              "l": "die CAR-T-Zelle",
+              "g": "CAR T cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zerstört",
+              "l": "zerstören",
+              "g": "destroyed"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "(passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "allein",
+              "l": "allein",
+              "g": "alone"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "ausrichteten",
+              "l": "ausrichten",
+              "g": "achieved"
+            },
+            "."
+          ],
+          "en": "As a practical test, the team searched, in more than a million virtual experiments, almost 20,000 genes and around 15,000 medicines for ways to raise the protein GPNMB on tumour cells. In thyroid cancer cells, several of the proposed medicines indeed increased the GPNMB level. Pretreated cells could afterwards be destroyed by CAR T cells, which achieved nothing on their own."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "handeln",
+              "g": "(es handelt sich um = it is)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(about)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "frühen",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "Labortest",
+              "l": "der Labortest",
+              "g": "lab test"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tieren",
+              "l": "das Tier",
+              "g": "animals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "hold"
+            },
+            ",",
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Forschung",
+              "l": "die Forschung",
+              "g": "research"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "is available"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Apache-2.0-Lizenz",
+              "l": "die Apache-2.0-Lizenz",
+              "g": "Apache 2.0 license"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "bereit",
+              "l": "bereitstehen",
+              "g": "(part of bereitstehen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "läuft",
+              "l": "laufen",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "einzelnen",
+              "l": "einzeln",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Grafikkarte",
+              "l": "die Grafikkarte",
+              "g": "graphics card"
+            },
+            "."
+          ],
+          "en": "It is an early lab test. Whether the results hold in animals and people must be shown by further research. The model is available under the Apache 2.0 licence on Hugging Face and runs on a single graphics card."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was gehört zu den Behandlungen, die CellGemma betrachtet?",
+          "q_en": "What is among the treatments CellGemma considers?",
+          "options": [
+            "Operationen",
+            "CRISPR-Eingriffe",
+            "Impfungen"
+          ],
+          "options_en": [
+            "Operations",
+            "CRISPR interventions",
+            "Vaccinations"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Woher stammen die Leistungsangaben zu den 32 Vergleichstests?",
+          "q_en": "Where do the performance claims on the 32 comparison tests come from?",
+          "options": [
+            "Von Google",
+            "Von einer Behörde",
+            "Von einem Krankenhaus"
+          ],
+          "options_en": [
+            "From Google",
+            "From an authority",
+            "From a hospital"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passierte mit den vorbehandelten Zellen?",
+          "q_en": "What happened to the pretreated cells?",
+          "options": [
+            "Sie wuchsen schneller.",
+            "Sie starben ohne Grund.",
+            "Sie wurden von CAR-T-Zellen zerstört."
+          ],
+          "options_en": [
+            "They grew faster.",
+            "They died for no reason.",
+            "They were destroyed by CAR T cells."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist noch offen?",
+          "q_en": "What is still open?",
+          "options": [
+            "Ob die Ergebnisse !bei/bei/in Tieren und Menschen gelten",
+            "Ob das Modell eine Lizenz hat",
+            "Ob es eine Grafikkarte braucht"
+          ],
+          "options_en": [
+            "Whether the results hold in animals and people",
+            "Whether the model has a licence",
+            "Whether it needs a graphics card"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "CellGemma",
+            "l": "CellGemma",
+            "g": "CellGemma"
+          },
+          ":",
+          " ",
+          {
+            "w": "Offenes",
+            "l": "offen",
+            "g": "Open"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          " ",
+          {
+            "w": "sagt",
+            "l": "voraussagen",
+            "g": "predicts"
+          },
+          " ",
+          {
+            "w": "Reaktionen",
+            "l": "die Reaktion",
+            "g": "reactions",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Zellen",
+            "l": "die Zelle",
+            "g": "cells",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "Wirkstoffe",
+            "l": "der Wirkstoff",
+            "g": "active substances",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "voraus",
+            "l": "voraussagen",
+            "g": "(part of voraussagen)"
+          }
+        ],
+        "en": "CellGemma: open AI model predicts responses of cells to active substances"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "DeepMind",
+              "l": "DeepMind",
+              "g": "DeepMind"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "CellGemma",
+              "l": "CellGemma",
+              "g": "CellGemma"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "offenes",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Basismodell",
+              "l": "das Basismodell",
+              "g": "foundation model"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorhersagt",
+              "l": "vorhersagen",
+              "g": "predicts"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "menschliche",
+              "l": "menschlich",
+              "g": "human"
+            },
+            " ",
+            {
+              "w": "Zellen",
+              "l": "die Zelle",
+              "g": "cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Wirkstoffe",
+              "l": "der Wirkstoff",
+              "g": "active substances",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Zytokine",
+              "l": "das Zytokin",
+              "g": "cytokines",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "CRISPR-Eingriffe",
+              "l": "der CRISPR-Eingriff",
+              "g": "CRISPR interventions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tumordaten",
+              "l": "die Tumordaten",
+              "g": "tumour data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dokumentierte",
+              "l": "dokumentieren",
+              "g": "documented"
+            },
+            " ",
+            {
+              "w": "Behandlungen",
+              "l": "die Behandlung",
+              "g": "treatments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "reagieren",
+              "l": "reagieren",
+              "g": "react"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "schätzt",
+              "l": "schätzen",
+              "g": "estimates"
+            },
+            " ",
+            {
+              "w": "dabei",
+              "l": "dabei",
+              "g": "in doing so"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "weit",
+              "l": "weit",
+              "g": "far"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "response"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Zelle",
+              "l": "die Zelle",
+              "g": "cell"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "durchschnittlichen",
+              "l": "durchschnittlich",
+              "g": "average"
+            },
+            " ",
+            {
+              "w": "Verhalten",
+              "l": "das Verhalten",
+              "g": "behaviour"
+            },
+            " ",
+            {
+              "w": "abweicht",
+              "l": "abweichen",
+              "g": "deviates"
+            },
+            "."
+          ],
+          "en": "On 1 December Google DeepMind published, with CellGemma, an open foundation model that predicts how human cells respond to active substances, cytokines, CRISPR interventions and treatments documented in tumour data. It estimates how far a cell's response deviates from the average behaviour."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "564",
+              "l": "564",
+              "g": "564"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "Zellzuständen",
+              "l": "der Zellzustand",
+              "g": "cell states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sechstel",
+              "l": "das Sechstel",
+              "g": "sixth"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Vorgänger",
+              "l": "der Vorgänger",
+              "g": "predecessor"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Parametern",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "einzige",
+              "l": "einzig",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vergleichsstudie",
+              "l": "die Vergleichsstudie",
+              "g": "comparison study"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "allen",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "32",
+              "l": "32",
+              "g": "32"
+            },
+            " ",
+            {
+              "w": "Benchmarks",
+              "l": "der Benchmark",
+              "g": "benchmarks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorhersage",
+              "l": "die Vorhersage",
+              "g": "prediction"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Populationsdurchschnitts",
+              "l": "der Populationsdurchschnitt",
+              "g": "population average"
+            },
+            " ",
+            {
+              "w": "übertreffe",
+              "l": "übertreffen",
+              "g": "beats (reported)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erfasse",
+              "l": "erfassen",
+              "g": "captures (reported)"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "echtes",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "biologisches",
+              "l": "biologisch",
+              "g": "biological"
+            },
+            " ",
+            {
+              "w": "Signal",
+              "l": "das Signal",
+              "g": "signal"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "einfache",
+              "l": "einfach",
+              "g": "simple"
+            },
+            " ",
+            {
+              "w": "Basislinie",
+              "l": "die Basislinie",
+              "g": "baseline"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dies",
+              "l": "dies",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Vergleichen",
+              "l": "der Vergleich",
+              "g": "comparisons",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "According to Google, the model was trained on more than 564 million cell states and is about a sixth as large as its predecessor with 27 billion parameters. It is said to be the only model in the comparison study that beats the population-average prediction in all 32 benchmarks, and to capture almost 50 percent more real biological signal than this simple baseline. These are statements by Google from its own comparisons."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "For"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Praxistest",
+              "l": "der Praxistest",
+              "g": "practical test"
+            },
+            " ",
+            {
+              "w": "ließ",
+              "l": "lassen",
+              "g": "let"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Million",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "virtuelle",
+              "l": "virtuell",
+              "g": "virtual"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "prüfte",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "dabei",
+              "l": "dabei",
+              "g": "in doing so"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "20.000",
+              "l": "20.000",
+              "g": "20,000"
+            },
+            " ",
+            {
+              "w": "Gene",
+              "l": "das Gen",
+              "g": "genes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "15.000",
+              "l": "15.000",
+              "g": "15,000"
+            },
+            " ",
+            {
+              "w": "Medikamente",
+              "l": "das Medikament",
+              "g": "medicines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "for this"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menge",
+              "l": "die Menge",
+              "g": "amount"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Eiweißes",
+              "l": "das Eiweiß",
+              "g": "protein"
+            },
+            " ",
+            {
+              "w": "GPNMB",
+              "l": "GPNMB",
+              "g": "GPNMB"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Tumorzellen",
+              "l": "die Tumorzelle",
+              "g": "tumour cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "steigern",
+              "l": "steigern",
+              "g": "raise"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "In"
+            },
+            " ",
+            {
+              "w": "Zelllinien",
+              "l": "die Zelllinie",
+              "g": "cell lines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Schilddrüsenkrebs",
+              "l": "der Schilddrüsenkrebs",
+              "g": "thyroid cancer"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "niedriger",
+              "l": "niedrig",
+              "g": "low"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nachweisbarer",
+              "l": "nachweisbar",
+              "g": "detectable"
+            },
+            " ",
+            {
+              "w": "GPNMB-Menge",
+              "l": "die GPNMB-Menge",
+              "g": "GPNMB level"
+            },
+            " ",
+            {
+              "w": "erhöhten",
+              "l": "erhöhen",
+              "g": "raised"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ausgewählten",
+              "l": "auswählen",
+              "g": "selected"
+            },
+            " ",
+            {
+              "w": "Wirkstoffe",
+              "l": "der Wirkstoff",
+              "g": "active substances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "tatsächlich",
+              "l": "tatsächlich",
+              "g": "indeed"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Protein",
+              "l": "das Protein",
+              "g": "protein"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "dieser",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Vorbehandlung",
+              "l": "die Vorbehandlung",
+              "g": "pretreatment"
+            },
+            " ",
+            {
+              "w": "konnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "GPNMB",
+              "l": "GPNMB",
+              "g": "GPNMB"
+            },
+            " ",
+            {
+              "w": "gerichtete",
+              "l": "richten",
+              "g": "directed"
+            },
+            " ",
+            {
+              "w": "CAR-T-Zellen",
+              "l": "die CAR-T-Zelle",
+              "g": "CAR T cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Tumorzellen",
+              "l": "die Tumorzelle",
+              "g": "tumour cells",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zerstören",
+              "l": "zerstören",
+              "g": "destroy"
+            },
+            ",",
+            " ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "ihnen",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Wirkstoffe",
+              "l": "der Wirkstoff",
+              "g": "active substances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "gelang",
+              "l": "gelingen",
+              "g": "succeeded"
+            },
+            "."
+          ],
+          "en": "For a practical test, the team ran over a million virtual simulations, checking almost 20,000 genes and about 15,000 medicines for whether they raise the amount of the protein GPNMB on tumour cells. In cell lines of thyroid cancer with a low or undetectable GPNMB level, several of the selected active substances indeed raised the protein. After this pretreatment, CAR T cells directed against GPNMB could destroy the tumour cells, which they did not manage without the active substances."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Einzuordnen",
+              "l": "einordnen",
+              "g": "to put into context"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "frühe",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "Laborstudie",
+              "l": "die Laborstudie",
+              "g": "lab study"
+            },
+            ":",
+            " ",
+            {
+              "w": "Getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Angriffspunkt",
+              "l": "der Angriffspunkt",
+              "g": "target"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Zelllinien",
+              "l": "die Zelllinie",
+              "g": "cell lines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Krebsart",
+              "l": "die Krebsart",
+              "g": "type of cancer"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "einige",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "priorisierten",
+              "l": "priorisieren",
+              "g": "prioritised"
+            },
+            " ",
+            {
+              "w": "Wirkstoffe",
+              "l": "der Wirkstoff",
+              "g": "active substances",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wirkten",
+              "l": "wirken",
+              "g": "worked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Tieren",
+              "l": "das Tier",
+              "g": "animals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "später",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "hold"
+            },
+            ",",
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported)"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Forschung",
+              "l": "die Forschung",
+              "g": "research"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ";",
+            " ",
+            {
+              "w": "virtuelle",
+              "l": "virtuell",
+              "g": "virtual"
+            },
+            " ",
+            {
+              "w": "Vorhersagen",
+              "l": "die Vorhersage",
+              "g": "predictions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benötigen",
+              "l": "benötigen",
+              "g": "require"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Laborprüfung",
+              "l": "die Laborprüfung",
+              "g": "lab validation"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "is available"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Apache-2.0-Lizenz",
+              "l": "die Apache-2.0-Lizenz",
+              "g": "Apache 2.0 license"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "bereit",
+              "l": "bereitstehen",
+              "g": "(part of bereitstehen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "einzelne",
+              "l": "einzeln",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Workstation-Grafikkarte",
+              "l": "die Workstation-Grafikkarte",
+              "g": "workstation graphics card"
+            },
+            "."
+          ],
+          "en": "This is to be seen as an early lab study: only one target was tested, in cell lines of one type of cancer, and only some of the prioritised active substances worked. Whether the results also hold in animals and later in humans must be shown by further research; virtual predictions require lab validation, according to reports. The model is available on Hugging Face under the Apache 2.0 licence and is small enough for a single workstation graphics card."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was beschreibt CellGemma laut Text als Basismodell?",
+          "q_en": "What does CellGemma predict as a foundation model according to the text?",
+          "options": [
+            "Die Reaktion menschlicher Zellen auf Behandlungen",
+            "Die Wirkung von Impfstoffen auf Tiere",
+            "Die Struktur von Proteinen"
+          ],
+          "options_en": [
+            "The response of human cells to treatments",
+            "The effect of vaccines on animals",
+            "The structure of proteins"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woher stammen die Angaben zu den 32 Benchmarks?",
+          "q_en": "Where do the claims on the 32 benchmarks come from?",
+          "options": [
+            "Von unabhängigen Prüfern",
+            "Von Google aus eigenen Vergleichen",
+            "Von einer Fachzeitschrift"
+          ],
+          "options_en": [
+            "From independent reviewers",
+            "From Google from its own comparisons",
+            "From a journal"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was gelang den CAR-T-Zellen nach der Vorbehandlung?",
+          "q_en": "What did the CAR T cells manage after pretreatment?",
+          "options": [
+            "Sie wurden schwächer.",
+            "Sie teilten sich nicht mehr.",
+            "Sie zerstörten die Tumorzellen."
+          ],
+          "options_en": [
+            "They became weaker.",
+            "They no longer divided.",
+            "They destroyed the tumour cells."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum ist die Studie nur eine frühe Einordnung?",
+          "q_en": "Why is the study only an early assessment?",
+          "options": [
+            "Es wurde nur ein Angriffspunkt in Zelllinien getestet.",
+            "Das Modell ist nicht öffentlich.",
+            "Es gab keine Lizenz."
+          ],
+          "options_en": [
+            "Only one target was tested in cell lines.",
+            "The model is not public.",
+            "There was no licence."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

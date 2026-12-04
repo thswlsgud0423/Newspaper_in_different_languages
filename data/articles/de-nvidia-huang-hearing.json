@@ -1,0 +1,3355 @@
+{
+  "id": "de-nvidia-huang-hearing",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Nvidia CEO Huang defends China chip sales before US Congress",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    },
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Nvidia-Chef",
+            "l": "der Nvidia-Chef",
+            "g": "Nvidia boss"
+          },
+          " ",
+          {
+            "w": "spricht",
+            "l": "sprechen",
+            "g": "speaks"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vor",
+            "g": "before"
+          },
+          " ",
+          {
+            "w": "dem",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "US-Kongress",
+            "l": "der US-Kongress",
+            "g": "US Congress"
+          }
+        ],
+        "en": "Nvidia boss speaks before the US Congress"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Jensen",
+              "l": "Jensen",
+              "g": "Jensen"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chef",
+              "l": "der Chef",
+              "g": "boss"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "baut",
+              "l": "bauen",
+              "g": "builds"
+            },
+            " ",
+            {
+              "w": "starke",
+              "l": "stark",
+              "g": "powerful"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "künstliche",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ". ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "sprach",
+              "l": "sprechen",
+              "g": "spoke"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "US-Kongress",
+              "l": "der US-Kongress",
+              "g": "US Congress"
+            },
+            "."
+          ],
+          "en": "Jensen Huang is the boss of Nvidia. The company builds powerful chips for artificial intelligence. On 1 December Huang spoke before the US Congress."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "erlauben",
+              "l": "erlauben",
+              "g": "allow"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            ". ",
+            {
+              "w": "Politiker",
+              "l": "der Politiker",
+              "g": "politicians",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fragen",
+              "l": "fragen",
+              "g": "ask"
+            },
+            ": ",
+            {
+              "w": "Kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "anyway"
+            },
+            " ",
+            {
+              "w": "dorthin",
+              "l": "dorthin",
+              "g": "to there"
+            },
+            "? ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrum",
+              "l": "das Rechenzentrum",
+              "g": "data centre"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Shanghai",
+              "l": "Shanghai",
+              "g": "Shanghai"
+            },
+            "."
+          ],
+          "en": "The USA does not allow all chips for China. Politicians ask: do the chips get there anyway? A report says: two servers with such chips are in a data centre in Shanghai."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beachtet",
+              "l": "beachten",
+              "g": "followed"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "jeden",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "erlauben",
+              "l": "erlauben",
+              "g": "allow"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Landes",
+              "l": "das Land",
+              "g": "country's"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "zuerst",
+              "l": "zuerst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            "."
+          ],
+          "en": "Huang says: Nvidia has followed all rules. He does not want to allow every sale. The security of the country must come first."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Frau",
+              "l": "die Frau",
+              "g": "woman"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "in the past"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Megaspeed",
+              "l": "Megaspeed",
+              "g": "Megaspeed (company)"
+            },
+            " ",
+            {
+              "w": "gearbeitet",
+              "l": "arbeiten",
+              "g": "worked"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ". ",
+            {
+              "w": "US-Stellen",
+              "l": "die US-Stelle",
+              "g": "US authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "glauben",
+              "l": "glauben",
+              "g": "believe"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "she"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "spioniert",
+              "l": "spionieren",
+              "g": "spies"
+            },
+            ". ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "glaubt",
+              "l": "glauben",
+              "g": "believes"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "sie",
+              "g": "(to) her"
+            },
+            " ",
+            {
+              "w": "geheime",
+              "l": "geheim",
+              "g": "secret"
+            },
+            " ",
+            {
+              "w": "Informationen",
+              "l": "die Information",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegeben",
+              "l": "geben",
+              "g": "given"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            "."
+          ],
+          "en": "It is also about a woman who used to work at the company Megaspeed. US authorities believe she spies for China. Huang does not believe he gave her secret information."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer ist Jensen Huang?",
+          "q_en": "Who is Jensen Huang?",
+          "options": [
+            "Chef von Google",
+            "Chef von Nvidia",
+            "Chef von Megaspeed"
+          ],
+          "options_en": [
+            "Boss of Google",
+            "Boss of Nvidia",
+            "Boss of Megaspeed"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo sollen zwei Server mit den Chips stehen?",
+          "q_en": "Where are two servers with the chips said to be?",
+          "options": [
+            "In Singapur",
+            "In Taipeh",
+            "In Shanghai"
+          ],
+          "options_en": [
+            "In Singapore",
+            "In Taipei",
+            "In Shanghai"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was sagt Huang über die Regeln?",
+          "q_en": "What does Huang say about the rules?",
+          "options": [
+            "Nvidia hat alle Regeln beachtet.",
+            "Nvidia hat Regeln gebrochen.",
+            "{Es|es|(es gibt = there is)} {gibt|geben|(es gibt = there is)} keine Regeln."
+          ],
+          "options_en": [
+            "Nvidia has followed all rules.",
+            "Nvidia has broken rules.",
+            "There are no rules."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Nvidia-Chef",
+            "l": "der Nvidia-Chef",
+            "g": "Nvidia boss"
+          },
+          " ",
+          {
+            "w": "Huang",
+            "l": "Huang",
+            "g": "Huang"
+          },
+          " ",
+          {
+            "w": "verteidigt",
+            "l": "verteidigen",
+            "g": "defends"
+          },
+          " ",
+          {
+            "w": "Chip-Verkäufe",
+            "l": "der Chip-Verkauf",
+            "g": "chip sales",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "nach",
+            "l": "nach",
+            "g": "to"
+          },
+          " ",
+          {
+            "w": "China",
+            "l": "China",
+            "g": "China"
+          }
+        ],
+        "en": "Nvidia CEO Huang defends chip sales to China"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Nvidia-Chef",
+              "l": "der Nvidia-Chef",
+              "g": "Nvidia boss"
+            },
+            " ",
+            {
+              "w": "Jensen",
+              "l": "Jensen",
+              "g": "Jensen"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Dienstag",
+              "l": "der Dienstag",
+              "g": "Tuesday"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Ausschüssen",
+              "l": "der Ausschuss",
+              "g": "committees",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "US-Repräsentantenhauses",
+              "l": "das US-Repräsentantenhaus",
+              "g": "US House of Representatives"
+            },
+            " ",
+            {
+              "w": "ausgesagt",
+              "l": "aussagen",
+              "g": "testified"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "(es ging um = it was about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es ging um = it was about)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "besten",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "KI-Chips",
+              "l": "der KI-Chip",
+              "g": "AI chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Exportregeln",
+              "l": "die Exportregel",
+              "g": "export rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "gelangen",
+              "l": "gelangen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "Nvidia CEO Jensen Huang testified on Tuesday before committees of the US House of Representatives. The question was whether the best AI chips reach China despite the export rules."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "verteidigte",
+              "l": "verteidigen",
+              "g": "defended"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Strategie",
+              "l": "die Strategie",
+              "g": "strategy"
+            },
+            ". ",
+            {
+              "w": "Wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "amerikanische",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "liefern",
+              "l": "liefern",
+              "g": "deliver"
+            },
+            " ",
+            {
+              "w": "dürften",
+              "l": "dürfen",
+              "g": "were allowed to"
+            },
+            ", ",
+            {
+              "w": "bekomme",
+              "l": "bekommen",
+              "g": "would get (reported speech)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Huawei",
+              "l": "Huawei",
+              "g": "Huawei"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "geschützten",
+              "l": "geschützt",
+              "g": "protected"
+            },
+            " ",
+            {
+              "w": "Heimatmarkt",
+              "l": "der Heimatmarkt",
+              "g": "home market"
+            },
+            ", ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "räumte",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einräumen",
+              "g": "(part of einräumen)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allowed"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nationale",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "setzen",
+              "l": "setzen",
+              "g": "set"
+            },
+            "."
+          ],
+          "en": "Huang defended his strategy. If American companies were not allowed to deliver to China, a group like Huawei would get a protected home market, he said. But he admitted that not every sale should be allowed. National security must set the limits."
+        },
+        {
+          "tokens": [
+            {
+              "w": "US-Beamte",
+              "l": "der US-Beamte",
+              "g": "US officials",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werfen",
+              "l": "vorwerfen",
+              "g": "accuse"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Megaspeed",
+              "l": "Megaspeed",
+              "g": "Megaspeed (company)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorwerfen",
+              "g": "(part of vorwerfen)"
+            },
+            ", ",
+            {
+              "w": "Nvidia-Chips",
+              "l": "der Nvidia-Chip",
+              "g": "Nvidia chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "Südostasien",
+              "l": "Südostasien",
+              "g": "Southeast Asia"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "geleitet",
+              "l": "leiten",
+              "g": "routed"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ". ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ", ",
+            {
+              "w": "soweit",
+              "l": "soweit",
+              "g": "as far as"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "wisse",
+              "l": "wissen",
+              "g": "knows (reported speech)"
+            },
+            ", ",
+            {
+              "w": "stimme",
+              "l": "stimmen",
+              "g": "is true"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Gesetze",
+              "l": "das Gesetz",
+              "g": "laws",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "befolgt",
+              "l": "befolgen",
+              "g": "followed"
+            },
+            ". ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "(es ging um = it was about)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Alice",
+              "l": "Alice",
+              "g": "Alice"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            ", ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "frühere",
+              "l": "früher",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Megaspeed-Managerin",
+              "l": "die Megaspeed-Managerin",
+              "g": "Megaspeed manager"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "whom"
+            },
+            " ",
+            {
+              "w": "US-Stellen",
+              "l": "die US-Stelle",
+              "g": "US authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verdächtigen",
+              "l": "verdächtigen",
+              "g": "suspect"
+            },
+            ", ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Peking",
+              "l": "Peking",
+              "g": "Beijing"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "spionieren",
+              "l": "spionieren",
+              "g": "spy"
+            },
+            "."
+          ],
+          "en": "US officials accuse the company Megaspeed of having routed Nvidia chips to China via Southeast Asia. Huang said that, as far as he knew, this was not true and that Nvidia had followed all laws. It was also about Alice Huang, a former Megaspeed manager whom US authorities suspect of spying for Beijing."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kurz",
+              "l": "kurz",
+              "g": "shortly"
+            },
+            " ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Bloomberg",
+              "l": "Bloomberg",
+              "g": "Bloomberg (news agency)"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Server-Racks",
+              "l": "das Server-Rack",
+              "g": "server racks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Blackwell-Chips",
+              "l": "der Blackwell-Chip",
+              "g": "Blackwell chips (Nvidia chip generation)",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrum",
+              "l": "das Rechenzentrum",
+              "g": "data centre"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Shanghai",
+              "l": "Shanghai",
+              "g": "Shanghai"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            ". ",
+            {
+              "w": "Diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "exportiert",
+              "l": "exportieren",
+              "g": "exported"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "beteiligtes",
+              "l": "beteiligt",
+              "g": "involved"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "normaler",
+              "l": "normal",
+              "g": "ordinary"
+            },
+            " ",
+            {
+              "w": "Geschäftszusammenarbeit",
+              "l": "die Geschäftszusammenarbeit",
+              "g": "business cooperation"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Megaspeed",
+              "l": "Megaspeed",
+              "g": "Megaspeed (company)"
+            },
+            "."
+          ],
+          "en": "Shortly before, Bloomberg had reported that two server racks with Blackwell chips are said to be in a data centre in Shanghai. These chips may not be exported to China. A company involved speaks only of ordinary business cooperation with Megaspeed."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann {sagte|aussagen|testified} Huang {aus|aussagen|(part of aussagen)}?",
+          "q_en": "When did Huang testify?",
+          "options": [
+            "Am Montag",
+            "Am Dienstag",
+            "Am Freitag"
+          ],
+          "options_en": [
+            "On Monday",
+            "On Tuesday",
+            "On Friday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was würde laut Huang passieren, wenn US-Firmen nicht {nach|nach|to} China liefern dürften?",
+          "q_en": "According to Huang, what would happen if US companies could not deliver to China?",
+          "options": [
+            "Die Preise würden sinken.",
+            "Nvidia würde pleitegehen.",
+            "Huawei bekäme einen geschützten Heimatmarkt."
+          ],
+          "options_en": [
+            "Prices would fall.",
+            "Nvidia would go bankrupt.",
+            "Huawei would get a protected home market."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wen verdächtigen US-Stellen der Spionage?",
+          "q_en": "Whom do US authorities suspect of spying?",
+          "options": [
+            "Eine frühere Megaspeed-Managerin",
+            "Eine Journalistin {von|von|from} Bloomberg",
+            "Eine Beamtin im Kongress"
+          ],
+          "options_en": [
+            "A former Megaspeed manager",
+            "A Bloomberg journalist",
+            "An official in Congress"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo sollen die Server-Racks mit Blackwell-Chips stehen?",
+          "q_en": "Where are the server racks with Blackwell chips said to be?",
+          "options": [
+            "In Singapur",
+            "In Shanghai",
+            "In Seoul"
+          ],
+          "options_en": [
+            "In Singapore",
+            "In Shanghai",
+            "In Seoul"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Anhörung",
+            "l": "die Anhörung",
+            "g": "hearing"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "Kongress",
+            "l": "der Kongress",
+            "g": "Congress"
+          },
+          ": ",
+          {
+            "w": "Nvidia-Chef",
+            "l": "der Nvidia-Chef",
+            "g": "Nvidia boss"
+          },
+          " ",
+          {
+            "w": "Huang",
+            "l": "Huang",
+            "g": "Huang"
+          },
+          " ",
+          {
+            "w": "verteidigt",
+            "l": "verteidigen",
+            "g": "defends"
+          },
+          " ",
+          {
+            "w": "seine",
+            "l": "sein",
+            "g": "his"
+          },
+          " ",
+          {
+            "w": "China-Strategie",
+            "l": "die China-Strategie",
+            "g": "China strategy"
+          }
+        ],
+        "en": "Congressional hearing: Nvidia CEO Huang defends his China strategy"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nvidia-Chef",
+              "l": "der Nvidia-Chef",
+              "g": "Nvidia boss"
+            },
+            " ",
+            {
+              "w": "Jensen",
+              "l": "Jensen",
+              "g": "Jensen"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Dienstag",
+              "l": "der Dienstag",
+              "g": "Tuesday"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Ausschüssen",
+              "l": "der Ausschuss",
+              "g": "committees",
+              "n": "plural (dative)"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "US-Repräsentantenhauses",
+              "l": "das US-Repräsentantenhaus",
+              "g": "US House of Representatives"
+            },
+            " ",
+            {
+              "w": "ausgesagt",
+              "l": "aussagen",
+              "g": "testified"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Außenpolitik",
+              "l": "die Außenpolitik",
+              "g": "foreign policy"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verhältnis",
+              "l": "das Verhältnis",
+              "g": "relations"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "zuständig",
+              "l": "zuständig",
+              "g": "responsible"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Mittelpunkt",
+              "l": "der Mittelpunkt",
+              "g": "centre"
+            },
+            " ",
+            {
+              "w": "stand",
+              "l": "stehen",
+              "g": "stood"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "leistungsstärksten",
+              "l": "leistungsstark",
+              "g": "most powerful"
+            },
+            " ",
+            {
+              "w": "KI-Chips",
+              "l": "der KI-Chip",
+              "g": "AI chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Konzerns",
+              "l": "der Konzern",
+              "g": "group's"
+            },
+            " ",
+            {
+              "w": "trotz",
+              "l": "trotz",
+              "g": "despite"
+            },
+            " ",
+            {
+              "w": "amerikanischer",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Exportbeschränkungen",
+              "l": "die Exportbeschränkung",
+              "g": "export restrictions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "landen",
+              "l": "landen",
+              "g": "end up"
+            },
+            "."
+          ],
+          "en": "Nvidia CEO Jensen Huang testified on Tuesday before two committees of the US House of Representatives that are responsible for foreign policy and for relations with China. The key question was whether the company's most powerful AI chips end up in China despite American export restrictions."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schriftlichen",
+              "l": "schriftlich",
+              "g": "written"
+            },
+            " ",
+            {
+              "w": "Stellungnahme",
+              "l": "die Stellungnahme",
+              "g": "statement"
+            },
+            " ",
+            {
+              "w": "verteidigte",
+              "l": "verteidigen",
+              "g": "defended"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Linie",
+              "l": "die Linie",
+              "g": "line"
+            },
+            ": ",
+            {
+              "w": "Beschränkungen",
+              "l": "die Beschränkung",
+              "g": "restrictions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "US-Lieferanten",
+              "l": "der US-Lieferant",
+              "g": "US suppliers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Huawei",
+              "l": "Huawei",
+              "g": "Huawei"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "geschützten",
+              "l": "geschützt",
+              "g": "protected"
+            },
+            " ",
+            {
+              "w": "Heimatmarkt",
+              "l": "der Heimatmarkt",
+              "g": "home market"
+            },
+            " ",
+            {
+              "w": "verschaffen",
+              "l": "verschaffen",
+              "g": "give"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "begrenzter",
+              "l": "begrenzt",
+              "g": "limited"
+            },
+            " ",
+            {
+              "w": "Chips",
+              "l": "der Chip",
+              "g": "chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beste",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "Weg",
+              "l": "der Weg",
+              "g": "way"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "amerikanische",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Vorherrschaft",
+              "l": "die Vorherrschaft",
+              "g": "dominance"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI-Infrastruktur",
+              "l": "die KI-Infrastruktur",
+              "g": "AI infrastructure"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "sichern",
+              "l": "sichern",
+              "g": "secure"
+            },
+            ". ",
+            {
+              "w": "Zugleich",
+              "l": "zugleich",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "räumte",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einräumen",
+              "g": "(part of einräumen)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "jeder",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Verkauf",
+              "l": "der Verkauf",
+              "g": "sale"
+            },
+            " ",
+            {
+              "w": "zulässig",
+              "l": "zulässig",
+              "g": "permitted"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            "; ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nationale",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "müsse",
+              "l": "müssen",
+              "g": "must (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ziehen",
+              "l": "ziehen",
+              "g": "draw"
+            },
+            "."
+          ],
+          "en": "In a written statement Huang defended his line: restrictions on US suppliers could give companies such as Huawei a protected home market. Selling limited chips to China was the best way to secure American dominance in AI infrastructure. At the same time he admitted that not every sale should be permitted; national security had to draw the limits."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Amerikanische",
+              "l": "amerikanisch",
+              "g": "American"
+            },
+            " ",
+            {
+              "w": "Beamte",
+              "l": "der Beamte",
+              "g": "officials",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werfen",
+              "l": "vorwerfen",
+              "g": "accuse"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Megaspeed",
+              "l": "Megaspeed",
+              "g": "Megaspeed (company)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorwerfen",
+              "g": "(part of vorwerfen)"
+            },
+            ", ",
+            {
+              "w": "beschränkte",
+              "l": "beschränken",
+              "g": "restricted"
+            },
+            " ",
+            {
+              "w": "Nvidia-Chips",
+              "l": "der Nvidia-Chip",
+              "g": "Nvidia chips",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "via"
+            },
+            " ",
+            {
+              "w": "Südostasien",
+              "l": "Südostasien",
+              "g": "Southeast Asia"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "umgeleitet",
+              "l": "umleiten",
+              "g": "diverted"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ". ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "wies",
+              "l": "zurückweisen",
+              "g": "rejected"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "(nach bestem Wissen = to the best of)"
+            },
+            " ",
+            {
+              "w": "bestem",
+              "l": "gut",
+              "g": "best"
+            },
+            " ",
+            {
+              "w": "Wissen",
+              "l": "das Wissen",
+              "g": "knowledge"
+            },
+            " ",
+            {
+              "w": "zurück",
+              "l": "zurückweisen",
+              "g": "(part of zurückweisen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "explained"
+            },
+            ", ",
+            {
+              "w": "Nvidia",
+              "l": "Nvidia",
+              "g": "Nvidia"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "geltenden",
+              "l": "geltend",
+              "g": "applicable"
+            },
+            " ",
+            {
+              "w": "Gesetze",
+              "l": "das Gesetz",
+              "g": "laws",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Exportkontrolle",
+              "l": "die Exportkontrolle",
+              "g": "export control"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "nationaler",
+              "l": "national",
+              "g": "national"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "eingehalten",
+              "l": "einhalten",
+              "g": "complied with"
+            },
+            ". ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Alice",
+              "l": "Alice",
+              "g": "Alice"
+            },
+            " ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            ", ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "frühere",
+              "l": "früher",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Megaspeed-Führungskraft",
+              "l": "die Megaspeed-Führungskraft",
+              "g": "Megaspeed executive"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "whom"
+            },
+            " ",
+            {
+              "w": "US-Stellen",
+              "l": "die US-Stelle",
+              "g": "US authorities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verdächtigen",
+              "l": "verdächtigen",
+              "g": "suspect"
+            },
+            ", ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Peking",
+              "l": "Peking",
+              "g": "Beijing"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "spionieren",
+              "l": "spionieren",
+              "g": "spy"
+            },
+            ", ",
+            {
+              "w": "spielte",
+              "l": "spielen",
+              "g": "(eine Rolle spielen = played a role)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rolle",
+              "l": "die Rolle",
+              "g": "role"
+            },
+            ". ",
+            {
+              "w": "Huang",
+              "l": "Huang",
+              "g": "Huang"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ", ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "glaube",
+              "l": "glauben",
+              "g": "believe"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "sie",
+              "g": "(to) her"
+            },
+            " ",
+            {
+              "w": "vertrauliche",
+              "l": "vertraulich",
+              "g": "confidential"
+            },
+            " ",
+            {
+              "w": "Informationen",
+              "l": "die Information",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegeben",
+              "l": "geben",
+              "g": "given"
+            },
+            " ",
+            {
+              "w": "habe",
+              "l": "haben",
+              "g": "had (reported speech)"
+            },
+            "."
+          ],
+          "en": "American officials accuse the company Megaspeed of having diverted restricted Nvidia chips to China via Southeast Asia. Huang rejected this to the best of his knowledge and stated that Nvidia had complied with all applicable laws on export control and national security. Alice Huang, a former Megaspeed executive whom US authorities suspect of spying for Beijing, also played a role. Huang said he did not believe he had given her confidential information."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Hinzu",
+              "l": "hinzukommen",
+              "g": "In addition"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "hinzukommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bloomberg-Bericht",
+              "l": "der Bloomberg-Bericht",
+              "g": "Bloomberg report"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ". ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            ", ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise (tech news site)"
+            },
+            " ",
+            {
+              "w": "berichtete",
+              "l": "berichten",
+              "g": "reported"
+            },
+            ". ",
+            {
+              "w": "Demnach",
+              "l": "demnach",
+              "g": "according to it"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Server-Racks",
+              "l": "das Server-Rack",
+              "g": "server racks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Blackwell-Chips",
+              "l": "der Blackwell-Chip",
+              "g": "Blackwell chips (Nvidia chip generation)",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "China",
+              "l": "China",
+              "g": "China"
+            },
+            " ",
+            {
+              "w": "exportiert",
+              "l": "exportieren",
+              "g": "exported"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Rechenzentrum",
+              "l": "das Rechenzentrum",
+              "g": "data centre"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Shanghai",
+              "l": "Shanghai",
+              "g": "Shanghai"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are"
+            },
+            ". ",
+            {
+              "w": "Eines",
+              "l": "eins",
+              "g": "One"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of them"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "72",
+              "l": "72",
+              "g": "72"
+            },
+            " ",
+            {
+              "w": "Grafikprozessoren",
+              "l": "der Grafikprozessor",
+              "g": "graphics processors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dient",
+              "l": "dienen",
+              "g": "serves"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Firmenunterlagen",
+              "l": "die Firmenunterlagen",
+              "g": "company documents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "security"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kredit",
+              "l": "der Kredit",
+              "g": "loan"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "96",
+              "l": "96",
+              "g": "96"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Yuan",
+              "l": "der Yuan",
+              "g": "yuan"
+            },
+            "."
+          ],
+          "en": "Added to this was a Bloomberg report of 27 November, on which heise reported. According to it, two server racks with Blackwell chips, which may not be exported to China, are said to be in a data centre in Shanghai. One of them, with 72 graphics processors, serves according to company documents as collateral for a loan of 96 million yuan."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beteiligte",
+              "l": "beteiligt",
+              "g": "involved"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Shuoyao",
+              "l": "Shuoyao",
+              "g": "Shuoyao (company)"
+            },
+            " ",
+            {
+              "w": "räumte",
+              "l": "einräumen",
+              "g": "admitted"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einräumen",
+              "g": "(part of einräumen)"
+            },
+            ", ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Dienstleister",
+              "l": "der Dienstleister",
+              "g": "service provider"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Megaspeed",
+              "l": "Megaspeed",
+              "g": "Megaspeed (company)"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "normaler",
+              "l": "normal",
+              "g": "ordinary"
+            },
+            " ",
+            {
+              "w": "Geschäftszusammenarbeit",
+              "l": "die Geschäftszusammenarbeit",
+              "g": "business cooperation"
+            },
+            ". ",
+            {
+              "w": "Unklar",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "weit",
+              "l": "weit",
+              "g": "far"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Aufbau",
+              "l": "der Aufbau",
+              "g": "build-out"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Rechenzentrums",
+              "l": "das Rechenzentrum",
+              "g": "data centre's"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "welche",
+              "l": "welcher",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Server",
+              "l": "der Server",
+              "g": "servers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "tatsächlich",
+              "l": "tatsächlich",
+              "g": "actually"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            "."
+          ],
+          "en": "The company involved, Shuoyao, admitted to being a service provider of Megaspeed and speaks of ordinary business cooperation. It is unclear how far the build-out of the data centre has progressed and which servers are actually running there."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was nennt Huang als besten Weg, die US-Vorherrschaft zu sichern?",
+          "q_en": "What does Huang name as the best way to secure US dominance?",
+          "options": [
+            "Den Verkauf begrenzter Chips {an|an|to} China",
+            "Ein Verbot aller Exporte",
+            "Den Verkauf {an|an|to} Huawei"
+          ],
+          "options_en": [
+            "Selling limited chips to China",
+            "A ban on all exports",
+            "Selling to Huawei"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was {wirft|vorwerfen|accuses} man Megaspeed {vor|vorwerfen|(part of vorwerfen)}?",
+          "q_en": "What is Megaspeed accused of?",
+          "options": [
+            "Chips zu stehlen",
+            "Chips {über|über|via} Südostasien {nach|nach|to} China umgeleitet zu haben",
+            "Chips {zu|zu|too} billig zu verkaufen"
+          ],
+          "options_en": [
+            "Stealing chips",
+            "Having diverted chips to China via Southeast Asia",
+            "Selling chips too cheaply"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wofür dient das Server-Rack laut Firmenunterlagen?",
+          "q_en": "What does the server rack serve as according to company documents?",
+          "options": [
+            "Als Geschenk",
+            "Als Testgerät",
+            "Als Sicherheit für einen Kredit"
+          ],
+          "options_en": [
+            "As a gift",
+            "As a test device",
+            "As collateral for a loan"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist laut dem Text unklar?",
+          "q_en": "What is unclear according to the text?",
+          "options": [
+            "Wie weit der Aufbau des Rechenzentrums ist",
+            "Wann Huang aussagte",
+            "Wer Nvidia leitet"
+          ],
+          "options_en": [
+            "How far the data centre build-out has progressed",
+            "When Huang testified",
+            "Who runs Nvidia"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

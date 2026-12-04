@@ -1,0 +1,2969 @@
+{
+  "id": "de-malicious-ai-models-hugging-face",
+  "lang": "de",
+  "date": "2026-11-27",
+  "topic": "science",
+  "title_en": "Researchers find malware hidden in AI models on Hugging Face",
+  "sources": [
+    {
+      "name": "Malspark (security researchers' report)",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "name": "Startup Fortune",
+      "url": "https://startupfortune.com/poisoned-hugging-face-gguf-models-asked-users-to-run-hidden-malware/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gefährliche",
+            "l": "gefährlich",
+            "g": "dangerous"
+          },
+          " ",
+          {
+            "w": "KI-Modelle",
+            "l": "das KI-Modell",
+            "g": "AI models",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "on the"
+          },
+          " ",
+          {
+            "w": "Netz",
+            "l": "das Netz",
+            "g": "internet"
+          }
+        ],
+        "en": "Dangerous AI models on the internet"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "laden",
+              "l": "herunterladen",
+              "g": "download"
+            },
+            " ",
+            {
+              "w": "KI-Modelle",
+              "l": "das KI-Modell",
+              "g": "AI models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "herunter",
+              "l": "herunterladen",
+              "g": "(part of herunterladen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Seite",
+              "l": "die Seite",
+              "g": "website"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            "."
+          ],
+          "en": "Many people download AI models from the internet. They then use the models on their own computer. A website for this is called Hugging Face."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Sicherheitsforscher",
+              "l": "der Sicherheitsforscher",
+              "g": "security researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "gefährliche",
+              "l": "gefährlich",
+              "g": "dangerous"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefunden",
+              "l": "finden",
+              "g": "found"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Dateien",
+              "l": "die Datei",
+              "g": "files",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schadprogramm",
+              "l": "das Schadprogramm",
+              "g": "malware"
+            },
+            " ",
+            {
+              "w": "versteckt",
+              "l": "verstecken",
+              "g": "hidden"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2428",
+              "l": "2428",
+              "g": "2428"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "heruntergeladen",
+              "l": "herunterladen",
+              "g": "downloaded"
+            },
+            "."
+          ],
+          "en": "Security researchers found five dangerous models there. A malware program was hidden in the files. The models were downloaded 2428 times up to 27 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Trick",
+              "l": "der Trick",
+              "g": "trick"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "versteckter",
+              "l": "versteckt",
+              "g": "hidden"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "whoever"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "ausführt",
+              "l": "ausführen",
+              "g": "runs"
+            },
+            ",",
+            " ",
+            {
+              "w": "startet",
+              "l": "starten",
+              "g": "starts"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schadprogramm",
+              "l": "das Schadprogramm",
+              "g": "malware"
+            },
+            "."
+          ],
+          "en": "One trick was a hidden command. The model was supposed to begin its answer with this command. Whoever runs the command starts the malware."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rat",
+              "l": "der Rat",
+              "g": "advice"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Lade",
+              "l": "herunterladen",
+              "g": "download"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "sicheren",
+              "l": "sicher",
+              "g": "safe"
+            },
+            " ",
+            {
+              "w": "Quellen",
+              "l": "die Quelle",
+              "g": "sources",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "herunter",
+              "l": "herunterladen",
+              "g": "(part of herunterladen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Führe",
+              "l": "ausführen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "fremden",
+              "l": "fremd",
+              "g": "unknown"
+            },
+            " ",
+            {
+              "w": "Befehle",
+              "l": "der Befehl",
+              "g": "commands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausführen",
+              "g": "(part of ausführen)"
+            },
+            "."
+          ],
+          "en": "The researchers' advice: download models only from safe sources. Do not run unknown commands."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele gefährliche Modelle haben die Forscher gefunden?",
+          "q_en": "How many dangerous models did the researchers find?",
+          "options": [
+            "Zwei",
+            "Fünf",
+            "Zehn"
+          ],
+          "options_en": [
+            "Two",
+            "Five",
+            "Ten"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie oft wurden die Modelle bis zum 27. November heruntergeladen?",
+          "q_en": "How often were the models downloaded by 27 November?",
+          "options": [
+            "2428 Mal",
+            "24 Mal",
+            "Eine Million Mal"
+          ],
+          "options_en": [
+            "2428 times",
+            "24 times",
+            "A million times"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist der Rat der Forscher?",
+          "q_en": "What is the researchers' advice?",
+          "options": [
+            "Nie Computer benutzen",
+            "Modelle nur von sicheren Quellen herunterladen",
+            "Alle Modelle sofort kaufen"
+          ],
+          "options_en": [
+            "Never use computers",
+            "Download models only from safe sources",
+            "Buy all models immediately"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Schadsoftware",
+            "l": "die Schadsoftware",
+            "g": "malware"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "lokalen",
+            "l": "lokal",
+            "g": "local"
+          },
+          " ",
+          {
+            "w": "KI-Modellen",
+            "l": "das KI-Modell",
+            "g": "AI models",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "entdeckt",
+            "l": "entdecken",
+            "g": "discovered"
+          }
+        ],
+        "en": "Malware discovered in local AI models"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Sicherheitsforscher",
+              "l": "der Sicherheitsforscher",
+              "g": "security researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Malspark",
+              "l": "Malspark",
+              "g": "Malspark"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "manipulierte",
+              "l": "manipulieren",
+              "g": "manipulated"
+            },
+            " ",
+            {
+              "w": "KI-Modelle",
+              "l": "das KI-Modell",
+              "g": "AI models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "öffentlichen",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Modell-Archive",
+              "l": "das Modell-Archiv",
+              "g": "model repositories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "durchsucht",
+              "l": "durchsuchen",
+              "g": "searched"
+            },
+            ",",
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "3,2",
+              "l": "3,2",
+              "g": "3.2"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            "."
+          ],
+          "en": "Security researchers of the company Malspark discovered five manipulated AI models on the platform Hugging Face. On 26 November they had searched all public model repositories, more than 3.2 million."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about)"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Format",
+              "l": "das Format",
+              "g": "format"
+            },
+            " ",
+            {
+              "w": "GGUF",
+              "l": "GGUF",
+              "g": "GGUF"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "in order to"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Rechner",
+              "l": "der Rechner",
+              "g": "computer"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "let"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "2428",
+              "l": "2428",
+              "g": "2428"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "heruntergeladen",
+              "l": "herunterladen",
+              "g": "downloaded"
+            },
+            "."
+          ],
+          "en": "It is about models in the GGUF format, which many people use to run AI on their own computer. The five models came from two accounts and were downloaded 2428 times by 27 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nutzten",
+              "l": "nutzen",
+              "g": "used"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Tricks",
+              "l": "der Trick",
+              "g": "tricks",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "lay"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Windows-Trojaner",
+              "l": "der Windows-Trojaner",
+              "g": "Windows trojan"
+            },
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "eigentlichen",
+              "l": "eigentlich",
+              "g": "actual"
+            },
+            " ",
+            {
+              "w": "Modelldaten",
+              "l": "die Modelldaten",
+              "g": "model data",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "wo",
+              "l": "wo",
+              "g": "where"
+            },
+            " ",
+            {
+              "w": "gängige",
+              "l": "gängig",
+              "g": "common"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nachsehen",
+              "l": "nachsehen",
+              "g": "look"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorlage",
+              "l": "die Vorlage",
+              "g": "template"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Chats",
+              "l": "der Chat",
+              "g": "chats",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verändert",
+              "l": "verändern",
+              "g": "altered"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it (the template)"
+            },
+            " ",
+            {
+              "w": "ließ",
+              "l": "lassen",
+              "g": "made"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "jede",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "versteckten",
+              "l": "versteckt",
+              "g": "hidden"
+            },
+            " ",
+            {
+              "w": "PowerShell-Befehl",
+              "l": "der PowerShell-Befehl",
+              "g": "PowerShell command"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            "."
+          ],
+          "en": "The attackers used two tricks. In two models a Windows trojan lay behind the actual model data, where common programs do not look. In addition the template for chats was altered: it made the model begin every answer with a hidden PowerShell command."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "whoever"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "ausführt",
+              "l": "ausführen",
+              "g": "runs"
+            },
+            ",",
+            " ",
+            {
+              "w": "startet",
+              "l": "starten",
+              "g": "starts"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Trojaner",
+              "l": "der Trojaner",
+              "g": "trojan"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Laden",
+              "l": "das Laden",
+              "g": "loading"
+            },
+            " ",
+            {
+              "w": "allein",
+              "l": "allein",
+              "g": "alone"
+            },
+            " ",
+            {
+              "w": "reicht",
+              "l": "reichen",
+              "g": "is enough"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "inzwischen",
+              "l": "inzwischen",
+              "g": "meanwhile"
+            },
+            " ",
+            {
+              "w": "gesperrt",
+              "l": "sperren",
+              "g": "blocked"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "raten",
+              "l": "raten",
+              "g": "advise"
+            },
+            ",",
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "vertrauenswürdigen",
+              "l": "vertrauenswürdig",
+              "g": "trustworthy"
+            },
+            " ",
+            {
+              "w": "Quellen",
+              "l": "die Quelle",
+              "g": "sources",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "laden",
+              "l": "laden",
+              "g": "download"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Befehle",
+              "l": "der Befehl",
+              "g": "commands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Modells",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "blind",
+              "l": "blind",
+              "g": "blindly"
+            },
+            " ",
+            {
+              "w": "auszuführen",
+              "l": "ausführen",
+              "g": "to run"
+            },
+            "."
+          ],
+          "en": "Whoever runs the command starts the trojan. Loading alone is therefore not enough. According to a report, Hugging Face has meanwhile blocked the models. The researchers advise downloading models only from trustworthy sources and not blindly running commands of a model."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Modell-Archive haben die Forscher durchsucht?",
+          "q_en": "How many model repositories did the researchers search?",
+          "options": [
+            "Etwa 3.000",
+            "Mehr als 3,2 Millionen",
+            "Genau fünf"
+          ],
+          "options_en": [
+            "About 3,000",
+            "More than 3.2 million",
+            "Exactly five"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo lag der Trojaner bei zwei Modellen?",
+          "q_en": "Where did the trojan lie in two models?",
+          "options": [
+            "Hinter den eigentlichen Modelldaten",
+            "In einer E-Mail",
+            "Im Namen der Datei"
+          ],
+          "options_en": [
+            "Behind the actual model data",
+            "In an email",
+            "In the name of the file"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sollte die veränderte Chat-Vorlage bewirken?",
+          "q_en": "What was the altered chat template meant to do?",
+          "options": [
+            "Das Modell schneller machen",
+            "Antworten übersetzen",
+            "Jede Antwort mit einem versteckten Befehl beginnen lassen"
+          ],
+          "options_en": [
+            "Make the model faster",
+            "Translate answers",
+            "Make every answer begin with a hidden command"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie oft wurden die Modelle bis zum 27. November heruntergeladen?",
+          "q_en": "How often were the models downloaded by 27 November?",
+          "options": [
+            "2428 Mal",
+            "428 Mal",
+            "24 Mal"
+          ],
+          "options_en": [
+            "2428 times",
+            "428 times",
+            "24 times"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Vergiftete",
+            "l": "vergiftet",
+            "g": "poisoned"
+          },
+          " ",
+          {
+            "w": "KI-Modelle",
+            "l": "das KI-Modell",
+            "g": "AI models",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "Hugging",
+            "l": "Hugging",
+            "g": "Hugging"
+          },
+          " ",
+          {
+            "w": "Face",
+            "l": "Face",
+            "g": "Face"
+          },
+          ":",
+          " ",
+          {
+            "w": "Trojaner",
+            "l": "der Trojaner",
+            "g": "trojan"
+          },
+          " ",
+          {
+            "w": "versteckt",
+            "l": "verstecken",
+            "g": "hidden"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Modelldateien",
+            "l": "die Modelldatei",
+            "g": "model files",
+            "n": "plural"
+          }
+        ],
+        "en": "Poisoned AI models on Hugging Face: trojan hidden in model files"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Sicherheitsforscher",
+              "l": "der Sicherheitsforscher",
+              "g": "security researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "präparierte",
+              "l": "präparieren",
+              "g": "prepared"
+            },
+            " ",
+            {
+              "w": "KI-Modelle",
+              "l": "das KI-Modell",
+              "g": "AI models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Format",
+              "l": "das Format",
+              "g": "format"
+            },
+            " ",
+            {
+              "w": "GGUF",
+              "l": "GGUF",
+              "g": "GGUF"
+            },
+            " ",
+            {
+              "w": "aufgespürt",
+              "l": "aufspüren",
+              "g": "tracked down"
+            },
+            ",",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Schadsoftware",
+              "l": "die Schadsoftware",
+              "g": "malware"
+            },
+            " ",
+            {
+              "w": "verbreitet",
+              "l": "verbreiten",
+              "g": "spread"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Malspark",
+              "l": "Malspark",
+              "g": "Malspark"
+            },
+            " ",
+            {
+              "w": "durchsuchte",
+              "l": "durchsuchen",
+              "g": "searched"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researcher"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "26",
+              "l": "26",
+              "g": "26"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "3,2",
+              "l": "3,2",
+              "g": "3.2"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million"
+            },
+            " ",
+            {
+              "w": "öffentliche",
+              "l": "öffentlich",
+              "g": "public"
+            },
+            " ",
+            {
+              "w": "Archive",
+              "l": "das Archiv",
+              "g": "repositories",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Security researchers have tracked down five prepared AI models in the GGUF format on the platform Hugging Face, with which malware was supposed to be spread. According to the company Malspark, a researcher searched more than 3.2 million public repositories on 26 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammten",
+              "l": "stammen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "had been"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "(bis zum = by the)"
+            },
+            " ",
+            {
+              "w": "27",
+              "l": "27",
+              "g": "27"
+            },
+            ".",
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "insgesamt",
+              "l": "insgesamt",
+              "g": "in total"
+            },
+            " ",
+            {
+              "w": "2428",
+              "l": "2428",
+              "g": "2428"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "heruntergeladen",
+              "l": "herunterladen",
+              "g": "downloaded"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "(passive perfect)"
+            },
+            "."
+          ],
+          "en": "The models came from two accounts and had been downloaded 2428 times in total by 27 November."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angreifer",
+              "l": "der Angreifer",
+              "g": "attackers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "setzten",
+              "l": "setzen",
+              "g": "relied"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(setzen auf = rely on)"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Methoden",
+              "l": "die Methode",
+              "g": "methods",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Erstens",
+              "l": "erstens",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "versteckten",
+              "l": "verstecken",
+              "g": "hid"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Windows-Trojaner",
+              "l": "der Windows-Trojaner",
+              "g": "Windows trojan"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Dateiende",
+              "l": "das Dateiende",
+              "g": "end of the file"
+            },
+            ",",
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "eigentlichen",
+              "l": "eigentlich",
+              "g": "actual"
+            },
+            " ",
+            {
+              "w": "Modelldaten",
+              "l": "die Modelldaten",
+              "g": "model data",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "gängige",
+              "l": "gängig",
+              "g": "common"
+            },
+            " ",
+            {
+              "w": "Programme",
+              "l": "das Programm",
+              "g": "programs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "auslesen",
+              "l": "auslesen",
+              "g": "read"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zweitens",
+              "l": "zweitens",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "manipulierten",
+              "l": "manipulieren",
+              "g": "manipulated"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chat-Vorlage",
+              "l": "die Chat-Vorlage",
+              "g": "chat template"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it (the template)"
+            },
+            " ",
+            {
+              "w": "wies",
+              "l": "anweisen",
+              "g": "instructed"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anweisen",
+              "g": "(part of anweisen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "jede",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "PowerShell-Befehl",
+              "l": "der PowerShell-Befehl",
+              "g": "PowerShell command"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "beginnen",
+              "l": "beginnen",
+              "g": "begin"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "zweiten",
+              "l": "zweit",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "Konto",
+              "l": "das Konto",
+              "g": "account"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "was supposed to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorlage",
+              "l": "die Vorlage",
+              "g": "template"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "an"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agent"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kommandozeile",
+              "l": "die Kommandozeile",
+              "g": "command line"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "(dazu bringen = get to do)"
+            },
+            " ",
+            {
+              "w": "bringen",
+              "l": "bringen",
+              "g": "(dazu bringen = get to do)"
+            },
+            ",",
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Skript",
+              "l": "das Skript",
+              "g": "script"
+            },
+            " ",
+            {
+              "w": "herunterzuladen",
+              "l": "herunterladen",
+              "g": "to download"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "auszuführen",
+              "l": "ausführen",
+              "g": "to run"
+            },
+            "."
+          ],
+          "en": "The attackers relied on two methods. First, in two models they hid a Windows trojan at the end of the file, behind the actual model data, which common programs do not read. Second, they manipulated the chat template: it instructed the model to begin every answer with a PowerShell command. With a second account the template was supposed to get an AI agent with access to the command line to download and run a script."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Laden",
+              "l": "das Laden",
+              "g": "loading"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Modells",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "allein",
+              "l": "allein",
+              "g": "alone"
+            },
+            " ",
+            {
+              "w": "genügt",
+              "l": "genügen",
+              "g": "is enough"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ":",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Befehl",
+              "l": "der Befehl",
+              "g": "command"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "ausgeführt",
+              "l": "ausführen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Was",
+              "l": "was",
+              "g": "what"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Skript",
+              "l": "das Skript",
+              "g": "script"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "zweiten",
+              "l": "zweit",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "Kontos",
+              "l": "das Konto",
+              "g": "account"
+            },
+            " ",
+            {
+              "w": "bewirkt",
+              "l": "bewirken",
+              "g": "does"
+            },
+            ",",
+            " ",
+            {
+              "w": "wissen",
+              "l": "wissen",
+              "g": "know"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ",",
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "konnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "beschaffen",
+              "l": "beschaffen",
+              "g": "obtain"
+            },
+            ".",
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Archive",
+              "l": "das Archiv",
+              "g": "repositories",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Startup",
+              "l": "das Startup",
+              "g": "startup"
+            },
+            " ",
+            {
+              "w": "Fortune",
+              "l": "Fortune",
+              "g": "Fortune"
+            },
+            " ",
+            {
+              "w": "inzwischen",
+              "l": "inzwischen",
+              "g": "meanwhile"
+            },
+            " ",
+            {
+              "w": "deaktiviert",
+              "l": "deaktivieren",
+              "g": "disabled"
+            },
+            "."
+          ],
+          "en": "Loading a model alone is not enough, according to the reports: the command has to be run. What the script of the second account does, the researchers do not know; they could not obtain it. According to Startup Fortune, Hugging Face has meanwhile disabled the repositories."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Schutz",
+              "l": "der Schutz",
+              "g": "protection"
+            },
+            " ",
+            {
+              "w": "empfehlen",
+              "l": "empfehlen",
+              "g": "recommend"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Chat-Vorlage",
+              "l": "die Chat-Vorlage",
+              "g": "chat template"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nutzung",
+              "l": "die Nutzung",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "geprüfte",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            " ",
+            {
+              "w": "Vorlage",
+              "l": "die Vorlage",
+              "g": "template"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "yourself"
+            },
+            " ",
+            {
+              "w": "festzulegen",
+              "l": "festlegen",
+              "g": "to set"
+            },
+            ".",
+            " ",
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "wichtig",
+              "l": "wichtig",
+              "g": "important"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI-Agenten",
+              "l": "der KI-Agent",
+              "g": "AI agents",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Befehle",
+              "l": "der Befehl",
+              "g": "commands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausführen",
+              "l": "ausführen",
+              "g": "run"
+            },
+            " ",
+            {
+              "w": "dürfen",
+              "l": "dürfen",
+              "g": "may"
+            },
+            "."
+          ],
+          "en": "As protection the researchers recommend checking the chat template before use or setting a checked template yourself. This is especially important with AI agents that may run commands."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Archive hat der Forscher am 26. November durchsucht?",
+          "q_en": "How many repositories did the researcher search on 26 November?",
+          "options": [
+            "Mehr als 3,2 Millionen",
+            "Rund 5.000",
+            "Genau 2428"
+          ],
+          "options_en": [
+            "More than 3.2 million",
+            "About 5,000",
+            "Exactly 2428"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo versteckten die Angreifer den Trojaner?",
+          "q_en": "Where did the attackers hide the trojan?",
+          "options": [
+            "In einem E-Mail-Anhang",
+            "Am Dateiende hinter den Modelldaten",
+            "In der Grafikkarte"
+          ],
+          "options_en": [
+            "In an email attachment",
+            "At the end of the file behind the model data",
+            "In the graphics card"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was genügt laut den Berichten nicht, um den Angriff auszulösen?",
+          "q_en": "According to the reports, what is not enough to trigger the attack?",
+          "options": [
+            "Das Ausführen des Befehls",
+            "Das bloße Laden des Modells",
+            "Das Löschen der Datei"
+          ],
+          "options_en": [
+            "Running the command",
+            "Merely loading the model",
+            "Deleting the file"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was empfehlen die Forscher?",
+          "q_en": "What do the researchers recommend?",
+          "options": [
+            "Die Chat-Vorlage vor der Nutzung zu prüfen",
+            "Alle KI-Modelle zu löschen",
+            "Nur noch Papier zu benutzen"
+          ],
+          "options_en": [
+            "Checking the chat template before use",
+            "Deleting all AI models",
+            "Using only paper"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

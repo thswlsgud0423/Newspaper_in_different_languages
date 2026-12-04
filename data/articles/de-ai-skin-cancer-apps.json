@@ -1,0 +1,3538 @@
+{
+  "id": "de-ai-skin-cancer-apps",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Study: none of ten AI skin cancer apps meets the minimum standards",
+  "sources": [
+    {
+      "name": "Dataconomy DE",
+      "url": "https://de.dataconomy.com/2026/12/02/studie-zeigt-dass-keine-ki-haut-app-die-massstaebe-fuer-die-krebserkennung-erfuellt/"
+    },
+    {
+      "name": "Berliner Zeitung",
+      "url": "https://www.berliner-zeitung.de/article/app-statt-arzt-studie-testet-zehn-apps-eine-uebersieht-alle-20-melanome-10661741"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Hautkrebs-Apps",
+            "l": "die Hautkrebs-App",
+            "g": "skin cancer apps",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Test",
+            "l": "der Test",
+            "g": "test"
+          },
+          ": ",
+          {
+            "w": "Keine",
+            "l": "kein",
+            "g": "no"
+          },
+          " ",
+          {
+            "w": "ist",
+            "l": "sein",
+            "g": "is"
+          },
+          " ",
+          {
+            "w": "gut",
+            "l": "gut",
+            "g": "good"
+          },
+          " ",
+          {
+            "w": "genug",
+            "l": "genug",
+            "g": "enough"
+          }
+        ],
+        "en": "Skin cancer apps tested: none is good enough"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Handy",
+              "l": "das Handy",
+              "g": "mobile phone"
+            },
+            ". ",
+            {
+              "w": "Manche",
+              "l": "manche",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Hautkrebs",
+              "l": "der Hautkrebs",
+              "g": "skin cancer"
+            },
+            " ",
+            {
+              "w": "erkennen",
+              "l": "erkennen",
+              "g": "detect"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "takes"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fleck",
+              "l": "der Fleck",
+              "g": "spot"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Haut",
+              "l": "die Haut",
+              "g": "skin"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            ": ",
+            {
+              "w": "gefährlich",
+              "l": "gefährlich",
+              "g": "dangerous"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "gefährlich",
+              "l": "gefährlich",
+              "g": "dangerous"
+            },
+            "."
+          ],
+          "en": "Many people use apps on their mobile phone. Some apps are supposed to detect skin cancer. You take a photo of a spot on your skin. The app then says: dangerous or not dangerous."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solche",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "193",
+              "l": "193",
+              "g": "193"
+            },
+            " ",
+            {
+              "w": "Hautstellen",
+              "l": "die Hautstelle",
+              "g": "skin spots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benutzt",
+              "l": "benutzen",
+              "g": "used"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "allen",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "spots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wusste",
+              "l": "wissen",
+              "g": "knew"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "richtige",
+              "l": "richtig",
+              "g": "correct"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            "."
+          ],
+          "en": "Researchers from the USA tested ten such apps. They used photos of 193 skin spots. For all spots the correct result was already known."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "schlecht",
+              "l": "schlecht",
+              "g": "bad"
+            },
+            ". ",
+            {
+              "w": "Keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "gut",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "genug",
+              "l": "genug",
+              "g": "enough"
+            },
+            ". ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "gefährlich",
+              "l": "gefährlich",
+              "g": "dangerous"
+            },
+            " ",
+            {
+              "w": "gemeldet",
+              "l": "melden",
+              "g": "reported"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Melanom",
+              "l": "das Melanom",
+              "g": "melanoma (a dangerous skin cancer)"
+            },
+            " ",
+            {
+              "w": "übersehen",
+              "l": "übersehen",
+              "g": "missed"
+            },
+            "."
+          ],
+          "en": "The result is bad. No app was good enough. Two apps reported almost every photo as dangerous. One app missed all 20 cases of melanoma."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researcher"
+            },
+            " ",
+            {
+              "w": "Murad",
+              "l": "Murad",
+              "g": "Murad"
+            },
+            " ",
+            {
+              "w": "Alam",
+              "l": "Alam",
+              "g": "Alam"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ": ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "prüfen",
+              "l": "prüfen",
+              "g": "check"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "komischen",
+              "l": "komisch",
+              "g": "strange"
+            },
+            " ",
+            {
+              "w": "Fleck",
+              "l": "der Fleck",
+              "g": "spot"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Arzt",
+              "l": "der Arzt",
+              "g": "doctor"
+            },
+            " ",
+            {
+              "w": "gehen",
+              "l": "gehen",
+              "g": "go"
+            },
+            "."
+          ],
+          "en": "The researcher Murad Alam says: You should not check with an app alone. If a spot looks strange, you must go to the doctor."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Apps haben die Forscher getestet?",
+          "q_en": "How many apps did the researchers test?",
+          "options": [
+            "Sechzehn",
+            "Zehn",
+            "Zwanzig"
+          ],
+          "options_en": [
+            "Sixteen",
+            "Ten",
+            "Twenty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ist das Ergebnis?",
+          "q_en": "What is the result?",
+          "options": [
+            "Alle Apps waren sehr gut.",
+            "Die Hälfte der Apps war gut.",
+            "Keine App war gut genug."
+          ],
+          "options_en": [
+            "All apps were very good.",
+            "Half of the apps were good.",
+            "No app was good enough."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was soll man bei einem komischen Fleck tun?",
+          "q_en": "What should you do with a strange spot?",
+          "options": [
+            "Zum Arzt gehen",
+            "Eine App benutzen",
+            "Nichts tun"
+          ],
+          "options_en": [
+            "Go to the doctor",
+            "Use an app",
+            "Do nothing"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Studie",
+            "l": "die Studie",
+            "g": "study"
+          },
+          ": ",
+          {
+            "w": "Hautkrebs-Apps",
+            "l": "die Hautkrebs-App",
+            "g": "skin cancer apps",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "erfüllen",
+            "l": "erfüllen",
+            "g": "meet"
+          },
+          " ",
+          {
+            "w": "Mindestwerte",
+            "l": "der Mindestwert",
+            "g": "minimum values",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "nicht",
+            "l": "nicht",
+            "g": "not"
+          }
+        ],
+        "en": "Study: skin cancer apps do not meet minimum standards"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Hautkrebs-Erkennung",
+              "l": "die Hautkrebs-Erkennung",
+              "g": "skin cancer detection"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "zuverlässig",
+              "l": "zuverlässig",
+              "g": "reliable"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ". ",
+            {
+              "w": "Forschende",
+              "l": "der Forschende",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Northwestern",
+              "l": "Northwestern",
+              "g": "Northwestern"
+            },
+            " ",
+            {
+              "w": "University",
+              "l": "University",
+              "g": "University"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Memorial",
+              "l": "Memorial",
+              "g": "Memorial"
+            },
+            " ",
+            {
+              "w": "Sloan",
+              "l": "Sloan",
+              "g": "Sloan"
+            },
+            " ",
+            {
+              "w": "Kettering",
+              "l": "Kettering",
+              "g": "Kettering"
+            },
+            " ",
+            {
+              "w": "Cancer",
+              "l": "Cancer",
+              "g": "Cancer"
+            },
+            " ",
+            {
+              "w": "Center",
+              "l": "Center",
+              "g": "Center"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fachzeitschrift",
+              "l": "die Fachzeitschrift",
+              "g": "specialist journal"
+            },
+            " „",
+            {
+              "w": "Annals",
+              "l": "Annals",
+              "g": "Annals"
+            },
+            " ",
+            {
+              "w": "of",
+              "l": "of",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Internal",
+              "l": "Internal",
+              "g": "Internal"
+            },
+            " ",
+            {
+              "w": "Medicine",
+              "l": "Medicine",
+              "g": "Medicine"
+            },
+            "“ ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "wollten",
+              "l": "wollen",
+              "g": "wanted to"
+            },
+            " ",
+            {
+              "w": "wissen",
+              "l": "wissen",
+              "g": "know"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(sich verlassen auf = rely on)"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solche",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verlassen",
+              "l": "verlassen",
+              "g": "rely"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            "."
+          ],
+          "en": "A new study from the USA shows that apps for skin cancer detection are not reliable. Researchers from Northwestern University and the Memorial Sloan Kettering Cancer Center published the results in the journal “Annals of Internal Medicine”. They wanted to know whether users can rely on such apps."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "fand",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "at first"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "sechs",
+              "l": "sechs",
+              "g": "six"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "(nicht mehr = no longer)"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "(nicht mehr = no longer)"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "übrigen",
+              "l": "übrig",
+              "g": "remaining"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "testeten",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forschenden",
+              "l": "der Forschende",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "193",
+              "l": "193",
+              "g": "193"
+            },
+            " ",
+            {
+              "w": "Hautveränderungen",
+              "l": "die Hautveränderung",
+              "g": "skin changes",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "allen",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gewebeprobe",
+              "l": "die Gewebeprobe",
+              "g": "tissue sample"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekannt",
+              "g": "known"
+            },
+            ": ",
+            {
+              "w": "110",
+              "l": "110",
+              "g": "110"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "harmlos",
+              "l": "harmlos",
+              "g": "harmless"
+            },
+            ", ",
+            {
+              "w": "83",
+              "l": "83",
+              "g": "83"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "Vorstufen",
+              "l": "die Vorstufe",
+              "g": "precancerous stages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Krebs",
+              "l": "der Krebs",
+              "g": "cancer"
+            },
+            ", ",
+            {
+              "w": "darunter",
+              "l": "darunter",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Melanome",
+              "l": "das Melanom",
+              "g": "melanomas (a dangerous skin cancer)",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The team first found 16 apps, but six were no longer available in April 2026. The researchers tested the remaining ten with photos of 193 skin changes. For all of them the result of a tissue sample was known: 110 were harmless, 83 were precancerous stages or cancer, including 20 melanomas."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forschenden",
+              "l": "der Forschende",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verlangten",
+              "l": "verlangen",
+              "g": "demanded"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "Treffsicherheit",
+              "l": "die Treffsicherheit",
+              "g": "accuracy"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "auffälligen",
+              "l": "auffällig",
+              "g": "suspicious"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "spots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "harmlosen",
+              "l": "harmlos",
+              "g": "harmless"
+            },
+            ". ",
+            {
+              "w": "Keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "schaffte",
+              "l": "schaffen",
+              "g": "managed"
+            },
+            " ",
+            {
+              "w": "beides",
+              "l": "beides",
+              "g": "both"
+            },
+            ". ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erkannten",
+              "l": "erkennen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Melanome",
+              "l": "das Melanom",
+              "g": "melanomas (a dangerous skin cancer)",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "hielten",
+              "l": "halten",
+              "g": "considered (halten für)"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "(halten für = consider)"
+            },
+            " ",
+            {
+              "w": "verdächtig",
+              "l": "verdächtig",
+              "g": "suspicious"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "übersah",
+              "l": "übersehen",
+              "g": "missed"
+            },
+            " ",
+            {
+              "w": "sämtliche",
+              "l": "sämtlich",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Melanome",
+              "l": "das Melanom",
+              "g": "melanomas (a dangerous skin cancer)",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The researchers demanded at least 90 percent accuracy for suspicious spots and 80 percent for harmless ones. No app managed both. Two apps detected all 20 melanomas, but considered almost every photo suspicious. Another app missed all melanomas."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "leitende",
+              "l": "leitend",
+              "g": "lead"
+            },
+            " ",
+            {
+              "w": "Autor",
+              "l": "der Autor",
+              "g": "author"
+            },
+            " ",
+            {
+              "w": "Murad",
+              "l": "Murad",
+              "g": "Murad"
+            },
+            " ",
+            {
+              "w": "Alam",
+              "l": "Alam",
+              "g": "Alam"
+            },
+            " ",
+            {
+              "w": "warnt",
+              "l": "warnen",
+              "g": "warns"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "all",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "about (warnen vor)"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Melanom",
+              "l": "das Melanom",
+              "g": "melanoma (a dangerous skin cancer)"
+            },
+            " ",
+            {
+              "w": "übersehen",
+              "l": "übersehen",
+              "g": "missed"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "anyway"
+            },
+            " ",
+            {
+              "w": "Entwarnung",
+              "l": "die Entwarnung",
+              "g": "all-clear"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "give"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "einziges",
+              "l": "einzig",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Mittel",
+              "l": "das Mittel",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Früherkennung",
+              "l": "die Früherkennung",
+              "g": "early detection"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "geeignet",
+              "l": "geeignet",
+              "g": "suitable"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "betont",
+              "l": "betonen",
+              "g": "stresses"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "means"
+            },
+            ", ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            " ",
+            {
+              "w": "nutzlos",
+              "l": "nutzlos",
+              "g": "useless"
+            },
+            "."
+          ],
+          "en": "The lead author Murad Alam warns above all about apps that miss a melanoma and give the all-clear anyway. As the only tool for early detection they were not suitable. But he stresses that the study does not mean all apps are useless."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Apps wurden am Ende getestet?",
+          "q_en": "How many apps were tested in the end?",
+          "options": [
+            "Sechzehn",
+            "Sechs",
+            "Zehn"
+          ],
+          "options_en": [
+            "Sixteen",
+            "Six",
+            "Ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Melanome waren unter den Fotos?",
+          "q_en": "How many melanomas were among the photos?",
+          "options": [
+            "20",
+            "83",
+            "110"
+          ],
+          "options_en": [
+            "20",
+            "83",
+            "110"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was geschah bei den beiden Apps, die alle Melanome fanden?",
+          "q_en": "What happened with the two apps that found all melanomas?",
+          "options": [
+            "Sie waren sehr teuer.",
+            "Sie hielten fast jedes Foto für verdächtig.",
+            "Sie übersahen harmlose Stellen nicht."
+          ],
+          "options_en": [
+            "They were very expensive.",
+            "They considered almost every photo suspicious.",
+            "They did not miss harmless spots."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagt Murad Alam über die Apps?",
+          "q_en": "What does Murad Alam say about the apps?",
+          "options": [
+            "Sie taugen allein nicht zur Früherkennung.",
+            "Sie sind besser als Ärzte.",
+            "Sie sind alle nutzlos."
+          ],
+          "options_en": [
+            "They are not good enough for early detection on their own.",
+            "They are better than doctors.",
+            "They are all useless."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Keine",
+            "l": "kein",
+            "g": "none"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "zehn",
+            "l": "zehn",
+            "g": "ten"
+          },
+          " ",
+          {
+            "w": "KI-Apps",
+            "l": "die KI-App",
+            "g": "AI apps",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "erkennt",
+            "l": "erkennen",
+            "g": "detects"
+          },
+          " ",
+          {
+            "w": "Hautkrebs",
+            "l": "der Hautkrebs",
+            "g": "skin cancer"
+          },
+          " ",
+          {
+            "w": "zuverlässig",
+            "l": "zuverlässig",
+            "g": "reliable"
+          },
+          " ",
+          {
+            "w": "genug",
+            "l": "genug",
+            "g": "enough"
+          }
+        ],
+        "en": "None of ten AI apps detects skin cancer reliably enough"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "getesteten",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "KI-Apps",
+              "l": "die KI-App",
+              "g": "AI apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Hautkrebs-Erkennung",
+              "l": "die Hautkrebs-Erkennung",
+              "g": "skin cancer detection"
+            },
+            " ",
+            {
+              "w": "erfüllt",
+              "l": "erfüllen",
+              "g": "meets"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mindestanforderungen",
+              "l": "die Mindestanforderung",
+              "g": "minimum requirements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Forschenden",
+              "l": "der Forschende",
+              "g": "researchers",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "So",
+              "l": "so",
+              "g": "(so lautet = that is)"
+            },
+            " ",
+            {
+              "w": "lautet",
+              "l": "lauten",
+              "g": "(so lautet = that is)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Dermatologen",
+              "l": "der Dermatologe",
+              "g": "dermatologists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Northwestern",
+              "l": "Northwestern",
+              "g": "Northwestern"
+            },
+            " ",
+            {
+              "w": "University",
+              "l": "University",
+              "g": "University"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Memorial",
+              "l": "Memorial",
+              "g": "Memorial"
+            },
+            " ",
+            {
+              "w": "Sloan",
+              "l": "Sloan",
+              "g": "Sloan"
+            },
+            " ",
+            {
+              "w": "Kettering",
+              "l": "Kettering",
+              "g": "Kettering"
+            },
+            " ",
+            {
+              "w": "Cancer",
+              "l": "Cancer",
+              "g": "Cancer"
+            },
+            " ",
+            {
+              "w": "Center",
+              "l": "Center",
+              "g": "Center"
+            },
+            ", ",
+            {
+              "w": "erschienen",
+              "l": "erscheinen",
+              "g": "appeared"
+            },
+            " ",
+            {
+              "w": "Anfang",
+              "l": "der Anfang",
+              "g": "beginning"
+            },
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " „",
+            {
+              "w": "Annals",
+              "l": "Annals",
+              "g": "Annals"
+            },
+            " ",
+            {
+              "w": "of",
+              "l": "of",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Internal",
+              "l": "Internal",
+              "g": "Internal"
+            },
+            " ",
+            {
+              "w": "Medicine",
+              "l": "Medicine",
+              "g": "Medicine"
+            },
+            "“."
+          ],
+          "en": "None of ten tested AI apps for skin cancer detection meets the researchers’ minimum requirements. That is the result of a study by dermatologists of Northwestern University and the Memorial Sloan Kettering Cancer Center, published in the “Annals of Internal Medicine” at the beginning of December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16"
+            },
+            " ",
+            {
+              "w": "gefundenen",
+              "l": "gefunden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "(nur noch = only … left)"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ". ",
+            {
+              "w": "Diese",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "193",
+              "l": "193",
+              "g": "193"
+            },
+            " ",
+            {
+              "w": "Hautveränderungen",
+              "l": "die Hautveränderung",
+              "g": "skin changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefüttert",
+              "l": "füttern",
+              "g": "fed"
+            },
+            ", ",
+            {
+              "w": "deren",
+              "l": "deren",
+              "g": "whose"
+            },
+            " ",
+            {
+              "w": "Diagnose",
+              "l": "die Diagnose",
+              "g": "diagnosis"
+            },
+            " ",
+            {
+              "w": "per",
+              "l": "per",
+              "g": "by means of"
+            },
+            " ",
+            {
+              "w": "Biopsie",
+              "l": "die Biopsie",
+              "g": "biopsy"
+            },
+            " ",
+            {
+              "w": "gesichert",
+              "l": "sichern",
+              "g": "confirmed"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ": ",
+            {
+              "w": "110",
+              "l": "110",
+              "g": "110"
+            },
+            " ",
+            {
+              "w": "gutartig",
+              "l": "gutartig",
+              "g": "benign"
+            },
+            ", ",
+            {
+              "w": "83",
+              "l": "83",
+              "g": "83"
+            },
+            " ",
+            {
+              "w": "bösartig",
+              "l": "bösartig",
+              "g": "malignant"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Vorstufen",
+              "l": "die Vorstufe",
+              "g": "precancerous stages",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "darunter",
+              "l": "darunter",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Melanome",
+              "l": "das Melanom",
+              "g": "melanomas (a dangerous skin cancer)",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Maßstab",
+              "l": "der Maßstab",
+              "g": "benchmark"
+            },
+            " ",
+            {
+              "w": "setzten",
+              "l": "ansetzen",
+              "g": "set"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forschenden",
+              "l": "der Forschende",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sensitivität",
+              "l": "die Sensitivität",
+              "g": "sensitivity (share of cases correctly detected)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "90",
+              "l": "90",
+              "g": "90"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Spezifität",
+              "l": "die Spezifität",
+              "g": "specificity (share of harmless cases correctly cleared)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mindestens",
+              "l": "mindestens",
+              "g": "at least"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "ansetzen",
+              "g": "(part of ansetzen)"
+            },
+            "; ",
+            {
+              "w": "amtliche",
+              "l": "amtlich",
+              "g": "official"
+            },
+            " ",
+            {
+              "w": "Zulassungsgrenzen",
+              "l": "die Zulassungsgrenze",
+              "g": "approval thresholds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Of 16 apps found, only ten were still available in April 2026. These were fed photos of 193 skin changes whose diagnosis had been confirmed by biopsy: 110 benign, 83 malignant or precancerous, including 20 melanomas. As a benchmark the researchers set a sensitivity of at least 90 percent and a specificity of at least 80 percent; these are not official approval thresholds."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sensitivität",
+              "l": "die Sensitivität",
+              "g": "sensitivity (share of cases correctly detected)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lag",
+              "l": "liegen",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "zwischen",
+              "l": "zwischen",
+              "g": "between"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "42",
+              "l": "42",
+              "g": "42"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "96",
+              "l": "96",
+              "g": "96"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Spezifität",
+              "l": "die Spezifität",
+              "g": "specificity (share of harmless cases correctly cleared)"
+            },
+            " ",
+            {
+              "w": "zwischen",
+              "l": "zwischen",
+              "g": "between"
+            },
+            " ",
+            {
+              "w": "0",
+              "l": "0",
+              "g": "0"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erreichten",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geforderte",
+              "l": "gefordert",
+              "g": "required"
+            },
+            " ",
+            {
+              "w": "Sensitivität",
+              "l": "die Sensitivität",
+              "g": "sensitivity (share of cases correctly detected)"
+            },
+            ", ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geforderte",
+              "l": "gefordert",
+              "g": "required"
+            },
+            " ",
+            {
+              "w": "Spezifität",
+              "l": "die Spezifität",
+              "g": "specificity (share of harmless cases correctly cleared)"
+            },
+            ", ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "none"
+            },
+            " ",
+            {
+              "w": "beides",
+              "l": "beides",
+              "g": "both"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "beiden",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "20",
+              "l": "20",
+              "g": "20"
+            },
+            " ",
+            {
+              "w": "Melanome",
+              "l": "das Melanom",
+              "g": "melanomas (a dangerous skin cancer)",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fanden",
+              "l": "finden",
+              "g": "found"
+            },
+            ", ",
+            {
+              "w": "stuften",
+              "l": "einstufen",
+              "g": "classed"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "auffällig",
+              "l": "auffällig",
+              "g": "suspicious"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einstufen",
+              "g": "(part of einstufen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "kommen",
+              "g": "came (auf … kommen = reach)"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(auf … kommen = reach)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Spezifität",
+              "l": "die Spezifität",
+              "g": "specificity (share of harmless cases correctly cleared)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "14",
+              "l": "14",
+              "g": "14"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". "
+          ],
+          "en": "The sensitivity of the apps lay between about 42 and 96 percent, the specificity between 0 and 80 percent. Two apps reached the required sensitivity, one the required specificity, none both. The two apps that found all 20 melanomas classed almost all photos as suspicious and therefore reached a specificity of only around 14 percent. "
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "leitende",
+              "l": "leitend",
+              "g": "lead"
+            },
+            " ",
+            {
+              "w": "Autor",
+              "l": "der Autor",
+              "g": "author"
+            },
+            " ",
+            {
+              "w": "Murad",
+              "l": "Murad",
+              "g": "Murad"
+            },
+            " ",
+            {
+              "w": "Alam",
+              "l": "Alam",
+              "g": "Alam"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "biggest"
+            },
+            " ",
+            {
+              "w": "Risiko",
+              "l": "das Risiko",
+              "g": "risk"
+            },
+            " ",
+            {
+              "w": "darin",
+              "l": "darin",
+              "g": "in the fact"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Melanom",
+              "l": "das Melanom",
+              "g": "melanoma (a dangerous skin cancer)"
+            },
+            " ",
+            {
+              "w": "vorhanden",
+              "l": "vorhanden",
+              "g": "present"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "selbstbewusst",
+              "l": "selbstbewusst",
+              "g": "confidently"
+            },
+            " ",
+            {
+              "w": "Entwarnung",
+              "l": "die Entwarnung",
+              "g": "all-clear"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "gives"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "alleiniges",
+              "l": "alleinig",
+              "g": "sole"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Früherkennung",
+              "l": "die Früherkennung",
+              "g": "early detection"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Apps",
+              "l": "die App",
+              "g": "apps",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ungeeignet",
+              "l": "ungeeignet",
+              "g": "unsuitable"
+            },
+            ", ",
+            {
+              "w": "doch",
+              "l": "doch",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "heiße",
+              "l": "heißen",
+              "g": "means (reported speech)"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "nutzlos",
+              "l": "nutzlos",
+              "g": "useless"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "Getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Versionen",
+              "l": "die Version",
+              "g": "versions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "April",
+              "l": "der April",
+              "g": "April"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entstanden",
+              "l": "entstehen",
+              "g": "were taken"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "klinischen",
+              "l": "klinisch",
+              "g": "clinical"
+            },
+            " ",
+            {
+              "w": "Bedingungen",
+              "l": "die Bedingung",
+              "g": "conditions",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "dunklere",
+              "l": "dunkel",
+              "g": "darker"
+            },
+            " ",
+            {
+              "w": "Hauttypen",
+              "l": "der Hauttyp",
+              "g": "skin types",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "unterrepräsentiert",
+              "l": "unterrepräsentiert",
+              "g": "underrepresented"
+            },
+            "."
+          ],
+          "en": "The lead author Murad Alam sees the biggest risk in a melanoma being present while the app confidently gives the all-clear. As a sole tool for early detection the apps were unsuitable, but that did not mean all of them were useless. The study has limits: the versions from April were tested, most photos were taken under clinical conditions, and darker skin types were underrepresented."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Frage",
+              "l": "die Frage",
+              "g": "question"
+            },
+            " ",
+            {
+              "w": "relevant",
+              "l": "relevant",
+              "g": "relevant"
+            },
+            ": ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Berliner",
+              "l": "Berliner",
+              "g": "Berliner"
+            },
+            " ",
+            {
+              "w": "Zeitung",
+              "l": "die Zeitung",
+              "g": "Zeitung (newspaper)"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "counts"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "information",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "BfArM",
+              "l": "das BfArM",
+              "g": "BfArM"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Medizinprodukt",
+              "l": "das Medizinprodukt",
+              "g": "medical device"
+            },
+            ", ",
+            {
+              "w": "sobald",
+              "l": "sobald",
+              "g": "as soon as"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hersteller",
+              "l": "der Hersteller",
+              "g": "manufacturer"
+            },
+            " ",
+            {
+              "w": "ihr",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "medizinischen",
+              "l": "medizinisch",
+              "g": "medical"
+            },
+            " ",
+            {
+              "w": "Zweck",
+              "l": "der Zweck",
+              "g": "purpose"
+            },
+            " ",
+            {
+              "w": "zuschreibt",
+              "l": "zuschreiben",
+              "g": "attributes"
+            },
+            "."
+          ],
+          "en": "The question is also relevant in Germany: according to the Berliner Zeitung, an app counts as a medical device, according to the BfArM, as soon as the manufacturer attributes a medical purpose to it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer hat die Studie gemacht?",
+          "q_en": "Who carried out the study?",
+          "options": [
+            "Ärzte aus Berlin",
+            "Dermatologen aus den USA",
+            "Entwickler der Apps"
+          ],
+          "options_en": [
+            "Doctors from Berlin",
+            "Dermatologists from the USA",
+            "The app developers"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was waren die Maßstäbe der Forschenden?",
+          "q_en": "What were the researchers’ benchmarks?",
+          "options": [
+            "Mindestens 90 Prozent Sensitivität und 80 Prozent Spezifität",
+            "Mindestens 80 Prozent Sensitivität und 90 Prozent Spezifität",
+            "Eine amtliche Zulassung"
+          ],
+          "options_en": [
+            "At least 90 percent sensitivity and 80 percent specificity",
+            "At least 80 percent sensitivity and 90 percent specificity",
+            "An official approval"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum hatten zwei Apps nur eine Spezifität von rund 14 Prozent?",
+          "q_en": "Why did two apps have a specificity of only around 14 percent?",
+          "options": [
+            "Sie waren veraltet.",
+            "Sie stuften fast alle Fotos als auffällig ein.",
+            "Sie übersahen alle Melanome."
+          ],
+          "options_en": [
+            "They were outdated.",
+            "They classed almost all photos as suspicious.",
+            "They missed all melanomas."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Grenze der Studie wird genannt?",
+          "q_en": "Which limitation of the study is mentioned?",
+          "options": [
+            "Zu wenige Melanome",
+            "Nur Fotos von Kindern",
+            "Dunklere Hauttypen waren unterrepräsentiert."
+          ],
+          "options_en": [
+            "Too few melanomas",
+            "Only photos of children",
+            "Darker skin types were underrepresented."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2936 @@
+{
+  "id": "de-instagram-ai-labels",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Instagram stops recommending unlabelled realistic AI images",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+    },
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Instagram",
+            "l": "Instagram",
+            "g": "Instagram"
+          },
+          " ",
+          {
+            "w": "will",
+            "l": "wollen",
+            "g": "wants"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "more"
+          },
+          " ",
+          {
+            "w": "Klarheit",
+            "l": "die Klarheit",
+            "g": "clarity"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "with"
+          },
+          " ",
+          {
+            "w": "KI-Bildern",
+            "l": "das KI-Bild",
+            "g": "AI images",
+            "n": "plural"
+          }
+        ],
+        "en": "Instagram wants more clarity with AI images"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Bilder",
+              "l": "das KI-Bild",
+              "g": "AI images",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has (auxiliary verb)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "gesagt",
+              "l": "sagen",
+              "g": "said"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "an"
+            },
+            " ",
+            {
+              "w": "KI-Bild",
+              "l": "das KI-Bild",
+              "g": "AI image"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "echt",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "aussehen",
+              "l": "aussehen",
+              "g": "look"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one (a person)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "setzen",
+              "l": "setzen",
+              "g": "add"
+            },
+            "."
+          ],
+          "en": "Instagram has new rules for AI images. The company said this on 2 December. An AI image can look real. Then one must add a label."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "anzeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "image"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "any more"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Leuten",
+              "l": "die Leute",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Tipp",
+              "l": "der Tipp",
+              "g": "suggestion"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anzeigen",
+              "g": "(part of anzeigen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "image"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "stays"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wer",
+              "l": "wer",
+              "g": "whoever"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "setzt",
+              "l": "setzen",
+              "g": "adds"
+            },
+            ",",
+            " ",
+            {
+              "w": "verliert",
+              "l": "verlieren",
+              "g": "loses"
+            },
+            " ",
+            {
+              "w": "diese",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Möglichkeit",
+              "l": "die Möglichkeit",
+              "g": "possibility"
+            },
+            " ",
+            {
+              "w": "ganz",
+              "l": "ganz",
+              "g": "completely"
+            },
+            "."
+          ],
+          "en": "Without a label, Instagram no longer shows the image to new people as a suggestion. But the image stays online. Whoever often adds no label loses this possibility completely."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Comics",
+              "l": "der Comic",
+              "g": "cartoons",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "digitaler",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Kunst",
+              "l": "die Kunst",
+              "g": "art"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "Änderungen",
+              "l": "die Änderung",
+              "g": "changes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlaubt",
+              "g": "allowed"
+            },
+            "."
+          ],
+          "en": "For cartoons and digital art one needs no label. Small changes with AI are also allowed without a label."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            ":",
+            " ",
+            {
+              "w": "Aufgenommen",
+              "l": "aufnehmen",
+              "g": "taken"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kamera",
+              "l": "die Kamera",
+              "g": "camera"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "wirklich",
+              "l": "wirklich",
+              "g": "really"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kamera",
+              "l": "die Kamera",
+              "g": "camera"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            "."
+          ],
+          "en": "There is also a new label: taken with a camera. It shows that a photo really comes from a camera."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann hat Instagram die neuen Regeln genannt?",
+          "q_en": "When did Instagram announce the new rules?",
+          "options": [
+            "Am 2. Dezember",
+            "Am 2. Mai",
+            "Am 12. Dezember"
+          ],
+          "options_en": [
+            "On 2 December",
+            "On 2 May",
+            "On 12 December"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was passiert mit einem echt aussehenden KI-Bild ohne Label?",
+          "q_en": "What happens to a real-looking AI image without a label?",
+          "options": [
+            "Es wird gelöscht.",
+            "Instagram zeigt es nicht mehr neuen Leuten.",
+            "Es wird größer."
+          ],
+          "options_en": [
+            "It is deleted.",
+            "Instagram no longer shows it to new people.",
+            "It gets bigger."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wofür braucht man kein Label?",
+          "q_en": "What does not need a label?",
+          "options": [
+            "Für echt aussehende Fotos von KI",
+            "Für Videos von Politikern",
+            "Für Comics und digitale Kunst"
+          ],
+          "options_en": [
+            "For real-looking photos made by AI",
+            "For videos of politicians",
+            "For cartoons and digital art"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Instagram",
+            "l": "Instagram",
+            "g": "Instagram"
+          },
+          " ",
+          {
+            "w": "empfiehlt",
+            "l": "empfehlen",
+            "g": "recommends"
+          },
+          " ",
+          {
+            "w": "unmarkierte",
+            "l": "unmarkiert",
+            "g": "unlabelled"
+          },
+          " ",
+          {
+            "w": "KI-Bilder",
+            "l": "das KI-Bild",
+            "g": "AI images",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "nicht",
+            "l": "nicht",
+            "g": "not"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "any more"
+          }
+        ],
+        "en": "Instagram no longer recommends unlabelled AI images"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "verschärft",
+              "l": "verschärfen",
+              "g": "tightens"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Inhalte",
+              "l": "der Inhalt",
+              "g": "content",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "künstlicher",
+              "l": "künstlich",
+              "g": "artificial"
+            },
+            " ",
+            {
+              "w": "Intelligenz",
+              "l": "die Intelligenz",
+              "g": "intelligence"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-Bild",
+              "l": "das KI-Bild",
+              "g": "AI image"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "echt",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "wirkt",
+              "l": "wirken",
+              "g": "looks"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "halten",
+              "l": "halten",
+              "g": "take"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            ",",
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "gekennzeichnet",
+              "l": "kennzeichnen",
+              "g": "labelled"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has (auxiliary verb)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Mittwoch",
+              "l": "der Mittwoch",
+              "g": "Wednesday"
+            },
+            " ",
+            {
+              "w": "mitgeteilt",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            "."
+          ],
+          "en": "Instagram is tightening its rules for content made with artificial intelligence. If an AI image looks so real that one could take it for a photo, it must be labelled. The platform announced this on Wednesday."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Fehlt",
+              "l": "fehlen",
+              "g": "is missing"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            ",",
+            " ",
+            {
+              "w": "empfiehlt",
+              "l": "empfehlen",
+              "g": "recommends"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bild",
+              "l": "das Bild",
+              "g": "image"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "any more"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Profil",
+              "l": "das Profil",
+              "g": "profile"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beitrag",
+              "l": "der Beitrag",
+              "g": "post"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "stays"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            ".",
+            " ",
+            {
+              "w": "Profile",
+              "l": "das Profil",
+              "g": "profiles",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "wiederholt",
+              "l": "wiederholt",
+              "g": "repeatedly"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "posten",
+              "l": "posten",
+              "g": "post"
+            },
+            ",",
+            " ",
+            {
+              "w": "fallen",
+              "l": "herausfallen",
+              "g": "drop"
+            },
+            " ",
+            {
+              "w": "ganz",
+              "l": "ganz",
+              "g": "entirely"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "out of"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Empfehlungen",
+              "l": "die Empfehlung",
+              "g": "recommendations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "heraus",
+              "l": "herausfallen",
+              "g": "(part of herausfallen)"
+            },
+            "."
+          ],
+          "en": "If the label is missing, Instagram may no longer recommend the image to people who do not yet follow the profile. The post stays online, however. Profiles that repeatedly post images without a label drop out of the recommendations entirely."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nutzer",
+              "l": "der Nutzer",
+              "g": "users",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are (passive)"
+            },
+            " ",
+            {
+              "w": "gewarnt",
+              "l": "warnen",
+              "g": "warned"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Datei",
+              "l": "die Datei",
+              "g": "file"
+            },
+            " ",
+            {
+              "w": "übliche",
+              "l": "üblich",
+              "g": "usual"
+            },
+            " ",
+            {
+              "w": "KI-Signale",
+              "l": "das KI-Signal",
+              "g": "AI signals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "enthält",
+              "l": "enthalten",
+              "g": "contains"
+            },
+            ".",
+            " ",
+            {
+              "w": "Fehlt",
+              "l": "fehlen",
+              "g": "is missing"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "trotzdem",
+              "l": "trotzdem",
+              "g": "nevertheless"
+            },
+            ",",
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hinweis",
+              "l": "der Hinweis",
+              "g": "notice"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "nachtragen",
+              "l": "nachtragen",
+              "g": "add later"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Prüfung",
+              "l": "die Prüfung",
+              "g": "review"
+            },
+            " ",
+            {
+              "w": "beantragen",
+              "l": "beantragen",
+              "g": "request"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ausgenommen",
+              "l": "ausnehmen",
+              "g": "exempt"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Comics",
+              "l": "der Comic",
+              "g": "cartoons",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Kunst",
+              "l": "die Kunst",
+              "g": "art"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kleine",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "KI-Korrekturen",
+              "l": "die KI-Korrektur",
+              "g": "AI touch-ups",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Users are warned if a file contains usual AI signals. If the label is missing nevertheless, they get a notice. They can add the label later or request a review. Cartoons, digital art and small AI touch-ups are exempt."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zusätzlich",
+              "l": "zusätzlich",
+              "g": "additionally"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "einführen",
+              "g": "introduces"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label (a short notice)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "echte",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Aufnahmen",
+              "l": "die Aufnahme",
+              "g": "shots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "einführen",
+              "g": "(part of einführen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Foto",
+              "l": "das Foto",
+              "g": "photo"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Video",
+              "l": "das Video",
+              "g": "video"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kamera",
+              "l": "die Kamera",
+              "g": "camera"
+            },
+            " ",
+            {
+              "w": "aufgenommen",
+              "l": "aufnehmen",
+              "g": "taken"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "leicht",
+              "l": "leicht",
+              "g": "lightly"
+            },
+            " ",
+            {
+              "w": "bearbeitete",
+              "l": "bearbeiten",
+              "g": "edited"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            "."
+          ],
+          "en": "In addition, Instagram introduces a new label for real shots. It is supposed to show that a photo or video was taken with a camera. Lightly edited images can also get it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was passiert mit unmarkierten, echt wirkenden KI-Bildern?",
+          "q_en": "What happens to unlabelled, real-looking AI images?",
+          "options": [
+            "Sie werden gelöscht.",
+            "Sie werden nicht mehr neuen Leuten empfohlen.",
+            "Sie werden schwarz-weiß."
+          ],
+          "options_en": [
+            "They are deleted.",
+            "They are no longer recommended to new people.",
+            "They turn black and white."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was bleibt trotzdem erlaubt?",
+          "q_en": "What remains allowed anyway?",
+          "options": [
+            "Der Beitrag bleibt online.",
+            "Der Beitrag wird teurer.",
+            "Der Beitrag wird privat."
+          ],
+          "options_en": [
+            "The post stays online.",
+            "The post gets more expensive.",
+            "The post becomes private."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was können Nutzer tun, wenn das Label fehlt?",
+          "q_en": "What can users do if the label is missing?",
+          "options": [
+            "Nichts",
+            "Das Label nachtragen oder eine Prüfung beantragen",
+            "Ihr Profil löschen"
+          ],
+          "options_en": [
+            "Nothing",
+            "Add the label later or request a review",
+            "Delete their profile"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wofür ist das neue Kamera-Label gedacht?",
+          "q_en": "What is the new camera label meant for?",
+          "options": [
+            "Für Comics",
+            "Für KI-Bilder",
+            "Für Aufnahmen mit einer Kamera"
+          ],
+          "options_en": [
+            "For cartoons",
+            "For AI images",
+            "For shots taken with a camera"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Instagram",
+            "l": "Instagram",
+            "g": "Instagram"
+          },
+          " ",
+          {
+            "w": "nimmt",
+            "l": "herausnehmen",
+            "g": "takes"
+          },
+          " ",
+          {
+            "w": "nicht",
+            "l": "nicht",
+            "g": "not"
+          },
+          " ",
+          {
+            "w": "gekennzeichnete",
+            "l": "kennzeichnen",
+            "g": "labelled"
+          },
+          " ",
+          {
+            "w": "KI-Fotos",
+            "l": "das KI-Foto",
+            "g": "AI photos",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "aus",
+            "l": "aus",
+            "g": "out of"
+          },
+          " ",
+          {
+            "w": "den",
+            "l": "der",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Empfehlungen",
+            "l": "die Empfehlung",
+            "g": "recommendations",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "heraus",
+            "l": "herausnehmen",
+            "g": "(part of herausnehmen)"
+          }
+        ],
+        "en": "Instagram takes unlabelled AI photos out of recommendations"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Meta-Plattform",
+              "l": "die Plattform",
+              "g": "Meta platform"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "vorgehen",
+              "g": "is taking action"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "offengelegte",
+              "l": "offenlegen",
+              "g": "disclosed"
+            },
+            " ",
+            {
+              "w": "KI-Inhalte",
+              "l": "der KI-Inhalt",
+              "g": "AI content",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorgehen",
+              "g": "(part of vorgehen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Realistische",
+              "l": "realistisch",
+              "g": "realistic"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "images",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "by means of"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "erzeugt",
+              "l": "erzeugen",
+              "g": "generated"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "echten",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Fotos",
+              "l": "das Foto",
+              "g": "photos",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "verwechselt",
+              "l": "verwechseln",
+              "g": "confused"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            ",",
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are to"
+            },
+            " ",
+            {
+              "w": "künftig",
+              "l": "künftig",
+              "g": "in future"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "tragen",
+              "l": "tragen",
+              "g": "carry"
+            },
+            "."
+          ],
+          "en": "The Meta platform Instagram is taking action against undisclosed AI content. Realistic images that were generated with AI and could be confused with real photos are in future to carry a label."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Fehlt",
+              "l": "fehlen",
+              "g": "is missing"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it (the label)"
+            },
+            ",",
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beiträge",
+              "l": "der Beitrag",
+              "g": "posts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "any more"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Empfehlungen",
+              "l": "die Empfehlung",
+              "g": "recommendations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Zielgruppen",
+              "l": "die Zielgruppe",
+              "g": "audiences",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zugelassen",
+              "l": "zulassen",
+              "g": "eligible"
+            },
+            ",",
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            ".",
+            " ",
+            {
+              "w": "Konten",
+              "l": "das Konto",
+              "g": "accounts",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "wiederholt",
+              "l": "wiederholt",
+              "g": "repeatedly"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regel",
+              "l": "die Regel",
+              "g": "rule"
+            },
+            " ",
+            {
+              "w": "verstoßen",
+              "l": "verstoßen",
+              "g": "violate"
+            },
+            ",",
+            " ",
+            {
+              "w": "verlieren",
+              "l": "verlieren",
+              "g": "lose"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Empfehlungsberechtigung",
+              "l": "die Empfehlungsberechtigung",
+              "g": "eligibility for recommendations"
+            },
+            " ",
+            {
+              "w": "insgesamt",
+              "l": "insgesamt",
+              "g": "altogether"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "itself"
+            },
+            " ",
+            {
+              "w": "beeinflusst",
+              "l": "beeinflussen",
+              "g": "affects"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Instagram",
+              "l": "Instagram",
+              "g": "Instagram"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verbreitung",
+              "l": "die Verbreitung",
+              "g": "distribution"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "If it is missing, the posts are no longer eligible for recommendations to new audiences, but remain online. Accounts that repeatedly violate the rule lose their eligibility for recommendations altogether. The label itself does not affect distribution, according to Instagram."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Betroffene",
+              "l": "der Betroffene",
+              "g": "those affected",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are (passive)"
+            },
+            " ",
+            {
+              "w": "benachrichtigt",
+              "l": "benachrichtigen",
+              "g": "notified"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Beitrag",
+              "l": "der Beitrag",
+              "g": "post"
+            },
+            " ",
+            {
+              "w": "wegen",
+              "l": "wegen",
+              "g": "because of"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "fehlenden",
+              "l": "fehlend",
+              "g": "missing"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "ausgeschlossen",
+              "l": "ausschließen",
+              "g": "excluded"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Angabe",
+              "l": "die Angabe",
+              "g": "disclosure"
+            },
+            " ",
+            {
+              "w": "nachholen",
+              "l": "nachholen",
+              "g": "add afterwards"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thereby"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berechtigung",
+              "l": "die Berechtigung",
+              "g": "eligibility"
+            },
+            " ",
+            {
+              "w": "zurückgewinnen",
+              "l": "zurückgewinnen",
+              "g": "regain"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Überprüfung",
+              "l": "die Überprüfung",
+              "g": "review"
+            },
+            " ",
+            {
+              "w": "beantragen",
+              "l": "beantragen",
+              "g": "request"
+            },
+            ",",
+            " ",
+            {
+              "w": "falls",
+              "l": "falls",
+              "g": "in case"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "an"
+            },
+            " ",
+            {
+              "w": "Irrtum",
+              "l": "der Irrtum",
+              "g": "error"
+            },
+            " ",
+            {
+              "w": "vermuten",
+              "l": "vermuten",
+              "g": "suspect"
+            },
+            ".",
+            " ",
+            {
+              "w": "Schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Veröffentlichung",
+              "l": "die Veröffentlichung",
+              "g": "publication"
+            },
+            " ",
+            {
+              "w": "warnt",
+              "l": "warnen",
+              "g": "warns"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "App",
+              "l": "die App",
+              "g": "app"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Datei",
+              "l": "die Datei",
+              "g": "file"
+            },
+            " ",
+            {
+              "w": "branchenübliche",
+              "l": "branchenüblich",
+              "g": "industry-standard"
+            },
+            " ",
+            {
+              "w": "KI-Signale",
+              "l": "das KI-Signal",
+              "g": "AI signals",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "enthält",
+              "l": "enthalten",
+              "g": "contains"
+            },
+            "."
+          ],
+          "en": "Those affected are notified if a post could be excluded because of a missing label. They can add the disclosure afterwards and thereby regain eligibility, or request a review in case they suspect an error. Even before publication the app warns if a file contains industry-standard AI signals."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ausgenommen",
+              "l": "ausnehmen",
+              "g": "exempt"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "erkennbar",
+              "l": "erkennbar",
+              "g": "clearly"
+            },
+            " ",
+            {
+              "w": "stilisierte",
+              "l": "stilisiert",
+              "g": "stylised"
+            },
+            " ",
+            {
+              "w": "Inhalte",
+              "l": "der Inhalt",
+              "g": "content",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "Cartoons",
+              "l": "der Cartoon",
+              "g": "cartoons",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Kunst",
+              "l": "die Kunst",
+              "g": "art"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "geringfügige",
+              "l": "geringfügig",
+              "g": "minor"
+            },
+            " ",
+            {
+              "w": "KI-Bearbeitungen",
+              "l": "die KI-Bearbeitung",
+              "g": "AI edits",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Parallel",
+              "l": "parallel",
+              "g": "in parallel"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "to this"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Aufnahmen",
+              "l": "die Aufnahme",
+              "g": "shots",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Kameraaufnahme",
+              "l": "die Kameraaufnahme",
+              "g": "camera capture"
+            },
+            " ",
+            {
+              "w": "bestätigen",
+              "l": "bestätigen",
+              "g": "confirm"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "Zuschnitt",
+              "l": "der Zuschnitt",
+              "g": "cropping"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Helligkeitskorrektur",
+              "l": "die Helligkeitskorrektur",
+              "g": "brightness correction"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Facebook",
+              "l": "Facebook",
+              "g": "Facebook"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "Meta",
+              "l": "Meta",
+              "g": "Meta"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Label",
+              "l": "das Label",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Creator",
+              "l": "der KI-Creator",
+              "g": "AI creators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-generierte",
+              "l": "KI-generiert",
+              "g": "AI-generated"
+            },
+            " ",
+            {
+              "w": "Seiten",
+              "l": "die Seite",
+              "g": "pages",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Facebook-Seiten",
+              "l": "die Facebook-Seite",
+              "g": "Facebook pages",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "(von sich aus = on their own initiative)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(von sich aus = on their own initiative)"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "(von sich aus = on their own initiative)"
+            },
+            " ",
+            {
+              "w": "setzen",
+              "l": "setzen",
+              "g": "apply"
+            },
+            ",",
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Einbußen",
+              "l": "die Einbuße",
+              "g": "losses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Reichweite",
+              "l": "die Reichweite",
+              "g": "reach"
+            },
+            " ",
+            {
+              "w": "fürchten",
+              "l": "fürchten",
+              "g": "fear"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unmarkierte",
+              "l": "unmarkiert",
+              "g": "unlabelled"
+            },
+            " ",
+            {
+              "w": "Seiten",
+              "l": "die Seite",
+              "g": "pages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "by contrast"
+            },
+            " ",
+            {
+              "w": "riskieren",
+              "l": "riskieren",
+              "g": "risk"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "Verbreitung",
+              "l": "die Verbreitung",
+              "g": "distribution"
+            },
+            ".",
+            " ",
+            {
+              "w": "Einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "genauen",
+              "l": "genau",
+              "g": "exact"
+            },
+            " ",
+            {
+              "w": "Starttermin",
+              "l": "der Starttermin",
+              "g": "start date"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "give"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichte",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "Clearly stylised content such as cartoons or digital art, as well as minor AI edits, are exempt. In parallel there is a label for shots that can be confirmed as camera captures, even after cropping or brightness correction. On Facebook, Meta replaces the label for AI creators with a label for AI-generated pages. Facebook pages that apply it on their own initiative reportedly have no loss of reach to fear. Unlabelled pages, by contrast, risk less distribution. The reports give no exact start date."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was gilt für Beiträge ohne nötige KI-Kennzeichnung?",
+          "q_en": "What applies to posts without the required AI label?",
+          "options": [
+            "Sie werden gelöscht.",
+            "Sie werden neuen Zielgruppen nicht mehr empfohlen.",
+            "Sie werden automatisch gekennzeichnet."
+          ],
+          "options_en": [
+            "They are deleted.",
+            "They are no longer recommended to new audiences.",
+            "They are labelled automatically."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was passiert bei wiederholten Verstößen?",
+          "q_en": "What happens with repeated violations?",
+          "options": [
+            "Das Konto verliert insgesamt die Empfehlungsberechtigung.",
+            "Das Konto wird teurer.",
+            "Nichts."
+          ],
+          "options_en": [
+            "The account loses recommendation eligibility altogether.",
+            "The account becomes more expensive.",
+            "Nothing."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann warnt die App schon vor der Veröffentlichung?",
+          "q_en": "When does the app warn even before publication?",
+          "options": [
+            "Wenn ein Foto zu groß ist",
+            "Wenn eine Datei branchenübliche KI-Signale enthält",
+            "Wenn das Konto neu ist"
+          ],
+          "options_en": [
+            "If a photo is too large",
+            "If a file contains industry-standard AI signals",
+            "If the account is new"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was ändert Meta bei Facebook?",
+          "q_en": "What does Meta change on Facebook?",
+          "options": [
+            "Es verbietet KI-Seiten.",
+            "Es schafft Seiten ab.",
+            "Es ersetzt das KI-Creator-Label durch eine Kennzeichnung für KI-generierte Seiten."
+          ],
+          "options_en": [
+            "It bans AI pages.",
+            "It abolishes pages.",
+            "It replaces the AI-creator label with a label for AI-generated pages."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

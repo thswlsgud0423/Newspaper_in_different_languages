@@ -1,0 +1,3231 @@
+{
+  "id": "de-mistral-crashtral-physics",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Mistral unveils Crashtral, an AI model for vehicle crash simulation",
+  "sources": [
+    {
+      "name": "Semafor",
+      "url": "https://semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Mistral",
+            "l": "Mistral",
+            "g": "Mistral"
+          },
+          " ",
+          {
+            "w": "zeigt",
+            "l": "zeigen",
+            "g": "shows"
+          },
+          " ",
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Auto-Unfälle",
+            "l": "der Auto-Unfall",
+            "g": "car crashes",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "am",
+            "l": "an",
+            "g": "on the"
+          },
+          " ",
+          {
+            "w": "Computer",
+            "l": "der Computer",
+            "g": "computer"
+          }
+        ],
+        "en": "Mistral shows AI for car crashes on the computer"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "französische",
+              "l": "französisch",
+              "g": "French"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "shown"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "berechnet",
+              "l": "berechnen",
+              "g": "calculates"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Auto",
+              "l": "das Auto",
+              "g": "car"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Unfall",
+              "l": "der Unfall",
+              "g": "accident"
+            },
+            " ",
+            {
+              "w": "verformt",
+              "l": "verformen",
+              "g": "deforms"
+            },
+            "."
+          ],
+          "en": "The French company Mistral has shown a new AI model. It is called Crashtral. It calculates how a car deforms in an accident."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Autohersteller",
+              "l": "der Autohersteller",
+              "g": "carmakers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "testen",
+              "l": "testen",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "Unfälle",
+              "l": "der Unfall",
+              "g": "accidents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "dauert",
+              "l": "dauern",
+              "g": "takes"
+            },
+            " ",
+            {
+              "w": "oft",
+              "l": "oft",
+              "g": "often"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "wenige",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "40.000",
+              "l": "40.000",
+              "g": "40,000"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelernt",
+              "l": "lernen",
+              "g": "learned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "A"
+            },
+            " ",
+            {
+              "w": "Simulation",
+              "l": "die Simulation",
+              "g": "simulation"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Test",
+              "l": "der Test",
+              "g": "test"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            "."
+          ],
+          "en": "Carmakers also test accidents on the computer. This often takes many hours. Crashtral needs only a few seconds. It has learned from more than 40,000 such simulations. A simulation is a test in the computer."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Unfälle",
+              "l": "der Unfall",
+              "g": "accidents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "vorn",
+              "l": "vorn",
+              "g": "the front"
+            },
+            ".",
+            " ",
+            {
+              "w": "Echte",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Crashtests",
+              "l": "der Crashtest",
+              "g": "crash tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "For"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Auto",
+              "l": "das Auto",
+              "g": "car"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "zuerst",
+              "l": "zuerst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainieren",
+              "l": "trainieren",
+              "g": "train"
+            },
+            "."
+          ],
+          "en": "So far it can only do accidents from the front. It does not replace real crash tests. For each car one must first train it with one's own data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Stellantis",
+              "l": "Stellantis",
+              "g": "Stellantis"
+            },
+            " ",
+            {
+              "w": "testet",
+              "l": "testen",
+              "g": "tests"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "everyone"
+            },
+            " ",
+            {
+              "w": "da",
+              "l": "da",
+              "g": "available"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "plant",
+              "l": "planen",
+              "g": "plans"
+            },
+            ":",
+            " ",
+            {
+              "w": "Ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Download",
+              "l": "der Download",
+              "g": "download"
+            },
+            "."
+          ],
+          "en": "The company Stellantis is testing the model. It is not yet available to everyone. Mistral plans: from January 2027 the model will be available for download."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was berechnet Crashtral?",
+          "q_en": "What does Crashtral calculate?",
+          "options": [
+            "Wie schnell ein Auto fährt",
+            "Wie sich ein Auto bei einem Unfall verformt",
+            "Wie viel ein Auto kostet"
+          ],
+          "options_en": [
+            "How fast a car drives",
+            "How a car deforms in an accident",
+            "How much a car costs"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie lange braucht Crashtral?",
+          "q_en": "How long does Crashtral take?",
+          "options": [
+            "Viele Stunden",
+            "Einen Tag",
+            "Wenige Sekunden"
+          ],
+          "options_en": [
+            "Many hours",
+            "A day",
+            "A few seconds"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was kann das Modell bisher?",
+          "q_en": "What can the model do so far?",
+          "options": [
+            "Unfälle !von/von/from vorn",
+            "Alle Unfälle",
+            "Echte Crashtests"
+          ],
+          "options_en": [
+            "Accidents from the front",
+            "All accidents",
+            "Real crash tests"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Mistral",
+            "l": "Mistral",
+            "g": "Mistral"
+          },
+          " ",
+          {
+            "w": "stellt",
+            "l": "vorstellen",
+            "g": "presents"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          " ",
+          {
+            "w": "für",
+            "l": "für",
+            "g": "for"
+          },
+          " ",
+          {
+            "w": "Crashtests",
+            "l": "der Crashtest",
+            "g": "crash tests",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "am",
+            "l": "an",
+            "g": "on the"
+          },
+          " ",
+          {
+            "w": "Computer",
+            "l": "der Computer",
+            "g": "computer"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vorstellen",
+            "g": "(part of vorstellen)"
+          }
+        ],
+        "en": "Mistral presents AI model for crash tests on the computer"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "französische",
+              "l": "französisch",
+              "g": "French"
+            },
+            " ",
+            {
+              "w": "KI-Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Donnerstag",
+              "l": "der Donnerstag",
+              "g": "Thursday"
+            },
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "1,5",
+              "l": "1,5",
+              "g": "1.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Parametern",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "vorhersagen",
+              "g": "predicts"
+            },
+            " ",
+            {
+              "w": "voraus",
+              "l": "vorhersagen",
+              "g": "(part of vorhersagen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fahrzeug",
+              "l": "das Fahrzeug",
+              "g": "vehicle"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Frontalaufprall",
+              "l": "der Frontalaufprall",
+              "g": "frontal impact"
+            },
+            " ",
+            {
+              "w": "verformt",
+              "l": "verformen",
+              "g": "deforms"
+            },
+            ".",
+            " ",
+            {
+              "w": "Anders",
+              "l": "anders",
+              "g": "differently"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "(anders als = unlike)"
+            },
+            " ",
+            {
+              "w": "Sprachmodelle",
+              "l": "das Sprachmodell",
+              "g": "language models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Texten",
+              "l": "der Text",
+              "g": "texts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            ",",
+            " ",
+            {
+              "w": "sondern",
+              "l": "sondern",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Simulationsdaten",
+              "l": "die Simulationsdaten",
+              "g": "simulation data",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The French AI company Mistral presented Crashtral on Thursday. The model with 1.5 billion parameters predicts how a vehicle deforms in a frontal impact. Unlike language models, it was not trained on texts but on simulation data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Grundlage",
+              "l": "die Grundlage",
+              "g": "basis"
+            },
+            " ",
+            {
+              "w": "dienten",
+              "l": "dienen",
+              "g": "served"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "40.000",
+              "l": "40.000",
+              "g": "40,000"
+            },
+            " ",
+            {
+              "w": "Computersimulationen",
+              "l": "die Computersimulation",
+              "g": "computer simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kompletter",
+              "l": "komplett",
+              "g": "complete"
+            },
+            " ",
+            {
+              "w": "Fahrzeuge",
+              "l": "das Fahrzeug",
+              "g": "vehicles",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "verschiedenen",
+              "l": "verschieden",
+              "g": "different"
+            },
+            " ",
+            {
+              "w": "Bauarten",
+              "l": "die Bauart",
+              "g": "designs",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "numbers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "into"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zerlegt",
+              "l": "zerlegen",
+              "g": "broken down"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "(passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "so that"
+            },
+            " ",
+            {
+              "w": "dieselbe",
+              "l": "derselbe",
+              "g": "the same"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Sprachmodellen",
+              "l": "das Sprachmodell",
+              "g": "language models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "funktioniert",
+              "l": "funktionieren",
+              "g": "works"
+            },
+            "."
+          ],
+          "en": "The basis was more than 40,000 computer simulations of complete vehicles of eight different designs. The numbers had to be broken down into tokens for this, so that the same technology as in language models works."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Klassische",
+              "l": "klassisch",
+              "g": "classic"
+            },
+            " ",
+            {
+              "w": "Rechnungen",
+              "l": "die Rechnung",
+              "g": "calculations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "brauchen",
+              "l": "brauchen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "mehrere",
+              "l": "mehrere",
+              "g": "several"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "liefert",
+              "l": "liefern",
+              "g": "delivers"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Echte",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "herkömmliche",
+              "l": "herkömmlich",
+              "g": "conventional"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ".",
+            " ",
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "deckt",
+              "l": "abdecken",
+              "g": "covers"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Frontalaufpralle",
+              "l": "der Frontalaufprall",
+              "g": "frontal impacts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "abdecken",
+              "g": "(part of abdecken)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Autohersteller",
+              "l": "der Autohersteller",
+              "g": "carmakers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Fahrzeug",
+              "l": "das Fahrzeug",
+              "g": "vehicle"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nachtrainieren",
+              "l": "nachtrainieren",
+              "g": "retrain"
+            },
+            "."
+          ],
+          "en": "Classic calculations need several hours, Crashtral delivers results in seconds. It does not replace real tests and conventional simulations. In addition it so far only covers frontal impacts, and carmakers must retrain the model with their own data for each vehicle."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Autokonzern",
+              "l": "der Autokonzern",
+              "g": "car group"
+            },
+            " ",
+            {
+              "w": "Stellantis",
+              "l": "Stellantis",
+              "g": "Stellantis"
+            },
+            " ",
+            {
+              "w": "prüft",
+              "l": "prüfen",
+              "g": "checks"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Tata",
+              "l": "Tata",
+              "g": "Tata"
+            },
+            " ",
+            {
+              "w": "Consultancy",
+              "l": "Consultancy",
+              "g": "Consultancy"
+            },
+            " ",
+            {
+              "w": "Services",
+              "l": "Services",
+              "g": "Services"
+            },
+            " ",
+            {
+              "w": "testet",
+              "l": "testen",
+              "g": "tests"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "ausgewählte",
+              "l": "auswählen",
+              "g": "selected"
+            },
+            " ",
+            {
+              "w": "Partner",
+              "l": "der Partner",
+              "g": "partners",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Zugriff",
+              "l": "der Zugriff",
+              "g": "access"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "plant",
+              "l": "planen",
+              "g": "plans"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gewichte",
+              "l": "das Gewicht",
+              "g": "weights",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "veröffentlichen",
+              "l": "veröffentlichen",
+              "g": "publish"
+            },
+            "."
+          ],
+          "en": "The car group Stellantis is checking the model with its own data, and Tata Consultancy Services is also testing it. So far only selected partners have access. Mistral plans to publish the weights on Hugging Face from January 2027."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Womit wurde Crashtral trainiert?",
+          "q_en": "What was Crashtral trained on?",
+          "options": [
+            "Mit Texten aus dem Internet",
+            "Mit Simulationsdaten kompletter Fahrzeuge",
+            "Mit Videos von echten Unfällen"
+          ],
+          "options_en": [
+            "With texts from the internet",
+            "With simulation data of complete vehicles",
+            "With videos of real accidents"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Parameter hat das Modell?",
+          "q_en": "How many parameters does the model have?",
+          "options": [
+            "1,5 Milliarden",
+            "15 Millionen",
+            "1,5 Billionen"
+          ],
+          "options_en": [
+            "1.5 billion",
+            "15 million",
+            "1.5 trillion"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Grenze nennt der Text?",
+          "q_en": "Which limitation does the text name?",
+          "options": [
+            "Es braucht viele Stunden.",
+            "Es deckt bisher nur Frontalaufpralle ab.",
+            "Es ist nur für Lastwagen."
+          ],
+          "options_en": [
+            "It needs many hours.",
+            "So far it only covers frontal impacts.",
+            "It is only for trucks."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann sollen die Gewichte erscheinen?",
+          "q_en": "When are the weights to appear?",
+          "options": [
+            "Im Dezember 2026",
+            "Im Januar 2027",
+            "Im Juni 2028"
+          ],
+          "options_en": [
+            "In December 2026",
+            "In January 2027",
+            "In June 2028"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Crashtral",
+            "l": "Crashtral",
+            "g": "Crashtral"
+          },
+          ":",
+          " ",
+          {
+            "w": "Mistral",
+            "l": "Mistral",
+            "g": "Mistral"
+          },
+          " ",
+          {
+            "w": "überträgt",
+            "l": "übertragen",
+            "g": "transfers"
+          },
+          " ",
+          {
+            "w": "Sprachmodell-Technik",
+            "l": "die Sprachmodell-Technik",
+            "g": "language model technology"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Physik",
+            "l": "die Physik",
+            "g": "physics"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "of"
+          },
+          " ",
+          {
+            "w": "Autounfällen",
+            "l": "der Autounfall",
+            "g": "car accidents",
+            "n": "plural"
+          }
+        ],
+        "en": "Crashtral: Mistral transfers language-model technology to the physics of car crashes"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "With"
+            },
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "AI",
+              "l": "AI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Donnerstag",
+              "l": "der Donnerstag",
+              "g": "Thursday"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "erstes",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "Physik-Basismodell",
+              "l": "das Physik-Basismodell",
+              "g": "physics foundation model"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "vorhersagen",
+              "g": "predicts"
+            },
+            " ",
+            {
+              "w": "voraus",
+              "l": "vorhersagen",
+              "g": "(part of vorhersagen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Struktur",
+              "l": "die Struktur",
+              "g": "structure"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fahrzeugs",
+              "l": "das Fahrzeug",
+              "g": "vehicle"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Frontalaufprall",
+              "l": "der Frontalaufprall",
+              "g": "frontal impact"
+            },
+            " ",
+            {
+              "w": "verformt",
+              "l": "verformen",
+              "g": "deforms"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "rechnet",
+              "l": "rechnen",
+              "g": "computes"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for this"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "herkömmliche",
+              "l": "herkömmlich",
+              "g": "conventional"
+            },
+            " ",
+            {
+              "w": "Finite-Elemente-Simulationen",
+              "l": "die Finite-Elemente-Simulation",
+              "g": "finite element simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benötigen",
+              "l": "benötigen",
+              "g": "require"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Extremfall",
+              "l": "der Extremfall",
+              "g": "extreme case"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "24",
+              "l": "24",
+              "g": "24"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "With Crashtral, Mistral AI on Thursday presented its first physics foundation model. It predicts how the structure of a vehicle deforms in a frontal impact, and computes this in seconds instead of the hours that conventional finite-element simulations require, up to 24 hours in extreme cases."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Technisch",
+              "l": "technisch",
+              "g": "technically"
+            },
+            " ",
+            {
+              "w": "nutzt",
+              "l": "nutzen",
+              "g": "uses"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "dieselbe",
+              "l": "derselbe",
+              "g": "the same"
+            },
+            " ",
+            {
+              "w": "Transformer-Architektur",
+              "l": "die Transformer-Architektur",
+              "g": "transformer architecture"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Sprachmodelle",
+              "l": "das Sprachmodell",
+              "g": "language models",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "numerischen",
+              "l": "numerisch",
+              "g": "numerical"
+            },
+            " ",
+            {
+              "w": "Simulationsdaten",
+              "l": "die Simulationsdaten",
+              "g": "simulation data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "beforehand"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "into"
+            },
+            " ",
+            {
+              "w": "Tokens",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "umgewandelt",
+              "l": "umwandeln",
+              "g": "converted"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "getestete",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "Variante",
+              "l": "die Variante",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "1,5",
+              "l": "1,5",
+              "g": "1.5"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion"
+            },
+            " ",
+            {
+              "w": "Parameter",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "40.000",
+              "l": "40.000",
+              "g": "40,000"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "kompletter",
+              "l": "komplett",
+              "g": "complete"
+            },
+            " ",
+            {
+              "w": "Fahrzeuge",
+              "l": "das Fahrzeug",
+              "g": "vehicles",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "Bauarten",
+              "l": "die Bauart",
+              "g": "designs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "The",
+              "l": "The",
+              "g": "The"
+            },
+            " ",
+            {
+              "w": "Decoder",
+              "l": "Decoder",
+              "g": "Decoder"
+            },
+            " ",
+            {
+              "w": "schlug",
+              "l": "schlagen",
+              "g": "beat"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "spezialisierte",
+              "l": "spezialisiert",
+              "g": "specialised"
+            },
+            " ",
+            {
+              "w": "Einzelmodelle",
+              "l": "das Einzelmodell",
+              "g": "single-vehicle models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "gleichem",
+              "l": "gleich",
+              "g": "the same"
+            },
+            " ",
+            {
+              "w": "Rechenaufwand",
+              "l": "der Rechenaufwand",
+              "g": "computing effort"
+            },
+            ";",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Lastwagen-Entwurf",
+              "l": "der Lastwagen-Entwurf",
+              "g": "truck design"
+            },
+            " ",
+            {
+              "w": "brauchte",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "44",
+              "l": "44",
+              "g": "44"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Anpassung",
+              "l": "die Anpassung",
+              "g": "adaptation"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "108",
+              "l": "108",
+              "g": "108"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "darin",
+              "l": "darin",
+              "g": "in it"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hinweis",
+              "l": "der Hinweis",
+              "g": "indication"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Physikmodelle",
+              "l": "das Physikmodell",
+              "g": "physics models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ähnlichen",
+              "l": "ähnlich",
+              "g": "similar"
+            },
+            " ",
+            {
+              "w": "Skalierungsgesetzen",
+              "l": "das Skalierungsgesetz",
+              "g": "scaling laws",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Textmodelle",
+              "l": "das Textmodell",
+              "g": "text models",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "steigt",
+              "l": "steigen",
+              "g": "rises"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Leistung",
+              "l": "die Leistung",
+              "g": "performance"
+            },
+            "."
+          ],
+          "en": "Technically the model uses the same transformer architecture as large language models, but is trained on numerical simulation data that was first converted into tokens. The largest tested version has 1.5 billion parameters and was trained on more than 40,000 simulations of complete vehicles of eight designs. According to The Decoder, it beat specialised single-vehicle models with the same computing effort; for a new truck design it needed 44 simulations for adaptation instead of 108. Mistral sees in this an indication that physics models follow similar scaling laws to text models: with more data, performance rises."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichte",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nennen",
+              "l": "nennen",
+              "g": "name"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "weder",
+              "l": "weder",
+              "g": "neither"
+            },
+            " ",
+            {
+              "w": "echte",
+              "l": "echt",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Crashtests",
+              "l": "der Crashtest",
+              "g": "crash tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "nor"
+            },
+            " ",
+            {
+              "w": "klassische",
+              "l": "klassisch",
+              "g": "classic"
+            },
+            " ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Zulassungsverfahren",
+              "l": "das Zulassungsverfahren",
+              "g": "approval procedures",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "deckt",
+              "l": "abdecken",
+              "g": "covers"
+            },
+            " ",
+            {
+              "w": "bisher",
+              "l": "bisher",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "Frontalaufpralle",
+              "l": "der Frontalaufprall",
+              "g": "frontal impacts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "abdecken",
+              "g": "(part of abdecken)"
+            },
+            ",",
+            " ",
+            {
+              "w": "Seiten-",
+              "l": "die Seite",
+              "g": "side"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Heckaufprall",
+              "l": "der Heckaufprall",
+              "g": "rear impact"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "geplant",
+              "l": "planen",
+              "g": "planned"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hersteller",
+              "l": "der Hersteller",
+              "g": "manufacturers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "jedes",
+              "l": "jeder",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "Fahrzeug",
+              "l": "das Fahrzeug",
+              "g": "vehicle"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Simulationsdaten",
+              "l": "die Simulationsdaten",
+              "g": "simulation data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "feinjustieren",
+              "l": "feinjustieren",
+              "g": "fine-tune"
+            },
+            "."
+          ],
+          "en": "The reports also name limits: Crashtral replaces neither real crash tests nor classic simulations and approval procedures, covers only frontal impacts so far, side and rear impacts are planned, and manufacturers must fine-tune the model with their own simulation data for each vehicle."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Stellantis",
+              "l": "Stellantis",
+              "g": "Stellantis"
+            },
+            " ",
+            {
+              "w": "prüft",
+              "l": "prüfen",
+              "g": "checks"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Referenzdaten",
+              "l": "die Referenzdaten",
+              "g": "reference data",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "Tata",
+              "l": "Tata",
+              "g": "Tata"
+            },
+            " ",
+            {
+              "w": "Consultancy",
+              "l": "Consultancy",
+              "g": "Consultancy"
+            },
+            " ",
+            {
+              "w": "Services",
+              "l": "Services",
+              "g": "Services"
+            },
+            " ",
+            {
+              "w": "untersucht",
+              "l": "untersuchen",
+              "g": "examines"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "industrielle",
+              "l": "industriell",
+              "g": "industrial"
+            },
+            " ",
+            {
+              "w": "Abläufe",
+              "l": "der Ablauf",
+              "g": "workflows",
+              "n": "plural"
+            },
+            ";",
+            " ",
+            {
+              "w": "BMW",
+              "l": "BMW",
+              "g": "BMW"
+            },
+            " ",
+            {
+              "w": "arbeitet",
+              "l": "zusammenarbeiten",
+              "g": "works"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammenarbeiten",
+              "g": "(part of zusammenarbeiten)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aktuell",
+              "l": "aktuell",
+              "g": "currently"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Crashtral",
+              "l": "Crashtral",
+              "g": "Crashtral"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "frühe",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "Vorabversion",
+              "l": "die Vorabversion",
+              "g": "preview version"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "ausgewählte",
+              "l": "auswählen",
+              "g": "selected"
+            },
+            " ",
+            {
+              "w": "Partner",
+              "l": "der Partner",
+              "g": "partners",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gewichte",
+              "l": "das Gewicht",
+              "g": "weights",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are to"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Januar",
+              "l": "der Januar",
+              "g": "January"
+            },
+            " ",
+            {
+              "w": "2027",
+              "l": "2027",
+              "g": "2027"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Hugging",
+              "l": "Hugging",
+              "g": "Hugging"
+            },
+            " ",
+            {
+              "w": "Face",
+              "l": "Face",
+              "g": "Face"
+            },
+            " ",
+            {
+              "w": "erscheinen",
+              "l": "erscheinen",
+              "g": "appear"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mistral",
+              "l": "Mistral",
+              "g": "Mistral"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Potenzial",
+              "l": "das Potenzial",
+              "g": "potential"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "sogenannte",
+              "l": "sogenannt",
+              "g": "so-called"
+            },
+            " ",
+            {
+              "w": "Weltmodelle",
+              "l": "das Weltmodell",
+              "g": "world models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Robotik",
+              "l": "die Robotik",
+              "g": "robotics"
+            },
+            "."
+          ],
+          "en": "Stellantis is checking the model against its own reference data, Tata Consultancy Services is examining it for industrial workflows; BMW already works with Mistral. Currently Crashtral is an early preview version for selected partners; the weights are to appear on Hugging Face from January 2027. Mistral also sees potential in such models for so-called world models in robotics."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie lange können klassische Simulationen im Extremfall dauern?",
+          "q_en": "How long can classic simulations take in extreme cases?",
+          "options": [
+            "Bis zu 24 Stunden",
+            "Bis zu 24 Sekunden",
+            "Bis zu 24 Wochen"
+          ],
+          "options_en": [
+            "Up to 24 hours",
+            "Up to 24 seconds",
+            "Up to 24 weeks"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welche Architektur nutzt Crashtral?",
+          "q_en": "Which architecture does Crashtral use?",
+          "options": [
+            "Eine ganz neue Chip-Architektur",
+            "Dieselbe Transformer-Architektur wie Sprachmodelle",
+            "Eine Datenbank"
+          ],
+          "options_en": [
+            "A completely new chip architecture",
+            "The same transformer architecture as language models",
+            "A database"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was gehört zu den genannten Grenzen?",
+          "q_en": "What is among the named limits?",
+          "options": [
+            "Es funktioniert nur ohne Daten.",
+            "Es ist nur für Motorräder.",
+            "Hersteller müssen es für jedes Fahrzeug feinjustieren."
+          ],
+          "options_en": [
+            "It only works without data.",
+            "It is only for motorcycles.",
+            "Manufacturers must fine-tune it for each vehicle."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wer hat Zugriff auf Crashtral?",
+          "q_en": "Who has access to Crashtral?",
+          "options": [
+            "Ausgewählte Partner",
+            "Alle Nutzer",
+            "Nur BMW"
+          ],
+          "options_en": [
+            "Selected partners",
+            "All users",
+            "Only BMW"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

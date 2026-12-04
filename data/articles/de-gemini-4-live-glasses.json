@@ -1,0 +1,2938 @@
+{
+  "id": "de-gemini-4-live-glasses",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Google's Gemini 4 Live answers by voice in under half a second",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html"
+    },
+    {
+      "name": "Google (company blog)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Google",
+            "l": "Google",
+            "g": "Google"
+          },
+          ": ",
+          {
+            "w": "Die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "KI-Stimme",
+            "l": "die KI-Stimme",
+            "g": "AI voice"
+          },
+          " ",
+          {
+            "w": "antwortet",
+            "l": "antworten",
+            "g": "answers"
+          },
+          " ",
+          {
+            "w": "schneller",
+            "l": "schnell",
+            "g": "faster"
+          }
+        ],
+        "en": "Google: the AI voice answers faster"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modelle",
+              "l": "das KI-Modell",
+              "g": "AI models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sprache",
+              "l": "die Sprache",
+              "g": "speech"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "spricht",
+              "l": "sprechen",
+              "g": "speaks"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "antwortet",
+              "l": "antworten",
+              "g": "answers"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "ihrer",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Stimme",
+              "l": "die Stimme",
+              "g": "voice"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            "."
+          ],
+          "en": "Google has new AI models for speech. You speak with the AI and it answers with its voice. One model is called Gemini 4 Live."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "schnell",
+              "l": "schnell",
+              "g": "fast"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "0,39",
+              "l": "0,39",
+              "g": "0,39"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "brauchte",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            "."
+          ],
+          "en": "The answer now comes very quickly. The AI needs only 0.39 seconds. Before, it needed more than one second."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Übersetzen",
+              "l": "übersetzen",
+              "g": "translate"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "70",
+              "l": "70",
+              "g": "70"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "übersetzen",
+              "l": "übersetzen",
+              "g": "translate"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzer-App",
+              "l": "die Übersetzer-App",
+              "g": "translator app"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            "."
+          ],
+          "en": "There is also a model for translating. It can translate more than 70 languages live. You can use it in Google's translator app."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "verkauft",
+              "l": "verkaufen",
+              "g": "sells"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Brillen",
+              "l": "die Brille",
+              "g": "glasses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "They"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Läden",
+              "l": "der Laden",
+              "g": "shops",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "Google also sells new glasses with Gemini. They come into the shops on 10 December."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie schnell antwortet Gemini 4 Live?",
+          "q_en": "How fast does Gemini 4 Live answer?",
+          "options": [
+            "In 0,39 Sekunden",
+            "In 5 Sekunden",
+            "In 2 Minuten"
+          ],
+          "options_en": [
+            "In 0.39 seconds",
+            "In 5 seconds",
+            "In 2 minutes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Sprachen kann das Übersetzungsmodell übersetzen?",
+          "q_en": "How many languages can the translation model translate?",
+          "options": [
+            "{Mehr|mehr|More} {als|als|than} 7",
+            "{Mehr|mehr|More} {als|als|than} 70",
+            "{Mehr|mehr|More} {als|als|than} 700"
+          ],
+          "options_en": [
+            "More than 7",
+            "More than 70",
+            "More than 700"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wann kommen die neuen Brillen in die Läden?",
+          "q_en": "When do the new glasses come into the shops?",
+          "options": [
+            "Am 1. Dezember",
+            "Am 24. Dezember",
+            "Am 10. Dezember"
+          ],
+          "options_en": [
+            "On 1 December",
+            "On 24 December",
+            "On 10 December"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Google",
+            "l": "Google",
+            "g": "Google"
+          },
+          " ",
+          {
+            "w": "zeigt",
+            "l": "zeigen",
+            "g": "shows"
+          },
+          " ",
+          {
+            "w": "schnellere",
+            "l": "schnell",
+            "g": "faster"
+          },
+          " ",
+          {
+            "w": "KI-Sprachmodelle",
+            "l": "das KI-Sprachmodell",
+            "g": "AI voice models",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "Smart",
+            "l": "Smart",
+            "g": "Smart (part of Smart Glasses)"
+          },
+          " ",
+          {
+            "w": "Glasses",
+            "l": "Glasses",
+            "g": "Glasses (part of a name)"
+          }
+        ],
+        "en": "Google shows faster AI voice models and smart glasses"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Audio-Modelle",
+              "l": "das Audio-Modell",
+              "g": "audio models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ": ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Gespräche",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Sprachassistenten",
+              "l": "der Sprachassistent",
+              "g": "voice assistants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "Translate",
+              "l": "Translate",
+              "g": "Translate (name of a model)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Übersetzungen",
+              "l": "die Übersetzung",
+              "g": "translations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Echtzeit",
+              "l": "die Echtzeit",
+              "g": "real time"
+            },
+            ". ",
+            {
+              "w": "Beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "allem",
+              "l": "all",
+              "g": "(vor allem = above all)"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "On 2 December Google presented two new audio models: Gemini 4 Live for conversations with voice assistants and Gemini 4 Live Translate for real-time translations. Both are meant to be faster above all."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "gesprochenen",
+              "l": "gesprochen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "0,39",
+              "l": "0,39",
+              "g": "0,39"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Frühere",
+              "l": "früher",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Sprachassistenten",
+              "l": "der Sprachassistent",
+              "g": "voice assistants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "brauchten",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzer",
+              "l": "der Übersetzer",
+              "g": "translator"
+            },
+            " ",
+            {
+              "w": "unterstützt",
+              "l": "unterstützen",
+              "g": "supports"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "70",
+              "l": "70",
+              "g": "70"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "beginnt",
+              "l": "beginnen",
+              "g": "begins"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "more than"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "übersetzen",
+              "l": "übersetzen",
+              "g": "translate"
+            },
+            "."
+          ],
+          "en": "According to Google, Gemini 4 Live needs only 0.39 seconds until the first spoken answer. Earlier voice assistants from Google needed more than one second. The translator supports more than 70 languages and starts translating in under two instead of over three seconds."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Artificial",
+              "l": "Artificial",
+              "g": "Artificial (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Analysis",
+              "l": "Analysis",
+              "g": "Analysis (part of a name)"
+            },
+            " ",
+            {
+              "w": "bestätigen",
+              "l": "bestätigen",
+              "g": "confirm"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kurze",
+              "l": "kurz",
+              "g": "short"
+            },
+            " ",
+            {
+              "w": "Antwortzeit",
+              "l": "die Antwortzeit",
+              "g": "response time"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "In"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualität",
+              "l": "die Qualität",
+              "g": "quality"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Sprachdialogs",
+              "l": "der Sprachdialog",
+              "g": "spoken dialogue"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "Grok",
+              "l": "Grok",
+              "g": "Grok (AI model)"
+            },
+            " ",
+            {
+              "w": "Voice",
+              "l": "Voice",
+              "g": "Voice (part of a name)"
+            },
+            " ",
+            {
+              "w": "3.0",
+              "l": "3.0",
+              "g": "3.0"
+            },
+            ", ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise (tech news site)"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Vorgänger",
+              "l": "der Vorgänger",
+              "g": "predecessor"
+            },
+            "."
+          ],
+          "en": "Independent tests by the company Artificial Analysis confirm the short response time. In the quality of the spoken dialogue, however, Gemini 4 Live is behind Grok Voice 3.0, but according to heise it is better than its predecessor."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gemini-App",
+              "l": "die Gemini-App",
+              "g": "Gemini app"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ". ",
+            {
+              "w": "Entwickler",
+              "l": "der Entwickler",
+              "g": "developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "2.000",
+              "l": "2.000",
+              "g": "2.000"
+            },
+            " ",
+            {
+              "w": "Stimmen",
+              "l": "die Stimme",
+              "g": "voices",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Googles",
+              "l": "Google",
+              "g": "Google's"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Smart",
+              "l": "Smart",
+              "g": "Smart (part of Smart Glasses)"
+            },
+            " ",
+            {
+              "w": "Glasses",
+              "l": "Glasses",
+              "g": "Glasses (part of a name)"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Handel",
+              "l": "der Handel",
+              "g": "shops"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            "."
+          ],
+          "en": "Gemini 4 Live is available in the Gemini app. Developers get more than 2,000 voices. The models are also meant to run on Google's new smart glasses, which are in the shops from 10 December."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wofür ist Gemini 4 Live Translate gedacht?",
+          "q_en": "What is Gemini 4 Live Translate meant for?",
+          "options": [
+            "Für Übersetzungen in Echtzeit",
+            "Für Videoschnitt",
+            "Für Wettervorhersagen"
+          ],
+          "options_en": [
+            "For real-time translations",
+            "For video editing",
+            "For weather forecasts"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie lange braucht Gemini 4 Live laut Google bis zur ersten Antwort?",
+          "q_en": "According to Google, how long does Gemini 4 Live take until the first answer?",
+          "options": [
+            "{Mehr|mehr|More} {als|als|than} eine Sekunde",
+            "0,39 Sekunden",
+            "Zwei Sekunden"
+          ],
+          "options_en": [
+            "More than one second",
+            "0.39 seconds",
+            "Two seconds"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was zeigen die Tests {von|von|by} Artificial Analysis?",
+          "q_en": "What do the tests by Artificial Analysis show?",
+          "options": [
+            "Die Antwortzeit ist lang.",
+            "Das Modell versteht kein Deutsch.",
+            "Die kurze Antwortzeit stimmt."
+          ],
+          "options_en": [
+            "The response time is long.",
+            "The model does not understand German.",
+            "The short response time is correct."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Ab wann sind die Smart Glasses im Handel?",
+          "q_en": "From when are the smart glasses in the shops?",
+          "options": [
+            "Ab dem 10. Dezember",
+            "Ab dem 10. Januar",
+            "Ab dem 2. Dezember"
+          ],
+          "options_en": [
+            "From 10 December",
+            "From 10 January",
+            "From 2 December"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gemini",
+            "l": "Gemini",
+            "g": "Gemini (Google AI)"
+          },
+          " ",
+          {
+            "w": "4",
+            "l": "4",
+            "g": "4"
+          },
+          " ",
+          {
+            "w": "Live",
+            "l": "live",
+            "g": "live"
+          },
+          ": ",
+          {
+            "w": "Googles",
+            "l": "Google",
+            "g": "Google's"
+          },
+          " ",
+          {
+            "w": "Sprach-KI",
+            "l": "die Sprach-KI",
+            "g": "voice AI"
+          },
+          " ",
+          {
+            "w": "antwortet",
+            "l": "antworten",
+            "g": "answers"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "unter",
+            "l": "unter",
+            "g": "under"
+          },
+          " ",
+          {
+            "w": "einer",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "halben",
+            "l": "halb",
+            "g": "half"
+          },
+          " ",
+          {
+            "w": "Sekunde",
+            "l": "die Sekunde",
+            "g": "second"
+          }
+        ],
+        "en": "Gemini 4 Live: Google's voice AI answers in under half a second"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Echtzeit-Audio-Modelle",
+              "l": "das Echtzeit-Audio-Modell",
+              "g": "real-time audio models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ": ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Sprachagenten",
+              "l": "der Sprachagent",
+              "g": "voice agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Gespräche",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "Translate",
+              "l": "Translate",
+              "g": "Translate (name of a model)"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Übersetzungen",
+              "l": "die Übersetzung",
+              "g": "translations",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schwerpunkt",
+              "l": "der Schwerpunkt",
+              "g": "focus"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geschwindigkeit",
+              "l": "die Geschwindigkeit",
+              "g": "speed"
+            },
+            ", ",
+            {
+              "w": "denn",
+              "l": "denn",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Sprachassistenten",
+              "l": "der Sprachassistent",
+              "g": "voice assistants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wirken",
+              "l": "wirken",
+              "g": "seem"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "kurze",
+              "l": "kurz",
+              "g": "short"
+            },
+            " ",
+            {
+              "w": "Pausen",
+              "l": "die Pause",
+              "g": "pauses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "unnatürlich",
+              "l": "unnatürlich",
+              "g": "unnatural"
+            },
+            "."
+          ],
+          "en": "Google has presented two new real-time audio models: Gemini 4 Live for voice agents and conversations as well as Gemini 4 Live Translate for translations. The focus is on speed, because with voice assistants even short pauses seem unnatural."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "According to"
+            },
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "statements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Unternehmens",
+              "l": "das Unternehmen",
+              "g": "company's"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reaches"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "gesprochene",
+              "l": "gesprochen",
+              "g": "spoken"
+            },
+            " ",
+            {
+              "w": "Antwort",
+              "l": "die Antwort",
+              "g": "answer"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "0,39",
+              "l": "0,39",
+              "g": "0,39"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            "; ",
+            {
+              "w": "frühere",
+              "l": "früher",
+              "g": "former"
+            },
+            " ",
+            {
+              "w": "Sprachagenten",
+              "l": "der Sprachagent",
+              "g": "voice agents",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "brauchten",
+              "l": "brauchen",
+              "g": "needed"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sekunde",
+              "l": "die Sekunde",
+              "g": "second"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzer",
+              "l": "der Übersetzer",
+              "g": "translator"
+            },
+            " ",
+            {
+              "w": "unterstützt",
+              "l": "unterstützen",
+              "g": "supports"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "70",
+              "l": "70",
+              "g": "70"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "startet",
+              "l": "starten",
+              "g": "starts"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzung",
+              "l": "die Übersetzung",
+              "g": "translation"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "less"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "statt",
+              "l": "statt",
+              "g": "instead of"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Sekunden",
+              "l": "die Sekunde",
+              "g": "seconds",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Entwickler",
+              "l": "der Entwickler",
+              "g": "developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "2.000",
+              "l": "2.000",
+              "g": "2.000"
+            },
+            " ",
+            {
+              "w": "Stimmen",
+              "l": "die Stimme",
+              "g": "voices",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wählen",
+              "l": "wählen",
+              "g": "choose"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Denktiefe",
+              "l": "die Denktiefe",
+              "g": "depth of thinking"
+            },
+            " ",
+            {
+              "w": "einstellen",
+              "l": "einstellen",
+              "g": "set"
+            },
+            "."
+          ],
+          "en": "According to the company, Gemini 4 Live reaches the first spoken answer after 0.39 seconds; earlier voice agents from Google needed more than one second. The translator supports more than 70 languages and starts the translation after less than two instead of more than three seconds. Developers can also choose from more than 2,000 voices and set the depth of thinking."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Messungen",
+              "l": "die Messung",
+              "g": "measurements",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Artificial",
+              "l": "Artificial",
+              "g": "Artificial (part of a company name)"
+            },
+            " ",
+            {
+              "w": "Analysis",
+              "l": "Analysis",
+              "g": "Analysis (part of a name)"
+            },
+            " ",
+            {
+              "w": "bestätigen",
+              "l": "bestätigen",
+              "g": "confirm"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kurze",
+              "l": "kurz",
+              "g": "short"
+            },
+            " ",
+            {
+              "w": "Antwortzeit",
+              "l": "die Antwortzeit",
+              "g": "response time"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "In"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werten",
+              "l": "der Wert",
+              "g": "values",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualität",
+              "l": "die Qualität",
+              "g": "quality"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sprachdialoge",
+              "l": "der Sprachdialog",
+              "g": "spoken dialogues",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "allerdings",
+              "l": "allerdings",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "hinter",
+              "l": "hinter",
+              "g": "behind"
+            },
+            " ",
+            {
+              "w": "Grok",
+              "l": "Grok",
+              "g": "Grok (AI model)"
+            },
+            " ",
+            {
+              "w": "Voice",
+              "l": "Voice",
+              "g": "Voice (part of a name)"
+            },
+            " ",
+            {
+              "w": "3.0",
+              "l": "3.0",
+              "g": "3.0"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise (tech news site)"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "schneidet",
+              "l": "schneiden",
+              "g": "(schneidet ab = performs)"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "besser",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "abschneiden",
+              "g": "(part of abschneiden)"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "his"
+            },
+            " ",
+            {
+              "w": "Vorgänger",
+              "l": "der Vorgänger",
+              "g": "predecessor"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Googles",
+              "l": "Google",
+              "g": "Google's"
+            },
+            " ",
+            {
+              "w": "eigenen",
+              "l": "eigen",
+              "g": "own"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "antwortet",
+              "l": "antworten",
+              "g": "answers"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "quelloffene",
+              "l": "quelloffen",
+              "g": "open-source"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "Raon-SpeechChat",
+              "l": "Raon-SpeechChat",
+              "g": "Raon-SpeechChat (open-source voice model)"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Krafton",
+              "l": "Krafton",
+              "g": "Krafton (company)"
+            },
+            " ",
+            {
+              "w": "schneller",
+              "l": "schnell",
+              "g": "faster"
+            },
+            "."
+          ],
+          "en": "Independent measurements by Artificial Analysis confirm the short response time. In the values for the quality of spoken dialogues, however, Gemini 4 Live is behind Grok Voice 3.0, as heise reports. It does perform better than its predecessor, though. In Google's own tests only the open-source model Raon-SpeechChat from Krafton answers faster."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Gemini",
+              "l": "Gemini",
+              "g": "Gemini (Google AI)"
+            },
+            " ",
+            {
+              "w": "4",
+              "l": "4",
+              "g": "4"
+            },
+            " ",
+            {
+              "w": "Live",
+              "l": "live",
+              "g": "live"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gemini-App",
+              "l": "die Gemini-App",
+              "g": "Gemini app"
+            },
+            " ",
+            {
+              "w": "verfügbar",
+              "l": "verfügbar",
+              "g": "available"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzer",
+              "l": "der Übersetzer",
+              "g": "translator"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzer-App",
+              "l": "die Übersetzer-App",
+              "g": "translator app"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Google",
+              "l": "Google",
+              "g": "Google"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Android",
+              "l": "Android",
+              "g": "Android"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "iOS",
+              "l": "iOS",
+              "g": "iOS"
+            },
+            ". ",
+            {
+              "w": "Beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Modelle",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "zudem",
+              "l": "zudem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Googles",
+              "l": "Google",
+              "g": "Google's"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Smart",
+              "l": "Smart",
+              "g": "Smart (part of Smart Glasses)"
+            },
+            " ",
+            {
+              "w": "Glasses",
+              "l": "Glasses",
+              "g": "Glasses (part of a name)"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "run"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "vorbestellt",
+              "l": "vorbestellen",
+              "g": "pre-ordered"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be (passive)"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Handel",
+              "l": "der Handel",
+              "g": "shops"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Übersetzung",
+              "l": "die Übersetzung",
+              "g": "translation"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Brille",
+              "l": "die Brille",
+              "g": "glasses"
+            },
+            " ",
+            {
+              "w": "startet",
+              "l": "starten",
+              "g": "starts"
+            },
+            " ",
+            {
+              "w": "zunächst",
+              "l": "zunächst",
+              "g": "initially"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "USA",
+              "l": "die USA",
+              "g": "USA"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Korea",
+              "l": "Korea",
+              "g": "Korea"
+            },
+            "."
+          ],
+          "en": "Gemini 4 Live is available in the Gemini app, the translator in Google's translator app for Android and iOS. Both models are also meant to run on Google's new smart glasses, which can be pre-ordered and are in the shops from 10 December. Translation on the glasses starts initially in the USA and Korea."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum liegt der Schwerpunkt auf der Geschwindigkeit?",
+          "q_en": "Why is the focus on speed?",
+          "options": [
+            "Weil schon kurze Pausen unnatürlich wirken",
+            "Weil Strom gespart wird",
+            "Weil Brillen billig sind"
+          ],
+          "options_en": [
+            "Because even short pauses seem unnatural",
+            "Because electricity is saved",
+            "Because glasses are cheap"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Welches Modell liegt laut Artificial Analysis {bei|bei|in} der Dialogqualität vorn?",
+          "q_en": "According to Artificial Analysis, which model is ahead in dialogue quality?",
+          "options": [
+            "Gemini 4 Live",
+            "Grok Voice 3.0",
+            "Raon-SpeechChat"
+          ],
+          "options_en": [
+            "Gemini 4 Live",
+            "Grok Voice 3.0",
+            "Raon-SpeechChat"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was können Entwickler laut Text einstellen?",
+          "q_en": "According to the text, what can developers set?",
+          "options": [
+            "Die Größe der Brille",
+            "Den Preis der App",
+            "Die Denktiefe"
+          ],
+          "options_en": [
+            "The size of the glasses",
+            "The price of the app",
+            "The depth of thinking"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wo startet die Übersetzung auf der Brille zuerst?",
+          "q_en": "Where does translation on the glasses start first?",
+          "options": [
+            "In Deutschland und Japan",
+            "In den USA und in Korea",
+            "In ganz Europa"
+          ],
+          "options_en": [
+            "In Germany and Japan",
+            "In the USA and in Korea",
+            "In all of Europe"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}
