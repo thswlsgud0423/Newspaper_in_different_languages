@@ -1,0 +1,3540 @@
+{
+  "id": "de-gaia-closest-black-hole",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Gaia data release reveals 23 new dormant black holes, one only 650 light-years away",
+  "sources": [
+    {
+      "name": "Science News",
+      "url": "https://sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star"
+    },
+    {
+      "name": "DLR (Deutsches Zentrum für Luft- und Raumfahrt)",
+      "url": "https://www.dlr.de/de/aktuelles/nachrichten/2026/weltraumteleskop-gaia-ermoeglicht-bislang-groessten-sternenkatalog"
+    },
+    {
+      "name": "Bild der Wissenschaft (wissenschaft.de)",
+      "url": "https://wissenschaft.de/artikel/gaia-mission-genauester-blick-auf-unsere-milchstrasse"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gaia",
+            "l": "Gaia",
+            "g": "Gaia"
+          },
+          " ",
+          {
+            "w": "findet",
+            "l": "finden",
+            "g": "finds"
+          },
+          " ",
+          {
+            "w": "23",
+            "l": "23",
+            "g": "23"
+          },
+          " ",
+          {
+            "w": "neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "schwarze",
+            "l": "schwarz",
+            "g": "black"
+          },
+          " ",
+          {
+            "w": "Löcher",
+            "l": "das Loch",
+            "g": "holes",
+            "n": "plural"
+          }
+        ],
+        "en": "Gaia finds 23 new black holes"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Satellit",
+              "l": "der Satellit",
+              "g": "satellite"
+            },
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viele",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Jahre",
+              "l": "das Jahr",
+              "g": "years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lang",
+              "l": "lang",
+              "g": "long"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Himmel",
+              "l": "der Himmel",
+              "g": "sky"
+            },
+            " ",
+            {
+              "w": "vermessen",
+              "l": "vermessen",
+              "g": "mapped"
+            },
+            ".",
+            " ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Weltraumagentur",
+              "l": "die Weltraumagentur",
+              "g": "space agency"
+            },
+            " ",
+            {
+              "w": "ESA",
+              "l": "die ESA",
+              "g": "ESA (European Space Agency)"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Datenmenge",
+              "l": "die Datenmenge",
+              "g": "amount of data"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "riesig",
+              "l": "riesig",
+              "g": "huge"
+            },
+            ":",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "Terabyte",
+              "l": "das Terabyte",
+              "g": "terabytes"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ungefähr",
+              "l": "ungefähr",
+              "g": "roughly"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "letzten",
+              "l": "letzte",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            "."
+          ],
+          "en": "The satellite Gaia surveyed the sky for many years. On 2 December the European Space Agency ESA published new data from Gaia. The amount of data is huge: about 400 terabytes. That is roughly 40 times as much as last time."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gefunden",
+              "l": "finden",
+              "g": "found"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schwarzes",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "sehen",
+              "l": "sehen",
+              "g": "see"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Stern",
+              "l": "der Stern",
+              "g": "star"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "something"
+            },
+            " ",
+            {
+              "w": "Unsichtbares",
+              "l": "unsichtbar",
+              "g": "invisible"
+            },
+            " ",
+            {
+              "w": "kreist",
+              "l": "kreisen",
+              "g": "orbits"
+            },
+            "."
+          ],
+          "en": "In the data, researchers found 23 new black holes. You cannot see a black hole. But you can see a star that orbits something invisible."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schwarzes",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "650",
+              "l": "650",
+              "g": "650"
+            },
+            " ",
+            {
+              "w": "Lichtjahre",
+              "l": "das Lichtjahr",
+              "g": "light-years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Erde",
+              "l": "die Erde",
+              "g": "Earth"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernt",
+              "g": "away"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "nearest"
+            },
+            " ",
+            {
+              "w": "bekannte",
+              "l": "bekannt",
+              "g": "known"
+            },
+            " ",
+            {
+              "w": "ruhende",
+              "l": "ruhend",
+              "g": "dormant"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "anderes",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "schwer",
+              "l": "schwer",
+              "g": "heavy"
+            },
+            ":",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "schwer",
+              "l": "schwer",
+              "g": "heavy"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "37",
+              "l": "37",
+              "g": "37"
+            },
+            " ",
+            {
+              "w": "Sonnen",
+              "l": "die Sonne",
+              "g": "suns",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "One black hole is only about 650 light-years from Earth. It is the nearest known dormant black hole. Another one is very heavy: it is as heavy as 37 suns."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ":",
+            " ",
+            {
+              "w": "Vielleicht",
+              "l": "vielleicht",
+              "g": "perhaps"
+            },
+            " ",
+            {
+              "w": "findet",
+              "l": "finden",
+              "g": "finds"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The researchers say: perhaps we will find even more black holes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann hat die ESA die neuen Daten veröffentlicht?",
+          "q_en": "When did ESA publish the new data?",
+          "options": [
+            "Am 2. Dezember",
+            "Am 12. Dezember",
+            "Am 2. November"
+          ],
+          "options_en": [
+            "On 2 December",
+            "On 12 December",
+            "On 2 November"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele neue schwarze Löcher haben die Forscher gefunden?",
+          "q_en": "How many new black holes did the researchers find?",
+          "options": [
+            "3",
+            "23",
+            "37"
+          ],
+          "options_en": [
+            "3",
+            "23",
+            "37"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie weit ist das nächste schwarze Loch entfernt?",
+          "q_en": "How far away is the nearest black hole?",
+          "options": [
+            "Etwa 37 Lichtjahre",
+            "Etwa 400 Lichtjahre",
+            "Etwa 650 Lichtjahre"
+          ],
+          "options_en": [
+            "About 37 light-years",
+            "About 400 light-years",
+            "About 650 light-years"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gaia-Daten",
+            "l": "die Gaia-Daten",
+            "g": "Gaia data",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "zeigen",
+            "l": "zeigen",
+            "g": "show"
+          },
+          " ",
+          {
+            "w": "das",
+            "l": "das",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "nächste",
+            "l": "nächste",
+            "g": "nearest"
+          },
+          " ",
+          {
+            "w": "ruhende",
+            "l": "ruhend",
+            "g": "dormant"
+          },
+          " ",
+          {
+            "w": "schwarze",
+            "l": "schwarz",
+            "g": "black"
+          },
+          " ",
+          {
+            "w": "Loch",
+            "l": "das Loch",
+            "g": "hole"
+          }
+        ],
+        "en": "Gaia data show the nearest dormant black hole"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Europäische",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Weltraumagentur",
+              "l": "die Weltraumagentur",
+              "g": "space agency"
+            },
+            " ",
+            {
+              "w": "ESA",
+              "l": "die ESA",
+              "g": "ESA (European Space Agency)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vierte",
+              "l": "vierte",
+              "g": "fourth"
+            },
+            " ",
+            {
+              "w": "große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Datenveröffentlichung",
+              "l": "die Datenveröffentlichung",
+              "g": "data release"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Satelliten",
+              "l": "der Satellit",
+              "g": "satellite"
+            },
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "2013",
+              "l": "2013",
+              "g": "2013"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "März",
+              "l": "der März",
+              "g": "March"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Himmel",
+              "l": "der Himmel",
+              "g": "sky"
+            },
+            " ",
+            {
+              "w": "vermessen",
+              "l": "vermessen",
+              "g": "mapped"
+            },
+            ",",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "in order"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "genaue",
+              "l": "genau",
+              "g": "precise"
+            },
+            " ",
+            {
+              "w": "dreidimensionale",
+              "l": "dreidimensional",
+              "g": "three-dimensional"
+            },
+            " ",
+            {
+              "w": "Karte",
+              "l": "die Karte",
+              "g": "map"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Milchstraße",
+              "l": "die Milchstraße",
+              "g": "Milky Way"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(um … zu = in order to)"
+            },
+            " ",
+            {
+              "w": "erstellen",
+              "l": "erstellen",
+              "g": "create"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "umfasst",
+              "l": "umfassen",
+              "g": "comprises"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "Terabyte",
+              "l": "das Terabyte",
+              "g": "terabytes"
+            },
+            ",",
+            " ",
+            {
+              "w": "ungefähr",
+              "l": "ungefähr",
+              "g": "roughly"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "much"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "letzte",
+              "l": "letzte",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Veröffentlichung",
+              "l": "die Veröffentlichung",
+              "g": "release"
+            },
+            "."
+          ],
+          "en": "On 2 December the European Space Agency ESA presented the fourth large data release of the Gaia satellite. Gaia surveyed the sky from 2013 to March 2025 in order to create a precise three-dimensional map of the Milky Way. The new package comprises about 400 terabytes, roughly 40 times as much as the last release."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "spannend",
+              "l": "spannend",
+              "g": "exciting"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "schwarzen",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "entdeckt",
+              "l": "entdecken",
+              "g": "discovered"
+            },
+            ".",
+            " ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "sieht",
+              "l": "sehen",
+              "g": "sees"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "misst",
+              "l": "messen",
+              "g": "measures"
+            },
+            " ",
+            {
+              "w": "genau",
+              "l": "genau",
+              "g": "exactly"
+            },
+            ",",
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "how"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Sterne",
+              "l": "der Stern",
+              "g": "stars",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bewegen",
+              "l": "bewegen",
+              "g": "move"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Stern",
+              "l": "der Stern",
+              "g": "star"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bahn",
+              "l": "die Bahn",
+              "g": "orbit"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "something"
+            },
+            " ",
+            {
+              "w": "Unsichtbares",
+              "l": "unsichtbar",
+              "g": "invisible"
+            },
+            " ",
+            {
+              "w": "kreist",
+              "l": "kreisen",
+              "g": "orbits"
+            },
+            ",",
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "schwerer",
+              "l": "schwer",
+              "g": "heavy"
+            },
+            " ",
+            {
+              "w": "Begleiter",
+              "l": "der Begleiter",
+              "g": "companion"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "be"
+            },
+            "."
+          ],
+          "en": "The black holes are especially exciting: the researchers discovered 23 new ones. You cannot see them directly. But Gaia measures exactly how stars move. If a star orbits something invisible, there must be a heavy companion there."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "nearest"
+            },
+            " ",
+            {
+              "w": "dieser",
+              "l": "dieser",
+              "g": "these"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "650",
+              "l": "650",
+              "g": "650"
+            },
+            " ",
+            {
+              "w": "Lichtjahre",
+              "l": "das Lichtjahr",
+              "g": "light-years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernt",
+              "g": "away"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ungefähr",
+              "l": "ungefähr",
+              "g": "roughly"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Sonnenmassen",
+              "l": "die Sonnenmasse",
+              "g": "solar masses",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "kleiner",
+              "l": "klein",
+              "g": "small"
+            },
+            " ",
+            {
+              "w": "weißer",
+              "l": "weiß",
+              "g": "white"
+            },
+            " ",
+            {
+              "w": "Zwerg",
+              "l": "der Zwerg",
+              "g": "dwarf"
+            },
+            " ",
+            {
+              "w": "umkreist",
+              "l": "umkreisen",
+              "g": "orbits"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Paar",
+              "l": "das Paar",
+              "g": "pair"
+            },
+            " ",
+            {
+              "w": "sicher",
+              "l": "sicher",
+              "g": "reliably"
+            },
+            " ",
+            {
+              "w": "nachgewiesen",
+              "l": "nachweisen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "schwerste",
+              "l": "schwer",
+              "g": "heaviest"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wiegt",
+              "l": "wiegen",
+              "g": "weighs"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "37",
+              "l": "37",
+              "g": "37"
+            },
+            " ",
+            {
+              "w": "Sonnenmassen",
+              "l": "die Sonnenmasse",
+              "g": "solar masses",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The nearest of these holes is only about 650 light-years away and has roughly ten solar masses. A small white dwarf orbits it. It is the first black hole for which such a pair has been reliably detected. The heaviest of the new holes weighs about 37 solar masses."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "enthalten",
+              "l": "enthalten",
+              "g": "contain"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "2.000",
+              "l": "2.000",
+              "g": "2,000"
+            },
+            " ",
+            {
+              "w": "Exoplaneten",
+              "l": "der Exoplanet",
+              "g": "exoplanets",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "glauben",
+              "l": "glauben",
+              "g": "believe"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "tieferen",
+              "l": "tief",
+              "g": "deeper"
+            },
+            " ",
+            {
+              "w": "Suche",
+              "l": "die Suche",
+              "g": "search"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "finden",
+              "l": "finden",
+              "g": "find"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "will"
+            },
+            "."
+          ],
+          "en": "In addition, the data contain more than 2,000 exoplanets. The researchers believe that they will find even more black holes with a deeper search."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie groß ist das neue Datenpaket?",
+          "q_en": "How big is the new data package?",
+          "options": [
+            "Etwa 400 Terabyte",
+            "Etwa 40 Terabyte",
+            "Etwa 4 Terabyte"
+          ],
+          "options_en": [
+            "About 400 terabytes",
+            "About 40 terabytes",
+            "About 4 terabytes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie erkennt Gaia schwarze Löcher?",
+          "q_en": "How does Gaia recognise black holes?",
+          "options": [
+            "Es fotografiert sie direkt.",
+            "Es misst, wie sich Sterne bewegen.",
+            "Es hört ihre Signale."
+          ],
+          "options_en": [
+            "It photographs them directly.",
+            "It measures how stars move.",
+            "It listens to their signals."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was umkreist das nächste neue schwarze Loch?",
+          "q_en": "What orbits the nearest new black hole?",
+          "options": [
+            "Ein Exoplanet",
+            "Ein Komet",
+            "Ein weißer Zwerg"
+          ],
+          "options_en": [
+            "An exoplanet",
+            "A comet",
+            "A white dwarf"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie schwer ist das schwerste {der|der|of the} neuen Löcher?",
+          "q_en": "How heavy is the heaviest of the new holes?",
+          "options": [
+            "Etwa 37 Sonnenmassen",
+            "Etwa 10 Sonnenmassen",
+            "Etwa 650 Sonnenmassen"
+          ],
+          "options_en": [
+            "About 37 solar masses",
+            "About 10 solar masses",
+            "About 650 solar masses"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Gaia-Katalog",
+            "l": "der Gaia-Katalog",
+            "g": "Gaia catalogue"
+          },
+          ":",
+          " ",
+          {
+            "w": "Das",
+            "l": "das",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "bislang",
+            "l": "bislang",
+            "g": "so far"
+          },
+          " ",
+          {
+            "w": "nächste",
+            "l": "nächste",
+            "g": "nearest"
+          },
+          " ",
+          {
+            "w": "ruhende",
+            "l": "ruhend",
+            "g": "dormant"
+          },
+          " ",
+          {
+            "w": "schwarze",
+            "l": "schwarz",
+            "g": "black"
+          },
+          " ",
+          {
+            "w": "Loch",
+            "l": "das Loch",
+            "g": "hole"
+          }
+        ],
+        "en": "Gaia catalogue: the nearest dormant black hole so far"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vierten",
+              "l": "vierte",
+              "g": "fourth"
+            },
+            " ",
+            {
+              "w": "Datenveröffentlichung",
+              "l": "die Datenveröffentlichung",
+              "g": "data release"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ESA",
+              "l": "die ESA",
+              "g": "ESA (European Space Agency)"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "2",
+              "l": "2",
+              "g": "2"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "größten",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Datensatz",
+              "l": "der Datensatz",
+              "g": "dataset"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Mission",
+              "l": "die Mission",
+              "g": "mission"
+            },
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "freigegeben",
+              "l": "freigeben",
+              "g": "released"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Satellit",
+              "l": "der Satellit",
+              "g": "satellite"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "2013",
+              "l": "2013",
+              "g": "2013"
+            },
+            " ",
+            {
+              "w": "gestartet",
+              "l": "starten",
+              "g": "launched"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "had been"
+            },
+            ",",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "seiner",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Abschaltung",
+              "l": "die Abschaltung",
+              "g": "shutdown"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "März",
+              "l": "der März",
+              "g": "March"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Himmel",
+              "l": "der Himmel",
+              "g": "sky"
+            },
+            " ",
+            {
+              "w": "vermessen",
+              "l": "vermessen",
+              "g": "mapped"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Datensatz",
+              "l": "der Datensatz",
+              "g": "dataset"
+            },
+            " ",
+            {
+              "w": "umfasst",
+              "l": "umfassen",
+              "g": "comprises"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "400",
+              "l": "400",
+              "g": "400"
+            },
+            " ",
+            {
+              "w": "Terabyte",
+              "l": "das Terabyte",
+              "g": "terabytes"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "Mal",
+              "l": "das Mal",
+              "g": "times"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vorige",
+              "l": "vorig",
+              "g": "previous one"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "34",
+              "l": "34",
+              "g": "34"
+            },
+            " ",
+            {
+              "w": "Monate",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "abdeckte",
+              "l": "abdecken",
+              "g": "covered"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "he"
+            },
+            " ",
+            {
+              "w": "beruht",
+              "l": "beruhen",
+              "g": "is based"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ersten",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "66",
+              "l": "66",
+              "g": "66"
+            },
+            " ",
+            {
+              "w": "Monaten",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mission",
+              "l": "die Mission",
+              "g": "mission"
+            },
+            "."
+          ],
+          "en": "With the fourth data release, ESA on 2 December made available the largest dataset of the Gaia mission to date. The satellite, which had been launched in 2013, surveyed the sky until it was switched off in March 2025. The new dataset comprises about 400 terabytes and is thus around 40 times as large as the previous one, which covered only the first 34 months. It is based on the first 66 months of the mission."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Zentrum",
+              "l": "das Zentrum",
+              "g": "center"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Luft",
+              "l": "die Luft",
+              "g": "aviation"
+            },
+            "-",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Raumfahrt",
+              "l": "die Raumfahrt",
+              "g": "space flight"
+            },
+            " ",
+            {
+              "w": "zählen",
+              "l": "zählen",
+              "g": "include"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazu",
+              "g": "among these"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "anderem",
+              "l": "anderer",
+              "g": "(unter anderem = among other things)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Galaxien",
+              "l": "die Galaxie",
+              "g": "galaxies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "400.000",
+              "l": "400.000",
+              "g": "400,000"
+            },
+            " ",
+            {
+              "w": "Objekte",
+              "l": "das Objekt",
+              "g": "objects",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "unseres",
+              "l": "unser",
+              "g": "our"
+            },
+            " ",
+            {
+              "w": "Sonnensystems",
+              "l": "das Sonnensystem",
+              "g": "solar system"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "2.000",
+              "l": "2.000",
+              "g": "2,000"
+            },
+            " ",
+            {
+              "w": "Exoplaneten",
+              "l": "der Exoplanet",
+              "g": "exoplanets",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bereits",
+              "l": "bereits",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "nachgewiesen",
+              "l": "nachweisen",
+              "g": "detected"
+            },
+            "."
+          ],
+          "en": "According to the German Aerospace Center, these include around 13 million galaxies and about 400,000 objects of our solar system. More than 2,000 exoplanets have already been detected in the data."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Für",
+              "l": "für",
+              "g": "(sorgen für = cause)"
+            },
+            " ",
+            {
+              "w": "Schlagzeilen",
+              "l": "die Schlagzeile",
+              "g": "headlines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sorgen",
+              "l": "sorgen",
+              "g": "cause"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "schwarzen",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Löcher",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "früher",
+              "l": "früher",
+              "g": "previously"
+            },
+            " ",
+            {
+              "w": "bekannten",
+              "l": "bekannt",
+              "g": "known"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "hinzukommen",
+              "g": "are added"
+            },
+            " ",
+            {
+              "w": "23",
+              "l": "23",
+              "g": "23"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "hinzu",
+              "l": "hinzukommen",
+              "g": "(part of hinzukommen)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Direkt",
+              "l": "direkt",
+              "g": "directly"
+            },
+            " ",
+            {
+              "w": "sichtbar",
+              "l": "sichtbar",
+              "g": "visible"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            ";",
+            " ",
+            {
+              "w": "Gaia",
+              "l": "Gaia",
+              "g": "Gaia"
+            },
+            " ",
+            {
+              "w": "verfolgt",
+              "l": "verfolgen",
+              "g": "tracks"
+            },
+            " ",
+            {
+              "w": "stattdessen",
+              "l": "stattdessen",
+              "g": "instead"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Positionen",
+              "l": "die Position",
+              "g": "positions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Sterne",
+              "l": "der Stern",
+              "g": "stars",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Beschreibt",
+              "l": "beschreiben",
+              "g": "traces"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Stern",
+              "l": "der Stern",
+              "g": "star"
+            },
+            " ",
+            {
+              "w": "Schleifen",
+              "l": "die Schleife",
+              "g": "loops",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Himmel",
+              "l": "der Himmel",
+              "g": "sky"
+            },
+            ",",
+            " ",
+            {
+              "w": "verrät",
+              "l": "verraten",
+              "g": "reveals"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "unsichtbaren",
+              "l": "unsichtbar",
+              "g": "invisible"
+            },
+            " ",
+            {
+              "w": "Partner",
+              "l": "der Partner",
+              "g": "partner"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researcher"
+            },
+            " ",
+            {
+              "w": "Pasquale",
+              "l": "Pasquale",
+              "g": "Pasquale"
+            },
+            " ",
+            {
+              "w": "Panuzzo",
+              "l": "Panuzzo",
+              "g": "Panuzzo"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "sehe",
+              "l": "sehen",
+              "g": "sees (reported speech)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Stern",
+              "l": "der Stern",
+              "g": "star"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "nichts",
+              "l": "nichts",
+              "g": "nothing"
+            },
+            " ",
+            {
+              "w": "kreise",
+              "l": "kreisen",
+              "g": "orbits (reported speech)"
+            },
+            "."
+          ],
+          "en": "The black holes, however, are making the headlines. Twenty-three new ones join the three previously known. They are not directly visible; instead Gaia follows the positions of stars. If a star traces loops across the sky, this betrays an invisible partner. The researcher Pasquale Panuzzo said you see a star that orbits nothing."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erdnächste",
+              "l": "erdnah",
+              "g": "closest to Earth"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Objekt",
+              "l": "das Objekt",
+              "g": "object"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "650",
+              "l": "650",
+              "g": "650"
+            },
+            " ",
+            {
+              "w": "Lichtjahre",
+              "l": "das Lichtjahr",
+              "g": "light-years",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernt",
+              "g": "away"
+            },
+            ",",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Sonnenmassen",
+              "l": "die Sonnenmasse",
+              "g": "solar masses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Weißen",
+              "l": "weiß",
+              "g": "white"
+            },
+            " ",
+            {
+              "w": "Zwerg",
+              "l": "der Zwerg",
+              "g": "dwarf"
+            },
+            " ",
+            {
+              "w": "umkreist",
+              "l": "umkreisen",
+              "g": "orbited"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "erste",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            ",",
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solche",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Kombination",
+              "l": "die Kombination",
+              "g": "combination"
+            },
+            " ",
+            {
+              "w": "sicher",
+              "l": "sicher",
+              "g": "reliably"
+            },
+            " ",
+            {
+              "w": "nachgewiesen",
+              "l": "nachweisen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            ",",
+            " ",
+            {
+              "w": "was",
+              "l": "was",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "(hindeuten auf = suggest)"
+            },
+            " ",
+            {
+              "w": "hindeuten",
+              "l": "hindeuten",
+              "g": "suggest"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            ",",
+            " ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "solche",
+              "l": "solche",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Paare",
+              "l": "das Paar",
+              "g": "pairs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "selten",
+              "l": "selten",
+              "g": "rare"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "massereichste",
+              "l": "massereich",
+              "g": "most massive"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Löchern",
+              "l": "das Loch",
+              "g": "holes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bringt",
+              "l": "bringen",
+              "g": "reaches"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(bringt es auf = reaches)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(bringt es auf = reaches)"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "37",
+              "l": "37",
+              "g": "37"
+            },
+            " ",
+            {
+              "w": "Sonnenmassen",
+              "l": "die Sonnenmasse",
+              "g": "solar masses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "damit",
+              "l": "damit",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "schwerste",
+              "l": "schwer",
+              "g": "heaviest"
+            },
+            " ",
+            {
+              "w": "bekannte",
+              "l": "bekannt",
+              "g": "known"
+            },
+            " ",
+            {
+              "w": "ruhende",
+              "l": "ruhend",
+              "g": "dormant"
+            },
+            " ",
+            {
+              "w": "schwarze",
+              "l": "schwarz",
+              "g": "black"
+            },
+            " ",
+            {
+              "w": "Loch",
+              "l": "das Loch",
+              "g": "hole"
+            },
+            "."
+          ],
+          "en": "The new object closest to Earth is around 650 light-years away, has about ten solar masses and is orbited by a white dwarf. It is the first black hole for which such a combination has been reliably detected, which could suggest that such pairs are not rare. The most massive of the new holes reaches about 37 solar masses, making it the heaviest known dormant black hole."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Astronom",
+              "l": "der Astronom",
+              "g": "astronomer"
+            },
+            " ",
+            {
+              "w": "Kareem",
+              "l": "Kareem",
+              "g": "Kareem"
+            },
+            " ",
+            {
+              "w": "El-Badry",
+              "l": "El-Badry",
+              "g": "El-Badry"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "halten",
+              "g": "considers"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Funde",
+              "l": "der Fund",
+              "g": "finds",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "(halten für = consider)"
+            },
+            " ",
+            {
+              "w": "wahrscheinlich",
+              "l": "wahrscheinlich",
+              "g": "likely"
+            },
+            ":",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "tieferen",
+              "l": "tief",
+              "g": "deeper"
+            },
+            " ",
+            {
+              "w": "Suche",
+              "l": "die Suche",
+              "g": "search"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "will (reported speech)"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "vermutlich",
+              "l": "vermutlich",
+              "g": "probably"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "entdecken",
+              "l": "entdecken",
+              "g": "discover"
+            },
+            "."
+          ],
+          "en": "The astronomer Kareem El-Badry considers further finds likely: with a deeper search, one will probably discover even more."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Monate der Mission umfasst der neue Datensatz?",
+          "q_en": "How many months of the mission does the new dataset cover?",
+          "options": [
+            "34",
+            "66",
+            "13"
+          ],
+          "options_en": [
+            "34",
+            "66",
+            "13"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Woran erkennt Gaia einen unsichtbaren Partner?",
+          "q_en": "How does Gaia recognise an invisible partner?",
+          "options": [
+            "An Schleifen in der Bewegung eines Sterns",
+            "An einem hellen Blitz",
+            "An Radiosignalen"
+          ],
+          "options_en": [
+            "By loops in the movement of a star",
+            "By a bright flash",
+            "By radio signals"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist am erdnächsten neuen schwarzen Loch besonders?",
+          "q_en": "What is special about the new black hole closest to Earth?",
+          "options": [
+            "Es ist das schwerste bekannte.",
+            "Es wird {von|von|by} einem Weißen Zwerg {umkreist|umkreisen|orbited}.",
+            "Es wurde schon 2013 entdeckt."
+          ],
+          "options_en": [
+            "It is the heaviest known.",
+            "It is orbited by a white dwarf.",
+            "It was already discovered in 2013."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer hält weitere Funde {für|für|(halten für = consider)} wahrscheinlich?",
+          "q_en": "Who considers further finds likely?",
+          "options": [
+            "Pasquale Panuzzo",
+            "Kareem El-Badry",
+            "Die ESA-Chefin"
+          ],
+          "options_en": [
+            "Pasquale Panuzzo",
+            "Kareem El-Badry",
+            "The ESA director"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}
