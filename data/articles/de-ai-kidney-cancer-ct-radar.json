@@ -1,0 +1,3072 @@
+{
+  "id": "de-ai-kidney-cancer-ct-radar",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Cambridge AI tool finds every confirmed kidney cancer in screening trial",
+  "sources": [
+    {
+      "name": "University of Cambridge (press release)",
+      "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial"
+    },
+    {
+      "name": "The Brighter Side of News (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html"
+    },
+    {
+      "name": "News-Medical",
+      "url": "https://news-medical.net/news/20261202/AI-tool-detects-all-confirmed-kidney-cancers-in-real-world-UK-cancer-screening-trial.aspx"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "findet",
+            "l": "finden",
+            "g": "finds"
+          },
+          " ",
+          {
+            "w": "Nierenkrebs",
+            "l": "der Nierenkrebs",
+            "g": "kidney cancer"
+          },
+          " ",
+          {
+            "w": "auf",
+            "l": "auf",
+            "g": "on"
+          },
+          " ",
+          {
+            "w": "CT-Bildern",
+            "l": "das CT-Bild",
+            "g": "CT images",
+            "n": "plural"
+          }
+        ],
+        "en": "AI finds kidney cancer in CT images"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "Cambridge",
+              "l": "Cambridge",
+              "g": "Cambridge"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "England",
+              "l": "England",
+              "g": "England"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-Programm",
+              "l": "das KI-Programm",
+              "g": "AI program"
+            },
+            " ",
+            {
+              "w": "gebaut",
+              "l": "bauen",
+              "g": "built"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "schaut",
+              "l": "anschauen",
+              "g": "looks at"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "CT-Bilder",
+              "l": "das CT-Bild",
+              "g": "CT images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "anschauen",
+              "g": "(part of anschauen)"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "CT",
+              "l": "das CT",
+              "g": "CT (computed tomography)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Untersuchung",
+              "l": "die Untersuchung",
+              "g": "examination"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "pictures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Inneren",
+              "l": "das Innere",
+              "g": "inside"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Körpers",
+              "l": "der Körper",
+              "g": "body"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            "."
+          ],
+          "en": "Researchers from Cambridge in England have built an AI program. It is called RADAR. It looks at CT images. A CT is an examination that makes pictures of the inside of the body."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "program"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Bilder",
+              "l": "das Bild",
+              "g": "pictures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "4.000",
+              "l": "4.000",
+              "g": "4,000"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "geprüft",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            ". ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Nierenkrebs",
+              "l": "der Nierenkrebs",
+              "g": "kidney cancer"
+            },
+            ". ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "gefunden",
+              "l": "finden",
+              "g": "found"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Stelle",
+              "l": "die Stelle",
+              "g": "spot"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Niere",
+              "l": "die Niere",
+              "g": "kidney"
+            },
+            " ",
+            {
+              "w": "gezeigt",
+              "l": "zeigen",
+              "g": "shown"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one / people"
+            },
+            " ",
+            {
+              "w": "vorher",
+              "l": "vorher",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "gesehen",
+              "l": "sehen",
+              "g": "seen"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            "."
+          ],
+          "en": "The program checked images of almost 4,000 people. 13 people had kidney cancer. RADAR found all 13. It also showed a spot in a kidney that nobody had seen before."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "klingt",
+              "l": "klingen",
+              "g": "sounds"
+            },
+            " ",
+            {
+              "w": "gut",
+              "l": "gut",
+              "g": "well"
+            },
+            ". ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sagen",
+              "l": "sagen",
+              "g": "say"
+            },
+            ": ",
+            {
+              "w": "Wir",
+              "l": "wir",
+              "g": "we"
+            },
+            " ",
+            {
+              "w": "brauchen",
+              "l": "brauchen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "ersetzt",
+              "l": "ersetzen",
+              "g": "replaces"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ärzte",
+              "l": "der Arzt",
+              "g": "doctors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            "."
+          ],
+          "en": "That sounds good. But there were only 13 cases. The researchers say: we need more tests. The AI does not replace the doctors."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie heißt das KI-Programm?",
+          "q_en": "What is the AI program called?",
+          "options": [
+            "RADAR",
+            "CAMBRIDGE",
+            "NIERE"
+          ],
+          "options_en": [
+            "RADAR",
+            "CAMBRIDGE",
+            "KIDNEY"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Menschen hatten Nierenkrebs?",
+          "q_en": "How many people had kidney cancer?",
+          "options": [
+            "4.000",
+            "13",
+            "5"
+          ],
+          "options_en": [
+            "4,000",
+            "13",
+            "5"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagen die Forscher am Ende?",
+          "q_en": "What do the researchers say at the end?",
+          "options": [
+            "Die KI ist schon perfekt.",
+            "Die Ärzte sind nicht mehr nötig.",
+            "Man braucht noch mehr Tests."
+          ],
+          "options_en": [
+            "The AI is already perfect.",
+            "Doctors are no longer needed.",
+            "More tests are needed."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "KI",
+            "l": "die KI",
+            "g": "AI"
+          },
+          " ",
+          {
+            "w": "erkennt",
+            "l": "erkennen",
+            "g": "detects"
+          },
+          " ",
+          {
+            "w": "alle",
+            "l": "alle",
+            "g": "all"
+          },
+          " ",
+          {
+            "w": "Nierenkrebsfälle",
+            "l": "der Nierenkrebsfall",
+            "g": "kidney cancer cases",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "einer",
+            "l": "ein",
+            "g": "a"
+          },
+          " ",
+          {
+            "w": "Studie",
+            "l": "die Studie",
+            "g": "study"
+          }
+        ],
+        "en": "AI detects all kidney cancer cases in a study"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Universität",
+              "l": "die Universität",
+              "g": "university"
+            },
+            " ",
+            {
+              "w": "Cambridge",
+              "l": "Cambridge",
+              "g": "Cambridge"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-Werkzeug",
+              "l": "das KI-Werkzeug",
+              "g": "AI tool"
+            },
+            " ",
+            {
+              "w": "namens",
+              "l": "namens",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            " ",
+            {
+              "w": "entwickelt",
+              "l": "entwickeln",
+              "g": "developed"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "CT-Bildern",
+              "l": "das CT-Bild",
+              "g": "CT images",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Nierenkrebs",
+              "l": "der Nierenkrebs",
+              "g": "kidney cancer"
+            },
+            " ",
+            {
+              "w": "erkennen",
+              "l": "erkennen",
+              "g": "detect"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnisse",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "appear"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fachzeitschrift",
+              "l": "die Fachzeitschrift",
+              "g": "journal"
+            },
+            " „",
+            {
+              "w": "Nature",
+              "l": "Nature",
+              "g": "Nature"
+            },
+            " ",
+            {
+              "w": "Health",
+              "l": "Health",
+              "g": "Health"
+            },
+            "“."
+          ],
+          "en": "Researchers at the University of Cambridge have developed an AI tool called RADAR. It is meant to detect kidney cancer on CT images. The results are in the journal “Nature Health”."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "program"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Aufnahmen",
+              "l": "die Aufnahme",
+              "g": "scans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Yorkshire",
+              "l": "Yorkshire",
+              "g": "Yorkshire"
+            },
+            ". ",
+            {
+              "w": "Dort",
+              "l": "dort",
+              "g": "there"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one / people"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "4.000",
+              "l": "4.000",
+              "g": "4,000"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "hohes",
+              "l": "hoch",
+              "g": "high"
+            },
+            " ",
+            {
+              "w": "Risiko",
+              "l": "das Risiko",
+              "g": "risk"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Lungenkrebs",
+              "l": "der Lungenkrebs",
+              "g": "lung cancer"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            ", ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nieren",
+              "l": "die Niere",
+              "g": "kidneys",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "untersucht",
+              "l": "untersuchen",
+              "g": "examined"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in (the case of)"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Teilnehmern",
+              "l": "der Teilnehmer",
+              "g": "participants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "Nierenkrebs",
+              "l": "der Nierenkrebs",
+              "g": "kidney cancer"
+            },
+            " ",
+            {
+              "w": "bestätigt",
+              "l": "bestätigen",
+              "g": "confirmed"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            " ",
+            {
+              "w": "fand",
+              "l": "finden",
+              "g": "found"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            "."
+          ],
+          "en": "The program was tested on scans from a study in Yorkshire. There, almost 4,000 people with a high risk of lung cancer also had their kidneys examined. Kidney cancer was confirmed in 13 participants, and RADAR found all 13."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "erkannte",
+              "l": "erkennen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "gutartige",
+              "l": "gutartig",
+              "g": "benign"
+            },
+            " ",
+            {
+              "w": "Tumoren",
+              "l": "der Tumor",
+              "g": "tumours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Veränderung",
+              "l": "die Veränderung",
+              "g": "change"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ärzten",
+              "l": "der Arzt",
+              "g": "doctors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "entgangen",
+              "l": "entgehen",
+              "g": "escaped"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ". ",
+            {
+              "w": "Vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "unklaren",
+              "l": "unklar",
+              "g": "unclear"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "spots",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "übersah",
+              "l": "übersehen",
+              "g": "missed"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            "; ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            ". ",
+            {
+              "w": "Computersimulationen",
+              "l": "die Computersimulation",
+              "g": "computer simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "deuten",
+              "l": "hindeuten",
+              "g": "point"
+            },
+            " ",
+            {
+              "w": "darauf",
+              "l": "darauf",
+              "g": "to it"
+            },
+            " ",
+            {
+              "w": "hin",
+              "l": "hindeuten",
+              "g": "(part of hindeuten)"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Vorfilter",
+              "l": "der Vorfilter",
+              "g": "pre-filter"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kosten",
+              "l": "die Kosten",
+              "g": "costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "44",
+              "l": "44",
+              "g": "44"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "senken",
+              "l": "senken",
+              "g": "cut"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            "."
+          ],
+          "en": "The AI also detected five benign tumours and a change that the doctors in the study had overlooked. However, it missed four of eight unclear spots; they were all small. Computer simulations suggest that the AI as a pre-filter could cut costs by about 44 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Forscher",
+              "l": "der Forscher",
+              "g": "researchers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "warnen",
+              "l": "warnen",
+              "g": "warn"
+            },
+            ": ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "gab",
+              "l": "geben",
+              "g": "(es gab = there was)"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Krebsfälle",
+              "l": "der Krebsfall",
+              "g": "cancer cases",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "program"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "vielen",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Kliniken",
+              "l": "die Klinik",
+              "g": "clinics",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "an"
+            },
+            " ",
+            {
+              "w": "Anwendung",
+              "l": "die Anwendung",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Alltag",
+              "l": "der Alltag",
+              "g": "everyday life"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "möglich",
+              "l": "möglich",
+              "g": "possible"
+            },
+            ". ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Prüfungen",
+              "l": "die Prüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "seien",
+              "l": "sein",
+              "g": "are (reported speech)"
+            },
+            " ",
+            {
+              "w": "nötig",
+              "l": "nötig",
+              "g": "necessary"
+            },
+            "."
+          ],
+          "en": "The researchers warn: there were only 13 cancer cases, and the program has not yet been tested in many clinics. Use in everyday practice is therefore not yet possible. More checks are needed."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Krebsfälle wurden in der Studie bestätigt?",
+          "q_en": "How many cancer cases were confirmed in the study?",
+          "options": [
+            "13",
+            "5",
+            "8"
+          ],
+          "options_en": [
+            "13",
+            "5",
+            "8"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo wurde die Studie durchgeführt?",
+          "q_en": "Where was the study carried out?",
+          "options": [
+            "In Berlin",
+            "In Yorkshire",
+            "In München"
+          ],
+          "options_en": [
+            "In Berlin",
+            "In Yorkshire",
+            "In Munich"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was können Simulationen laut Text zeigen?",
+          "q_en": "What can simulations show according to the text?",
+          "options": [
+            "Weniger Strahlung für alle Menschen",
+            "Eine bessere Lungenfunktion",
+            "Geringere Kosten durch einen KI-Vorfilter"
+          ],
+          "options_en": [
+            "Less radiation for everyone",
+            "Better lung function",
+            "Lower costs through an AI pre-filter"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum ist der Einsatz im Alltag noch nicht möglich?",
+          "q_en": "Why is use in everyday practice not yet possible?",
+          "options": [
+            "Es gab nur 13 Krebsfälle und zu wenige Tests.",
+            "Das Programm ist zu teuer.",
+            "Die Ärzte lehnen KI ab."
+          ],
+          "options_en": [
+            "There were only 13 cancer cases and too few tests.",
+            "The program is too expensive.",
+            "Doctors reject AI."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Cambridger",
+            "l": "Cambridger",
+            "g": "Cambridge"
+          },
+          " ",
+          {
+            "w": "KI-Werkzeug",
+            "l": "das KI-Werkzeug",
+            "g": "AI tool"
+          },
+          " ",
+          {
+            "w": "findet",
+            "l": "finden",
+            "g": "finds"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Screening-Studie",
+            "l": "die Screening-Studie",
+            "g": "screening study"
+          },
+          " ",
+          {
+            "w": "jeden",
+            "l": "jeder",
+            "g": "every"
+          },
+          " ",
+          {
+            "w": "bestätigten",
+            "l": "bestätigt",
+            "g": "confirmed"
+          },
+          " ",
+          {
+            "w": "Nierenkrebs",
+            "l": "der Nierenkrebs",
+            "g": "kidney cancer"
+          }
+        ],
+        "en": "Cambridge AI tool finds every confirmed kidney cancer in screening study"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Universität",
+              "l": "die Universität",
+              "g": "university"
+            },
+            " ",
+            {
+              "w": "Cambridge",
+              "l": "Cambridge",
+              "g": "Cambridge"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Fachzeitschrift",
+              "l": "die Fachzeitschrift",
+              "g": "journal"
+            },
+            " „",
+            {
+              "w": "Nature",
+              "l": "Nature",
+              "g": "Nature"
+            },
+            " ",
+            {
+              "w": "Health",
+              "l": "Health",
+              "g": "Health"
+            },
+            "“ ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI-Werkzeug",
+              "l": "das KI-Werkzeug",
+              "g": "AI tool"
+            },
+            " ",
+            {
+              "w": "namens",
+              "l": "namens",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ", ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "Nierenkrebs",
+              "l": "der Nierenkrebs",
+              "g": "kidney cancer"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "CT-Aufnahmen",
+              "l": "die CT-Aufnahme",
+              "g": "CT scans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Kontrastmittel",
+              "l": "das Kontrastmittel",
+              "g": "contrast dye"
+            },
+            " ",
+            {
+              "w": "erkennen",
+              "l": "erkennen",
+              "g": "detect"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            ". ",
+            {
+              "w": "Nierenkrebs",
+              "l": "der Nierenkrebs",
+              "g": "kidney cancer"
+            },
+            " ",
+            {
+              "w": "gilt",
+              "l": "gelten",
+              "g": "is considered"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "schwer",
+              "l": "schwer",
+              "g": "hard"
+            },
+            " ",
+            {
+              "w": "früh",
+              "l": "früh",
+              "g": "early"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "entdecken",
+              "l": "entdecken",
+              "g": "find"
+            },
+            ", ",
+            {
+              "w": "weil",
+              "l": "weil",
+              "g": "because"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "keinen",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Reihentest",
+              "l": "der Reihentest",
+              "g": "routine screening test"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            ", ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "ihn",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mammografie",
+              "l": "die Mammografie",
+              "g": "mammography"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Brustkrebs",
+              "l": "der Brustkrebs",
+              "g": "breast cancer"
+            },
+            " ",
+            {
+              "w": "darstellt",
+              "l": "darstellen",
+              "g": "represents"
+            },
+            "."
+          ],
+          "en": "A team at the University of Cambridge has presented an AI tool called RADAR in the journal “Nature Health”, which is meant to detect kidney cancer on CT scans without contrast dye. Kidney cancer is considered hard to find early because there is so far no routine test for it, such as mammography is for breast cancer."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "program"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "1.300",
+              "l": "1.300",
+              "g": "1,300"
+            },
+            " ",
+            {
+              "w": "Bildpaaren",
+              "l": "das Bildpaar",
+              "g": "image pairs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            ", ",
+            {
+              "w": "jeweils",
+              "l": "jeweils",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Aufnahme",
+              "l": "die Aufnahme",
+              "g": "scan"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Kontrastmittel",
+              "l": "das Kontrastmittel",
+              "g": "contrast dye"
+            },
+            " ",
+            {
+              "w": "derselben",
+              "l": "derselbe",
+              "g": "the same"
+            },
+            " ",
+            {
+              "w": "Person",
+              "l": "die Person",
+              "g": "person"
+            },
+            ". ",
+            {
+              "w": "Getestet",
+              "l": "testen",
+              "g": "tested"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Yorkshire",
+              "l": "Yorkshire",
+              "g": "Yorkshire"
+            },
+            " ",
+            {
+              "w": "Kidney",
+              "l": "Kidney",
+              "g": "Kidney"
+            },
+            " ",
+            {
+              "w": "Screening",
+              "l": "das Screening",
+              "g": "Screening"
+            },
+            " ",
+            {
+              "w": "Trial",
+              "l": "Trial",
+              "g": "Trial"
+            },
+            ", ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one / people"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "4.000",
+              "l": "4.000",
+              "g": "4,000"
+            },
+            " ",
+            {
+              "w": "Teilnehmern",
+              "l": "der Teilnehmer",
+              "g": "participants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "prüfte",
+              "l": "prüfen",
+              "g": "checked"
+            },
+            ", ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Lungenkrebs-Screening",
+              "l": "das Lungenkrebs-Screening",
+              "g": "lung cancer screening"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nieren",
+              "l": "die Niere",
+              "g": "kidneys",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "lässt",
+              "l": "lassen",
+              "g": "(sich lassen = can be)"
+            },
+            ". ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "in (the case of)"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Personen",
+              "l": "die Person",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was"
+            },
+            " ",
+            {
+              "w": "Krebs",
+              "l": "der Krebs",
+              "g": "cancer"
+            },
+            " ",
+            {
+              "w": "bestätigt",
+              "l": "bestätigen",
+              "g": "confirmed"
+            },
+            "; ",
+            {
+              "w": "RADAR",
+              "l": "RADAR",
+              "g": "RADAR"
+            },
+            " ",
+            {
+              "w": "markierte",
+              "l": "markieren",
+              "g": "flagged"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            "."
+          ],
+          "en": "The program was trained with around 1,300 image pairs, each consisting of a scan with and one without contrast dye from the same person. It was tested on data from the Yorkshire Kidney Screening Trial, in which almost 4,000 participants were used to check whether lung cancer screening can also be used for the kidneys. Cancer was confirmed in 13 people; RADAR flagged all 13."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Darüber",
+              "l": "darüber",
+              "g": "over that"
+            },
+            " ",
+            {
+              "w": "hinaus",
+              "l": "hinaus",
+              "g": "beyond"
+            },
+            " ",
+            {
+              "w": "erfasste",
+              "l": "erfassen",
+              "g": "detected"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "gutartige",
+              "l": "gutartig",
+              "g": "benign"
+            },
+            " ",
+            {
+              "w": "Tumoren",
+              "l": "der Tumor",
+              "g": "tumours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "acht",
+              "l": "acht",
+              "g": "eight"
+            },
+            " ",
+            {
+              "w": "Läsionen",
+              "l": "die Läsion",
+              "g": "lesions",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "abgeklärt",
+              "l": "abklären",
+              "g": "investigated"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "be / become"
+            },
+            " ",
+            {
+              "w": "mussten",
+              "l": "müssen",
+              "g": "had to"
+            },
+            "; ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vier",
+              "l": "vier",
+              "g": "four"
+            },
+            " ",
+            {
+              "w": "übersehenen",
+              "l": "übersehen",
+              "g": "overlooked"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "höchstens",
+              "l": "höchstens",
+              "g": "at most"
+            },
+            " ",
+            {
+              "w": "18",
+              "l": "18",
+              "g": "18"
+            },
+            " ",
+            {
+              "w": "Millimeter",
+              "l": "der Millimeter",
+              "g": "millimetres"
+            },
+            " ",
+            {
+              "w": "groß",
+              "l": "groß",
+              "g": "large"
+            },
+            ". ",
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "markierte",
+              "l": "markieren",
+              "g": "flagged"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Raumforderung",
+              "l": "die Raumforderung",
+              "g": "mass"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ursprünglichen",
+              "l": "ursprünglich",
+              "g": "original"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "aufgefallen",
+              "l": "auffallen",
+              "g": "noticed"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ". ",
+            {
+              "w": "Simulationen",
+              "l": "die Simulation",
+              "g": "simulations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "könnte",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einsatz",
+              "l": "der Einsatz",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Vorfilter",
+              "l": "der Vorfilter",
+              "g": "pre-filter"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kosten",
+              "l": "die Kosten",
+              "g": "costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "44",
+              "l": "44",
+              "g": "44"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Strahlenbelastung",
+              "l": "die Strahlenbelastung",
+              "g": "radiation exposure"
+            },
+            " ",
+            {
+              "w": "durch",
+              "l": "durch",
+              "g": "through"
+            },
+            " ",
+            {
+              "w": "Folgeuntersuchungen",
+              "l": "die Folgeuntersuchung",
+              "g": "follow-up examinations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "29",
+              "l": "29",
+              "g": "29"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "senken",
+              "l": "senken",
+              "g": "cut"
+            },
+            "."
+          ],
+          "en": "In addition, it detected five benign tumours as well as four of eight lesions that needed further investigation; the four it missed were at most 18 millimetres in size. It also flagged a mass that had gone unnoticed in the original study. According to simulations, use as a pre-filter could cut costs by about 44 percent and radiation exposure from follow-up examinations by around 29 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Autoren",
+              "l": "der Autor",
+              "g": "authors",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "betonen",
+              "l": "betonen",
+              "g": "stress"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Grenzen",
+              "l": "die Grenze",
+              "g": "limits",
+              "n": "plural"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "bestätigter",
+              "l": "bestätigt",
+              "g": "confirmed"
+            },
+            " ",
+            {
+              "w": "Fälle",
+              "l": "der Fall",
+              "g": "cases",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "klein",
+              "l": "klein",
+              "g": "small"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einsparungen",
+              "l": "die Einsparung",
+              "g": "savings",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beruhen",
+              "l": "beruhen",
+              "g": "are based"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Modellannahmen",
+              "l": "die Modellannahme",
+              "g": "model assumptions",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "realen",
+              "l": "real",
+              "g": "real"
+            },
+            " ",
+            {
+              "w": "Programm",
+              "l": "das Programm",
+              "g": "program"
+            },
+            ". ",
+            {
+              "w": "Erstautor",
+              "l": "der Erstautor",
+              "g": "first author"
+            },
+            " ",
+            {
+              "w": "Zeyu",
+              "l": "Zeyu",
+              "g": "Zeyu"
+            },
+            " ",
+            {
+              "w": "Gao",
+              "l": "Gao",
+              "g": "Gao"
+            },
+            " ",
+            {
+              "w": "erklärte",
+              "l": "erklären",
+              "g": "explained"
+            },
+            ", ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "routinemäßigen",
+              "l": "routinemäßig",
+              "g": "routine"
+            },
+            " ",
+            {
+              "w": "Einsatz",
+              "l": "der Einsatz",
+              "g": "use"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "weitere",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Validierung",
+              "l": "die Validierung",
+              "g": "validation"
+            },
+            " ",
+            {
+              "w": "nötig",
+              "l": "nötig",
+              "g": "necessary"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "vielversprechender",
+              "l": "vielversprechend",
+              "g": "promising"
+            },
+            " ",
+            {
+              "w": "Ansatz",
+              "l": "der Ansatz",
+              "g": "approach"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for the"
+            },
+            " ",
+            {
+              "w": "Vorauswahl",
+              "l": "die Vorauswahl",
+              "g": "pre-selection"
+            },
+            ", ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Ersatz",
+              "l": "der Ersatz",
+              "g": "substitute"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Urteil",
+              "l": "das Urteil",
+              "g": "judgement"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Radiologen",
+              "l": "der Radiologe",
+              "g": "radiologists",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The authors stress the limits: the number of confirmed cases is small, and the savings are based on model assumptions, not on a real programme. First author Zeyu Gao said that further validation is needed before routine use. The tool is a promising approach for pre-selection, but no substitute for the judgement of radiologists."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wofür wurde RADAR entwickelt?",
+          "q_en": "What was RADAR developed for?",
+          "options": [
+            "Zur Behandlung von Lungenkrebs",
+            "Zur Erkennung von Nierenkrebs auf CT-Bildern",
+            "Zur Planung von Operationen"
+          ],
+          "options_en": [
+            "To treat lung cancer",
+            "To detect kidney cancer on CT images",
+            "To plan operations"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Womit wurde das Programm trainiert?",
+          "q_en": "What was the program trained with?",
+          "options": [
+            "Mit Bildpaaren mit und ohne Kontrastmittel",
+            "Nur mit Aufnahmen von Lungen",
+            "Mit Daten aus Fitnessuhren"
+          ],
+          "options_en": [
+            "With image pairs with and without contrast dye",
+            "Only with lung scans",
+            "With data from fitness watches"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was beruht laut Text auf Modellannahmen?",
+          "q_en": "What is based on model assumptions according to the text?",
+          "options": [
+            "Die Zahl der bestätigten Krebsfälle",
+            "Die Einsparungen bei Kosten und Strahlung",
+            "Die Größe der Teilnehmergruppe"
+          ],
+          "options_en": [
+            "The number of confirmed cancer cases",
+            "The savings in costs and radiation",
+            "The size of the participant group"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie beschreiben die Autoren das Werkzeug?",
+          "q_en": "How do the authors describe the tool?",
+          "options": [
+            "Als Ersatz für Radiologen",
+            "Als bereits fertiges Screening-Programm",
+            "Als vielversprechende Vorauswahl, die noch mehr Prüfung braucht"
+          ],
+          "options_en": [
+            "As a replacement for radiologists",
+            "As an already finished screening programme",
+            "As a promising pre-selection that needs more validation"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

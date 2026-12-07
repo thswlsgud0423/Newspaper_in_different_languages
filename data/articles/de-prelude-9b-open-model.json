@@ -1,0 +1,2938 @@
+{
+  "id": "de-prelude-9b-open-model",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "OpenEuroLLM releases fully open base model Prelude 9B",
+  "sources": [
+    {
+      "name": "Techzine",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    },
+    {
+      "name": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/openeurollm-releases-fully-open-prelude-9b-base-model-85366133"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Europa",
+            "l": "Europa",
+            "g": "Europe"
+          },
+          " ",
+          {
+            "w": "veröffentlicht",
+            "l": "veröffentlichen",
+            "g": "published"
+          },
+          " ",
+          {
+            "w": "offenes",
+            "l": "offen",
+            "g": "open"
+          },
+          " ",
+          {
+            "w": "KI-Modell",
+            "l": "das KI-Modell",
+            "g": "AI model"
+          },
+          " ",
+          {
+            "w": "Prelude",
+            "l": "Prelude",
+            "g": "Prelude (model name)"
+          },
+          " ",
+          {
+            "w": "9B",
+            "l": "9B",
+            "g": "9 billion (parameters)"
+          }
+        ],
+        "en": "Europe releases open AI model Prelude 9B"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "europäisches",
+              "l": "europäisch",
+              "g": "European"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "KI-Modell",
+              "l": "das KI-Modell",
+              "g": "AI model"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Prelude",
+              "l": "Prelude",
+              "g": "Prelude (model name)"
+            },
+            " ",
+            {
+              "w": "9B",
+              "l": "9B",
+              "g": "9 billion (parameters)"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "OpenEuroLLM",
+              "l": "OpenEuroLLM",
+              "g": "OpenEuroLLM (project name)"
+            },
+            ". ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "gives"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "herauskommen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "heraus",
+              "l": "herauskommen",
+              "g": "(part of herauskommen)"
+            },
+            "."
+          ],
+          "en": "A European project has released a new AI model. It is called Prelude 9B. The project is called OpenEuroLLM. The EU gives money for it. The model came out on 3 December."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Trainingsdaten",
+              "l": "die Trainingsdaten",
+              "g": "training data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Code",
+              "l": "der Code",
+              "g": "code"
+            },
+            ". ",
+            {
+              "w": "Jeder",
+              "l": "jeder",
+              "g": "everyone"
+            },
+            " ",
+            {
+              "w": "darf",
+              "l": "dürfen",
+              "g": "may"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "them"
+            },
+            " ",
+            {
+              "w": "benutzen",
+              "l": "benutzen",
+              "g": "use"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Team",
+              "l": "das Team",
+              "g": "team"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Texte",
+              "l": "der Text",
+              "g": "texts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "35",
+              "l": "35",
+              "g": "35"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benutzt",
+              "l": "benutzen",
+              "g": "used"
+            },
+            ", ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "lief",
+              "l": "laufen",
+              "g": "ran"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "großen",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Supercomputer",
+              "l": "der Supercomputer",
+              "g": "supercomputer"
+            },
+            "."
+          ],
+          "en": "The model is open. The team also shows the training data and the code. Anyone may use them. The team used texts in 35 languages, including German. The training ran on a very large supercomputer."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Prelude",
+              "l": "Prelude",
+              "g": "Prelude (model name)"
+            },
+            " ",
+            {
+              "w": "9B",
+              "l": "9B",
+              "g": "9 billion (parameters)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Basismodell",
+              "l": "das Basismodell",
+              "g": "base model"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Wort",
+              "l": "das Wort",
+              "g": "word"
+            },
+            " ",
+            {
+              "w": "vorhersagen",
+              "l": "vorhersagen",
+              "g": "predict"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Chatbot",
+              "l": "der Chatbot",
+              "g": "chatbot"
+            },
+            ". ",
+            {
+              "w": "Man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "muss",
+              "l": "müssen",
+              "g": "must"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "zuerst",
+              "l": "zuerst",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "weiter",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "trainieren",
+              "l": "trainieren",
+              "g": "train"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einigen",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "bessere",
+              "l": "gut",
+              "g": "better"
+            },
+            " ",
+            {
+              "w": "Version",
+              "l": "die Version",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            "."
+          ],
+          "en": "Prelude 9B is a base model. It can only predict the next word. It is not a chatbot yet. You first have to train it further. A better version is supposed to come in a few weeks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann kam das Modell heraus?",
+          "q_en": "When did the model come out?",
+          "options": [
+            "Am 3. Dezember",
+            "Am 3. November",
+            "Am 13. Dezember"
+          ],
+          "options_en": [
+            "On 3 December",
+            "On 3 November",
+            "On 13 December"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer gibt dem Projekt Geld?",
+          "q_en": "Who gives the project money?",
+          "options": [
+            "Eine Bank",
+            "Die EU",
+            "Ein Chatbot"
+          ],
+          "options_en": [
+            "A bank",
+            "The EU",
+            "A chatbot"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was kann Prelude 9B noch nicht?",
+          "q_en": "What can Prelude 9B not do yet?",
+          "options": [
+            "Texte lesen",
+            "Deutsch verstehen",
+            "Als Chatbot antworten"
+          ],
+          "options_en": [
+            "Read texts",
+            "Understand German",
+            "Answer as a chatbot"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "OpenEuroLLM",
+            "l": "OpenEuroLLM",
+            "g": "OpenEuroLLM (project name)"
+          },
+          " ",
+          {
+            "w": "veröffentlicht",
+            "l": "veröffentlichen",
+            "g": "published"
+          },
+          " ",
+          {
+            "w": "erstes",
+            "l": "erste",
+            "g": "first"
+          },
+          " ",
+          {
+            "w": "vollständig",
+            "l": "vollständig",
+            "g": "fully"
+          },
+          " ",
+          {
+            "w": "offenes",
+            "l": "offen",
+            "g": "open"
+          },
+          " ",
+          {
+            "w": "Modell",
+            "l": "das Modell",
+            "g": "model"
+          }
+        ],
+        "en": "OpenEuroLLM releases its first fully open model"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU-geförderte",
+              "l": "EU-gefördert",
+              "g": "EU-funded"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "OpenEuroLLM",
+              "l": "OpenEuroLLM",
+              "g": "OpenEuroLLM (project name)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "erstes",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "offizielles",
+              "l": "offiziell",
+              "g": "official"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "is called"
+            },
+            " ",
+            {
+              "w": "Prelude",
+              "l": "Prelude",
+              "g": "Prelude (model name)"
+            },
+            " ",
+            {
+              "w": "9B",
+              "l": "9B",
+              "g": "9 billion (parameters)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Sprachmodell",
+              "l": "das Sprachmodell",
+              "g": "language model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Parametern",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The EU-funded project OpenEuroLLM released its first official model on 3 December. It is called Prelude 9B and is a language model with about nine billion parameters."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Besonders",
+              "l": "besonders",
+              "g": "especially"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ", ",
+            {
+              "w": "dass",
+              "l": "dass",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ". ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Trainingsdaten",
+              "l": "die Trainingsdaten",
+              "g": "training data",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Code",
+              "l": "der Code",
+              "g": "code"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Trainingsprotokolle",
+              "l": "das Trainingsprotokoll",
+              "g": "training logs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Apache-2.0-Lizenz",
+              "l": "die Lizenz",
+              "g": "Apache 2.0 licence"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Verfügung",
+              "l": "die Verfügung",
+              "g": "disposal (zur Verfügung stehen = be available)"
+            },
+            ". ",
+            {
+              "w": "Trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Billionen",
+              "l": "die Billion",
+              "g": "trillion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Token",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Supercomputer",
+              "l": "der Supercomputer",
+              "g": "supercomputer"
+            },
+            " ",
+            {
+              "w": "Leonardo",
+              "l": "Leonardo",
+              "g": "Leonardo (supercomputer name)"
+            },
+            ", ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "1.024",
+              "l": "1.024",
+              "g": "1.024"
+            },
+            " ",
+            {
+              "w": "Grafikprozessoren",
+              "l": "der Grafikprozessor",
+              "g": "graphics processors",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "What is special is that not only the model is open. The training data, the code and the training logs are also available under the Apache 2.0 licence. Training used around ten trillion tokens on the Leonardo supercomputer, with 1,024 graphics processors."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "kennt",
+              "l": "kennen",
+              "g": "knows"
+            },
+            " ",
+            {
+              "w": "35",
+              "l": "35",
+              "g": "35"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            ", ",
+            {
+              "w": "Mathematik",
+              "l": "die Mathematik",
+              "g": "mathematics"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Code",
+              "l": "der Code",
+              "g": "code"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "berichtet",
+              "l": "berichten",
+              "g": "reports"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "guten",
+              "l": "gut",
+              "g": "good"
+            },
+            " ",
+            {
+              "w": "Ergebnissen",
+              "l": "das Ergebnis",
+              "g": "results",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "ausführlichen",
+              "l": "ausführlich",
+              "g": "detailed"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ", ",
+            {
+              "w": "Norwegisch",
+              "l": "das Norwegisch",
+              "g": "Norwegian"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Finnisch",
+              "l": "das Finnisch",
+              "g": "Finnish"
+            },
+            ". ",
+            {
+              "w": "Unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "lagen",
+              "l": "vorliegen",
+              "g": "existed"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "yet"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vorliegen",
+              "g": "(part of vorliegen)"
+            },
+            "."
+          ],
+          "en": "The model knows 35 languages. However, about 80 percent of the data is English, mathematics and code. The project reports good results, including detailed tests for German, Norwegian and Finnish. According to the reports, independent tests did not yet exist."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Prelude",
+              "l": "Prelude",
+              "g": "Prelude (model name)"
+            },
+            " ",
+            {
+              "w": "9B",
+              "l": "9B",
+              "g": "9 billion (parameters)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "reines",
+              "l": "rein",
+              "g": "pure"
+            },
+            " ",
+            {
+              "w": "Basismodell",
+              "l": "das Basismodell",
+              "g": "base model"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "führen",
+              "g": "holds"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Gespräche",
+              "l": "das Gespräch",
+              "g": "conversations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Sicherheit",
+              "l": "die Sicherheit",
+              "g": "safety"
+            },
+            " ",
+            {
+              "w": "getrimmt",
+              "l": "trimmen",
+              "g": "tuned"
+            },
+            ". ",
+            {
+              "w": "Als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Chatbot",
+              "l": "der Chatbot",
+              "g": "chatbot"
+            },
+            " ",
+            {
+              "w": "sollte",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "weiteres",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Training",
+              "l": "das Training",
+              "g": "training"
+            },
+            " ",
+            {
+              "w": "einsetzen",
+              "l": "einsetzen",
+              "g": "use"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "nachtrainierte",
+              "l": "nachtrainiert",
+              "g": "further-trained"
+            },
+            " ",
+            {
+              "w": "Version",
+              "l": "die Version",
+              "g": "version"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einigen",
+              "l": "einige",
+              "g": "some"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            "."
+          ],
+          "en": "Prelude 9B is a pure base model. It does not hold conversations and is not tuned for safety. You should therefore not use it as a chatbot without further training. A further-trained version is supposed to follow in a few weeks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Sprachen kennt das Modell?",
+          "q_en": "How many languages does the model know?",
+          "options": [
+            "13",
+            "35",
+            "53"
+          ],
+          "options_en": [
+            "13",
+            "35",
+            "53"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was steht unter der Apache-2.0-Lizenz zur Verfügung?",
+          "q_en": "What is available under the Apache 2.0 licence?",
+          "options": [
+            "Nur das Modell",
+            "Nur der Chatbot",
+            "Modell, Daten und Code"
+          ],
+          "options_en": [
+            "Only the model",
+            "Only the chatbot",
+            "Model, data and code"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wo wurde das Modell trainiert?",
+          "q_en": "Where was the model trained?",
+          "options": [
+            "Auf dem Supercomputer Leonardo",
+            "Auf einem Laptop",
+            "In einer Cloud von Amazon"
+          ],
+          "options_en": [
+            "On the Leonardo supercomputer",
+            "On a laptop",
+            "In an Amazon cloud"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was soll in einigen Wochen folgen?",
+          "q_en": "What is supposed to follow in a few weeks?",
+          "options": [
+            "Ein neues Basismodell",
+            "Eine nachtrainierte Version",
+            "Ein Verbot"
+          ],
+          "options_en": [
+            "A new base model",
+            "A further-trained version",
+            "A ban"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Vollständig",
+            "l": "vollständig",
+            "g": "fully"
+          },
+          " ",
+          {
+            "w": "offen",
+            "l": "offen",
+            "g": "open"
+          },
+          ": ",
+          {
+            "w": "OpenEuroLLM",
+            "l": "OpenEuroLLM",
+            "g": "OpenEuroLLM (project name)"
+          },
+          " ",
+          {
+            "w": "stellt",
+            "l": "vorstellen",
+            "g": "presents"
+          },
+          " ",
+          {
+            "w": "Basismodell",
+            "l": "das Basismodell",
+            "g": "base model"
+          },
+          " ",
+          {
+            "w": "Prelude",
+            "l": "Prelude",
+            "g": "Prelude (model name)"
+          },
+          " ",
+          {
+            "w": "9B",
+            "l": "9B",
+            "g": "9 billion (parameters)"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vorstellen",
+            "g": "(part of vorstellen)"
+          }
+        ],
+        "en": "Fully open: OpenEuroLLM presents base model Prelude 9B"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "EU",
+              "l": "die EU",
+              "g": "EU"
+            },
+            " ",
+            {
+              "w": "kofinanzierte",
+              "l": "kofinanziert",
+              "g": "co-funded"
+            },
+            " ",
+            {
+              "w": "Konsortium",
+              "l": "das Konsortium",
+              "g": "consortium"
+            },
+            " ",
+            {
+              "w": "OpenEuroLLM",
+              "l": "OpenEuroLLM",
+              "g": "OpenEuroLLM (project name)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "erstes",
+              "l": "erste",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "offizielles",
+              "l": "offiziell",
+              "g": "official"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ". ",
+            {
+              "w": "Prelude",
+              "l": "Prelude",
+              "g": "Prelude (model name)"
+            },
+            " ",
+            {
+              "w": "9B",
+              "l": "9B",
+              "g": "9 billion (parameters)"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "dichtes",
+              "l": "dicht",
+              "g": "dense (all parameters used)"
+            },
+            ", ",
+            {
+              "w": "rein",
+              "l": "rein",
+              "g": "purely"
+            },
+            " ",
+            {
+              "w": "textbasiertes",
+              "l": "textbasiert",
+              "g": "text-based"
+            },
+            " ",
+            {
+              "w": "Basismodell",
+              "l": "das Basismodell",
+              "g": "base model"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "neun",
+              "l": "neun",
+              "g": "nine"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Parametern",
+              "l": "der Parameter",
+              "g": "parameters",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "dessen",
+              "l": "dessen",
+              "g": "whose"
+            },
+            " ",
+            {
+              "w": "Architektur",
+              "l": "die Architektur",
+              "g": "architecture"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "eng",
+              "l": "eng",
+              "g": "closely"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "on (sich anlehnen an = be modelled on)"
+            },
+            " ",
+            {
+              "w": "Qwen",
+              "l": "Qwen",
+              "g": "Qwen (an AI model family)"
+            },
+            " ",
+            {
+              "w": "3",
+              "l": "3",
+              "g": "3"
+            },
+            " ",
+            {
+              "w": "anlehnt",
+              "l": "anlehnen",
+              "g": "is modelled"
+            },
+            "."
+          ],
+          "en": "The consortium OpenEuroLLM, co-funded by the EU, presented its first official model on 3 December. Prelude 9B is a dense, purely text-based base model with around nine billion parameters whose architecture is closely modelled on Qwen 3."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Bemerkenswert",
+              "l": "bemerkenswert",
+              "g": "remarkable"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Offenheit",
+              "l": "die Offenheit",
+              "g": "openness"
+            },
+            ": ",
+            {
+              "w": "Neben",
+              "l": "neben",
+              "g": "besides"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modellgewichten",
+              "l": "das Modellgewicht",
+              "g": "model weights",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "Trainingsdaten",
+              "l": "die Trainingsdaten",
+              "g": "training data",
+              "n": "plural"
+            },
+            ", ",
+            {
+              "w": "Konfiguration",
+              "l": "die Konfiguration",
+              "g": "configuration"
+            },
+            ", ",
+            {
+              "w": "Code",
+              "l": "der Code",
+              "g": "code"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Protokolle",
+              "l": "das Protokoll",
+              "g": "logs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            ", ",
+            {
+              "w": "alles",
+              "l": "alles",
+              "g": "everything"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "under"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Apache-2.0-Lizenz",
+              "l": "die Lizenz",
+              "g": "Apache 2.0 licence"
+            },
+            ". ",
+            {
+              "w": "Trainiert",
+              "l": "trainieren",
+              "g": "trained"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Supercomputer",
+              "l": "der Supercomputer",
+              "g": "supercomputer"
+            },
+            " ",
+            {
+              "w": "Leonardo",
+              "l": "Leonardo",
+              "g": "Leonardo (supercomputer name)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "1.024",
+              "l": "1.024",
+              "g": "1.024"
+            },
+            " ",
+            {
+              "w": "GPUs",
+              "l": "die GPU",
+              "g": "GPUs (graphics processors)",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "zehn",
+              "l": "zehn",
+              "g": "ten"
+            },
+            " ",
+            {
+              "w": "Billionen",
+              "l": "die Billion",
+              "g": "trillion",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Token",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "80",
+              "l": "80",
+              "g": "80"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bestehen",
+              "l": "bestehen",
+              "g": "consist"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Englisch",
+              "l": "das Englisch",
+              "g": "English"
+            },
+            ", ",
+            {
+              "w": "Mathematik",
+              "l": "die Mathematik",
+              "g": "mathematics"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Code",
+              "l": "der Code",
+              "g": "code"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Rest",
+              "l": "der Rest",
+              "g": "rest"
+            },
+            " ",
+            {
+              "w": "verteilt",
+              "l": "verteilen",
+              "g": "is spread"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "andere",
+              "l": "ander",
+              "g": "other"
+            },
+            " ",
+            {
+              "w": "Sprachen",
+              "l": "die Sprache",
+              "g": "languages",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kontext",
+              "l": "der Kontext",
+              "g": "context (text length the model can process)"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "256.000",
+              "l": "256.000",
+              "g": "256.000"
+            },
+            " ",
+            {
+              "w": "Token",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erweitert",
+              "l": "erweitern",
+              "g": "extended"
+            },
+            "."
+          ],
+          "en": "The openness is remarkable: besides the model weights, training data, configuration, code and logs were published, all under the Apache 2.0 licence. Training took place on the Leonardo supercomputer with 1,024 GPUs and around ten trillion tokens. Around 80 percent of the data consists of English, mathematics and code; the rest is spread across other languages. The context was extended to 256,000 tokens."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konsortium",
+              "l": "das Konsortium",
+              "g": "consortium"
+            },
+            " ",
+            {
+              "w": "schneidet",
+              "l": "abschneiden",
+              "g": "performs"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "mehrsprachigen",
+              "l": "mehrsprachig",
+              "g": "multilingual"
+            },
+            " ",
+            {
+              "w": "Benchmarks",
+              "l": "der Benchmark",
+              "g": "benchmarks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stark",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "abschneiden",
+              "g": "(part of abschneiden)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "hält",
+              "l": "mithalten",
+              "g": "keeps up"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "englischen",
+              "l": "englisch",
+              "g": "English"
+            },
+            " ",
+            {
+              "w": "Tests",
+              "l": "der Test",
+              "g": "tests",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mithalten",
+              "g": "(part of mithalten)"
+            },
+            " ",
+            {
+              "w": "vergleichbaren",
+              "l": "vergleichbar",
+              "g": "comparable"
+            },
+            " ",
+            {
+              "w": "offenen",
+              "l": "offen",
+              "g": "open"
+            },
+            " ",
+            {
+              "w": "Modellen",
+              "l": "das Modell",
+              "g": "models",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mithalten",
+              "g": "(part of mithalten)"
+            },
+            "; ",
+            {
+              "w": "ausführliche",
+              "l": "ausführlich",
+              "g": "detailed"
+            },
+            " ",
+            {
+              "w": "Auswertungen",
+              "l": "die Auswertung",
+              "g": "evaluations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "gives"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Deutsch",
+              "l": "das Deutsch",
+              "g": "German"
+            },
+            ", ",
+            {
+              "w": "Norwegisch",
+              "l": "das Norwegisch",
+              "g": "Norwegian"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Finnisch",
+              "l": "das Finnisch",
+              "g": "Finnish"
+            },
+            ". ",
+            {
+              "w": "Dabei",
+              "l": "dabei",
+              "g": "(dabei handelt es sich um = these are)"
+            },
+            " ",
+            {
+              "w": "handelt",
+              "l": "handeln",
+              "g": "deals"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(handelt sich um = is about)"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(handelt sich um = is about)"
+            },
+            " ",
+            {
+              "w": "Eigenangaben",
+              "l": "die Eigenangabe",
+              "g": "the consortium's own figures",
+              "n": "plural"
+            },
+            "; ",
+            {
+              "w": "unabhängige",
+              "l": "unabhängig",
+              "g": "independent"
+            },
+            " ",
+            {
+              "w": "Überprüfungen",
+              "l": "die Überprüfung",
+              "g": "checks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "erwähnt",
+              "l": "erwähnen",
+              "g": "mentioned"
+            },
+            "."
+          ],
+          "en": "According to the consortium, the model performs strongly on multilingual benchmarks and keeps up with comparable open models on English tests; detailed evaluations exist for German, Norwegian and Finnish. These are the consortium's own figures; independent checks were not mentioned in the reports."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entwickler",
+              "l": "der Entwickler",
+              "g": "developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "warnen",
+              "l": "warnen",
+              "g": "warn"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(warnen vor = warn against)"
+            },
+            " ",
+            {
+              "w": "überzogenen",
+              "l": "überzogen",
+              "g": "exaggerated"
+            },
+            " ",
+            {
+              "w": "Erwartungen",
+              "l": "die Erwartung",
+              "g": "expectations",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Modell",
+              "l": "das Modell",
+              "g": "model"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "vorhersagen",
+              "g": "predicts"
+            },
+            " ",
+            {
+              "w": "lediglich",
+              "l": "lediglich",
+              "g": "merely"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nächste",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Token",
+              "l": "das Token",
+              "g": "tokens",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "voraus",
+              "l": "vorhersagen",
+              "g": "(part of vorhersagen)"
+            },
+            ", ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Sicherheitsabstimmung",
+              "l": "die Sicherheitsabstimmung",
+              "g": "safety alignment"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ausdrücklich",
+              "l": "ausdrücklich",
+              "g": "explicitly"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Chatbot",
+              "l": "der Chatbot",
+              "g": "chatbot"
+            },
+            " ",
+            {
+              "w": "gedacht",
+              "l": "denken",
+              "g": "intended"
+            },
+            ". ",
+            {
+              "w": "Sein",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Wissen",
+              "l": "das Wissen",
+              "g": "knowledge"
+            },
+            " ",
+            {
+              "w": "reicht",
+              "l": "reichen",
+              "g": "extends"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "2025",
+              "l": "2025",
+              "g": "2025"
+            },
+            ". ",
+            {
+              "w": "Flüssigkeit",
+              "l": "die Flüssigkeit",
+              "g": "fluency"
+            },
+            " ",
+            {
+              "w": "dürfe",
+              "l": "dürfen",
+              "g": "may (reported speech)"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one (people in general)"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Genauigkeit",
+              "l": "die Genauigkeit",
+              "g": "accuracy"
+            },
+            " ",
+            {
+              "w": "verwechseln",
+              "l": "verwechseln",
+              "g": "confuse"
+            },
+            ", ",
+            {
+              "w": "heißt",
+              "l": "heißen",
+              "g": "(es heißt = it is said)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "nachtrainierte",
+              "l": "nachtrainiert",
+              "g": "further-trained"
+            },
+            " ",
+            {
+              "w": "Variante",
+              "l": "die Variante",
+              "g": "variant"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kommenden",
+              "l": "kommend",
+              "g": "coming"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            "."
+          ],
+          "en": "The developers warn against exaggerated expectations. The model merely predicts the next token, has no safety alignment and is explicitly not intended as a chatbot. Its knowledge extends to the end of 2025. Fluency should not be confused with accuracy, it says. A further-trained variant has been announced for the coming weeks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Woran lehnt sich die Architektur von Prelude 9B an?",
+          "q_en": "What is the architecture of Prelude 9B modelled on?",
+          "options": [
+            "An Qwen 3",
+            "An GPT-2",
+            "An Leonardo"
+          ],
+          "options_en": [
+            "On Qwen 3",
+            "On GPT-2",
+            "On Leonardo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woraus bestehen rund 80 Prozent der Trainingsdaten?",
+          "q_en": "What do around 80 percent of the training data consist of?",
+          "options": [
+            "Aus deutschen Texten",
+            "Aus Bildern",
+            "Aus Englisch, Mathematik und Code"
+          ],
+          "options_en": [
+            "Of German texts",
+            "Of images",
+            "Of English, mathematics and code"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was gilt für die Benchmark-Ergebnisse?",
+          "q_en": "What applies to the benchmark results?",
+          "options": [
+            "Sie stammen vom Konsortium selbst.",
+            "Sie wurden von der EU geprüft.",
+            "Sie fehlen ganz."
+          ],
+          "options_en": [
+            "They come from the consortium itself.",
+            "They were checked by the EU.",
+            "They are missing entirely."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Bis wann reicht das Wissen des Modells?",
+          "q_en": "Until when does the model's knowledge extend?",
+          "options": [
+            "Bis Mitte 2024",
+            "Bis Ende 2025",
+            "Bis Dezember 2026"
+          ],
+          "options_en": [
+            "Until mid-2024",
+            "Until the end of 2025",
+            "Until December 2026"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}

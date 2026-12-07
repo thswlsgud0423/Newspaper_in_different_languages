@@ -1,0 +1,3236 @@
+{
+  "id": "de-battery-storage-grid-operators",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "environment",
+  "title_en": "Germany adds 2.1 GW of large battery storage in 2026, Mitnetz leads",
+  "sources": [
+    {
+      "name": "pv magazine Deutschland",
+      "url": "https://www.pv-magazine.de/2026/12/03/mitnetz-schliesst-2026-bisher-die-meisten-grossspeicher-ans-netz-an/"
+    },
+    {
+      "name": "photovoltaik.sh",
+      "url": "https://www.photovoltaik.sh/news/mitnetz-verzeichnet-2026-groessten-zubau-von-batteriespeichern/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          " ",
+          {
+            "w": "baut",
+            "l": "bauen",
+            "g": "is building"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "more"
+          },
+          " ",
+          {
+            "w": "Batteriespeicher",
+            "l": "der Batteriespeicher",
+            "g": "battery storage units",
+            "n": "plural"
+          }
+        ],
+        "en": "Germany is building more battery storage"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "baut",
+              "l": "bauen",
+              "g": "is building"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Batteriespeicher",
+              "l": "der Batteriespeicher",
+              "g": "battery storage units",
+              "n": "plural"
+            },
+            ". ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "nimmt",
+              "l": "aufnehmen",
+              "g": "takes in"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "aufnehmen",
+              "g": "(part of aufnehmen)"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "abgeben",
+              "g": "releases"
+            },
+            " ",
+            {
+              "w": "ihn",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "später",
+              "l": "spät",
+              "g": "later"
+            },
+            " ",
+            {
+              "w": "wieder",
+              "l": "wieder",
+              "g": "again"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "abgeben",
+              "g": "(part of abgeben)"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "hilft",
+              "l": "helfen",
+              "g": "helps"
+            },
+            ", ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "when"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Sonne",
+              "l": "die Sonne",
+              "g": "sun"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "scheint",
+              "l": "scheinen",
+              "g": "shines"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Wind",
+              "l": "der Wind",
+              "g": "wind"
+            },
+            " ",
+            {
+              "w": "weht",
+              "l": "wehen",
+              "g": "blows"
+            },
+            "."
+          ],
+          "en": "Germany is building many new battery storage units. A storage unit takes in electricity and releases it again later. That helps when the sun is not shining and no wind is blowing."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "4,93",
+              "l": "4,93",
+              "g": "4,93"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "Leistung",
+              "l": "die Leistung",
+              "g": "power"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menge",
+              "l": "die Menge",
+              "g": "amount"
+            },
+            " ",
+            {
+              "w": "Strom",
+              "l": "der Strom",
+              "g": "electricity"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(auf einmal = at once)"
+            },
+            " ",
+            {
+              "w": "einmal",
+              "l": "einmal",
+              "g": "(auf einmal = at once)"
+            },
+            " ",
+            {
+              "w": "abgeben",
+              "l": "abgeben",
+              "g": "release"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            ". ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "dazukommen",
+              "g": "were added"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazukommen",
+              "g": "(part of dazukommen)"
+            },
+            "."
+          ],
+          "en": "Large storage units now have 4.93 gigawatts of power together. That is the amount of electricity they can release at once. About 2.1 gigawatts were added this year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Mitnetz",
+              "l": "Mitnetz",
+              "g": "Mitnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "meisten",
+              "l": "meist",
+              "g": "most"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "ihrem",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            ". ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "betreibt",
+              "l": "betreiben",
+              "g": "runs"
+            },
+            " ",
+            {
+              "w": "Stromnetze",
+              "l": "das Stromnetz",
+              "g": "power grids",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Osten",
+              "l": "der Osten",
+              "g": "east"
+            },
+            " ",
+            {
+              "w": "Deutschlands",
+              "l": "Deutschland",
+              "g": "of Germany"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "750",
+              "l": "750",
+              "g": "750"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "kam",
+              "l": "dazukommen",
+              "g": "was added"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "dazu",
+              "l": "dazukommen",
+              "g": "(part of dazukommen)"
+            },
+            "."
+          ],
+          "en": "The company Mitnetz has the most storage units in its grid. It runs power grids in the east of Germany. It is 750 megawatts. More than half of that was added this year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Platz",
+              "l": "der Platz",
+              "g": "place"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "stands"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "Westnetz",
+              "l": "Westnetz",
+              "g": "Westnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "505",
+              "l": "505",
+              "g": "505"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "ihrem",
+              "l": "ihr",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            "."
+          ],
+          "en": "In second place is the company Westnetz with 505 megawatts. Only 13 companies have more than 50 megawatts in their grid."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel Leistung haben große Speicher zusammen?",
+          "q_en": "How much power do large storage units have together?",
+          "options": [
+            "2,1 Gigawatt",
+            "4,93 Gigawatt",
+            "750 Megawatt"
+          ],
+          "options_en": [
+            "2.1 gigawatts",
+            "4.93 gigawatts",
+            "750 megawatts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Firma hat die meisten Speicher in ihrem Netz?",
+          "q_en": "Which company has the most storage units in its grid?",
+          "options": [
+            "Westnetz",
+            "Avacon",
+            "Mitnetz"
+          ],
+          "options_en": [
+            "Westnetz",
+            "Avacon",
+            "Mitnetz"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Firmen haben mehr als 50 Megawatt?",
+          "q_en": "How many companies have more than 50 megawatts?",
+          "options": [
+            "13",
+            "50",
+            "505"
+          ],
+          "options_en": [
+            "13",
+            "50",
+            "505"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Mitnetz",
+            "l": "Mitnetz",
+            "g": "Mitnetz (grid operator)"
+          },
+          " ",
+          {
+            "w": "schließt",
+            "l": "anschließen",
+            "g": "connects"
+          },
+          " ",
+          {
+            "w": "2026",
+            "l": "2026",
+            "g": "2026"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "meisten",
+            "l": "meist",
+            "g": "most"
+          },
+          " ",
+          {
+            "w": "Großspeicher",
+            "l": "der Großspeicher",
+            "g": "large storage units",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "an",
+            "l": "anschließen",
+            "g": "(part of anschließen)"
+          }
+        ],
+        "en": "Mitnetz connects the most large storage units in 2026"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Große",
+              "l": "groß",
+              "g": "large"
+            },
+            " ",
+            {
+              "w": "Batteriespeicher",
+              "l": "der Batteriespeicher",
+              "g": "battery storage units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are becoming"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "immer",
+              "l": "immer",
+              "g": "(immer wichtiger = more and more important)"
+            },
+            " ",
+            {
+              "w": "wichtiger",
+              "l": "wichtig",
+              "g": "more important"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Battery-Charts",
+              "l": "Battery-Charts",
+              "g": "Battery-Charts (data set of RWTH Aachen)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "RWTH",
+              "l": "RWTH",
+              "g": "RWTH (technical university)"
+            },
+            " ",
+            {
+              "w": "Aachen",
+              "l": "Aachen",
+              "g": "Aachen"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Leistung",
+              "l": "die Leistung",
+              "g": "power"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "4,93",
+              "l": "4,93",
+              "g": "4,93"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            ". ",
+            {
+              "w": "Gemeint",
+              "l": "meinen",
+              "g": "meant"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "(ab = from … upwards)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "."
+          ],
+          "en": "Large battery storage units are becoming more and more important in Germany. According to the Battery-Charts of RWTH Aachen, they had a combined power of 4.93 gigawatts on 1 December. This refers to storage units of one megawatt and above."
+        },
+        {
+          "tokens": [
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "kamen",
+              "l": "hinzukommen",
+              "g": "were added"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "newly"
+            },
+            " ",
+            {
+              "w": "hinzu",
+              "l": "hinzukommen",
+              "g": "(part of hinzukommen)"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "zeigt",
+              "l": "zeigen",
+              "g": "shows"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Auswertung",
+              "l": "die Auswertung",
+              "g": "analysis"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "Voltpark",
+              "l": "Voltpark",
+              "g": "Voltpark (platform)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "middle"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            ". ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "1,4",
+              "l": "1,4",
+              "g": "1,4"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Netzgebieten",
+              "l": "das Netzgebiet",
+              "g": "grid areas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Konzerns",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "E.ON",
+              "l": "E.ON",
+              "g": "E.ON (energy group)"
+            },
+            " ",
+            {
+              "w": "angeschlossen",
+              "l": "anschließen",
+              "g": "connected"
+            },
+            "."
+          ],
+          "en": "About 2.1 gigawatts were newly added this year. This is shown by an analysis by the platform Voltpark with data up to mid-November. Around 1.4 gigawatts of that were connected in grid areas of the group E.ON."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größten",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "Bestand",
+              "l": "der Bestand",
+              "g": "stock (installed base)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "Mitnetz",
+              "l": "Mitnetz",
+              "g": "Mitnetz (grid operator)"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Netzbetreiber",
+              "l": "der Netzbetreiber",
+              "g": "grid operator"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Teile",
+              "l": "der Teil",
+              "g": "parts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Brandenburg",
+              "l": "Brandenburg",
+              "g": "Brandenburg"
+            },
+            ", ",
+            {
+              "w": "Sachsen-Anhalt",
+              "l": "Sachsen-Anhalt",
+              "g": "Saxony-Anhalt"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sachsen",
+              "l": "Sachsen",
+              "g": "Saxony"
+            },
+            ". ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "reaches"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "kommen",
+              "g": "(part of kommen auf)"
+            },
+            " ",
+            {
+              "w": "750",
+              "l": "750",
+              "g": "750"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ", ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "angeschlossen",
+              "l": "anschließen",
+              "g": "connected"
+            },
+            ". ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "größte",
+              "l": "groß",
+              "g": "largest"
+            },
+            " ",
+            {
+              "w": "einzelne",
+              "l": "einzeln",
+              "g": "single"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "Leuna/Krumpa",
+              "l": "Leuna/Krumpa",
+              "g": "Leuna/Krumpa (project site)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Münch-Gruppe",
+              "l": "die Münch-Gruppe",
+              "g": "Münch Group (company)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "."
+          ],
+          "en": "The largest stock belongs to Mitnetz, the grid operator for parts of Brandenburg, Saxony-Anhalt and Saxony. It reaches 750 megawatts, and more than half was only connected in 2026. The largest single project is the Leuna/Krumpa storage unit of the Münch Group with around 250 megawatts."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            " ",
+            {
+              "w": "Westnetz",
+              "l": "Westnetz",
+              "g": "Westnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "505",
+              "l": "505",
+              "g": "505"
+            },
+            ", ",
+            {
+              "w": "Bayernwerk",
+              "l": "Bayernwerk",
+              "g": "Bayernwerk (grid operator)"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "440",
+              "l": "440",
+              "g": "440"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Avacon",
+              "l": "Avacon",
+              "g": "Avacon (grid operator)"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "415",
+              "l": "415",
+              "g": "415"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Netzbetreiber",
+              "l": "der Netzbetreiber",
+              "g": "grid operator"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            ". ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Vergleich",
+              "l": "der Vergleich",
+              "g": "comparison"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Windrädern",
+              "l": "das Windrad",
+              "g": "wind turbines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Solaranlagen",
+              "l": "die Solaranlage",
+              "g": "solar plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "liegt",
+              "l": "liegen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Batterieleistung",
+              "l": "die Batterieleistung",
+              "g": "battery power"
+            },
+            " ",
+            {
+              "w": "bundesweit",
+              "l": "bundesweit",
+              "g": "nationwide"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "4,1",
+              "l": "4,1",
+              "g": "4,1"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ", ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Mitnetz",
+              "l": "Mitnetz",
+              "g": "Mitnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Next come Westnetz with 505, Bayernwerk Netz with 440 and Avacon Netz with 415 megawatts. Only 13 grid operators have more than 50 megawatts on their grid. Compared with wind turbines and solar plants, battery power nationwide is at about 4.1 percent, and at Mitnetz at around 7 percent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie hoch ist die Leistung großer Speicher laut Battery-Charts?",
+          "q_en": "How high is the power of large storage units according to the Battery-Charts?",
+          "options": [
+            "2,1 Gigawatt",
+            "4,93 Gigawatt",
+            "750 Megawatt"
+          ],
+          "options_en": [
+            "2.1 gigawatts",
+            "4.93 gigawatts",
+            "750 megawatts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welches Projekt ist das größte einzelne?",
+          "q_en": "Which project is the largest single one?",
+          "options": [
+            "Westnetz",
+            "Avacon",
+            "Leuna/Krumpa"
+          ],
+          "options_en": [
+            "Westnetz",
+            "Avacon",
+            "Leuna/Krumpa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele Netzbetreiber haben mehr als 50 Megawatt am Netz?",
+          "q_en": "How many grid operators have more than 50 megawatts on the grid?",
+          "options": [
+            "13",
+            "50",
+            "505"
+          ],
+          "options_en": [
+            "13",
+            "50",
+            "505"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "In Netzgebieten welches Konzerns wurden rund 1,4 Gigawatt angeschlossen?",
+          "q_en": "In the grid areas of which group were around 1.4 gigawatts connected?",
+          "options": [
+            "Münch",
+            "E.ON",
+            "RWTH"
+          ],
+          "options_en": [
+            "Münch",
+            "E.ON",
+            "RWTH"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Speicherboom",
+            "l": "der Speicherboom",
+            "g": "storage boom"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          },
+          ": ",
+          {
+            "w": "Mitnetz",
+            "l": "Mitnetz",
+            "g": "Mitnetz (grid operator)"
+          },
+          " ",
+          {
+            "w": "liegt",
+            "l": "liegen",
+            "g": "is"
+          },
+          " ",
+          {
+            "w": "bei",
+            "l": "bei",
+            "g": "at"
+          },
+          " ",
+          {
+            "w": "Großbatterien",
+            "l": "die Großbatterie",
+            "g": "large batteries",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "vorn",
+            "l": "vorn",
+            "g": "in front"
+          }
+        ],
+        "en": "Storage boom in Germany: Mitnetz leads in large batteries"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "großer",
+              "l": "groß",
+              "g": "of large"
+            },
+            " ",
+            {
+              "w": "Batteriespeicher",
+              "l": "der Batteriespeicher",
+              "g": "battery storage units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "wächst",
+              "l": "wachsen",
+              "g": "is growing"
+            },
+            " ",
+            {
+              "w": "rasant",
+              "l": "rasant",
+              "g": "rapidly"
+            },
+            ". ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Battery-Charts",
+              "l": "Battery-Charts",
+              "g": "Battery-Charts (data set of RWTH Aachen)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "RWTH",
+              "l": "RWTH",
+              "g": "RWTH (technical university)"
+            },
+            " ",
+            {
+              "w": "Aachen",
+              "l": "Aachen",
+              "g": "Aachen"
+            },
+            " ",
+            {
+              "w": "waren",
+              "l": "sein",
+              "g": "were"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "1",
+              "l": "1",
+              "g": "1"
+            },
+            ". ",
+            {
+              "w": "Dezember",
+              "l": "der Dezember",
+              "g": "December"
+            },
+            " ",
+            {
+              "w": "Großspeicher",
+              "l": "der Großspeicher",
+              "g": "large storage units",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "(ab = from … upwards)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "zusammen",
+              "l": "zusammen",
+              "g": "together"
+            },
+            " ",
+            {
+              "w": "4,93",
+              "l": "4,93",
+              "g": "4,93"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "Leistung",
+              "l": "die Leistung",
+              "g": "power"
+            },
+            " ",
+            {
+              "w": "installiert",
+              "l": "installieren",
+              "g": "installed"
+            },
+            ". ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "an"
+            },
+            " ",
+            {
+              "w": "Auswertung",
+              "l": "die Auswertung",
+              "g": "analysis"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "Voltpark",
+              "l": "Voltpark",
+              "g": "Voltpark (platform)"
+            },
+            ", ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "beruhen",
+              "g": "(beruhen auf = be based on)"
+            },
+            " ",
+            {
+              "w": "Daten",
+              "l": "die Daten",
+              "g": "data"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Marktstammdatenregisters",
+              "l": "das Marktstammdatenregister",
+              "g": "Marktstammdatenregister (official register of energy plants)"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "up to"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "middle"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "beruht",
+              "l": "beruhen",
+              "g": "is based"
+            },
+            ", ",
+            {
+              "w": "beziffert",
+              "l": "beziffern",
+              "g": "puts at"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zubau",
+              "l": "der Zubau",
+              "g": "additions (new capacity)"
+            },
+            " ",
+            {
+              "w": "2026",
+              "l": "2026",
+              "g": "2026"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "2,1",
+              "l": "2,1",
+              "g": "2,1"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            "."
+          ],
+          "en": "The number of large battery storage units in Germany is growing rapidly. According to the Battery-Charts of RWTH Aachen, large storage units of one megawatt and above with a combined 4.93 gigawatts of power were installed on 1 December. An analysis by the platform Voltpark, based on data from the Marktstammdatenregister up to mid-November, puts the 2026 additions at around 2.1 gigawatts."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Voltpark",
+              "l": "Voltpark",
+              "g": "Voltpark (platform)"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Anlagen",
+              "l": "die Anlage",
+              "g": "installations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "einzelnen",
+              "l": "einzeln",
+              "g": "individual"
+            },
+            " ",
+            {
+              "w": "Netzbetreibern",
+              "l": "der Netzbetreiber",
+              "g": "grid operators",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zugeordnet",
+              "l": "zuordnen",
+              "g": "assigned"
+            },
+            ". ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "1,4",
+              "l": "1,4",
+              "g": "1,4"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "entfällt",
+              "l": "entfallen",
+              "g": "falls"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Großteil",
+              "l": "der Großteil",
+              "g": "bulk"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "entfallen",
+              "g": "(part of entfallen auf)"
+            },
+            " ",
+            {
+              "w": "Netzgebiete",
+              "l": "das Netzgebiet",
+              "g": "grid areas",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Konzerns",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "E.ON",
+              "l": "E.ON",
+              "g": "E.ON (energy group)"
+            },
+            ", ",
+            {
+              "w": "dessen",
+              "l": "dessen",
+              "g": "whose"
+            },
+            " ",
+            {
+              "w": "Netzbetreiber",
+              "l": "der Netzbetreiber",
+              "g": "grid operator"
+            },
+            " ",
+            {
+              "w": "insgesamt",
+              "l": "insgesamt",
+              "g": "in total"
+            },
+            " ",
+            {
+              "w": "2,8",
+              "l": "2,8",
+              "g": "2,8"
+            },
+            " ",
+            {
+              "w": "Gigawatt",
+              "l": "das Gigawatt",
+              "g": "gigawatts"
+            },
+            " ",
+            {
+              "w": "Batterieleistung",
+              "l": "die Batterieleistung",
+              "g": "battery power"
+            },
+            " ",
+            {
+              "w": "verzeichnen",
+              "l": "verzeichnen",
+              "g": "record"
+            },
+            ". ",
+            {
+              "w": "Einzeln",
+              "l": "einzeln",
+              "g": "individually"
+            },
+            " ",
+            {
+              "w": "betrachtet",
+              "l": "betrachten",
+              "g": "viewed"
+            },
+            " ",
+            {
+              "w": "führt",
+              "l": "führen",
+              "g": "leads"
+            },
+            " ",
+            {
+              "w": "Mitnetz",
+              "l": "Mitnetz",
+              "g": "Mitnetz (grid operator)"
+            },
+            ", ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verteilnetzbetreiber",
+              "l": "der Verteilnetzbetreiber",
+              "g": "distribution grid operator"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Teile",
+              "l": "der Teil",
+              "g": "parts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Brandenburg",
+              "l": "Brandenburg",
+              "g": "Brandenburg"
+            },
+            ", ",
+            {
+              "w": "Sachsen-Anhalt",
+              "l": "Sachsen-Anhalt",
+              "g": "Saxony-Anhalt"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Sachsen",
+              "l": "Sachsen",
+              "g": "Saxony"
+            },
+            ", ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "750",
+              "l": "750",
+              "g": "750"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "."
+          ],
+          "en": "Voltpark has assigned the new installations to the individual grid operators. With around 1.4 gigawatts, the bulk falls to grid areas of the group E.ON, whose grid operators record a total of 2.8 gigawatts of battery power. Viewed individually, Mitnetz, the distribution grid operator for parts of Brandenburg, Saxony-Anhalt and Saxony, leads with 750 megawatts."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hälfte",
+              "l": "die Hälfte",
+              "g": "half"
+            },
+            " ",
+            {
+              "w": "davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "ging",
+              "l": "gehen",
+              "g": "went"
+            },
+            " ",
+            {
+              "w": "erst",
+              "l": "erst",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "diesem",
+              "l": "dieser",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "ans",
+              "l": "an",
+              "g": "(ans Netz gehen = go online)"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            ", ",
+            {
+              "w": "darunter",
+              "l": "darunter",
+              "g": "including"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Projekt",
+              "l": "das Projekt",
+              "g": "project"
+            },
+            " ",
+            {
+              "w": "Leuna/Krumpa",
+              "l": "Leuna/Krumpa",
+              "g": "Leuna/Krumpa (project site)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Münch-Gruppe",
+              "l": "die Münch-Gruppe",
+              "g": "Münch Group (company)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "250",
+              "l": "250",
+              "g": "250"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ". ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(placeholder subject)"
+            },
+            " ",
+            {
+              "w": "folgen",
+              "l": "folgen",
+              "g": "follow"
+            },
+            " ",
+            {
+              "w": "Westnetz",
+              "l": "Westnetz",
+              "g": "Westnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "505",
+              "l": "505",
+              "g": "505"
+            },
+            ", ",
+            {
+              "w": "Bayernwerk",
+              "l": "Bayernwerk",
+              "g": "Bayernwerk (grid operator)"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "440",
+              "l": "440",
+              "g": "440"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Avacon",
+              "l": "Avacon",
+              "g": "Avacon (grid operator)"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "415",
+              "l": "415",
+              "g": "415"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            "; ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Avacon",
+              "l": "Avacon",
+              "g": "Avacon (grid operator)"
+            },
+            " ",
+            {
+              "w": "wurden",
+              "l": "werden",
+              "g": "were (passive)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "drei",
+              "l": "drei",
+              "g": "three"
+            },
+            " ",
+            {
+              "w": "Viertel",
+              "l": "das Viertel",
+              "g": "quarters"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "vergangenen",
+              "l": "vergangen",
+              "g": "past"
+            },
+            " ",
+            {
+              "w": "elf",
+              "l": "elf",
+              "g": "eleven"
+            },
+            " ",
+            {
+              "w": "Monaten",
+              "l": "der Monat",
+              "g": "months",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "angeschlossen",
+              "l": "anschließen",
+              "g": "connected"
+            },
+            "."
+          ],
+          "en": "More than half of that was only connected to the grid this year, including the Leuna/Krumpa project of the Münch Group with about 250 megawatts. Next come Westnetz with 505, Bayernwerk Netz with 440 and Avacon Netz with 415 megawatts; at Avacon, around three quarters were connected in the past eleven months."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verteilung",
+              "l": "die Verteilung",
+              "g": "distribution"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "bislang",
+              "l": "bislang",
+              "g": "so far"
+            },
+            " ",
+            {
+              "w": "ungleich",
+              "l": "ungleich",
+              "g": "uneven"
+            },
+            ": ",
+            {
+              "w": "Nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "13",
+              "l": "13",
+              "g": "13"
+            },
+            " ",
+            {
+              "w": "Netzbetreiber",
+              "l": "der Netzbetreiber",
+              "g": "grid operator"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "50",
+              "l": "50",
+              "g": "50"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            " ",
+            {
+              "w": "Speicher",
+              "l": "der Speicher",
+              "g": "storage unit"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Netz",
+              "l": "das Netz",
+              "g": "grid"
+            },
+            ". ",
+            {
+              "w": "Setzt",
+              "l": "setzen",
+              "g": "put"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Batterieleistung",
+              "l": "die Batterieleistung",
+              "g": "battery power"
+            },
+            " ",
+            {
+              "w": "ins",
+              "l": "in",
+              "g": "(ins Verhältnis setzen = relate)"
+            },
+            " ",
+            {
+              "w": "Verhältnis",
+              "l": "das Verhältnis",
+              "g": "ratio"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Leistung",
+              "l": "die Leistung",
+              "g": "power"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Windrädern",
+              "l": "das Windrad",
+              "g": "wind turbines",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Solaranlagen",
+              "l": "die Solaranlage",
+              "g": "solar plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "(ab = from … upwards)"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "Megawatt",
+              "l": "das Megawatt",
+              "g": "megawatts"
+            },
+            ", ",
+            {
+              "w": "ergibt",
+              "l": "sich ergeben",
+              "g": "results"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich ergeben",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "bundesweit",
+              "l": "bundesweit",
+              "g": "nationwide"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Wert",
+              "l": "der Wert",
+              "g": "value"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "4,1",
+              "l": "4,1",
+              "g": "4,1"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ". ",
+            {
+              "w": "Spitzenreiter",
+              "l": "der Spitzenreiter",
+              "g": "front-runner"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "LEW",
+              "l": "LEW",
+              "g": "LEW (grid operator)"
+            },
+            " ",
+            {
+              "w": "Verteilnetz",
+              "l": "das Verteilnetz",
+              "g": "distribution grid (part of the name)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "10,9",
+              "l": "10,9",
+              "g": "10,9"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ", ",
+            {
+              "w": "Mitnetz",
+              "l": "Mitnetz",
+              "g": "Mitnetz (grid operator)"
+            },
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "reaches"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "kommen",
+              "g": "(part of kommen auf)"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "7",
+              "l": "7",
+              "g": "7"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "The distribution is so far uneven: only 13 grid operators have more than 50 megawatts of storage on their grid. If one relates the battery power to the output of wind turbines and solar plants of one megawatt and above, the nationwide value is about 4.1 percent. LEW Verteilnetz is the front-runner with 10.9 percent, and Mitnetz reaches around 7 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zu",
+              "l": "zu",
+              "g": "(zu + infinitive)"
+            },
+            " ",
+            {
+              "w": "beachten",
+              "l": "beachten",
+              "g": "noting"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            ": ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "figures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "stammen",
+              "l": "stammen",
+              "g": "come"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "unterschiedlichen",
+              "l": "unterschiedlich",
+              "g": "different"
+            },
+            " ",
+            {
+              "w": "Quellen",
+              "l": "die Quelle",
+              "g": "sources",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Stichtagen",
+              "l": "der Stichtag",
+              "g": "reference dates",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "can (lassen sich = can be)"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "lassen",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "deshalb",
+              "l": "deshalb",
+              "g": "therefore"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Weiteres",
+              "l": "das Weitere",
+              "g": "(ohne Weiteres = simply)"
+            },
+            " ",
+            {
+              "w": "miteinander",
+              "l": "miteinander",
+              "g": "with one another"
+            },
+            " ",
+            {
+              "w": "vergleichen",
+              "l": "vergleichen",
+              "g": "compared"
+            },
+            "."
+          ],
+          "en": "Note that the figures come from different sources and reference dates and can therefore not simply be compared with one another."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wem hat Voltpark die neuen Großspeicher zugeordnet?",
+          "q_en": "To whom did Voltpark assign the new large storage units?",
+          "options": [
+            "Herstellern",
+            "Bundesländern",
+            "Netzbetreibern"
+          ],
+          "options_en": [
+            "Manufacturers",
+            "Federal states",
+            "Grid operators"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Auf welchen Konzern entfällt der Großteil des Zubaus?",
+          "q_en": "To which group does the bulk of the additions fall?",
+          "options": [
+            "Münch",
+            "E.ON",
+            "Avacon"
+          ],
+          "options_en": [
+            "Münch",
+            "E.ON",
+            "Avacon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie hoch ist das Verhältnis von Batterieleistung zu Wind- und Solarleistung bundesweit?",
+          "q_en": "What is the ratio of battery power to wind and solar power nationwide?",
+          "options": [
+            "Etwa 4,1 Prozent",
+            "Etwa 10,9 Prozent",
+            "Etwa 7 Prozent"
+          ],
+          "options_en": [
+            "About 4.1 percent",
+            "About 10.9 percent",
+            "About 7 percent"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sind die Zahlen nicht ohne Weiteres vergleichbar?",
+          "q_en": "Why can the figures not simply be compared?",
+          "options": [
+            "Sie sind veraltet.",
+            "Sie stammen nur von E.ON.",
+            "Sie haben unterschiedliche Quellen und Stichtage."
+          ],
+          "options_en": [
+            "They are outdated.",
+            "They come only from E.ON.",
+            "They have different sources and reference dates."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  }
+}

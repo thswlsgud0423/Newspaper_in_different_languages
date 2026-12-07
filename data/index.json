@@ -1,5 +1,71 @@
 [
  {
+  "id": "de-mercedes-cost-deal",
+  "lang": "de",
+  "date": "2026-12-05",
+  "topic": "economy",
+  "title_en": "Mercedes-Benz secures German plants in labour-cost deal",
+  "sources": [
+   "ZDFheute",
+   "heise online (dpa)"
+  ],
+  "titles": {
+   "A2": "Mercedes sichert alle Werke in Deutschland",
+   "B1": "Mercedes-Benz einigt sich im Streit um Arbeitskosten",
+   "B2": "Standortgarantie gegen Mehrarbeit: Mercedes und IG Metall einigen sich"
+  },
+  "teaser": "Mercedes-Benz hat sich mit dem Betriebsrat und der Gewerkschaft IG Metall geeinigt. Eine Gewerkschaft vertritt die Arbeiter. Alle Werke in Deutschland bleiben offen. Das haben die Parteien am Samstag mitgeteilt.",
+  "size": {
+   "A2": 86,
+   "B1": 148,
+   "B2": 222
+  }
+ },
+ {
+  "id": "de-youtube-ai-music-rules",
+  "lang": "de",
+  "date": "2026-12-04",
+  "topic": "science",
+  "title_en": "YouTube limits AI music and adds voice-clone detection for artists",
+  "sources": [
+   "heise online",
+   "YouTube Blog (company announcement)"
+  ],
+  "titles": {
+   "A2": "YouTube begrenzt KI-Musik",
+   "B1": "YouTube geht gegen KI-Stimmen und KI-Lieder vor)",
+   "B2": "YouTube schließt KI-Songs von Abo-Auszahlungen aus) und startet Stimmerkennung"
+  },
+  "teaser": "YouTube macht neue Regeln für Musik. Heute können Computer ganze Lieder machen. Das nennt man KI-Musik. Davon gibt) es) im Internet sehr viel.",
+  "size": {
+   "A2": 84,
+   "B1": 151,
+   "B2": 182
+  }
+ },
+ {
+  "id": "de-battery-storage-grid-operators",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "environment",
+  "title_en": "Germany adds 2.1 GW of large battery storage in 2026, Mitnetz leads",
+  "sources": [
+   "pv magazine Deutschland",
+   "photovoltaik.sh"
+  ],
+  "titles": {
+   "A2": "Deutschland baut mehr Batteriespeicher",
+   "B1": "Mitnetz schließt 2026 die meisten Großspeicher an",
+   "B2": "Speicherboom in Deutschland: Mitnetz liegt bei Großbatterien vorn"
+  },
+  "teaser": "Deutschland baut viele neue Batteriespeicher. Ein Speicher nimmt Strom auf und gibt ihn später wieder ab. Das hilft, wenn die Sonne nicht scheint und kein Wind weht.",
+  "size": {
+   "A2": 105,
+   "B1": 149,
+   "B2": 216
+  }
+ },
+ {
   "id": "de-bavaria-ai-discretion-law",
   "lang": "de",
   "date": "2026-12-03",
@@ -110,6 +176,28 @@
   }
  },
  {
+  "id": "de-prelude-9b-open-model",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "OpenEuroLLM releases fully open base model Prelude 9B",
+  "sources": [
+   "Techzine",
+   "Let's Data Science"
+  ],
+  "titles": {
+   "A2": "Europa veröffentlicht offenes KI-Modell Prelude 9B",
+   "B1": "OpenEuroLLM veröffentlicht erstes vollständig offenes Modell",
+   "B2": "Vollständig offen: OpenEuroLLM stellt Basismodell Prelude 9B vor"
+  },
+  "teaser": "Ein europäisches Projekt hat ein neues KI-Modell veröffentlicht. Es heißt Prelude 9B. Das Projekt heißt OpenEuroLLM. Die EU gibt dafür Geld. Das Modell kam am 3. Dezember heraus.",
+  "size": {
+   "A2": 94,
+   "B1": 138,
+   "B2": 186
+  }
+ },
+ {
   "id": "de-supermarket-cooling-hacks",
   "lang": "de",
   "date": "2026-12-03",
@@ -130,6 +218,28 @@
    "A2": 80,
    "B1": 151,
    "B2": 215
+  }
+ },
+ {
+  "id": "de-wef-future-of-jobs-2032",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "WEF study: 89 million net new jobs by 2032, but a growing skills gap",
+  "sources": [
+   "heise online",
+   "WEB.DE (dpa)"
+  ],
+  "titles": {
+   "A2": "Studie: Bis 2032 ändern sich viele Jobs",
+   "B1": "WEF-Studie: Bis 2032 entstehen weltweit 89 Millionen Jobs mehr",
+   "B2": "WEF-Studie: Netto 89 Millionen neue Jobs bis 2032, doch die Qualifikationslücke wächst"
+  },
+  "teaser": "Das Weltwirtschaftsforum hat eine neue Studie gemacht. Es) geht) um) Arbeit bis zum Jahr 2032. Viele Firmen haben Fragen beantwortet.",
+  "size": {
+   "A2": 88,
+   "B1": 157,
+   "B2": 208
   }
  },
  {
@@ -317,6 +427,29 @@
   }
  },
  {
+  "id": "de-ai-kidney-cancer-ct-radar",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Cambridge AI tool finds every confirmed kidney cancer in screening trial",
+  "sources": [
+   "University of Cambridge (press release)",
+   "The Brighter Side of News (via Yahoo News)",
+   "News-Medical"
+  ],
+  "titles": {
+   "A2": "KI findet Nierenkrebs auf CT-Bildern",
+   "B1": "KI erkennt alle Nierenkrebsfälle in einer Studie",
+   "B2": "Cambridger KI-Werkzeug findet in Screening-Studie jeden bestätigten Nierenkrebs"
+  },
+  "teaser": "Forscher aus Cambridge in England haben ein KI-Programm gebaut. Es heißt RADAR. Es schaut sich CT-Bilder an. Ein CT ist eine Untersuchung, die Bilder vom Inneren des Körpers macht.",
+  "size": {
+   "A2": 85,
+   "B1": 142,
+   "B2": 212
+  }
+ },
+ {
   "id": "de-buffett-dies",
   "lang": "de",
   "date": "2026-12-02",
@@ -359,6 +492,28 @@
    "A2": 82,
    "B1": 138,
    "B2": 183
+  }
+ },
+ {
+  "id": "de-data-protection-supervision-reform",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "society",
+  "title_en": "Cabinet plans central federal data protection supervision for companies",
+  "sources": [
+   "beck-aktuell (Verlag C.H.Beck)",
+   "Bitkom (Pressemitteilung)"
+  ],
+  "titles": {
+   "A2": "Neuer Plan für den Datenschutz",
+   "B1": "Datenschutzaufsicht für Firmen soll zentral werden",
+   "B2": "Datenschutzaufsicht: Bund will Zuständigkeit für Unternehmen bündeln"
+  },
+  "teaser": "Firmen müssen die Daten von Menschen schützen. Das nennt man Datenschutz. Bisher kontrollieren das Behörden in den 16 Bundesländern.",
+  "size": {
+   "A2": 85,
+   "B1": 142,
+   "B2": 192
   }
  },
  {
@@ -561,6 +716,29 @@
    "A2": 113,
    "B1": 167,
    "B2": 299
+  }
+ },
+ {
+  "id": "de-paris-tech-creators-ai",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "Eight European groups pledge joint AI projects at Paris summit",
+  "sources": [
+   "Euronews",
+   "Élysée (official summit page)",
+   "Börsen-Zeitung"
+  ],
+  "titles": {
+   "A2": "Acht Firmen wollen Europa bei KI stärker machen",
+   "B1": "Acht europäische Konzerne wollen gemeinsam im KI-Rennen aufholen",
+   "B2": "Pariser Gipfel: Acht Konzerne wollen Europas Rückstand bei KI verringern"
+  },
+  "teaser": "Am Mittwoch gab es ein Treffen in Paris. Der Präsident von Frankreich, Emmanuel Macron, hat acht große Firmen eingeladen. Sie wollen bei KI zusammenarbeiten. KI heißt künstliche Intelligenz.",
+  "size": {
+   "A2": 110,
+   "B1": 152,
+   "B2": 228
   }
  },
  {
@@ -1085,6 +1263,28 @@
   }
  },
  {
+  "id": "de-mongodb-q3-results",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "MongoDB grows 24 percent and raises its annual forecast",
+  "sources": [
+   "EconoTimes",
+   "InsiderFinance"
+  ],
+  "titles": {
+   "A2": "Datenbank-Firma MongoDB wächst weiter",
+   "B1": "MongoDB hebt nach starkem Quartal die Prognose an",
+   "B2": "MongoDB wächst um 24 Prozent und hebt Jahresziel an"
+  },
+  "teaser": "MongoDB ist eine Firma für Datenbanken. Eine Datenbank speichert viele Informationen für Programme. Die Firma hat am 1. Dezember neue Zahlen gezeigt. Ein Quartal sind drei Monate.",
+  "size": {
+   "A2": 105,
+   "B1": 132,
+   "B2": 198
+  }
+ },
+ {
   "id": "de-nvidia-huang-hearing",
   "lang": "de",
   "date": "2026-12-01",
@@ -1283,6 +1483,29 @@
    "A2": 78,
    "B1": 134,
    "B2": 197
+  }
+ },
+ {
+  "id": "de-isar-super-heavy-rocket",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "science",
+  "title_en": "German start-up Isar Aerospace plans a 100-metre heavy-lift rocket",
+  "sources": [
+   "dpa via Volksstimme",
+   "Börsen-Zeitung",
+   "SatelliteToday"
+  ],
+  "titles": {
+   "A2": "Deutsche Firma plant riesige Rakete",
+   "B1": "Isar Aerospace will eine Riesenrakete bauen",
+   "B2": "Isar Aerospace kündigt 101 Meter hohe Schwerlastrakete an"
+  },
+  "teaser": "Die Firma Isar Aerospace kommt aus Bayern. Sie baut Raketen. Jetzt plant sie eine neue, sehr große Rakete. Sie heißt „Spectrum Super Heavy“.",
+  "size": {
+   "A2": 108,
+   "B1": 142,
+   "B2": 205
   }
  },
  {

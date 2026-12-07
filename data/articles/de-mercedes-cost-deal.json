@@ -1,0 +1,3241 @@
+{
+  "id": "de-mercedes-cost-deal",
+  "lang": "de",
+  "date": "2026-12-05",
+  "topic": "economy",
+  "title_en": "Mercedes-Benz secures German plants in labour-cost deal",
+  "sources": [
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"
+    },
+    {
+      "name": "heise online (dpa)",
+      "url": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Mercedes",
+            "l": "Mercedes",
+            "g": "Mercedes"
+          },
+          " ",
+          {
+            "w": "sichert",
+            "l": "sichern",
+            "g": "secures"
+          },
+          " ",
+          {
+            "w": "alle",
+            "l": "alle",
+            "g": "all"
+          },
+          " ",
+          {
+            "w": "Werke",
+            "l": "das Werk",
+            "g": "plants",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "in",
+            "l": "in",
+            "g": "in"
+          },
+          " ",
+          {
+            "w": "Deutschland",
+            "l": "Deutschland",
+            "g": "Germany"
+          }
+        ],
+        "en": "Mercedes secures all plants in Germany"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mercedes-Benz",
+              "l": "Mercedes-Benz",
+              "g": "Mercedes-Benz"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Betriebsrat",
+              "l": "der Betriebsrat",
+              "g": "works council"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gewerkschaft",
+              "l": "die Gewerkschaft",
+              "g": "trade union"
+            },
+            " ",
+            {
+              "w": "IG",
+              "l": "IG",
+              "g": "IG"
+            },
+            " ",
+            {
+              "w": "Metall",
+              "l": "Metall",
+              "g": "Metall"
+            },
+            " ",
+            {
+              "w": "geeinigt",
+              "l": "sich einigen",
+              "g": "agreed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Gewerkschaft",
+              "l": "die Gewerkschaft",
+              "g": "trade union"
+            },
+            " ",
+            {
+              "w": "vertritt",
+              "l": "vertreten",
+              "g": "represents"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeiter",
+              "l": "der Arbeiter",
+              "g": "workers",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Werke",
+              "l": "das Werk",
+              "g": "plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "offen",
+              "l": "offen",
+              "g": "open"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Parteien",
+              "l": "die Partei",
+              "g": "parties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Samstag",
+              "l": "der Samstag",
+              "g": "Saturday"
+            },
+            " ",
+            {
+              "w": "mitgeteilt",
+              "l": "mitteilen",
+              "g": "announced"
+            },
+            "."
+          ],
+          "en": "Mercedes-Benz has reached an agreement with the works council and the trade union IG Metall. A trade union represents the workers. All plants in Germany stay open. The parties announced this on Saturday."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "sieben",
+              "l": "sieben",
+              "g": "seven"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Werke",
+              "l": "das Werk",
+              "g": "plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "investieren",
+              "l": "investieren",
+              "g": "invest"
+            },
+            ".",
+            " ",
+            {
+              "w": "Dafür",
+              "l": "dafür",
+              "g": "for that"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Mitarbeiter",
+              "l": "der Mitarbeiter",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "jede",
+              "l": "jeder",
+              "g": "every"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            " ",
+            {
+              "w": "zweieinhalb",
+              "l": "zweieinhalb",
+              "g": "two and a half"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "länger",
+              "l": "lang",
+              "g": "longer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for that"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "zusätzliches",
+              "l": "zusätzlich",
+              "g": "additional"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            "."
+          ],
+          "en": "The company wants to invest more than seven billion euros in the German plants. In return, the employees work two and a half hours longer every week. They get no extra money for it."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "mid- (Mitte November = mid-November)"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "Mercedes",
+              "l": "Mercedes",
+              "g": "Mercedes"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gestoppt",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firma",
+              "l": "die Firma",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "wollte",
+              "l": "wollen",
+              "g": "wanted to"
+            },
+            " ",
+            {
+              "w": "Kosten",
+              "l": "die Kosten",
+              "g": "costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sparen",
+              "l": "sparen",
+              "g": "save"
+            },
+            ".",
+            " ",
+            {
+              "w": "Jetzt",
+              "l": "jetzt",
+              "g": "now"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kompromiss",
+              "l": "der Kompromiss",
+              "g": "compromise"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "2031",
+              "l": "2031",
+              "g": "2031"
+            },
+            ".",
+            " ",
+            {
+              "w": "Noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Seiten",
+              "l": "die Seite",
+              "g": "sides",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zustimmen",
+              "l": "zustimmen",
+              "g": "agree"
+            },
+            "."
+          ],
+          "en": "In mid-November Mercedes had stopped new investments. The company wanted to save costs. Now there is a compromise. The rules apply until the end of 2031. Both sides still have to agree."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viele Stunden mehr arbeiten die Mitarbeiter pro Woche?",
+          "q_en": "How many more hours per week do the employees work?",
+          "options": [
+            "Eine Stunde",
+            "Zweieinhalb Stunden",
+            "Fünf Stunden"
+          ],
+          "options_en": [
+            "One hour",
+            "Two and a half hours",
+            "Five hours"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was passiert mit den Werken in Deutschland?",
+          "q_en": "What happens to the plants in Germany?",
+          "options": [
+            "Alle bleiben offen.",
+            "Zwei werden geschlossen.",
+            "Alle werden verkauft."
+          ],
+          "options_en": [
+            "All stay open.",
+            "Two are closed.",
+            "All are sold."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Bis wann gelten die Regeln?",
+          "q_en": "Until when do the rules apply?",
+          "options": [
+            "Bis Ende 2026",
+            "Bis Ende 2028",
+            "Bis Ende 2031"
+          ],
+          "options_en": [
+            "Until the end of 2026",
+            "Until the end of 2028",
+            "Until the end of 2031"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Mercedes-Benz",
+            "l": "Mercedes-Benz",
+            "g": "Mercedes-Benz"
+          },
+          " ",
+          {
+            "w": "einigt",
+            "l": "sich einigen",
+            "g": "agrees"
+          },
+          " ",
+          {
+            "w": "sich",
+            "l": "sich",
+            "g": "(reflexive)"
+          },
+          " ",
+          {
+            "w": "im",
+            "l": "in",
+            "g": "in the"
+          },
+          " ",
+          {
+            "w": "Streit",
+            "l": "der Streit",
+            "g": "dispute"
+          },
+          " ",
+          {
+            "w": "um",
+            "l": "um",
+            "g": "over"
+          },
+          " ",
+          {
+            "w": "Arbeitskosten",
+            "l": "die Arbeitskosten",
+            "g": "labour costs",
+            "n": "plural"
+          }
+        ],
+        "en": "Mercedes-Benz reaches agreement in dispute over labour costs"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Mercedes-Benz",
+              "l": "Mercedes-Benz",
+              "g": "Mercedes-Benz"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesamtbetriebsrat",
+              "l": "der Gesamtbetriebsrat",
+              "g": "group works council"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IG",
+              "l": "IG",
+              "g": "IG"
+            },
+            " ",
+            {
+              "w": "Metall",
+              "l": "Metall",
+              "g": "Metall"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "after"
+            },
+            " ",
+            {
+              "w": "monatelangem",
+              "l": "monatelang",
+              "g": "lasting months"
+            },
+            " ",
+            {
+              "w": "Streit",
+              "l": "der Streit",
+              "g": "dispute"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(sich einigen auf = agree on)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kompromiss",
+              "l": "der Kompromiss",
+              "g": "compromise"
+            },
+            " ",
+            {
+              "w": "geeinigt",
+              "l": "sich einigen",
+              "g": "agreed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "became"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Samstag",
+              "l": "der Samstag",
+              "g": "Saturday"
+            },
+            " ",
+            {
+              "w": "bekannt",
+              "l": "bekannt",
+              "g": "known"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "verzichtet",
+              "l": "verzichten",
+              "g": "gives up"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(verzichten auf = give up)"
+            },
+            " ",
+            {
+              "w": "Werksschließungen",
+              "l": "die Werksschließung",
+              "g": "plant closures",
+              "n": "plural"
+            },
+            ":",
+            " ",
+            {
+              "w": "Alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Produktionsstandorte",
+              "l": "der Produktionsstandort",
+              "g": "production sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "erhalten",
+              "l": "erhalten",
+              "g": "kept"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            "."
+          ],
+          "en": "After months of dispute, Mercedes-Benz, the group works council and IG Metall have agreed on a compromise. The result became known on Saturday. The group is dropping plant closures: all production sites in Germany are to be kept."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "Mercedes",
+              "l": "Mercedes",
+              "g": "Mercedes"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "sieben",
+              "l": "sieben",
+              "g": "seven"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Aufbau-",
+              "l": "der Aufbau",
+              "g": "assembly"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Komponentenwerke",
+              "l": "das Komponentenwerk",
+              "g": "component plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "investieren",
+              "l": "investieren",
+              "g": "invest"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "(im Gegenzug = in return)"
+            },
+            " ",
+            {
+              "w": "Gegenzug",
+              "l": "der Gegenzug",
+              "g": "return"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            " ",
+            {
+              "w": "2,5",
+              "l": "2,5",
+              "g": "2.5"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "länger",
+              "l": "lang",
+              "g": "longer"
+            },
+            ",",
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for that"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "tarifliche",
+              "l": "tariflich",
+              "g": "collectively agreed"
+            },
+            " ",
+            {
+              "w": "Zusatzbetrag",
+              "l": "der Zusatzbetrag",
+              "g": "additional amount"
+            },
+            " ",
+            {
+              "w": "fällt",
+              "l": "wegfallen",
+              "g": "is dropped"
+            },
+            " ",
+            {
+              "w": "weg",
+              "l": "wegfallen",
+              "g": "(part of wegfallen)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "tarifliche",
+              "l": "tariflich",
+              "g": "collectively agreed"
+            },
+            " ",
+            {
+              "w": "Zusatzgeld",
+              "l": "das Zusatzgeld",
+              "g": "extra payment"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "will be"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "nächstem",
+              "l": "nächste",
+              "g": "next"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "anteilig",
+              "l": "anteilig",
+              "g": "proportionally"
+            },
+            " ",
+            {
+              "w": "gesenkt",
+              "l": "senken",
+              "g": "reduced"
+            },
+            "."
+          ],
+          "en": "In addition, Mercedes wants to invest more than seven billion euros in its German assembly and component plants. In return, employees work 2.5 hours longer per week without getting more money for it. The collectively agreed additional amount is dropped, and the collectively agreed extra payment will be reduced proportionally from next year."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Vorher",
+              "l": "vorher",
+              "g": "before that"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Streit",
+              "l": "der Streit",
+              "g": "dispute"
+            },
+            " ",
+            {
+              "w": "zugespitzt",
+              "l": "sich zuspitzen",
+              "g": "escalated"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Vorstandsmitglied",
+              "l": "das Vorstandsmitglied",
+              "g": "board member"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Werke",
+              "l": "das Werk",
+              "g": "plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker)"
+            },
+            " ",
+            {
+              "w": "schließen",
+              "l": "schließen",
+              "g": "close"
+            },
+            ",",
+            " ",
+            {
+              "w": "falls",
+              "l": "falls",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kosten",
+              "l": "die Kosten",
+              "g": "costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "mid- (Mitte November = mid-November)"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "stoppte",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "weiteren",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            "."
+          ],
+          "en": "Before that, the dispute had escalated. A board member had announced that two plants would be closed if costs did not fall. In mid-November the company then stopped all further investment in Germany."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Personalvorständin",
+              "l": "die Personalvorständin",
+              "g": "HR board member"
+            },
+            " ",
+            {
+              "w": "Britta",
+              "l": "Britta",
+              "g": "Britta"
+            },
+            " ",
+            {
+              "w": "Seeger",
+              "l": "Seeger",
+              "g": "Seeger"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "absolute",
+              "l": "absolut",
+              "g": "absolute"
+            },
+            " ",
+            {
+              "w": "Minimum",
+              "l": "das Minimum",
+              "g": "minimum"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Betriebsratschef",
+              "l": "der Betriebsratschef",
+              "g": "works council chief"
+            },
+            " ",
+            {
+              "w": "Ergun",
+              "l": "Ergun",
+              "g": "Ergun"
+            },
+            " ",
+            {
+              "w": "Lümali",
+              "l": "Lümali",
+              "g": "Lümali"
+            },
+            " ",
+            {
+              "w": "sagte",
+              "l": "sagen",
+              "g": "said"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "wichtigste",
+              "l": "wichtig",
+              "g": "most important"
+            },
+            " ",
+            {
+              "w": "Ziel",
+              "l": "das Ziel",
+              "g": "goal"
+            },
+            " ",
+            {
+              "w": "sei",
+              "l": "sein",
+              "g": "is (reported speech)"
+            },
+            " ",
+            {
+              "w": "erreicht",
+              "l": "erreichen",
+              "g": "reached"
+            },
+            ":",
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Werksschließungen",
+              "l": "die Werksschließung",
+              "g": "plant closures",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Regelungen",
+              "l": "die Regelung",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            " ",
+            {
+              "w": "höchstens",
+              "l": "höchstens",
+              "g": "at most"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "2031",
+              "l": "2031",
+              "g": "2031"
+            },
+            ".",
+            " ",
+            {
+              "w": "Beide",
+              "l": "beide",
+              "g": "both"
+            },
+            " ",
+            {
+              "w": "Seiten",
+              "l": "die Seite",
+              "g": "sides",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "zustimmen",
+              "l": "zustimmen",
+              "g": "agree"
+            },
+            ",",
+            " ",
+            {
+              "w": "empfehlen",
+              "l": "empfehlen",
+              "g": "recommend"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            "."
+          ],
+          "en": "HR board member Britta Seeger called the package the absolute minimum for new investment. Works council chief Ergun Lümali said the most important goal had been reached: no plant closures. The rules apply until the end of 2031 at most. Both sides still have to approve, but they recommend doing so."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was verspricht Mercedes?",
+          "q_en": "What does Mercedes promise?",
+          "options": [
+            "Alle deutschen Werke zu erhalten",
+            "Zwei Werke zu schließen",
+            "Die Löhne zu erhöhen"
+          ],
+          "options_en": [
+            "To keep all German plants",
+            "To close two plants",
+            "To raise wages"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel länger arbeiten die Beschäftigten pro Woche?",
+          "q_en": "How much longer do employees work per week?",
+          "options": [
+            "Eine Stunde",
+            "Fünf Stunden",
+            "2,5 Stunden"
+          ],
+          "options_en": [
+            "One hour",
+            "Five hours",
+            "2.5 hours"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was geschah Mitte November?",
+          "q_en": "What happened in mid-November?",
+          "options": [
+            "Mercedes baute ein neues Werk.",
+            "Mercedes stoppte weitere Investitionen.",
+            "Die Beschäftigten streikten nicht mehr."
+          ],
+          "options_en": [
+            "Mercedes built a new plant.",
+            "Mercedes stopped further investment.",
+            "Employees stopped striking."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was muss noch passieren?",
+          "q_en": "What still has to happen?",
+          "options": [
+            "Die Regierung muss zahlen.",
+            "Beide Seiten müssen zustimmen.",
+            "Die Werke müssen umziehen."
+          ],
+          "options_en": [
+            "The government has to pay.",
+            "Both sides have to approve.",
+            "The plants have to relocate."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Standortgarantie",
+            "l": "die Standortgarantie",
+            "g": "site guarantee"
+          },
+          " ",
+          {
+            "w": "gegen",
+            "l": "gegen",
+            "g": "in exchange for"
+          },
+          " ",
+          {
+            "w": "Mehrarbeit",
+            "l": "die Mehrarbeit",
+            "g": "extra work"
+          },
+          ":",
+          " ",
+          {
+            "w": "Mercedes",
+            "l": "Mercedes",
+            "g": "Mercedes"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "IG",
+            "l": "IG",
+            "g": "IG"
+          },
+          " ",
+          {
+            "w": "Metall",
+            "l": "Metall",
+            "g": "Metall"
+          },
+          " ",
+          {
+            "w": "einigen",
+            "l": "sich einigen",
+            "g": "agree"
+          },
+          " ",
+          {
+            "w": "sich",
+            "l": "sich",
+            "g": "(reflexive)"
+          }
+        ],
+        "en": "Site guarantee in exchange for extra work: Mercedes and IG Metall reach agreement"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Streit",
+              "l": "der Streit",
+              "g": "dispute"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "over"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitskosten",
+              "l": "die Arbeitskosten",
+              "g": "labour costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "Mercedes-Benz",
+              "l": "Mercedes-Benz",
+              "g": "Mercedes-Benz"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesamtbetriebsrat",
+              "l": "der Gesamtbetriebsrat",
+              "g": "group works council"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IG",
+              "l": "IG",
+              "g": "IG"
+            },
+            " ",
+            {
+              "w": "Metall",
+              "l": "Metall",
+              "g": "Metall"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitgeberverband",
+              "l": "der Arbeitgeberverband",
+              "g": "employers' association"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(sich verständigen auf = agree on)"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kompromiss",
+              "l": "der Kompromiss",
+              "g": "compromise"
+            },
+            " ",
+            {
+              "w": "verständigt",
+              "l": "sich verständigen",
+              "g": "agreed"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on the"
+            },
+            " ",
+            {
+              "w": "Wochenende",
+              "l": "das Wochenende",
+              "g": "weekend"
+            },
+            " ",
+            {
+              "w": "veröffentlicht",
+              "l": "veröffentlichen",
+              "g": "published"
+            },
+            " ",
+            {
+              "w": "wurde",
+              "l": "werden",
+              "g": "was (passive)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Demnach",
+              "l": "demnach",
+              "g": "according to it"
+            },
+            " ",
+            {
+              "w": "verzichtet",
+              "l": "verzichten",
+              "g": "gives up"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "(verzichten auf = give up)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "zuvor",
+              "l": "zuvor",
+              "g": "previously"
+            },
+            " ",
+            {
+              "w": "angedrohten",
+              "l": "androhen",
+              "g": "threatened"
+            },
+            " ",
+            {
+              "w": "Werksschließungen",
+              "l": "die Werksschließung",
+              "g": "plant closures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "will",
+              "l": "wollen",
+              "g": "wants to"
+            },
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Produktionsstandorte",
+              "l": "der Produktionsstandort",
+              "g": "production sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erhalten",
+              "l": "erhalten",
+              "g": "kept"
+            },
+            "."
+          ],
+          "en": "In the dispute over labour costs, Mercedes-Benz, the group works council, IG Metall and the employers’ association have agreed on a compromise that was published at the weekend. According to it, the group is giving up the previously threatened plant closures and wants to keep all German production sites."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zugleich",
+              "l": "zugleich",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "sieben",
+              "l": "sieben",
+              "g": "seven"
+            },
+            " ",
+            {
+              "w": "Milliarden",
+              "l": "die Milliarde",
+              "g": "billions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Euro",
+              "l": "der Euro",
+              "g": "euros"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Aufbau-",
+              "l": "der Aufbau",
+              "g": "assembly"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Komponentenwerke",
+              "l": "das Komponentenwerk",
+              "g": "component plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vorgesehen",
+              "l": "vorsehen",
+              "g": "planned"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Belegschaft",
+              "l": "die Belegschaft",
+              "g": "workforce"
+            },
+            " ",
+            {
+              "w": "leistet",
+              "l": "leisten",
+              "g": "makes"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for that"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "erheblichen",
+              "l": "erheblich",
+              "g": "considerable"
+            },
+            " ",
+            {
+              "w": "Beitrag",
+              "l": "der Beitrag",
+              "g": "contribution"
+            },
+            ":",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "pro",
+              "l": "pro",
+              "g": "per"
+            },
+            " ",
+            {
+              "w": "Woche",
+              "l": "die Woche",
+              "g": "week"
+            },
+            " ",
+            {
+              "w": "2,5",
+              "l": "2,5",
+              "g": "2.5"
+            },
+            " ",
+            {
+              "w": "Stunden",
+              "l": "die Stunde",
+              "g": "hours",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ohne",
+              "l": "ohne",
+              "g": "without"
+            },
+            " ",
+            {
+              "w": "Lohnausgleich",
+              "l": "der Lohnausgleich",
+              "g": "pay compensation"
+            },
+            " ",
+            {
+              "w": "zusätzlich",
+              "l": "zusätzlich",
+              "g": "additionally"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            ",",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "tarifliche",
+              "l": "tariflich",
+              "g": "collectively agreed"
+            },
+            " ",
+            {
+              "w": "Zusatzbetrag",
+              "l": "der Zusatzbetrag",
+              "g": "additional amount"
+            },
+            " ",
+            {
+              "w": "entfällt",
+              "l": "entfallen",
+              "g": "is dropped"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zusatzgeld",
+              "l": "das Zusatzgeld",
+              "g": "extra payment"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "will be"
+            },
+            " ",
+            {
+              "w": "ab",
+              "l": "ab",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "kommenden",
+              "l": "kommend",
+              "g": "coming"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "anteilig",
+              "l": "anteilig",
+              "g": "proportionally"
+            },
+            " ",
+            {
+              "w": "verringert",
+              "l": "verringern",
+              "g": "reduced"
+            },
+            ".",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gelten",
+              "l": "gelten",
+              "g": "apply"
+            },
+            " ",
+            {
+              "w": "längstens",
+              "l": "längstens",
+              "g": "at the latest"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "2031",
+              "l": "2031",
+              "g": "2031"
+            },
+            "."
+          ],
+          "en": "At the same time, investments of more than seven billion euros are planned for the German assembly and component plants. The workforce makes a considerable contribution in return: it is to work an additional 2.5 hours per week without pay compensation, the collectively agreed additional amount is dropped, and the extra payment is reduced proportionally from next year. The measures apply until the end of 2031 at the latest."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Vorausgegangen",
+              "l": "vorausgehen",
+              "g": "preceded"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "had (auxiliary)"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Eskalation",
+              "l": "die Eskalation",
+              "g": "escalation"
+            },
+            ".",
+            " ",
+            {
+              "w": "Im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Sommer",
+              "l": "der Sommer",
+              "g": "summer"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Management",
+              "l": "das Management",
+              "g": "management"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Schreiben",
+              "l": "das Schreiben",
+              "g": "letter"
+            },
+            " ",
+            {
+              "w": "argumentiert",
+              "l": "argumentieren",
+              "g": "argued"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stundenkosten",
+              "l": "die Stundenkosten",
+              "g": "hourly costs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssten",
+              "l": "müssen",
+              "g": "would have to"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            ".",
+            " ",
+            {
+              "w": "Wenige",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Wochen",
+              "l": "die Woche",
+              "g": "weeks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "before"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "mid- (Mitte November = mid-November)"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "had (auxiliary)"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Schließung",
+              "l": "die Schließung",
+              "g": "closure"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "zwei",
+              "l": "zwei",
+              "g": "two"
+            },
+            " ",
+            {
+              "w": "Werken",
+              "l": "das Werk",
+              "g": "plants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Aussicht",
+              "l": "die Aussicht",
+              "g": "prospect"
+            },
+            " ",
+            {
+              "w": "gestellt",
+              "l": "stellen",
+              "g": "(in Aussicht stellen = put in prospect)"
+            },
+            " ",
+            {
+              "w": "worden",
+              "l": "werden",
+              "g": "been (passive)"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Mitte",
+              "l": "die Mitte",
+              "g": "mid- (Mitte November = mid-November)"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hatte",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Konzern",
+              "l": "der Konzern",
+              "g": "group"
+            },
+            " ",
+            {
+              "w": "sämtliche",
+              "l": "sämtlich",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "weiteren",
+              "l": "weiter",
+              "g": "further"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "gestoppt",
+              "l": "stoppen",
+              "g": "stopped"
+            },
+            "."
+          ],
+          "en": "An escalation had preceded it. In the summer, management had argued in a letter that hourly costs had to fall. A few weeks before mid-November the closure of two plants had been put in prospect, and in mid-November the group had stopped all further investment in Germany."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "end"
+            },
+            " ",
+            {
+              "w": "November",
+              "l": "der November",
+              "g": "November"
+            },
+            " ",
+            {
+              "w": "hatten",
+              "l": "haben",
+              "g": "had"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "IG",
+              "l": "IG",
+              "g": "IG"
+            },
+            " ",
+            {
+              "w": "Metall",
+              "l": "Metall",
+              "g": "Metall"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Metall-",
+              "l": "das Metall",
+              "g": "metal"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Elektroindustrie",
+              "l": "die Elektroindustrie",
+              "g": "electrical industry"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Mannheim",
+              "l": "Mannheim",
+              "g": "Mannheim"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Tarifvertrag",
+              "l": "der Tarifvertrag",
+              "g": "collective agreement"
+            },
+            " ",
+            {
+              "w": "namens",
+              "l": "namens",
+              "g": "called"
+            },
+            " ",
+            "„",
+            {
+              "w": "TV",
+              "l": "der TV",
+              "g": "collective agreement (TV)"
+            },
+            " ",
+            {
+              "w": "Invest",
+              "l": "Invest",
+              "g": "Invest"
+            },
+            "“",
+            " ",
+            {
+              "w": "vereinbart",
+              "l": "vereinbaren",
+              "g": "agreed"
+            },
+            ".",
+            " ",
+            {
+              "w": "Er",
+              "l": "er",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "erlaubt",
+              "l": "erlauben",
+              "g": "allows"
+            },
+            " ",
+            {
+              "w": "befristete",
+              "l": "befristet",
+              "g": "time-limited"
+            },
+            " ",
+            {
+              "w": "Abweichungen",
+              "l": "die Abweichung",
+              "g": "deviations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "35-Stunden-Woche",
+              "l": "die 35-Stunden-Woche",
+              "g": "35-hour week"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "such as"
+            },
+            " ",
+            {
+              "w": "unbezahlte",
+              "l": "unbezahlt",
+              "g": "unpaid"
+            },
+            " ",
+            {
+              "w": "Mehrarbeit",
+              "l": "die Mehrarbeit",
+              "g": "extra work"
+            },
+            ",",
+            " ",
+            {
+              "w": "wenn",
+              "l": "wenn",
+              "g": "if"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "(im Gegenzug = in return)"
+            },
+            " ",
+            {
+              "w": "Gegenzug",
+              "l": "der Gegenzug",
+              "g": "return"
+            },
+            " ",
+            {
+              "w": "Standorte",
+              "l": "der Standort",
+              "g": "sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sichern",
+              "l": "sichern",
+              "g": "secure"
+            },
+            "."
+          ],
+          "en": "At the end of November, IG Metall and the employers of the metal and electrical industry had also agreed on a new collective agreement called “TV Invest” in Mannheim. It allows time-limited deviations from the 35-hour week, such as unpaid extra work, if companies secure sites in return."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Personalvorständin",
+              "l": "die Personalvorständin",
+              "g": "HR board member"
+            },
+            " ",
+            {
+              "w": "Britta",
+              "l": "Britta",
+              "g": "Britta"
+            },
+            " ",
+            {
+              "w": "Seeger",
+              "l": "Seeger",
+              "g": "Seeger"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Paket",
+              "l": "das Paket",
+              "g": "package"
+            },
+            " ",
+            "„",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "absolute",
+              "l": "absolut",
+              "g": "absolute"
+            },
+            " ",
+            {
+              "w": "Minimum",
+              "l": "das Minimum",
+              "g": "minimum"
+            },
+            "“,",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(um … zu = in order to)"
+            },
+            " ",
+            {
+              "w": "Investitionen",
+              "l": "die Investition",
+              "g": "investments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "deutschen",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Standorte",
+              "l": "der Standort",
+              "g": "sites",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(um … zu = in order to)"
+            },
+            " ",
+            {
+              "w": "ermöglichen",
+              "l": "ermöglichen",
+              "g": "make possible"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gesamtbetriebsratschef",
+              "l": "der Gesamtbetriebsratschef",
+              "g": "group works council chief"
+            },
+            " ",
+            {
+              "w": "Ergun",
+              "l": "Ergun",
+              "g": "Ergun"
+            },
+            " ",
+            {
+              "w": "Lümali",
+              "l": "Lümali",
+              "g": "Lümali"
+            },
+            " ",
+            {
+              "w": "betonte",
+              "l": "betonen",
+              "g": "stressed"
+            },
+            ",",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is)"
+            },
+            " ",
+            {
+              "w": "werde",
+              "l": "werden",
+              "g": "would (reported speech)"
+            },
+            " ",
+            {
+              "w": "keine",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Werksschließungen",
+              "l": "die Werksschließung",
+              "g": "plant closures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Deutschland",
+              "l": "Deutschland",
+              "g": "Germany"
+            },
+            " ",
+            {
+              "w": "geben",
+              "l": "geben",
+              "g": "(es gibt = there is)"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ergebnis",
+              "l": "das Ergebnis",
+              "g": "result"
+            },
+            " ",
+            {
+              "w": "steht",
+              "l": "stehen",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "noch",
+              "l": "noch",
+              "g": "still"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter Vorbehalt = subject to)"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Vorbehalt",
+              "l": "der Vorbehalt",
+              "g": "reservation"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zustimmung",
+              "l": "die Zustimmung",
+              "g": "approval"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "zuständigen",
+              "l": "zuständig",
+              "g": "responsible"
+            },
+            " ",
+            {
+              "w": "Gremien",
+              "l": "das Gremium",
+              "g": "bodies",
+              "n": "plural"
+            },
+            ";",
+            " ",
+            {
+              "w": "alle",
+              "l": "alle",
+              "g": "all"
+            },
+            " ",
+            {
+              "w": "Verhandlungsparteien",
+              "l": "die Verhandlungspartei",
+              "g": "negotiating parties",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "empfehlen",
+              "l": "empfehlen",
+              "g": "recommend"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Annahme",
+              "l": "die Annahme",
+              "g": "acceptance"
+            },
+            "."
+          ],
+          "en": "HR board member Britta Seeger called the package “the absolute minimum” to make investment in the German sites possible. Group works council chief Ergun Lümali stressed that there would be no plant closures in Germany. The result is still subject to approval by the responsible bodies; all negotiating parties recommend acceptance."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was leistet die Belegschaft laut Einigung?",
+          "q_en": "What does the workforce contribute according to the agreement?",
+          "options": [
+            "Sie arbeitet 2,5 Stunden pro Woche länger ohne Lohnausgleich.",
+            "Sie verzichtet auf den Urlaub.",
+            "Sie zahlt in einen Investitionsfonds ein."
+          ],
+          "options_en": [
+            "It works 2.5 hours longer per week without pay compensation.",
+            "It gives up holidays.",
+            "It pays into an investment fund."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hatte Mercedes Mitte November getan?",
+          "q_en": "What had Mercedes done in mid-November?",
+          "options": [
+            "Es hatte ein Werk eröffnet.",
+            "Es hatte alle weiteren Investitionen in Deutschland gestoppt.",
+            "Es hatte die Löhne erhöht."
+          ],
+          "options_en": [
+            "It had opened a plant.",
+            "It had stopped all further investment in Germany.",
+            "It had raised wages."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was erlaubt der „TV Invest“?",
+          "q_en": "What does the “TV Invest” allow?",
+          "options": [
+            "Höhere Löhne ohne Gegenleistung",
+            "Befristete Abweichungen von{von|from} der 35-Stunden-Woche",
+            "Streiks bis Ende 2031"
+          ],
+          "options_en": [
+            "Higher wages without anything in return",
+            "Time-limited deviations from the 35-hour week",
+            "Strikes until the end of 2031"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wovon hängt die Einigung noch ab?",
+          "q_en": "What does the agreement still depend on?",
+          "options": [
+            "Von der Zustimmung der zuständigen Gremien",
+            "Von einem Gerichtsurteil",
+            "Von der Entscheidung der Bundesregierung"
+          ],
+          "options_en": [
+            "Approval by the responsible bodies",
+            "A court ruling",
+            "A decision by the federal government"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

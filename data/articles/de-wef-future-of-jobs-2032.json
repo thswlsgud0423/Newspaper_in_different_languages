@@ -1,0 +1,3336 @@
+{
+  "id": "de-wef-future-of-jobs-2032",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "WEF study: 89 million net new jobs by 2032, but a growing skills gap",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html"
+    },
+    {
+      "name": "WEB.DE (dpa)",
+      "url": "https://web.de/magazine/digital/wef-2032-weltweit-89-millionen-jobs-43010348"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "Studie",
+            "l": "die Studie",
+            "g": "study"
+          },
+          ":",
+          " ",
+          {
+            "w": "Bis",
+            "l": "bis",
+            "g": "by"
+          },
+          " ",
+          {
+            "w": "2032",
+            "l": "2032",
+            "g": "2032"
+          },
+          " ",
+          {
+            "w": "ändern",
+            "l": "ändern",
+            "g": "change"
+          },
+          " ",
+          {
+            "w": "sich",
+            "l": "sich",
+            "g": "(reflexive)"
+          },
+          " ",
+          {
+            "w": "viele",
+            "l": "viel",
+            "g": "many"
+          },
+          " ",
+          {
+            "w": "Jobs",
+            "l": "der Job",
+            "g": "jobs",
+            "n": "plural"
+          }
+        ],
+        "en": "Study: many jobs will change by 2032"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weltwirtschaftsforum",
+              "l": "das Weltwirtschaftsforum",
+              "g": "World Economic Forum"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "gemacht",
+              "l": "machen",
+              "g": "made"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es geht um = it is about"
+            },
+            ")",
+            " ",
+            {
+              "w": "geht",
+              "l": "gehen",
+              "g": "(es geht um = it is about"
+            },
+            ")",
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "(es geht um = it is about"
+            },
+            ")",
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "zum",
+              "l": "zu",
+              "g": "to the"
+            },
+            " ",
+            {
+              "w": "Jahr",
+              "l": "das Jahr",
+              "g": "year"
+            },
+            " ",
+            {
+              "w": "2032",
+              "l": "2032",
+              "g": "2032"
+            },
+            ".",
+            " ",
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "haben",
+              "l": "haben",
+              "g": "have"
+            },
+            " ",
+            {
+              "w": "Fragen",
+              "l": "die Frage",
+              "g": "questions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "beantwortet",
+              "l": "beantworten",
+              "g": "answered"
+            },
+            "."
+          ],
+          "en": "The World Economic Forum has made a new study. It is about work up to the year 2032. Many companies have answered questions."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erwarten",
+              "l": "erwarten",
+              "g": "expect"
+            },
+            ":",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "217",
+              "l": "217",
+              "g": "217"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Jobs",
+              "l": "der Job",
+              "g": "jobs",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "128",
+              "l": "128",
+              "g": "128"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Jobs",
+              "l": "der Job",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fallen",
+              "l": "wegfallen",
+              "g": "disappear"
+            },
+            " ",
+            {
+              "w": "weg",
+              "l": "wegfallen",
+              "g": "(part of wegfallen"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "Am",
+              "l": "an",
+              "g": "(am Ende = in the end"
+            },
+            ")",
+            " ",
+            {
+              "w": "Ende",
+              "l": "das Ende",
+              "g": "(am Ende = in the end"
+            },
+            ")",
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Jobs",
+              "l": "der Job",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            "."
+          ],
+          "en": "The companies expect: there will be 217 million new jobs worldwide. But 128 million jobs disappear. In the end there are 89 million more jobs."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Jobs",
+              "l": "der Job",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kasse",
+              "l": "die Kasse",
+              "g": "checkout"
+            },
+            " ",
+            {
+              "w": "verschwinden",
+              "l": "verschwinden",
+              "g": "disappear"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "braucht",
+              "l": "brauchen",
+              "g": "needs"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "on the other hand"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflege",
+              "l": "die Pflege",
+              "g": "care"
+            },
+            ",",
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Landwirtschaft",
+              "l": "die Landwirtschaft",
+              "g": "farming"
+            },
+            "."
+          ],
+          "en": "Many jobs at the checkout disappear. On the other hand, more people are needed in care, in construction and in farming."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "etwas",
+              "l": "etwas",
+              "g": "something"
+            },
+            " ",
+            {
+              "w": "Neues",
+              "l": "das Neue",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "lernen",
+              "l": "lernen",
+              "g": "learn"
+            },
+            ".",
+            " ",
+            {
+              "w": "64",
+              "l": "64",
+              "g": "64"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "out of"
+            },
+            " ",
+            {
+              "w": "100",
+              "l": "100",
+              "g": "100"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "brauchen",
+              "l": "brauchen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Weiterbildung",
+              "l": "die Weiterbildung",
+              "g": "further training"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Experte",
+              "l": "der Experte",
+              "g": "expert"
+            },
+            " ",
+            {
+              "w": "sagt",
+              "l": "sagen",
+              "g": "says"
+            },
+            ":",
+            " ",
+            {
+              "w": "Firmen",
+              "l": "die Firma",
+              "g": "companies",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Staaten",
+              "l": "der Staat",
+              "g": "states",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "Kurse",
+              "l": "der Kurs",
+              "g": "courses",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "anbieten",
+              "l": "anbieten",
+              "g": "offer"
+            },
+            "."
+          ],
+          "en": "Many people have to learn something new. 64 out of 100 employees need further training. An expert says: companies and states should offer more courses."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bis zu welchem Jahr geht die Studie?",
+          "q_en": "Up to which year does the study go?",
+          "options": [
+            "2030",
+            "2032",
+            "2040"
+          ],
+          "options_en": [
+            "2030",
+            "2032",
+            "2040"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie viele Jobs fallen weltweit weg?",
+          "q_en": "How many jobs disappear worldwide?",
+          "options": [
+            "89 Millionen",
+            "217 Millionen",
+            "128 Millionen"
+          ],
+          "options_en": [
+            "89 million",
+            "217 million",
+            "128 million"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie viele von 100 Beschäftigten brauchen eine Weiterbildung?",
+          "q_en": "How many out of 100 employees need further training?",
+          "options": [
+            "64",
+            "14",
+            "100"
+          ],
+          "options_en": [
+            "64",
+            "14",
+            "100"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "WEF-Studie",
+            "l": "die WEF-Studie",
+            "g": "WEF study"
+          },
+          ":",
+          " ",
+          {
+            "w": "Bis",
+            "l": "bis",
+            "g": "by"
+          },
+          " ",
+          {
+            "w": "2032",
+            "l": "2032",
+            "g": "2032"
+          },
+          " ",
+          {
+            "w": "entstehen",
+            "l": "entstehen",
+            "g": "emerge"
+          },
+          " ",
+          {
+            "w": "weltweit",
+            "l": "weltweit",
+            "g": "worldwide"
+          },
+          " ",
+          {
+            "w": "89",
+            "l": "89",
+            "g": "89"
+          },
+          " ",
+          {
+            "w": "Millionen",
+            "l": "die Million",
+            "g": "million",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "Jobs",
+            "l": "der Job",
+            "g": "jobs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "mehr",
+            "l": "mehr",
+            "g": "more"
+          }
+        ],
+        "en": "WEF study: 89 million more jobs worldwide by 2032"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Weltwirtschaftsforum",
+              "l": "das Weltwirtschaftsforum",
+              "g": "World Economic Forum"
+            },
+            " ",
+            "(",
+            {
+              "w": "WEF",
+              "l": "WEF",
+              "g": "WEF"
+            },
+            ")",
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "seine",
+              "l": "sein",
+              "g": "its"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Zukunft",
+              "l": "die Zukunft",
+              "g": "future"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Danach",
+              "l": "danach",
+              "g": "according to this"
+            },
+            " ",
+            {
+              "w": "erwarten",
+              "l": "erwarten",
+              "g": "expect"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "befragten",
+              "l": "befragt",
+              "g": "surveyed"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "until"
+            },
+            " ",
+            {
+              "w": "2032",
+              "l": "2032",
+              "g": "2032"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "217",
+              "l": "217",
+              "g": "217"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gleichzeitig",
+              "l": "gleichzeitig",
+              "g": "at the same time"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "128",
+              "l": "128",
+              "g": "128"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wegfallen",
+              "l": "wegfallen",
+              "g": "disappear"
+            },
+            ".",
+            " ",
+            {
+              "w": "Unterm",
+              "l": "unter",
+              "g": "(unterm Strich = on balance"
+            },
+            ")",
+            " ",
+            {
+              "w": "Strich",
+              "l": "der Strich",
+              "g": "(unterm Strich = on balance"
+            },
+            ")",
+            " ",
+            {
+              "w": "ergibt",
+              "l": "ergeben",
+              "g": "results in"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            "."
+          ],
+          "en": "The World Economic Forum (WEF) has presented its new study on the future of work. According to it, the surveyed employers expect 217 million new jobs worldwide by 2032. At the same time, 128 million jobs are to disappear. On balance that makes a plus of 89 million."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Am",
+              "l": "am",
+              "g": "(am …sten = most"
+            },
+            ")",
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "wächst",
+              "l": "wachsen",
+              "g": "grows"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Landwirtschaft",
+              "l": "die Landwirtschaft",
+              "g": "farming"
+            },
+            " ",
+            "(",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bau",
+              "l": "der Bau",
+              "g": "construction"
+            },
+            " ",
+            "(",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ")",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Pflege",
+              "l": "die Pflege",
+              "g": "care"
+            },
+            " ",
+            "(",
+            {
+              "w": "8",
+              "l": "8",
+              "g": "8"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "Schnell",
+              "l": "schnell",
+              "g": "quickly"
+            },
+            " ",
+            {
+              "w": "wachsen",
+              "l": "wachsen",
+              "g": "grow"
+            },
+            " ",
+            {
+              "w": "auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "Berufe",
+              "l": "der Beruf",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Bereichen",
+              "l": "der Bereich",
+              "g": "fields",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Energiewende",
+              "l": "die Energiewende",
+              "g": "energy transition"
+            },
+            "."
+          ],
+          "en": "The number of workers grows most strongly in farming (12 million more), in construction (10 million) and in care (8 million). Jobs in technology and the energy transition also grow quickly."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "will"
+            },
+            " ",
+            {
+              "w": "dagegen",
+              "l": "dagegen",
+              "g": "on the other hand"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "as"
+            },
+            " ",
+            {
+              "w": "Kassierer",
+              "l": "der Kassierer",
+              "g": "cashiers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "arbeiten",
+              "l": "arbeiten",
+              "g": "work"
+            },
+            " ",
+            "(",
+            {
+              "w": "11",
+              "l": "11",
+              "g": "11"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "weniger",
+              "g": "fewer"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "among"
+            },
+            " ",
+            {
+              "w": "Lagerfachkräften",
+              "l": "die Lagerfachkraft",
+              "g": "warehouse specialists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Verwaltungsassistenten",
+              "l": "der Verwaltungsassistent",
+              "g": "administrative assistants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "fallen",
+              "l": "wegfallen",
+              "g": "disappear"
+            },
+            " ",
+            {
+              "w": "je",
+              "l": "je",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "weg",
+              "l": "wegfallen",
+              "g": "(part of wegfallen"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "Selbst",
+              "l": "selbst",
+              "g": "even"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Berufe",
+              "l": "der Beruf",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "betroffen",
+              "l": "betroffen",
+              "g": "affected"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Webentwickler",
+              "l": "der Webentwickler",
+              "g": "web developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sinkt",
+              "l": "sinken",
+              "g": "falls"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "22",
+              "l": "22",
+              "g": "22"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Softwaretester",
+              "l": "der Softwaretester",
+              "g": "software testers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            "."
+          ],
+          "en": "Fewer people, on the other hand, will work as cashiers (11 million fewer). Among warehouse specialists and administrative assistants, too, around 5 million jobs each disappear. Even digital jobs are affected: the number of web developers falls by 22 percent, that of software testers by 16 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "großes",
+              "l": "groß",
+              "g": "big"
+            },
+            " ",
+            {
+              "w": "Problem",
+              "l": "das Problem",
+              "g": "problem"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualifikation",
+              "l": "die Qualifikation",
+              "g": "qualification"
+            },
+            ".",
+            " ",
+            {
+              "w": "64",
+              "l": "64",
+              "g": "64"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "brauchen",
+              "l": "brauchen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2032",
+              "l": "2032",
+              "g": "2032"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Weiterbildung",
+              "l": "die Weiterbildung",
+              "g": "further training"
+            },
+            ",",
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Prozentpunkte",
+              "l": "der Prozentpunkt",
+              "g": "percentage points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "letzten",
+              "l": "letzte",
+              "g": "last"
+            },
+            " ",
+            {
+              "w": "Studie",
+              "l": "die Studie",
+              "g": "study"
+            },
+            ".",
+            " ",
+            {
+              "w": "14",
+              "l": "14",
+              "g": "14"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "könnten",
+              "l": "können",
+              "g": "could"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anschluss",
+              "l": "der Anschluss",
+              "g": "(den Anschluss verlieren = lose touch"
+            },
+            ")",
+            " ",
+            {
+              "w": "verlieren",
+              "l": "verlieren",
+              "g": "(den Anschluss verlieren = lose touch"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "WEF-Experte",
+              "l": "der WEF-Experte",
+              "g": "WEF expert"
+            },
+            " ",
+            {
+              "w": "Sriram",
+              "l": "Sriram",
+              "g": "Sriram"
+            },
+            " ",
+            {
+              "w": "Gutta",
+              "l": "Gutta",
+              "g": "Gutta"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "fordern",
+              "g": "demands"
+            },
+            ",",
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Regierungen",
+              "l": "die Regierung",
+              "g": "governments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sollten",
+              "l": "sollen",
+              "g": "should"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Weiterbildung",
+              "l": "die Weiterbildung",
+              "g": "further training"
+            },
+            " ",
+            {
+              "w": "sofort",
+              "l": "sofort",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "ausweiten",
+              "l": "ausweiten",
+              "g": "expand"
+            },
+            "."
+          ],
+          "en": "A big problem is qualification. 64 percent of employees need further training by 2032, 5 percentage points more than in the last study. 14 percent could lose touch. WEF expert Sriram Gutta demands that employers and governments should expand access to further training immediately."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie groß ist das Plus an Stellen unterm Strich?",
+          "q_en": "How big is the net plus in jobs?",
+          "options": [
+            "89 Millionen",
+            "217 Millionen",
+            "128 Millionen"
+          ],
+          "options_en": [
+            "89 million",
+            "217 million",
+            "128 million"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo wächst die Zahl der Beschäftigten am stärksten?",
+          "q_en": "Where does the number of workers grow most strongly?",
+          "options": [
+            "Bei Kassierern",
+            "In der Landwirtschaft",
+            "Bei Webentwicklern"
+          ],
+          "options_en": [
+            "Among cashiers",
+            "In farming",
+            "Among web developers"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Um wie viel Prozent sinkt die Zahl der Webentwickler?",
+          "q_en": "By what percentage does the number of web developers fall?",
+          "options": [
+            "16 Prozent",
+            "11 Prozent",
+            "22 Prozent"
+          ],
+          "options_en": [
+            "16 percent",
+            "11 percent",
+            "22 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was fordert Sriram Gutta?",
+          "q_en": "What does Sriram Gutta demand?",
+          "options": [
+            "Mehr Zugang zu Weiterbildung",
+            "Weniger Arbeitgeber",
+            "Kürzere Arbeitszeiten"
+          ],
+          "options_en": [
+            "More access to further training",
+            "Fewer employers",
+            "Shorter working hours"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "WEF-Studie",
+            "l": "die WEF-Studie",
+            "g": "WEF study"
+          },
+          ":",
+          " ",
+          {
+            "w": "Netto",
+            "l": "netto",
+            "g": "net"
+          },
+          " ",
+          {
+            "w": "89",
+            "l": "89",
+            "g": "89"
+          },
+          " ",
+          {
+            "w": "Millionen",
+            "l": "die Million",
+            "g": "million",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "neue",
+            "l": "neu",
+            "g": "new"
+          },
+          " ",
+          {
+            "w": "Jobs",
+            "l": "der Job",
+            "g": "jobs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "bis",
+            "l": "bis",
+            "g": "until"
+          },
+          " ",
+          {
+            "w": "2032",
+            "l": "2032",
+            "g": "2032"
+          },
+          ",",
+          " ",
+          {
+            "w": "doch",
+            "l": "doch",
+            "g": "but"
+          },
+          " ",
+          {
+            "w": "die",
+            "l": "die",
+            "g": "the"
+          },
+          " ",
+          {
+            "w": "Qualifikationslücke",
+            "l": "die Qualifikationslücke",
+            "g": "skills gap"
+          },
+          " ",
+          {
+            "w": "wächst",
+            "l": "wachsen",
+            "g": "grows"
+          }
+        ],
+        "en": "WEF study: net 89 million new jobs by 2032, but the skills gap grows"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Arbeitsmarkt",
+              "l": "der Arbeitsmarkt",
+              "g": "labour market"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "will"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2032",
+              "l": "2032",
+              "g": "2032"
+            },
+            " ",
+            {
+              "w": "weltweit",
+              "l": "weltweit",
+              "g": "worldwide"
+            },
+            " ",
+            {
+              "w": "tiefgreifend",
+              "l": "tiefgreifend",
+              "g": "profoundly"
+            },
+            " ",
+            {
+              "w": "verändern",
+              "l": "verändern",
+              "g": "change"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "geht",
+              "l": "hervorgehen",
+              "g": "emerges"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "neuen",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            " ",
+            {
+              "w": "des",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Weltwirtschaftsforums",
+              "l": "das Weltwirtschaftsforum",
+              "g": "of the World Economic Forum"
+            },
+            " ",
+            "(",
+            {
+              "w": "WEF",
+              "l": "WEF",
+              "g": "WEF"
+            },
+            ")",
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Zukunft",
+              "l": "die Zukunft",
+              "g": "future"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeit",
+              "l": "die Arbeit",
+              "g": "work"
+            },
+            " ",
+            {
+              "w": "hervor",
+              "l": "hervorgehen",
+              "g": "(part of hervorgehen"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "über",
+              "l": "über",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "unter",
+              "l": "unter",
+              "g": "(unter anderem = among others"
+            },
+            ")",
+            " ",
+            {
+              "w": "anderem",
+              "l": "anderer",
+              "g": "(unter anderem = among others"
+            },
+            ")",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Deutsche",
+              "l": "deutsch",
+              "g": "German"
+            },
+            " ",
+            {
+              "w": "Presse-Agentur",
+              "l": "die Presse-Agentur",
+              "g": "press agency"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "heise",
+              "l": "heise",
+              "g": "heise"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            " ",
+            {
+              "w": "berichten",
+              "l": "berichten",
+              "g": "report"
+            },
+            "."
+          ],
+          "en": "The labour market will change profoundly worldwide by 2032. This emerges from the new report of the World Economic Forum (WEF) on the future of work, which, among others, the German Press Agency and heise online report on."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Befragte",
+              "l": "der Befragte",
+              "g": "surveyed"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "rechnen",
+              "l": "rechnen",
+              "g": "(rechnen mit = expect"
+            },
+            ")",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "(rechnen mit = expect"
+            },
+            ")",
+            " ",
+            {
+              "w": "217",
+              "l": "217",
+              "g": "217"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "newly"
+            },
+            " ",
+            {
+              "w": "entstehenden",
+              "l": "entstehen",
+              "g": "emerging"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "128",
+              "l": "128",
+              "g": "128"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "wegfallenden",
+              "l": "wegfallen",
+              "g": "disappearing"
+            },
+            " ",
+            {
+              "w": "Stellen",
+              "l": "die Stelle",
+              "g": "jobs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "netto",
+              "l": "netto",
+              "g": "net"
+            },
+            " ",
+            {
+              "w": "also",
+              "l": "also",
+              "g": "so"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Plus",
+              "l": "das Plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "89",
+              "l": "89",
+              "g": "89"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Am",
+              "l": "am",
+              "g": "(am …sten = most"
+            },
+            ")",
+            " ",
+            {
+              "w": "schnellsten",
+              "l": "schnell",
+              "g": "fast"
+            },
+            " ",
+            {
+              "w": "wächst",
+              "l": "wachsen",
+              "g": "grows"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Nachfrage",
+              "l": "die Nachfrage",
+              "g": "demand"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "Technik",
+              "l": "die Technik",
+              "g": "technology"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Energiewende",
+              "l": "die Energiewende",
+              "g": "energy transition"
+            },
+            ",",
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "for example"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Fachleuten",
+              "l": "der Fachmann",
+              "g": "specialists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "maschinelles",
+              "l": "maschinell",
+              "g": "machine"
+            },
+            " ",
+            {
+              "w": "Lernen",
+              "l": "das Lernen",
+              "g": "learning"
+            },
+            " ",
+            {
+              "w": "sowie",
+              "l": "sowie",
+              "g": "as well as"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Ingenieuren",
+              "l": "der Ingenieur",
+              "g": "engineers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Solarenergie",
+              "l": "die Solarenergie",
+              "g": "solar energy"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Umwelt",
+              "l": "die Umwelt",
+              "g": "environment"
+            },
+            ".",
+            " ",
+            {
+              "w": "In",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "absoluten",
+              "l": "absolut",
+              "g": "absolute"
+            },
+            " ",
+            {
+              "w": "Zahlen",
+              "l": "die Zahl",
+              "g": "numbers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "legen",
+              "l": "zulegen",
+              "g": "gain"
+            },
+            " ",
+            {
+              "w": "jedoch",
+              "l": "jedoch",
+              "g": "however"
+            },
+            " ",
+            {
+              "w": "Landwirtschaft",
+              "l": "die Landwirtschaft",
+              "g": "farming"
+            },
+            " ",
+            "(",
+            {
+              "w": "plus",
+              "l": "plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "12",
+              "l": "12",
+              "g": "12"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "Bauberufe",
+              "l": "der Bauberuf",
+              "g": "construction trades",
+              "n": "plural"
+            },
+            " ",
+            "(",
+            {
+              "w": "plus",
+              "l": "plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "10",
+              "l": "10",
+              "g": "10"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ")",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Pflege",
+              "l": "die Pflege",
+              "g": "care"
+            },
+            " ",
+            "(",
+            {
+              "w": "plus",
+              "l": "plus",
+              "g": "plus"
+            },
+            " ",
+            {
+              "w": "8",
+              "l": "8",
+              "g": "8"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ")",
+            " ",
+            {
+              "w": "am",
+              "l": "am",
+              "g": "(am …sten = most"
+            },
+            ")",
+            " ",
+            {
+              "w": "stärksten",
+              "l": "stark",
+              "g": "strongly"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zulegen",
+              "g": "(part of zulegen"
+            },
+            ")",
+            "."
+          ],
+          "en": "Surveyed employers expect 217 million newly created and 128 million disappearing jobs, so a net plus of 89 million. Demand grows fastest in technology and the energy transition, for example for specialists in AI and machine learning and for engineers in solar energy and the environment. In absolute numbers, however, farming (plus 12 million), construction trades (plus 10 million) and care (plus 8 million) gain the most."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Auf",
+              "l": "auf",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verliererseite",
+              "l": "die Verliererseite",
+              "g": "losing side"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehen",
+              "g": "stand"
+            },
+            " ",
+            {
+              "w": "vor",
+              "l": "vor",
+              "g": "(vor allem = above all"
+            },
+            ")",
+            " ",
+            {
+              "w": "allem",
+              "l": "alle",
+              "g": "(vor allem = above all"
+            },
+            ")",
+            " ",
+            {
+              "w": "Tätigkeiten",
+              "l": "die Tätigkeit",
+              "g": "activities",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Kasse",
+              "l": "die Kasse",
+              "g": "checkout"
+            },
+            ",",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Lager",
+              "l": "das Lager",
+              "g": "warehouse"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verwaltung",
+              "l": "die Verwaltung",
+              "g": "administration"
+            },
+            ":",
+            " ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "11",
+              "l": "11",
+              "g": "11"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "Kassiererstellen",
+              "l": "die Kassiererstelle",
+              "g": "cashier jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "dürften",
+              "l": "dürfen",
+              "g": "are likely to"
+            },
+            " ",
+            {
+              "w": "verschwinden",
+              "l": "verschwinden",
+              "g": "disappear"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Lagerfachkräften",
+              "l": "die Lagerfachkraft",
+              "g": "warehouse specialists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Verwaltungsassistenten",
+              "l": "der Verwaltungsassistent",
+              "g": "administrative assistants",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "jeweils",
+              "l": "jeweils",
+              "g": "each"
+            },
+            " ",
+            {
+              "w": "etwa",
+              "l": "etwa",
+              "g": "about"
+            },
+            " ",
+            {
+              "w": "5",
+              "l": "5",
+              "g": "5"
+            },
+            " ",
+            {
+              "w": "Millionen",
+              "l": "die Million",
+              "g": "million",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Auch",
+              "l": "auch",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "digitale",
+              "l": "digital",
+              "g": "digital"
+            },
+            " ",
+            {
+              "w": "Berufe",
+              "l": "der Beruf",
+              "g": "jobs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bleiben",
+              "l": "bleiben",
+              "g": "remain"
+            },
+            " ",
+            {
+              "w": "nicht",
+              "l": "nicht",
+              "g": "not"
+            },
+            " ",
+            {
+              "w": "verschont",
+              "l": "verschonen",
+              "g": "spared"
+            },
+            ":",
+            " ",
+            {
+              "w": "Die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zahl",
+              "l": "die Zahl",
+              "g": "number"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Webentwickler",
+              "l": "der Webentwickler",
+              "g": "web developers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "22",
+              "l": "22",
+              "g": "22"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Softwaretester",
+              "l": "der Softwaretester",
+              "g": "software testers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "um",
+              "l": "um",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "16",
+              "l": "16",
+              "g": "16"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "sinken",
+              "l": "sinken",
+              "g": "fall"
+            },
+            "."
+          ],
+          "en": "On the losing side are above all jobs at the checkout, in the warehouse and in administration: around 11 million cashier jobs are likely to disappear, and for warehouse specialists and administrative assistants it is about 5 million each. Digital jobs are not spared either: the number of web developers is to fall by 22 percent, that of software testers by 16 percent."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zum",
+              "l": "zu",
+              "g": "(zum Problem werden = become a problem"
+            },
+            ")",
+            " ",
+            {
+              "w": "Problem",
+              "l": "das Problem",
+              "g": "(zum Problem werden = become a problem"
+            },
+            ")",
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "(zum Problem werden = become a problem"
+            },
+            ")",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualifikation",
+              "l": "die Qualifikation",
+              "g": "qualification"
+            },
+            ".",
+            " ",
+            {
+              "w": "Nach",
+              "l": "nach",
+              "g": "(nach Angaben = according to"
+            },
+            ")",
+            " ",
+            {
+              "w": "Angaben",
+              "l": "die Angabe",
+              "g": "(nach Angaben = according to"
+            },
+            ")",
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "benötigen",
+              "l": "benötigen",
+              "g": "need"
+            },
+            " ",
+            {
+              "w": "64",
+              "l": "64",
+              "g": "64"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Beschäftigten",
+              "l": "der Beschäftigte",
+              "g": "employees",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bis",
+              "l": "bis",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "2032",
+              "l": "2032",
+              "g": "2032"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Fort-",
+              "l": "die Fortbildung",
+              "g": "further (training)"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "Weiterbildung",
+              "l": "die Weiterbildung",
+              "g": "further training"
+            },
+            ",",
+            " ",
+            {
+              "w": "fünf",
+              "l": "fünf",
+              "g": "five"
+            },
+            " ",
+            {
+              "w": "Prozentpunkte",
+              "l": "der Prozentpunkt",
+              "g": "percentage points",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "more"
+            },
+            " ",
+            {
+              "w": "als",
+              "l": "als",
+              "g": "than"
+            },
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "vorigen",
+              "l": "vorig",
+              "g": "previous"
+            },
+            " ",
+            {
+              "w": "Bericht",
+              "l": "der Bericht",
+              "g": "report"
+            },
+            ".",
+            " ",
+            {
+              "w": "Rund",
+              "l": "rund",
+              "g": "around"
+            },
+            " ",
+            {
+              "w": "14",
+              "l": "14",
+              "g": "14"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "laufen",
+              "l": "laufen",
+              "g": "(Gefahr laufen = run the risk"
+            },
+            ")",
+            " ",
+            {
+              "w": "Gefahr",
+              "l": "die Gefahr",
+              "g": "(Gefahr laufen = run the risk"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Anschluss",
+              "l": "der Anschluss",
+              "g": "(den Anschluss verlieren = lose touch"
+            },
+            ")",
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "(infinitive marker"
+            },
+            ")",
+            " ",
+            {
+              "w": "verlieren",
+              "l": "verlieren",
+              "g": "(den Anschluss verlieren = lose touch"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "WEF-Experte",
+              "l": "der WEF-Experte",
+              "g": "WEF expert"
+            },
+            " ",
+            {
+              "w": "Sriram",
+              "l": "Sriram",
+              "g": "Sriram"
+            },
+            " ",
+            {
+              "w": "Gutta",
+              "l": "Gutta",
+              "g": "Gutta"
+            },
+            " ",
+            {
+              "w": "betont",
+              "l": "betonen",
+              "g": "stresses"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Qualifikationslücke",
+              "l": "die Qualifikationslücke",
+              "g": "skills gap"
+            },
+            " ",
+            {
+              "w": "wachse",
+              "l": "wachsen",
+              "g": "is growing (reported speech"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "fordert",
+              "l": "auffordern",
+              "g": "calls on"
+            },
+            " ",
+            {
+              "w": "Arbeitgeber",
+              "l": "der Arbeitgeber",
+              "g": "employers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "Regierungen",
+              "l": "die Regierung",
+              "g": "governments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auffordern",
+              "g": "(part of auffordern"
+            },
+            ")",
+            ",",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Zugang",
+              "l": "der Zugang",
+              "g": "access"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Weiterbildung",
+              "l": "die Weiterbildung",
+              "g": "further training"
+            },
+            " ",
+            {
+              "w": "umgehend",
+              "l": "umgehend",
+              "g": "immediately"
+            },
+            " ",
+            {
+              "w": "auszuweiten",
+              "l": "ausweiten",
+              "g": "to expand"
+            },
+            "."
+          ],
+          "en": "Qualification becomes the problem. According to employers, 64 percent of employees need further training or retraining by 2032, five percentage points more than in the previous report. Around 14 percent are at risk of losing touch. WEF expert Sriram Gutta stresses that the skills gap is growing and calls on employers and governments to expand access to further training immediately."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie setzt sich das Plus von 89 Millionen Stellen zusammen?",
+          "q_en": "How is the plus of 89 million jobs made up?",
+          "options": [
+            "128 Millionen neue plus 89 Millionen wegfallende",
+            "217 Millionen neue minus 128 Millionen wegfallende",
+            "89 Millionen neue minus 217 Millionen wegfallende"
+          ],
+          "options_en": [
+            "128 million new plus 89 million disappearing",
+            "217 million new minus 128 million disappearing",
+            "89 million new minus 217 million disappearing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wo gibt es in absoluten Zahlen die meisten zusätzlichen Stellen?",
+          "q_en": "Where are there the most additional jobs in absolute numbers?",
+          "options": [
+            "In der Landwirtschaft",
+            "Bei Kassierern",
+            "Bei Softwaretestern"
+          ],
+          "options_en": [
+            "In farming",
+            "Among cashiers",
+            "Among software testers"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel Prozent der Beschäftigten benötigen laut Arbeitgebern eine Weiterbildung?",
+          "q_en": "What percentage of employees need further training according to employers?",
+          "options": [
+            "14 Prozent",
+            "22 Prozent",
+            "64 Prozent"
+          ],
+          "options_en": [
+            "14 percent",
+            "22 percent",
+            "64 percent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was soll laut Gutta umgehend geschehen?",
+          "q_en": "What should happen immediately according to Gutta?",
+          "options": [
+            "Der Zugang zu Weiterbildung soll ausgeweitet werden.",
+            "Die Zahl der Webentwickler soll sinken.",
+            "Die Kassen sollen schließen."
+          ],
+          "options_en": [
+            "Access to further training should be expanded.",
+            "The number of web developers should fall.",
+            "The checkouts should close."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  }
+}

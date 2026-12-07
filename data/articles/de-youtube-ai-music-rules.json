@@ -1,0 +1,3003 @@
+{
+  "id": "de-youtube-ai-music-rules",
+  "lang": "de",
+  "date": "2026-12-04",
+  "topic": "science",
+  "title_en": "YouTube limits AI music and adds voice-clone detection for artists",
+  "sources": [
+    {
+      "name": "heise online",
+      "url": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html"
+    },
+    {
+      "name": "YouTube Blog (company announcement)",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    }
+  ],
+  "levels": {
+    "A2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "YouTube",
+            "l": "YouTube",
+            "g": "YouTube"
+          },
+          " ",
+          {
+            "w": "begrenzt",
+            "l": "begrenzen",
+            "g": "limits"
+          },
+          " ",
+          {
+            "w": "KI-Musik",
+            "l": "die KI-Musik",
+            "g": "AI music"
+          }
+        ],
+        "en": "YouTube limits AI music"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "macht",
+              "l": "machen",
+              "g": "makes"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Regeln",
+              "l": "die Regel",
+              "g": "rules",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "für",
+              "l": "für",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            ".",
+            " ",
+            {
+              "w": "Heute",
+              "l": "heute",
+              "g": "today"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computers",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "nennt",
+              "l": "nennen",
+              "g": "calls"
+            },
+            " ",
+            {
+              "w": "man",
+              "l": "man",
+              "g": "one"
+            },
+            " ",
+            {
+              "w": "KI-Musik",
+              "l": "die KI-Musik",
+              "g": "AI music"
+            },
+            ".",
+            " ",
+            {
+              "w": "Davon",
+              "l": "davon",
+              "g": "of it"
+            },
+            " ",
+            {
+              "w": "gibt",
+              "l": "geben",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "im",
+              "l": "in",
+              "g": "in the"
+            },
+            " ",
+            {
+              "w": "Internet",
+              "l": "das Internet",
+              "g": "internet"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot"
+            },
+            "."
+          ],
+          "en": "YouTube is making new rules for music. Today computers can make whole songs. This is called AI music. There is a lot of it on the internet."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Künstler",
+              "l": "der Künstler",
+              "g": "artists",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "mitmachen",
+              "l": "mitmachen",
+              "g": "take part"
+            },
+            ",",
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "neues",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "looks for"
+            },
+            " ",
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "falschen",
+              "l": "falsch",
+              "g": "fake"
+            },
+            " ",
+            {
+              "w": "Stimme",
+              "l": "die Stimme",
+              "g": "voice"
+            },
+            ".",
+            " ",
+            {
+              "w": "Sie",
+              "l": "sie",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "klingt",
+              "l": "klingen",
+              "g": "sounds"
+            },
+            " ",
+            {
+              "w": "wie",
+              "l": "wie",
+              "g": "like"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimme",
+              "l": "die Stimme",
+              "g": "voice"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Sängers",
+              "l": "der Sänger",
+              "g": "singer"
+            },
+            ",",
+            " ",
+            {
+              "w": "kommt",
+              "l": "kommen",
+              "g": "comes"
+            },
+            " ",
+            {
+              "w": "aber",
+              "l": "aber",
+              "g": "but"
+            },
+            " ",
+            {
+              "w": "vom",
+              "l": "von",
+              "g": "from the"
+            },
+            " ",
+            {
+              "w": "Computer",
+              "l": "der Computer",
+              "g": "computer"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Künstler",
+              "l": "der Künstler",
+              "g": "artist"
+            },
+            " ",
+            {
+              "w": "kann",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Lied",
+              "l": "das Lied",
+              "g": "song"
+            },
+            " ",
+            {
+              "w": "dann",
+              "l": "dann",
+              "g": "then"
+            },
+            " ",
+            {
+              "w": "löschen",
+              "l": "löschen",
+              "g": "delete"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "(löschen lassen = have deleted"
+            },
+            ")",
+            "."
+          ],
+          "en": "Artists who take part can use a new tool. It looks for songs with a fake voice. It sounds like a singer's voice but comes from the computer. The artist can then have the song deleted."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "nur",
+              "l": "nur",
+              "g": "only"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "einer",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "kommen",
+              "l": "kommen",
+              "g": "come"
+            },
+            ",",
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "no"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abos",
+              "l": "das Abo",
+              "g": "subscriptions",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "this"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "zu",
+              "l": "zu",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gehen",
+              "l": "gehen",
+              "g": "go"
+            },
+            ".",
+            " ",
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "viel",
+              "l": "viel",
+              "g": "a lot"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Hinweis",
+              "l": "der Hinweis",
+              "g": "notice"
+            },
+            "."
+          ],
+          "en": "Songs that come only from an AI get no money from the subscriptions. This money is supposed to go to people. Songs with a lot of AI also get a notice."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was sucht das neue Werkzeug?",
+          "q_en": "What does the new tool look for?",
+          "options": [
+            "Videos ohne Ton",
+            "Lieder mit einer falschen Stimme",
+            "Neue Künstler"
+          ],
+          "options_en": [
+            "Videos without sound",
+            "Songs with a fake voice",
+            "New artists"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Welche Lieder bekommen kein Geld aus den Abos?",
+          "q_en": "Which songs get no money from the subscriptions?",
+          "options": [
+            "Lieder nur von einer KI",
+            "Alle Lieder von Sängern",
+            "Lieder von Menschen"
+          ],
+          "options_en": [
+            "Songs only from an AI",
+            "All songs by singers",
+            "Songs by people"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wohin soll das Geld gehen?",
+          "q_en": "Where is the money supposed to go?",
+          "options": [
+            "Zu den Computern",
+            "Zu YouTube",
+            "Zu Menschen"
+          ],
+          "options_en": [
+            "To the computers",
+            "To YouTube",
+            "To people"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "B1": {
+      "title": {
+        "tokens": [
+          {
+            "w": "YouTube",
+            "l": "YouTube",
+            "g": "YouTube"
+          },
+          " ",
+          {
+            "w": "geht",
+            "l": "vorgehen",
+            "g": "takes action"
+          },
+          " ",
+          {
+            "w": "gegen",
+            "l": "gegen",
+            "g": "against"
+          },
+          " ",
+          {
+            "w": "KI-Stimmen",
+            "l": "die KI-Stimme",
+            "g": "AI voices",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "KI-Lieder",
+            "l": "das KI-Lied",
+            "g": "AI songs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "vor",
+            "l": "vorgehen",
+            "g": "(part of vorgehen"
+          },
+          ")"
+        ],
+        "en": "YouTube takes action against AI voices and AI songs"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "neue",
+              "l": "neu",
+              "g": "new"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gegen",
+              "l": "gegen",
+              "g": "against"
+            },
+            " ",
+            {
+              "w": "künstlich",
+              "l": "künstlich",
+              "g": "artificially"
+            },
+            " ",
+            {
+              "w": "erzeugte",
+              "l": "erzeugen",
+              "g": "generated"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "vorgestellt",
+              "l": "vorstellen",
+              "g": "presented"
+            },
+            ".",
+            " ",
+            {
+              "w": "Der",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Hintergrund",
+              "l": "der Hintergrund",
+              "g": "background"
+            },
+            ":",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "generativer",
+              "l": "generativ",
+              "g": "generative"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "(sich lassen + verb = can be done"
+            },
+            ")",
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive"
+            },
+            ")",
+            " ",
+            {
+              "w": "in",
+              "l": "in",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "wenigen",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Minuten",
+              "l": "die Minute",
+              "g": "minutes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ganze",
+              "l": "ganz",
+              "g": "whole"
+            },
+            " ",
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "herstellen",
+              "l": "herstellen",
+              "g": "produce"
+            },
+            ",",
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Streamingdienste",
+              "l": "der Streamingdienst",
+              "g": "streaming services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "solchen",
+              "l": "solch",
+              "g": "such"
+            },
+            " ",
+            {
+              "w": "Titeln",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überschwemmt",
+              "l": "überschwemmen",
+              "g": "flooded"
+            },
+            ".",
+            " ",
+            {
+              "w": "Bei",
+              "l": "bei",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Deezer",
+              "l": "Deezer",
+              "g": "Deezer"
+            },
+            " ",
+            {
+              "w": "machten",
+              "l": "ausmachen",
+              "g": "made up"
+            },
+            " ",
+            {
+              "w": "KI-Lieder",
+              "l": "das KI-Lied",
+              "g": "AI songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zuletzt",
+              "l": "zuletzt",
+              "g": "recently"
+            },
+            " ",
+            {
+              "w": "fast",
+              "l": "fast",
+              "g": "almost"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "newly"
+            },
+            " ",
+            {
+              "w": "hochgeladenen",
+              "l": "hochladen",
+              "g": "uploaded"
+            },
+            " ",
+            {
+              "w": "Titel",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "ausmachen",
+              "g": "(part of ausmachen"
+            },
+            ")",
+            "."
+          ],
+          "en": "On Friday YouTube presented new measures against artificially generated music. The background: with generative AI, whole songs can be produced in a few minutes, and streaming services are being flooded with such tracks. At Deezer, AI songs recently made up almost 40 percent of newly uploaded tracks."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Erstens",
+              "l": "erstens",
+              "g": "first"
+            },
+            " ",
+            {
+              "w": "startet",
+              "l": "starten",
+              "g": "launches"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Inhalten",
+              "l": "der KI-Inhalt",
+              "g": "AI content",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "sucht",
+              "l": "suchen",
+              "g": "looks for"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Gesangsstimme",
+              "l": "die Gesangsstimme",
+              "g": "singing voice"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "Künstlers",
+              "l": "der Künstler",
+              "g": "artist"
+            },
+            " ",
+            {
+              "w": "nachahmen",
+              "l": "nachahmen",
+              "g": "imitate"
+            },
+            ".",
+            " ",
+            {
+              "w": "Künstler",
+              "l": "der Künstler",
+              "g": "artists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Vertreter",
+              "l": "der Vertreter",
+              "g": "representatives",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "anmelden",
+              "l": "anmelden",
+              "g": "sign up"
+            },
+            ".",
+            " ",
+            {
+              "w": "Gibt",
+              "l": "geben",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "es",
+              "l": "es",
+              "g": "(es gibt = there is"
+            },
+            ")",
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Treffer",
+              "l": "der Treffer",
+              "g": "match"
+            },
+            ",",
+            " ",
+            {
+              "w": "entscheiden",
+              "l": "entscheiden",
+              "g": "decide"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "selbst",
+              "l": "selbst",
+              "g": "themselves"
+            },
+            ",",
+            " ",
+            {
+              "w": "ob",
+              "l": "ob",
+              "g": "whether"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Aufnahme",
+              "l": "die Aufnahme",
+              "g": "recording"
+            },
+            " ",
+            {
+              "w": "entfernt",
+              "l": "entfernen",
+              "g": "removed"
+            },
+            " ",
+            {
+              "w": "wird",
+              "l": "werden",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "online",
+              "l": "online",
+              "g": "online"
+            },
+            " ",
+            {
+              "w": "bleibt",
+              "l": "bleiben",
+              "g": "stays"
+            },
+            "."
+          ],
+          "en": "First, a tool is launched that searches for AI content that imitates an artist's singing voice. Artists and their representatives can sign up for it. If there is a match, they decide themselves whether the recording is removed or stays online."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zweitens",
+              "l": "zweitens",
+              "g": "second"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "Titel",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "vollständig",
+              "l": "vollständig",
+              "g": "entirely"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "entstanden",
+              "l": "entstehen",
+              "g": "came into being"
+            },
+            " ",
+            {
+              "w": "sind",
+              "l": "sein",
+              "g": "are"
+            },
+            ",",
+            " ",
+            {
+              "w": "kein",
+              "l": "kein",
+              "g": "(kein … mehr = no longer"
+            },
+            ")",
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "mehr",
+              "l": "mehr",
+              "g": "(kein … mehr = no longer"
+            },
+            ")",
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Einnahmen",
+              "l": "die Einnahme",
+              "g": "revenue",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "Musik-Abos",
+              "l": "das Musik-Abo",
+              "g": "music subscriptions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "der",
+              "l": "der",
+              "g": "of the"
+            },
+            " ",
+            {
+              "w": "zahlenden",
+              "l": "zahlen",
+              "g": "paying"
+            },
+            " ",
+            {
+              "w": "Fans",
+              "l": "der Fan",
+              "g": "fans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "(ankommen bei = reach"
+            },
+            ")",
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ankommen",
+              "l": "ankommen",
+              "g": "reach"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            "."
+          ],
+          "en": "Second, tracks that were made entirely with AI are no longer to get money from the revenue of music subscriptions. The money of the paying fans is supposed to reach the people who make the music."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Drittens",
+              "l": "drittens",
+              "g": "third"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Empfehlungen",
+              "l": "die Empfehlung",
+              "g": "recommendations",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "häufiger",
+              "l": "häufig",
+              "g": "more often"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemachte",
+              "l": "machen",
+              "g": "made"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "zeigen",
+              "l": "zeigen",
+              "g": "show"
+            },
+            ".",
+            " ",
+            {
+              "w": "Lieder",
+              "l": "das Lied",
+              "g": "songs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "denen",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "wichtige",
+              "l": "wichtig",
+              "g": "important"
+            },
+            " ",
+            {
+              "w": "Rolle",
+              "l": "die Rolle",
+              "g": "role"
+            },
+            " ",
+            {
+              "w": "gespielt",
+              "l": "spielen",
+              "g": "played"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            ",",
+            " ",
+            {
+              "w": "bekommen",
+              "l": "bekommen",
+              "g": "get"
+            },
+            " ",
+            {
+              "w": "eine",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Kennzeichnung",
+              "l": "die Kennzeichnung",
+              "g": "label"
+            },
+            ".",
+            " ",
+            {
+              "w": "Ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Manager",
+              "l": "der Manager",
+              "g": "manager"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "at"
+            },
+            " ",
+            {
+              "w": "Universal",
+              "l": "Universal",
+              "g": "Universal"
+            },
+            " ",
+            {
+              "w": "Music",
+              "l": "Music",
+              "g": "Music"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausschluss",
+              "l": "der Ausschluss",
+              "g": "exclusion"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Abo-Zahlungen",
+              "l": "die Abo-Zahlung",
+              "g": "subscription payments",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "bedeutsamen",
+              "l": "bedeutsam",
+              "g": "meaningful"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            "."
+          ],
+          "en": "Third, the recommendations are supposed to show more music made by humans. Songs in which AI played an important role get a label. A manager at Universal Music called the exclusion from subscription payouts a very meaningful step."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie viel Prozent der neu hochgeladenen Titel bei Deezer waren zuletzt KI-Musik?",
+          "q_en": "What percentage of newly uploaded tracks at Deezer were recently AI music?",
+          "options": [
+            "Fast 4 Prozent",
+            "Fast 40 Prozent",
+            "Fast 80 Prozent"
+          ],
+          "options_en": [
+            "Almost 4 percent",
+            "Almost 40 percent",
+            "Almost 80 percent"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer entscheidet, ob eine nachgeahmte Stimme entfernt wird?",
+          "q_en": "Who decides whether an imitated voice is removed?",
+          "options": [
+            "YouTube allein",
+            "Die Fans",
+            "Der Künstler oder seine Vertreter"
+          ],
+          "options_en": [
+            "YouTube alone",
+            "The fans",
+            "The artist or their representatives"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was gilt für Titel, die vollständig mit KI entstanden sind?",
+          "q_en": "What applies to tracks that were made entirely with AI?",
+          "options": [
+            "Sie werden sofort gelöscht.",
+            "Sie werden häufiger empfohlen.",
+            "Sie bekommen kein Geld aus den Abo-Einnahmen."
+          ],
+          "options_en": [
+            "They are deleted immediately.",
+            "They are recommended more often.",
+            "They get no money from the subscription revenue."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was bekommen Lieder, bei denen KI eine wichtige Rolle gespielt hat?",
+          "q_en": "What do songs in which AI played an important role get?",
+          "options": [
+            "Eine Kennzeichnung",
+            "Einen höheren Preis",
+            "Eine Strafe"
+          ],
+          "options_en": [
+            "A label",
+            "A higher price",
+            "A penalty"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    "B2": {
+      "title": {
+        "tokens": [
+          {
+            "w": "YouTube",
+            "l": "YouTube",
+            "g": "YouTube"
+          },
+          " ",
+          {
+            "w": "schließt",
+            "l": "ausschließen",
+            "g": "excludes"
+          },
+          " ",
+          {
+            "w": "KI-Songs",
+            "l": "der KI-Song",
+            "g": "AI songs",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "von",
+            "l": "von",
+            "g": "from"
+          },
+          " ",
+          {
+            "w": "Abo-Auszahlungen",
+            "l": "die Abo-Auszahlung",
+            "g": "subscription payouts",
+            "n": "plural"
+          },
+          " ",
+          {
+            "w": "aus",
+            "l": "ausschließen",
+            "g": "(part of ausschließen"
+          },
+          ")",
+          " ",
+          {
+            "w": "und",
+            "l": "und",
+            "g": "and"
+          },
+          " ",
+          {
+            "w": "startet",
+            "l": "starten",
+            "g": "launches"
+          },
+          " ",
+          {
+            "w": "Stimmerkennung",
+            "l": "die Stimmerkennung",
+            "g": "voice detection"
+          }
+        ],
+        "en": "YouTube excludes AI songs from subscription payouts and launches voice detection"
+      },
+      "paragraphs": [
+        {
+          "tokens": [
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "hat",
+              "l": "haben",
+              "g": "has"
+            },
+            " ",
+            {
+              "w": "am",
+              "l": "an",
+              "g": "on"
+            },
+            " ",
+            {
+              "w": "Freitag",
+              "l": "der Freitag",
+              "g": "Friday"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Bündel",
+              "l": "das Bündel",
+              "g": "package"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Maßnahmen",
+              "l": "die Maßnahme",
+              "g": "measures",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "angekündigt",
+              "l": "ankündigen",
+              "g": "announced"
+            },
+            ",",
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "dem",
+              "l": "der",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Unternehmen",
+              "l": "das Unternehmen",
+              "g": "company"
+            },
+            " ",
+            {
+              "w": "auf",
+              "l": "auf",
+              "g": "to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Flut",
+              "l": "die Flut",
+              "g": "flood"
+            },
+            " ",
+            {
+              "w": "KI-generierter",
+              "l": "KI-generiert",
+              "g": "AI-generated"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "reagiert",
+              "l": "reagieren",
+              "g": "reacts"
+            },
+            ".",
+            " ",
+            {
+              "w": "Mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "generativer",
+              "l": "generativ",
+              "g": "generative"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "lassen",
+              "g": "(sich lassen + verb = can be done"
+            },
+            ")",
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive"
+            },
+            ")",
+            " ",
+            {
+              "w": "binnen",
+              "l": "binnen",
+              "g": "within"
+            },
+            " ",
+            {
+              "w": "weniger",
+              "l": "wenig",
+              "g": "few"
+            },
+            " ",
+            {
+              "w": "Minuten",
+              "l": "die Minute",
+              "g": "minutes",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "komplette",
+              "l": "komplett",
+              "g": "complete"
+            },
+            " ",
+            {
+              "w": "Songs",
+              "l": "der Song",
+              "g": "songs",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "erzeugen",
+              "l": "erzeugen",
+              "g": "generate"
+            },
+            ";",
+            " ",
+            {
+              "w": "Berichten",
+              "l": "der Bericht",
+              "g": "reports",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "zufolge",
+              "l": "zufolge",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Streamingdienste",
+              "l": "der Streamingdienst",
+              "g": "streaming services",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "täglich",
+              "l": "täglich",
+              "g": "daily"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "Zehntausenden",
+              "l": "die Zehntausend",
+              "g": "tens of thousands",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "solcher",
+              "l": "solch",
+              "g": "of such"
+            },
+            " ",
+            {
+              "w": "Titel",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "überschwemmt",
+              "l": "überschwemmen",
+              "g": "flooded"
+            },
+            ".",
+            " ",
+            {
+              "w": "Beim",
+              "l": "bei",
+              "g": "at the"
+            },
+            " ",
+            {
+              "w": "Konkurrenten",
+              "l": "der Konkurrent",
+              "g": "competitor"
+            },
+            " ",
+            {
+              "w": "Deezer",
+              "l": "Deezer",
+              "g": "Deezer"
+            },
+            " ",
+            {
+              "w": "stammten",
+              "l": "stammen",
+              "g": "came"
+            },
+            " ",
+            {
+              "w": "zuletzt",
+              "l": "zuletzt",
+              "g": "recently"
+            },
+            " ",
+            {
+              "w": "knapp",
+              "l": "knapp",
+              "g": "just under"
+            },
+            " ",
+            {
+              "w": "40",
+              "l": "40",
+              "g": "40"
+            },
+            " ",
+            {
+              "w": "Prozent",
+              "l": "das Prozent",
+              "g": "percent"
+            },
+            " ",
+            {
+              "w": "aller",
+              "l": "alle",
+              "g": "of all"
+            },
+            " ",
+            {
+              "w": "neu",
+              "l": "neu",
+              "g": "newly"
+            },
+            " ",
+            {
+              "w": "hochgeladenen",
+              "l": "hochladen",
+              "g": "uploaded"
+            },
+            " ",
+            {
+              "w": "Titel",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "KI-Produktion",
+              "l": "die KI-Produktion",
+              "g": "AI production"
+            },
+            "."
+          ],
+          "en": "On Friday YouTube announced a package of measures with which the company reacts to the flood of AI-generated music. With generative AI, complete songs can be produced within a few minutes; according to reports, streaming services are flooded daily with tens of thousands of such tracks. At the competitor Deezer, just under 40 percent of all newly uploaded tracks recently came from AI production."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Kernstück",
+              "l": "das Kernstück",
+              "g": "centrepiece"
+            },
+            " ",
+            {
+              "w": "ist",
+              "l": "sein",
+              "g": "is"
+            },
+            " ",
+            {
+              "w": "ein",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Erkennung",
+              "l": "die Erkennung",
+              "g": "detection"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Gesangsstimmen",
+              "l": "die Gesangsstimme",
+              "g": "singing voices",
+              "n": "plural"
+            },
+            ".",
+            " ",
+            {
+              "w": "Es",
+              "l": "es",
+              "g": "it"
+            },
+            " ",
+            {
+              "w": "durchsucht",
+              "l": "durchsuchen",
+              "g": "searches"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Plattform",
+              "l": "die Plattform",
+              "g": "platform"
+            },
+            " ",
+            {
+              "w": "automatisch",
+              "l": "automatisch",
+              "g": "automatically"
+            },
+            " ",
+            {
+              "w": "nach",
+              "l": "nach",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "KI-Inhalten",
+              "l": "der KI-Inhalt",
+              "g": "AI content",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "that"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Stimme",
+              "l": "die Stimme",
+              "g": "voice"
+            },
+            " ",
+            {
+              "w": "eines",
+              "l": "ein",
+              "g": "of a"
+            },
+            " ",
+            {
+              "w": "teilnehmenden",
+              "l": "teilnehmen",
+              "g": "participating"
+            },
+            " ",
+            {
+              "w": "Künstlers",
+              "l": "der Künstler",
+              "g": "artist"
+            },
+            " ",
+            {
+              "w": "imitieren",
+              "l": "imitieren",
+              "g": "imitate"
+            },
+            ".",
+            " ",
+            {
+              "w": "Künstler",
+              "l": "der Künstler",
+              "g": "artists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "ihre",
+              "l": "ihr",
+              "g": "their"
+            },
+            " ",
+            {
+              "w": "Vertreter",
+              "l": "der Vertreter",
+              "g": "representatives",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "müssen",
+              "l": "müssen",
+              "g": "have to"
+            },
+            " ",
+            {
+              "w": "sich",
+              "l": "sich",
+              "g": "(reflexive)"
+            },
+            " ",
+            {
+              "w": "dafür",
+              "l": "dafür",
+              "g": "for it"
+            },
+            " ",
+            {
+              "w": "anmelden",
+              "l": "anmelden",
+              "g": "sign up"
+            },
+            ";",
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "(in case of"
+            },
+            ")",
+            " ",
+            {
+              "w": "einem",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "Treffer",
+              "l": "der Treffer",
+              "g": "match"
+            },
+            " ",
+            {
+              "w": "können",
+              "l": "können",
+              "g": "can"
+            },
+            " ",
+            {
+              "w": "sie",
+              "l": "sie",
+              "g": "they"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Entfernung",
+              "l": "die Entfernung",
+              "g": "removal"
+            },
+            " ",
+            {
+              "w": "beantragen",
+              "l": "beantragen",
+              "g": "request"
+            },
+            " ",
+            {
+              "w": "oder",
+              "l": "oder",
+              "g": "or"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Inhalt",
+              "l": "der Inhalt",
+              "g": "content"
+            },
+            " ",
+            {
+              "w": "stehen",
+              "l": "stehenlassen",
+              "g": "leave"
+            },
+            " ",
+            {
+              "w": "lassen",
+              "l": "stehenlassen",
+              "g": "(part of stehenlassen"
+            },
+            ")",
+            ".",
+            " ",
+            {
+              "w": "Das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Verfahren",
+              "l": "das Verfahren",
+              "g": "procedure"
+            },
+            " ",
+            {
+              "w": "erweitert",
+              "l": "erweitern",
+              "g": "extends"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Werkzeug",
+              "l": "das Werkzeug",
+              "g": "tool"
+            },
+            " ",
+            {
+              "w": "zur",
+              "l": "zu",
+              "g": "for"
+            },
+            " ",
+            {
+              "w": "Gesichtserkennung",
+              "l": "die Gesichtserkennung",
+              "g": "face recognition"
+            },
+            ",",
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "which"
+            },
+            " ",
+            {
+              "w": "viele",
+              "l": "viel",
+              "g": "many"
+            },
+            " ",
+            {
+              "w": "Künstler",
+              "l": "der Künstler",
+              "g": "artists",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "schon",
+              "l": "schon",
+              "g": "already"
+            },
+            " ",
+            {
+              "w": "nutzen",
+              "l": "nutzen",
+              "g": "use"
+            },
+            "."
+          ],
+          "en": "The core piece is a tool for detecting singing voices. It automatically searches the platform for AI content that imitates the voice of a participating artist. Artists and their representatives have to sign up for it; on a match they can request removal or leave the content up. The procedure extends the face-recognition tool that many artists already use."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Zudem",
+              "l": "zudem",
+              "g": "in addition"
+            },
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "vollständig",
+              "l": "vollständig",
+              "g": "entirely"
+            },
+            " ",
+            {
+              "w": "mit",
+              "l": "mit",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "erzeugte",
+              "l": "erzeugen",
+              "g": "generated"
+            },
+            " ",
+            {
+              "w": "Titel",
+              "l": "der Titel",
+              "g": "tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Auszahlungen",
+              "l": "die Auszahlung",
+              "g": "payouts",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "aus",
+              "l": "aus",
+              "g": "from"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Musik-Abonnements",
+              "l": "das Musik-Abonnement",
+              "g": "music subscriptions",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "ausgeschlossen",
+              "l": "ausschließen",
+              "g": "excluded"
+            },
+            ".",
+            " ",
+            {
+              "w": "Laut",
+              "l": "laut",
+              "g": "according to"
+            },
+            " ",
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "soll",
+              "l": "sollen",
+              "g": "is supposed to"
+            },
+            " ",
+            {
+              "w": "das",
+              "l": "das",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Geld",
+              "l": "das Geld",
+              "g": "money"
+            },
+            " ",
+            {
+              "w": "zahlender",
+              "l": "zahlen",
+              "g": "of paying"
+            },
+            " ",
+            {
+              "w": "Fans",
+              "l": "der Fan",
+              "g": "fans",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "so",
+              "l": "so",
+              "g": "thus"
+            },
+            " ",
+            {
+              "w": "bei",
+              "l": "bei",
+              "g": "with"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "landen",
+              "l": "landen",
+              "g": "end up"
+            },
+            ",",
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "who"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "tatsächlich",
+              "l": "tatsächlich",
+              "g": "actually"
+            },
+            " ",
+            {
+              "w": "machen",
+              "l": "machen",
+              "g": "make"
+            },
+            ".",
+            " ",
+            {
+              "w": "Michael",
+              "l": "Michael",
+              "g": "Michael"
+            },
+            " ",
+            {
+              "w": "Nash",
+              "l": "Nash",
+              "g": "Nash"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "Universal",
+              "l": "Universal",
+              "g": "Universal"
+            },
+            " ",
+            {
+              "w": "Music",
+              "l": "Music",
+              "g": "Music"
+            },
+            " ",
+            {
+              "w": "nannte",
+              "l": "nennen",
+              "g": "called"
+            },
+            " ",
+            {
+              "w": "den",
+              "l": "der",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Ausschluss",
+              "l": "der Ausschluss",
+              "g": "exclusion"
+            },
+            " ",
+            {
+              "w": "einen",
+              "l": "ein",
+              "g": "a"
+            },
+            " ",
+            {
+              "w": "sehr",
+              "l": "sehr",
+              "g": "very"
+            },
+            " ",
+            {
+              "w": "bedeutsamen",
+              "l": "bedeutsam",
+              "g": "meaningful"
+            },
+            " ",
+            {
+              "w": "Schritt",
+              "l": "der Schritt",
+              "g": "step"
+            },
+            "."
+          ],
+          "en": "In addition, titles generated entirely with AI are excluded from payouts from music subscriptions. According to YouTube, fans' money is thus meant to end up with the people who actually make the music. Michael Nash of Universal Music called the exclusion a very meaningful step."
+        },
+        {
+          "tokens": [
+            {
+              "w": "Außerdem",
+              "l": "außerdem",
+              "g": "also"
+            },
+            " ",
+            {
+              "w": "sollen",
+              "l": "sollen",
+              "g": "are supposed to"
+            },
+            " ",
+            {
+              "w": "die",
+              "l": "die",
+              "g": "the"
+            },
+            " ",
+            {
+              "w": "Empfehlungsalgorithmen",
+              "l": "der Empfehlungsalgorithmus",
+              "g": "recommendation algorithms",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "of"
+            },
+            " ",
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "YouTube",
+              "l": "YouTube",
+              "g": "YouTube"
+            },
+            " ",
+            {
+              "w": "Music",
+              "l": "Music",
+              "g": "Music"
+            },
+            " ",
+            {
+              "w": "minderwertige",
+              "l": "minderwertig",
+              "g": "low-quality"
+            },
+            " ",
+            {
+              "w": "KI-Titel",
+              "l": "der KI-Titel",
+              "g": "AI tracks",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "eindämmen",
+              "l": "eindämmen",
+              "g": "curb"
+            },
+            " ",
+            {
+              "w": "und",
+              "l": "und",
+              "g": "and"
+            },
+            " ",
+            {
+              "w": "von",
+              "l": "von",
+              "g": "by"
+            },
+            " ",
+            {
+              "w": "Menschen",
+              "l": "der Mensch",
+              "g": "people",
+              "n": "plural"
+            },
+            " ",
+            {
+              "w": "gemachte",
+              "l": "machen",
+              "g": "made"
+            },
+            " ",
+            {
+              "w": "Musik",
+              "l": "die Musik",
+              "g": "music"
+            },
+            " ",
+            {
+              "w": "stärker",
+              "l": "stark",
+              "g": "more strongly"
+            },
+            " ",
+            {
+              "w": "hervorheben",
+              "l": "hervorheben",
+              "g": "highlight"
+            },
+            ".",
+            " ",
+            {
+              "w": "Songs",
+              "l": "der Song",
+              "g": "songs",
+              "n": "plural"
+            },
+            ",",
+            " ",
+            {
+              "w": "an",
+              "l": "an",
+              "g": "in"
+            },
+            " ",
+            {
+              "w": "deren",
+              "l": "die",
+              "g": "whose"
+            },
+            " ",
+            {
+              "w": "Entstehung",
+              "l": "die Entstehung",
+              "g": "creation"
+            },
+            " ",
+            {
+              "w": "KI",
+              "l": "die KI",
+              "g": "AI"
+            },
+            " ",
+            {
+              "w": "wesentlich",
+              "l": "wesentlich",
+              "g": "substantially"
+            },
+            " ",
+            {
+              "w": "beteiligt",
+              "l": "beteiligen",
+              "g": "involved"
+            },
+            " ",
+            {
+              "w": "war",
+              "l": "sein",
+              "g": "was"
+            },
+            ",",
+            " ",
+            {
+              "w": "werden",
+              "l": "werden",
+              "g": "are"
+            },
+            " ",
+            {
+              "w": "gekennzeichnet",
+              "l": "kennzeichnen",
+              "g": "labelled"
+            },
+            "."
+          ],
+          "en": "In addition, the recommendation algorithms of YouTube and YouTube Music are meant to curb low-quality AI tracks and highlight human-made music more strongly. Songs in whose creation AI was substantially involved are labelled."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was geschieht mit vollständig KI-erzeugten Titeln bei den Abo-Auszahlungen?",
+          "q_en": "What happens to fully AI-generated tracks in the subscription payouts?",
+          "options": [
+            "Sie werden ausgeschlossen.",
+            "Sie werden verdoppelt.",
+            "Sie werden nur in Europa bezahlt."
+          ],
+          "options_en": [
+            "They are excluded.",
+            "They are doubled.",
+            "They are paid only in Europe."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer muss sich für das Werkzeug zur Stimmerkennung anmelden?",
+          "q_en": "Who has to sign up for the voice-detection tool?",
+          "options": [
+            "Alle Nutzer",
+            "Künstler und ihre Vertreter",
+            "Die Streamingdienste"
+          ],
+          "options_en": [
+            "All users",
+            "Artists and their representatives",
+            "The streaming services"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Worauf baut das neue Werkzeug auf?",
+          "q_en": "What does the new tool build on?",
+          "options": [
+            "Auf den Empfehlungsalgorithmen",
+            "Auf einem Angebot von Deezer",
+            "Auf einem Werkzeug zur/zu/for Gesichtserkennung"
+          ],
+          "options_en": [
+            "On the recommendation algorithms",
+            "On an offer from Deezer",
+            "On a face-recognition tool"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wer nannte den Ausschluss einen sehr bedeutsamen Schritt?",
+          "q_en": "Who called the exclusion a very meaningful step?",
+          "options": [
+            "Ein Manager von Deezer",
+            "Michael Nash von Universal Music",
+            "Der YouTube-Chef"
+          ],
+          "options_en": [
+            "A manager at Deezer",
+            "Michael Nash of Universal Music",
+            "The YouTube CEO"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  }
+}
