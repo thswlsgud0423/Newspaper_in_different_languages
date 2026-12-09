@@ -1,0 +1,2065 @@
+{
+ "id": "ko-gorilla-living-ladder",
+ "lang": "ko",
+ "date": "2026-12-03",
+ "topic": "science",
+ "title_en": "Two zoo gorillas build a \"living ladder\" to reach food",
+ "sources": [
+  {
+   "name": "Sci.News",
+   "url": "https://www.sci.news/biology/gorilla-cooperation-15201.html"
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/11/261130075010.htm"
+  }
+ ],
+ "image": {
+  "src": "assets/img/gorilla-living-ladder.jpg",
+  "alt": "A western lowland gorilla sitting in a zoo enclosure",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: Tuxyso / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Male_Gorilla_gorilla_gorilla_Apenheul_2023.jpg"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "고릴라",
+      "l": "고릴라",
+      "g": "gorilla"
+     },
+     " ",
+     {
+      "w": "두",
+      "l": "두",
+      "g": "two",
+      "n": "(before a counter)"
+     },
+     " ",
+     {
+      "w": "마리가",
+      "l": "마리",
+      "g": "animal (counter)",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "사다리를",
+      "l": "사다리",
+      "g": "ladder",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "만들었어요",
+      "l": "만들다",
+      "g": "made",
+      "n": "-었어요"
+     }
+    ],
+    "en": "Two gorillas made a ladder"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "이스라엘의",
+       "l": "이스라엘",
+       "g": "Israel",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "동물원에",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "고릴라",
+       "l": "고릴라",
+       "g": "gorilla"
+      },
+      " ",
+      {
+       "w": "자매가",
+       "l": "자매",
+       "g": "sisters",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "살아요",
+       "l": "살다",
+       "g": "live",
+       "n": "-아요"
+      },
+      ". ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "아멜리아와",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "리샤예요",
+       "l": "리샤",
+       "g": "is Lisha",
+       "n": "-예요"
+      },
+      "."
+     ],
+     "en": "A pair of gorilla sisters live in a zoo in Israel. Their names are Amelia and Lisha."
+    },
+    {
+     "tokens": [
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "나뭇가지에",
+       "l": "나뭇가지",
+       "g": "tree branch",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "맛있는",
+       "l": "맛있다",
+       "g": "tasty",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "잎이",
+       "l": "잎",
+       "g": "leaf",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었어요",
+       "l": "있다",
+       "g": "was",
+       "n": "-었어요"
+      },
+      ". ",
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "나무",
+       "l": "나무",
+       "g": "tree"
+      },
+      " ",
+      {
+       "w": "주위에는",
+       "l": "주위",
+       "g": "around",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "전기",
+       "l": "전기",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "울타리가",
+       "l": "울타리",
+       "g": "fence",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있어서",
+       "l": "있다",
+       "g": "because (it) is",
+       "n": "-어서"
+      },
+      " ",
+      {
+       "w": "직접",
+       "l": "직접",
+       "g": "directly"
+      },
+      " ",
+      {
+       "w": "올라갈",
+       "l": "올라가다",
+       "g": "to climb",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "없었어요",
+       "l": "없다",
+       "g": "could not",
+       "n": "-었어요"
+      },
+      "."
+     ],
+     "en": "There were tasty leaves on a high branch. But there was an electric fence around the tree, so they could not climb it directly."
+    },
+    {
+     "tokens": [
+      {
+       "w": "리샤가",
+       "l": "리샤",
+       "g": "Lisha (gorilla's name)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four",
+       "n": "(native number before a counter)"
+      },
+      " ",
+      {
+       "w": "발로",
+       "l": "발",
+       "g": "foot",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "엎드렸어요",
+       "l": "엎드리다",
+       "g": "got down (on all fours)",
+       "n": "-었어요"
+      },
+      ". ",
+      {
+       "w": "아멜리아는",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "리샤의",
+       "l": "리샤",
+       "g": "Lisha (gorilla's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "등",
+       "l": "등",
+       "g": "back (of a body)"
+      },
+      " ",
+      {
+       "w": "위로",
+       "l": "위",
+       "g": "top, rank",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "올라가서",
+       "l": "올라가다",
+       "g": "climbed up and",
+       "n": "-아서"
+      },
+      " ",
+      {
+       "w": "가지를",
+       "l": "가지",
+       "g": "branch",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "꺾었어요",
+       "l": "꺾다",
+       "g": "broke off",
+       "n": "-었어요"
+      },
+      ". ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "높이는",
+       "l": "높이",
+       "g": "height",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "4.5미터예요",
+       "l": "4.5미터",
+       "g": "4.5 metres",
+       "n": "예요 = is"
+      },
+      "."
+     ],
+     "en": "Lisha got down on all fours. Amelia climbed up on Lisha's back and broke off a branch. The height is about 4.5 metres."
+    },
+    {
+     "tokens": [
+      {
+       "w": "아무도",
+       "l": "아무",
+       "g": "nobody (with negative)",
+       "n": "도"
+      },
+      " ",
+      {
+       "w": "가르쳐",
+       "l": "가르치다",
+       "g": "taught",
+       "n": "-아/어"
+      },
+      " ",
+      {
+       "w": "주지",
+       "l": "주다",
+       "g": "give",
+       "n": "-지 않았다"
+      },
+      " ",
+      {
+       "w": "않았어요",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이런",
+       "l": "이런",
+       "g": "this kind of"
+      },
+      " ",
+      {
+       "w": "모습을",
+       "l": "모습",
+       "g": "sight, appearance",
+       "n": "을"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번",
+       "l": "번",
+       "g": "times"
+      },
+      " ",
+      {
+       "w": "봤어요",
+       "l": "보다",
+       "g": "saw",
+       "n": "-았어요"
+      },
+      "."
+     ],
+     "en": "Nobody taught them. The research team saw this three times."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "동물원은 어느 나라에 있어요?",
+     "q_en": "In which country is the zoo?",
+     "options": [
+      "이스라엘",
+      "한국",
+      "미국"
+     ],
+     "options_en": [
+      "Israel",
+      "Korea",
+      "America"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "누가 네 발로 엎드렸어요?",
+     "q_en": "Who got down on all fours?",
+     "options": [
+      "아멜리아",
+      "리샤",
+      "연구원"
+     ],
+     "options_en": [
+      "Amelia",
+      "Lisha",
+      "A researcher"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "연구팀은 이런 모습을 몇 번 봤어요?",
+     "q_en": "How many times did the research team see this?",
+     "options": [
+      "한 번",
+      "열 번",
+      "세 번"
+     ],
+     "options_en": [
+      "Once",
+      "Ten times",
+      "Three times"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "고릴라",
+      "l": "고릴라",
+      "g": "gorilla"
+     },
+     " ",
+     {
+      "w": "자매",
+      "l": "자매",
+      "g": "sisters"
+     },
+     ", ",
+     {
+      "w": "몸으로",
+      "l": "몸",
+      "g": "body",
+      "n": "으로 = by/as/to"
+     },
+     " '",
+     {
+      "w": "살아",
+      "l": "살다",
+      "g": "live",
+      "n": "-아"
+     },
+     " ",
+     {
+      "w": "있는",
+      "l": "있다",
+      "g": "that is / living",
+      "n": "-는"
+     },
+     " ",
+     {
+      "w": "사다리",
+      "l": "사다리",
+      "g": "ladder"
+     },
+     "'",
+     {
+      "w": "를",
+      "l": "를",
+      "g": "(object marker)"
+     },
+     " ",
+     {
+      "w": "만들다",
+      "l": "만들다",
+      "g": "make"
+     }
+    ],
+    "en": "Gorilla sisters make a 'living ladder' with their bodies"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "이스라엘의",
+       "l": "이스라엘",
+       "g": "Israel",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "람라트간",
+       "l": "람라트간",
+       "g": "Ramat Gan (place in Israel)"
+      },
+      " ",
+      {
+       "w": "사파리에",
+       "l": "사파리",
+       "g": "safari park",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "서부로랜드고릴라",
+       "l": "서부로랜드고릴라",
+       "g": "western lowland gorilla"
+      },
+      " ",
+      {
+       "w": "자매",
+       "l": "자매",
+       "g": "sisters"
+      },
+      " ",
+      {
+       "w": "아멜리아와",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "리샤가",
+       "l": "리샤",
+       "g": "Lisha (gorilla's name)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "서로의",
+       "l": "서로",
+       "g": "each other's",
+       "n": "의"
+      },
+      " ",
+      {
+       "w": "몸을",
+       "l": "몸",
+       "g": "body",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "이용해",
+       "l": "이용하다",
+       "g": "using",
+       "n": "-해"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "곳의",
+       "l": "곳",
+       "g": "place",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "먹이를",
+       "l": "먹이",
+       "g": "food (object)"
+      },
+      " ",
+      {
+       "w": "얻는",
+       "l": "얻다",
+       "g": "getting",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "모습이",
+       "l": "모습",
+       "g": "sight, appearance",
+       "n": "이"
+      },
+      " ",
+      {
+       "w": "영상에",
+       "l": "영상",
+       "g": "video",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "담겼습니다",
+       "l": "담기다",
+       "g": "was captured",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "마리는",
+       "l": "마리",
+       "g": "animal (counter)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "아버지가",
+       "l": "아버지",
+       "g": "father",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "자매입니다",
+       "l": "자매",
+       "g": "are sisters",
+       "n": "-입니다"
+      },
+      "."
+     ],
+     "en": "Western lowland gorilla sisters Amelia and Lisha, who live at Ramat Gan Safari in Israel, were caught on video using each other's bodies to get food from a high place. The two are half-sisters sharing a father."
+    },
+    {
+     "tokens": [
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "있는",
+       "l": "있다",
+       "g": "that is / living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "가지는",
+       "l": "가지",
+       "g": "branch",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "4.5미터",
+       "l": "4.5미터",
+       "g": "4.5 metres"
+      },
+      " ",
+      {
+       "w": "높이에",
+       "l": "높이",
+       "g": "height",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "있었고",
+       "l": "있다",
+       "g": "was, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "나무",
+       "l": "나무",
+       "g": "tree"
+      },
+      " ",
+      {
+       "w": "둘레에는",
+       "l": "둘레",
+       "g": "surroundings, around",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "전기",
+       "l": "전기",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "울타리가",
+       "l": "울타리",
+       "g": "fence",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있어",
+       "l": "있다",
+       "g": "have",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "직접",
+       "l": "직접",
+       "g": "directly"
+      },
+      " ",
+      {
+       "w": "오를",
+       "l": "오르다",
+       "g": "to climb",
+       "n": "-ㄹ 수 없다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "없었습니다",
+       "l": "없다",
+       "g": "could not / was not",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "그러자",
+       "l": "그러자",
+       "g": "then"
+      },
+      " ",
+      {
+       "w": "리샤가",
+       "l": "리샤",
+       "g": "Lisha (gorilla's name)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four",
+       "n": "(native number before a counter)"
+      },
+      " ",
+      {
+       "w": "발로",
+       "l": "발",
+       "g": "foot",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "엎드려",
+       "l": "엎드리다",
+       "g": "lying down",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "발판이",
+       "l": "발판",
+       "g": "footstool, platform",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "되어",
+       "l": "되다",
+       "g": "becoming",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "주었고",
+       "l": "주다",
+       "g": "gave, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "아멜리아가",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "등에",
+       "l": "등",
+       "g": "back (of a body)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "올라가",
+       "l": "올라가다",
+       "g": "climbs",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "가지를",
+       "l": "가지",
+       "g": "branch",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "꺾었습니다",
+       "l": "꺾다",
+       "g": "broke off",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "The branch with the food was about 4.5 metres high, and an electric fence around the tree meant they could not climb it directly. Lisha then got down on all fours and became a footstool, and Amelia climbed on her back and broke off the branch."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이런",
+       "l": "이런",
+       "g": "this kind of"
+      },
+      " ",
+      {
+       "w": "행동은",
+       "l": "행동",
+       "g": "behaviour",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2021년",
+       "l": "2021년",
+       "g": "2021 year(s)"
+      },
+      ", ",
+      {
+       "w": "2024년",
+       "l": "2024년",
+       "g": "2024 year(s)"
+      },
+      ", ",
+      {
+       "w": "2025년에",
+       "l": "2025년",
+       "g": "2025 year(s)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번",
+       "l": "번",
+       "g": "times"
+      },
+      " ",
+      {
+       "w": "확인됐습니다",
+       "l": "확인되다",
+       "g": "was confirmed",
+       "n": "-됐습니다"
+      },
+      ". ",
+      {
+       "w": "2024년",
+       "l": "2024년",
+       "g": "2024 year(s)"
+      },
+      " ",
+      {
+       "w": "9월의",
+       "l": "9월",
+       "g": "9 month",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "장면은",
+       "l": "장면",
+       "g": "scene",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "보안",
+       "l": "보안",
+       "g": "security"
+      },
+      " ",
+      {
+       "w": "카메라에",
+       "l": "카메라",
+       "g": "camera",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "찍혔습니다",
+       "l": "찍히다",
+       "g": "was filmed",
+       "n": "-혔습니다"
+      },
+      ". ",
+      {
+       "w": "누가",
+       "l": "누가",
+       "g": "who"
+      },
+      " ",
+      {
+       "w": "가르쳐",
+       "l": "가르치다",
+       "g": "taught",
+       "n": "-아/어"
+      },
+      " ",
+      {
+       "w": "준",
+       "l": "주다",
+       "g": "gave",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "것이",
+       "l": "것",
+       "g": "thing (subject)"
+      },
+      " ",
+      {
+       "w": "아니라",
+       "l": "아니다",
+       "g": "but rather",
+       "n": "-라"
+      },
+      " ",
+      {
+       "w": "스스로",
+       "l": "스스로",
+       "g": "by themselves"
+      },
+      " ",
+      {
+       "w": "생각해",
+       "l": "생각하다",
+       "g": "think",
+       "n": "-해"
+      },
+      " ",
+      {
+       "w": "낸",
+       "l": "내다",
+       "g": "came up with",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "행동이라고",
+       "l": "행동",
+       "g": "behaviour",
+       "n": "이라고 = quotation marker"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "설명합니다",
+       "l": "설명하다",
+       "g": "explains",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "This behaviour was confirmed three times in all, in 2021, 2024 and 2025. The scene from September 2024 was recorded by a security camera. The research team explains that nobody taught them; it was behaviour they came up with themselves."
+    },
+    {
+     "tokens": [
+      {
+       "w": "다만",
+       "l": "다만",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "사례가",
+       "l": "사례",
+       "g": "case",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번뿐이어서",
+       "l": "번",
+       "g": "because it was only (three) times",
+       "n": "번"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "마리가",
+       "l": "마리",
+       "g": "animal (counter)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "소리나",
+       "l": "소리",
+       "g": "sound",
+       "n": "나 = or"
+      },
+      " ",
+      {
+       "w": "몸짓으로",
+       "l": "몸짓",
+       "g": "gesture",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "서로",
+       "l": "서로",
+       "g": "each other"
+      },
+      " ",
+      {
+       "w": "신호를",
+       "l": "신호",
+       "g": "signal",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "주고받았는지",
+       "l": "주고받다",
+       "g": "whether (they) exchanged",
+       "n": "-았는지"
+      },
+      ", ",
+      {
+       "w": "미리",
+       "l": "미리",
+       "g": "in advance"
+      },
+      " ",
+      {
+       "w": "계획했는지는",
+       "l": "계획하다",
+       "g": "whether (they) planned",
+       "n": "-는지"
+      },
+      " ",
+      {
+       "w": "알",
+       "l": "알다",
+       "g": "know",
+       "n": "-ㄹ 수 없다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "없다고",
+       "l": "없다",
+       "g": "that (it) cannot",
+       "n": "-다고"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "덧붙였습니다",
+       "l": "덧붙이다",
+       "g": "added",
+       "n": "-였습니다"
+      },
+      "."
+     ],
+     "en": "The research team added, however, that because there were only three cases, it cannot be known whether the two exchanged signals with sounds or gestures, or planned it in advance."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "먹이가 있는 가지는 얼마나 높았습니까?",
+     "q_en": "How high was the branch with the food?",
+     "options": [
+      "약 45미터",
+      "약 4.5미터",
+      "약 0.5미터"
+     ],
+     "options_en": [
+      "About 45 metres",
+      "About 4.5 metres",
+      "About 0.5 metres"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "누가 발판이 되어 주었습니까?",
+     "q_en": "Who became the footstool?",
+     "options": [
+      "아멜리아",
+      "사육사",
+      "리샤"
+     ],
+     "options_en": [
+      "Amelia",
+      "The keeper",
+      "Lisha"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "연구팀이 알 수{수|way, ability (수 있다 = can)} 없다고 한 것은 무엇입니까?",
+     "q_en": "What did the research team say it cannot know?",
+     "options": [
+      "미리 계획했는지",
+      "고릴라의 나이",
+      "동물원의 위치"
+     ],
+     "options_en": [
+      "Whether they planned it in advance",
+      "The gorillas' age",
+      "The zoo's location"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     "\"",
+     {
+      "w": "혼자서는",
+      "l": "혼자",
+      "g": "by oneself",
+      "n": "서는"
+     },
+     " ",
+     {
+      "w": "못",
+      "l": "못",
+      "g": "not (unable to)"
+     },
+     " ",
+     {
+      "w": "닿는",
+      "l": "닿다",
+      "g": "reaching",
+      "n": "-는"
+     },
+     " ",
+     {
+      "w": "먹이",
+      "l": "먹이",
+      "g": "food (for animals)"
+     },
+     "\"…",
+     {
+      "w": "고릴라",
+      "l": "고릴라",
+      "g": "gorilla"
+     },
+     " ",
+     {
+      "w": "자매의",
+      "l": "자매",
+      "g": "sisters",
+      "n": "의 = possessive marker"
+     },
+     " '",
+     {
+      "w": "살아",
+      "l": "살다",
+      "g": "live",
+      "n": "-아"
+     },
+     " ",
+     {
+      "w": "있는",
+      "l": "있다",
+      "g": "that is / living",
+      "n": "-는"
+     },
+     " ",
+     {
+      "w": "사다리",
+      "l": "사다리",
+      "g": "ladder"
+     },
+     "'"
+    ],
+    "en": "'Food out of reach alone': the gorilla sisters' 'living ladder'"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "이스라엘",
+       "l": "이스라엘",
+       "g": "Israel"
+      },
+      " ",
+      {
+       "w": "람라트간",
+       "l": "람라트간",
+       "g": "Ramat Gan (place in Israel)"
+      },
+      " ",
+      {
+       "w": "사파리의",
+       "l": "사파리",
+       "g": "safari park",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "서부로랜드고릴라",
+       "l": "서부로랜드고릴라",
+       "g": "western lowland gorilla"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "마리가",
+       "l": "마리",
+       "g": "animal (counter)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "힘을",
+       "l": "힘",
+       "g": "strength, force",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "합쳐",
+       "l": "합치다",
+       "g": "combine",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "가지의",
+       "l": "가지",
+       "g": "branch",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "먹이를",
+       "l": "먹이",
+       "g": "food (object)"
+      },
+      " ",
+      {
+       "w": "얻는",
+       "l": "얻다",
+       "g": "getting",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "모습이",
+       "l": "모습",
+       "g": "sight, appearance",
+       "n": "이"
+      },
+      " ",
+      {
+       "w": "학계에",
+       "l": "학계",
+       "g": "scientific community",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "보고됐다",
+       "l": "보고되다",
+       "g": "was reported",
+       "n": "-됐다"
+      },
+      ". ",
+      {
+       "w": "텔아비브대",
+       "l": "텔아비브대",
+       "g": "Tel Aviv University"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "내용을",
+       "l": "내용",
+       "g": "content, finding",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "영장류학",
+       "l": "영장류학",
+       "g": "primatology"
+      },
+      " ",
+      {
+       "w": "학술지",
+       "l": "학술지",
+       "g": "academic journal"
+      },
+      " '",
+      {
+       "w": "프리메이츠",
+       "l": "프리메이츠",
+       "g": "Primates (journal name)"
+      },
+      "'",
+      {
+       "w": "에",
+       "l": "에",
+       "g": "(at / in / to)"
+      },
+      " ",
+      {
+       "w": "실었다",
+       "l": "싣다",
+       "g": "published",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "Two western lowland gorillas at Ramat Gan Safari in Israel working together to get food from a high branch has been reported to the scientific community. A Tel Aviv University research team published the finding in the primatology journal 'Primates'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "주인공은",
+       "l": "주인공",
+       "g": "main character",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "아버지가",
+       "l": "아버지",
+       "g": "father",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "자매",
+       "l": "자매",
+       "g": "sisters"
+      },
+      " ",
+      {
+       "w": "아멜리아와",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "리샤다",
+       "l": "리샤",
+       "g": "is Lisha",
+       "n": "-다"
+      },
+      ". ",
+      {
+       "w": "서열이",
+       "l": "서열",
+       "g": "rank (in a group)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아멜리아는",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "전기",
+       "l": "전기",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "울타리",
+       "l": "울타리",
+       "g": "fence"
+      },
+      " ",
+      {
+       "w": "때문에",
+       "l": "때문",
+       "g": "because of",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "오를",
+       "l": "오르다",
+       "g": "to climb",
+       "n": "-ㄹ 수 없다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "없는",
+       "l": "없다",
+       "g": "without",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "나무의",
+       "l": "나무",
+       "g": "tree",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "4.5미터",
+       "l": "4.5미터",
+       "g": "4.5 metres"
+      },
+      " ",
+      {
+       "w": "높이",
+       "l": "높이",
+       "g": "height"
+      },
+      " ",
+      {
+       "w": "가지를",
+       "l": "가지",
+       "g": "branch",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "노렸고",
+       "l": "노리다",
+       "g": "aimed at, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "서열이",
+       "l": "서열",
+       "g": "rank (in a group)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "낮은",
+       "l": "낮",
+       "g": "daytime",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "리샤가",
+       "l": "리샤",
+       "g": "Lisha (gorilla's name)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four",
+       "n": "(native number before a counter)"
+      },
+      " ",
+      {
+       "w": "발로",
+       "l": "발",
+       "g": "foot",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "엎드려",
+       "l": "엎드리다",
+       "g": "lying down",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "안정적인",
+       "l": "안정적",
+       "g": "stable",
+       "n": "-인"
+      },
+      " ",
+      {
+       "w": "발판",
+       "l": "발판",
+       "g": "footstool, platform"
+      },
+      " ",
+      {
+       "w": "역할을",
+       "l": "역할",
+       "g": "role",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "했다",
+       "l": "하다",
+       "g": "did",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "The protagonists are the half-sisters Amelia and Lisha. The higher-ranking Amelia eyed a branch about 4.5 metres up a tree that could not be climbed because of an electric fence, and the lower-ranking Lisha got down on all fours and served as a stable platform."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이런",
+       "l": "이런",
+       "g": "this kind of"
+      },
+      " ",
+      {
+       "w": "협동은",
+       "l": "협동",
+       "g": "cooperation",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "2021년",
+       "l": "2021년",
+       "g": "2021 year(s)"
+      },
+      ", ",
+      {
+       "w": "2024년",
+       "l": "2024년",
+       "g": "2024 year(s)"
+      },
+      ", ",
+      {
+       "w": "2025년에",
+       "l": "2025년",
+       "g": "2025 year(s)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "차례",
+       "l": "차례",
+       "g": "times (counter)"
+      },
+      " ",
+      {
+       "w": "확인됐다",
+       "l": "확인되다",
+       "g": "was confirmed",
+       "n": "-됐다"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "마리는",
+       "l": "마리",
+       "g": "animal (counter)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "평소",
+       "l": "평소",
+       "g": "usual times"
+      },
+      " ",
+      {
+       "w": "서로",
+       "l": "서로",
+       "g": "each other"
+      },
+      " ",
+      {
+       "w": "털을",
+       "l": "털",
+       "g": "fur, hair",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "고르는",
+       "l": "고르다",
+       "g": "grooming (picking through fur)",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "일이",
+       "l": "일",
+       "g": "day",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "드물고",
+       "l": "드물다",
+       "g": "rare, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "잠도",
+       "l": "잠",
+       "g": "sleep",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "따로",
+       "l": "따로",
+       "g": "separately"
+      },
+      " ",
+      {
+       "w": "자지만",
+       "l": "자다",
+       "g": "sleep, but",
+       "n": "-지만"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "순간만큼은",
+       "l": "순간",
+       "g": "at least in this moment",
+       "n": "만큼은"
+      },
+      " ",
+      {
+       "w": "호흡이",
+       "l": "호흡",
+       "g": "breathing, teamwork",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "맞았다",
+       "l": "맞다",
+       "g": "was correct",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "2025년에는",
+       "l": "2025년",
+       "g": "2025 year(s)",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "아멜리아만",
+       "l": "아멜리아",
+       "g": "Amelia (gorilla's name)",
+       "n": "만 = only"
+      },
+      " ",
+      {
+       "w": "먹이를",
+       "l": "먹이",
+       "g": "food (object)"
+      },
+      " ",
+      {
+       "w": "먹었다",
+       "l": "먹다",
+       "g": "ate",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "This cooperation was confirmed three times, in 2021, 2024 and 2025. The two rarely groom each other and sleep apart, but in this moment they worked in step. In 2025 only Amelia ate the food."
+    },
+    {
+     "tokens": [
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "누구도",
+       "l": "누구",
+       "g": "nobody (with negative)",
+       "n": "도"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "행동을",
+       "l": "행동",
+       "g": "behaviour",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "가르치지",
+       "l": "가르치다",
+       "g": "teach",
+       "n": "-지 않다"
+      },
+      " ",
+      {
+       "w": "않았다고",
+       "l": "않다",
+       "g": "that (it) did not",
+       "n": "-았다고"
+      },
+      " ",
+      {
+       "w": "강조하면서도",
+       "l": "강조하다",
+       "g": "while stressing",
+       "n": "-면서도"
+      },
+      " ",
+      {
+       "w": "신중한",
+       "l": "신중하다",
+       "g": "cautious",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "태도를",
+       "l": "태도",
+       "g": "attitude",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "보였다",
+       "l": "보이다",
+       "g": "appeared",
+       "n": "-였다"
+      },
+      ". ",
+      {
+       "w": "사례가",
+       "l": "사례",
+       "g": "case",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "건뿐이라",
+       "l": "건",
+       "g": "because there are only (3) cases",
+       "n": "건"
+      },
+      " ",
+      {
+       "w": "음성",
+       "l": "음성",
+       "g": "voice, sound"
+      },
+      " ",
+      {
+       "w": "신호나",
+       "l": "신호",
+       "g": "signal",
+       "n": "나 = or"
+      },
+      " ",
+      {
+       "w": "계획이",
+       "l": "계획",
+       "g": "plan",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었는지는",
+       "l": "있다",
+       "g": "whether there was",
+       "n": "-었는지"
+      },
+      " ",
+      {
+       "w": "판단하기",
+       "l": "판단하다",
+       "g": "judging",
+       "n": "-기"
+      },
+      " ",
+      {
+       "w": "어렵다는",
+       "l": "어렵다",
+       "g": "that (it) is hard",
+       "n": "-다는"
+      },
+      " ",
+      {
+       "w": "것이다",
+       "l": "것",
+       "g": "it is the case that",
+       "n": "-이다"
+      },
+      "."
+     ],
+     "en": "The research team stressed that nobody had taught this behaviour, but also took a cautious stance. With only three cases, they said, it is hard to judge whether there were vocal signals or planning."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "연구는 어느 학술지에 실렸는가?",
+     "q_en": "In which journal was the study published?",
+     "options": [
+      "네이처 케미스트리",
+      "랜싯",
+      "프리메이츠"
+     ],
+     "options_en": [
+      "Nature Chemistry",
+      "The Lancet",
+      "Primates"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "2025년에는 어떤 일이 있었는가?",
+     "q_en": "What happened in 2025?",
+     "options": [
+      "아멜리아만 먹이를 먹었다",
+      "두 마리가 먹이를 나눴다",
+      "사다리가 부러졌다"
+     ],
+     "options_en": [
+      "Only Amelia ate the food",
+      "The two shared the food",
+      "The ladder broke"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "연구팀이 신중한 이유는 무엇인가?",
+     "q_en": "Why is the research team cautious?",
+     "options": [
+      "고릴라가 도망쳐서",
+      "확인된 사례가 세 건뿐이라서",
+      "영상이 없어서"
+     ],
+     "options_en": [
+      "The gorillas ran away",
+      "Only three cases were confirmed",
+      "There was no video"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

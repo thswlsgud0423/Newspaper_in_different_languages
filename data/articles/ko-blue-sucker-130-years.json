@@ -1,0 +1,1980 @@
+{
+ "id": "ko-blue-sucker-130-years",
+ "lang": "ko",
+ "date": "2026-12-02",
+ "topic": "science",
+ "title_en": "A Montana river fish turns out to live up to 130 years",
+ "sources": [
+  {
+   "name": "EurekAlert (University of Minnesota Duluth)",
+   "url": "https://www.eurekalert.org/news-releases/1152855"
+  },
+  {
+   "name": "The Daily Galaxy",
+   "url": "https://dailygalaxy.com/2026/12/montana-fish-older-than-titanic/"
+  }
+ ],
+ "image": {
+  "src": "assets/img/blue-sucker-130-years.jpg",
+  "alt": "A blue sucker, a large freshwater fish, held by researchers",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: USFWS Mountain-Prairie, Spencer Neuharth / USFWS / Wikimedia Commons, Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Blue_Sucker.jpg"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "130살",
+      "l": "130살",
+      "g": "130 years old"
+     },
+     " ",
+     {
+      "w": "된",
+      "l": "되다",
+      "g": "became, aged",
+      "n": "-ㄴ"
+     },
+     " ",
+     {
+      "w": "물고기를",
+      "l": "물고기",
+      "g": "fish",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "찾았어요",
+      "l": "찾다",
+      "g": "found",
+      "n": "-았어요"
+     }
+    ],
+    "en": "Scientists found a 130-year-old fish"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "몬태나의",
+       "l": "몬태나",
+       "g": "Montana",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "미주리강에는",
+       "l": "미주리강",
+       "g": "Missouri River",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " '",
+      {
+       "w": "블루서커",
+       "l": "블루서커",
+       "g": "blue sucker (fish)"
+      },
+      "'",
+      {
+       "w": "라는",
+       "l": "라",
+       "g": "(quotation marker)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "살아요",
+       "l": "살다",
+       "g": "live",
+       "n": "-아요"
+      },
+      "."
+     ],
+     "en": "A fish called the 'blue sucker' lives in the Missouri River in Montana, USA."
+    },
+    {
+     "tokens": [
+      {
+       "w": "과학자들이",
+       "l": "과학자",
+       "g": "scientists",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기의",
+       "l": "물고기",
+       "g": "fish",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "나이를",
+       "l": "나이",
+       "g": "age",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "알아봤어요",
+       "l": "알아보다",
+       "g": "looked into",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "나이가",
+       "l": "나이",
+       "g": "age",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "많은",
+       "l": "많다",
+       "g": "many",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "물고기는",
+       "l": "물고기",
+       "g": "fish",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "130살이에요",
+       "l": "130살",
+       "g": "130 years old",
+       "n": "이에요 = is"
+      },
+      "!"
+     ],
+     "en": "Scientists looked into the ages of these fish. The oldest fish is about 130 years old!"
+    },
+    {
+     "tokens": [
+      {
+       "w": "전에는",
+       "l": "전",
+       "g": "before",
+       "n": "에는"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "40년쯤",
+       "l": "40년",
+       "g": "40 year(s)",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "산다고",
+       "l": "살다",
+       "g": "that (it) lives",
+       "n": "-ㄴ다고"
+      },
+      " ",
+      {
+       "w": "생각했어요",
+       "l": "생각하다",
+       "g": "thought",
+       "n": "-했어요"
+      },
+      ". ",
+      {
+       "w": "그런데",
+       "l": "그런데",
+       "g": "but, by the way"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "배도",
+       "l": "배",
+       "g": "boat",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "over, more than",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "오래",
+       "l": "오래",
+       "g": "for a long time"
+      },
+      " ",
+      {
+       "w": "살아요",
+       "l": "살다",
+       "g": "live",
+       "n": "-아요"
+      },
+      "."
+     ],
+     "en": "Before, people thought this fish lived about 40 years. But it lives more than three times as long."
+    },
+    {
+     "tokens": [
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "새끼",
+       "l": "새끼",
+       "g": "baby animal, young"
+      },
+      " ",
+      {
+       "w": "물고기는",
+       "l": "물고기",
+       "g": "fish",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "거의",
+       "l": "거의",
+       "g": "almost"
+      },
+      " ",
+      {
+       "w": "보이지",
+       "l": "보이다",
+       "g": "seen",
+       "n": "-지 않다"
+      },
+      " ",
+      {
+       "w": "않아요",
+       "l": "않다",
+       "g": "does not",
+       "n": "-아요"
+      },
+      ". ",
+      {
+       "w": "댐이",
+       "l": "댐",
+       "g": "dam",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "생긴",
+       "l": "생기다",
+       "g": "built",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "뒤로",
+       "l": "뒤",
+       "g": "after, back",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "새끼가",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "자라기",
+       "l": "자라다",
+       "g": "growing up",
+       "n": "-기"
+      },
+      " ",
+      {
+       "w": "어려워졌어요",
+       "l": "어려워지다",
+       "g": "became difficult",
+       "n": "-었어요"
+      },
+      "."
+     ],
+     "en": "But young fish are hardly ever seen. Since dams were built, it has become hard for young ones to grow up."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "이 물고기는 어느 강에 살아요?",
+     "q_en": "In which river does this fish live?",
+     "options": [
+      "한강",
+      "미주리강",
+      "아마존강"
+     ],
+     "options_en": [
+      "The Han River",
+      "The Missouri River",
+      "The Amazon River"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "가장 나이가 많은 물고기는 몇 살이에요?",
+     "q_en": "How old is the oldest fish?",
+     "options": [
+      "약 40살",
+      "약 13살",
+      "약 130살"
+     ],
+     "options_en": [
+      "About 40",
+      "About 13",
+      "About 130"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "전에는 몇 년쯤 산다고 생각했어요?",
+     "q_en": "How many years did people think it lived?",
+     "options": [
+      "40년쯤",
+      "130년쯤",
+      "4년쯤"
+     ],
+     "options_en": [
+      "About 40 years",
+      "About 130 years",
+      "About 4 years"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "타이태닉보다",
+      "l": "타이태닉",
+      "g": "Titanic",
+      "n": "보다 = than"
+     },
+     " ",
+     {
+      "w": "나이",
+      "l": "나이",
+      "g": "age"
+     },
+     " ",
+     {
+      "w": "많은",
+      "l": "많다",
+      "g": "many",
+      "n": "-은"
+     },
+     " ",
+     {
+      "w": "물고기",
+      "l": "물고기",
+      "g": "fish"
+     },
+     ", ",
+     {
+      "w": "미주리강에",
+      "l": "미주리강",
+      "g": "Missouri River",
+      "n": "에 = at/in/to/on"
+     },
+     " ",
+     {
+      "w": "산다",
+      "l": "살다",
+      "g": "lives",
+      "n": "-ㄴ다"
+     }
+    ],
+    "en": "A fish older than the Titanic lives in the Missouri River"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "몬태나주",
+       "l": "몬태나주",
+       "g": "Montana state"
+      },
+      " ",
+      {
+       "w": "미주리강",
+       "l": "미주리강",
+       "g": "Missouri River"
+      },
+      " ",
+      {
+       "w": "상류에",
+       "l": "상류",
+       "g": "upper reaches",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "민물고기",
+       "l": "민물고기",
+       "g": "freshwater fish"
+      },
+      " ",
+      {
+       "w": "블루서커가",
+       "l": "블루서커",
+       "g": "blue sucker (fish)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "up to, at most"
+      },
+      " ",
+      {
+       "w": "130년까지",
+       "l": "130년",
+       "g": "130 year(s)",
+       "n": "까지 = until/even"
+      },
+      " ",
+      {
+       "w": "산다는",
+       "l": "살다",
+       "g": "that (it) lives",
+       "n": "-ㄴ다는"
+      },
+      " ",
+      {
+       "w": "연구",
+       "l": "연구",
+       "g": "research"
+      },
+      " ",
+      {
+       "w": "결과가",
+       "l": "결과",
+       "g": "result",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "나왔습니다",
+       "l": "나오다",
+       "g": "came out",
+       "n": "-았습니다"
+      },
+      ". ",
+      {
+       "w": "지금까지는",
+       "l": "지금",
+       "g": "until now",
+       "n": "까지는"
+      },
+      " ",
+      {
+       "w": "40년쯤",
+       "l": "40년",
+       "g": "40 year(s)",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "알려져",
+       "l": "알려지다",
+       "g": "become known",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "있었습니다",
+       "l": "있다",
+       "g": "was",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "A study has found that the blue sucker, a freshwater fish living in the upper Missouri River in Montana, lives up to 130 years. Until now it was thought to live about 40 years."
+    },
+    {
+     "tokens": [
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "핵실험",
+       "l": "핵실험",
+       "g": "nuclear test"
+      },
+      " ",
+      {
+       "w": "때",
+       "l": "때",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "생긴",
+       "l": "생기다",
+       "g": "built",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "방사성",
+       "l": "방사성",
+       "g": "radioactive"
+      },
+      " ",
+      {
+       "w": "탄소를",
+       "l": "탄소",
+       "g": "carbon",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "이용한",
+       "l": "이용하다",
+       "g": "using",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "방법으로",
+       "l": "방법",
+       "g": "method",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "물고기의",
+       "l": "물고기",
+       "g": "fish",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "나이를",
+       "l": "나이",
+       "g": "age",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "확인했습니다",
+       "l": "확인하다",
+       "g": "confirmed",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "나이",
+       "l": "나이",
+       "g": "age"
+      },
+      " ",
+      {
+       "w": "많은",
+       "l": "많다",
+       "g": "many",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "물고기는",
+       "l": "물고기",
+       "g": "fish",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "타이태닉호가",
+       "l": "타이태닉호",
+       "g": "the Titanic",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "가라앉기",
+       "l": "가라앉다",
+       "g": "sinking",
+       "n": "-기"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "20년",
+       "l": "20년",
+       "g": "20 year(s)"
+      },
+      " ",
+      {
+       "w": "전에",
+       "l": "전",
+       "g": "before",
+       "n": "에"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "셈입니다",
+       "l": "셈",
+       "g": "it amounts to",
+       "n": "-입니다"
+      },
+      "."
+     ],
+     "en": "The research team determined the fishes' ages with a method that uses radioactive carbon produced during nuclear tests. The oldest fish was born about 20 years before the Titanic sank."
+    },
+    {
+     "tokens": [
+      {
+       "w": "조사한",
+       "l": "조사하다",
+       "g": "examined",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "물고기의",
+       "l": "물고기",
+       "g": "fish",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "60퍼센트가",
+       "l": "60퍼센트",
+       "g": "60 percent",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "넘는",
+       "l": "넘다",
+       "g": "exceeding",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "수가",
+       "l": "수",
+       "g": "number",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "90살보다",
+       "l": "90살",
+       "g": "90 years old",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "많았습니다",
+       "l": "많다",
+       "g": "was many",
+       "n": "-았습니다"
+      },
+      ". ",
+      {
+       "w": "백",
+       "l": "백",
+       "g": "hundred"
+      },
+      " ",
+      {
+       "w": "살",
+       "l": "살",
+       "g": "years old"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "over, more than",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "확인된",
+       "l": "확인되다",
+       "g": "confirmed",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기",
+       "l": "물고기",
+       "g": "fish"
+      },
+      " ",
+      {
+       "w": "종류의",
+       "l": "종류",
+       "g": "kind, type",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "친척은",
+       "l": "친척",
+       "g": "relative",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이로써",
+       "l": "이로써",
+       "g": "with this"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four",
+       "n": "(native number before a counter)"
+      },
+      " ",
+      {
+       "w": "종이",
+       "l": "종",
+       "g": "species, kind",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "되었습니다",
+       "l": "되다",
+       "g": "became",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "More than 60 percent of the fish examined were older than 90. With this, four types in this fish's family have now been confirmed to live past a hundred."
+    },
+    {
+     "tokens": [
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "걱정거리도",
+       "l": "걱정거리",
+       "g": "cause for worry",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "20세기",
+       "l": "20세기",
+       "g": "20 century"
+      },
+      " ",
+      {
+       "w": "중반",
+       "l": "중반",
+       "g": "middle (of a period)"
+      },
+      " ",
+      {
+       "w": "댐이",
+       "l": "댐",
+       "g": "dam",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "생긴",
+       "l": "생기다",
+       "g": "built",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after, back"
+      },
+      " ",
+      {
+       "w": "새끼",
+       "l": "새끼",
+       "g": "baby animal, young"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "자라는",
+       "l": "자라다",
+       "g": "growing",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "일이",
+       "l": "일",
+       "g": "day",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "드물어졌고",
+       "l": "드물어지다",
+       "g": "became rare, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "23개",
+       "l": "23개",
+       "g": "23 items"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "state (of the USA)"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among, middle"
+      },
+      " ",
+      {
+       "w": "22개",
+       "l": "22개",
+       "g": "22 items"
+      },
+      " ",
+      {
+       "w": "주에서",
+       "l": "주",
+       "g": "in the state",
+       "n": "에서"
+      },
+      " ",
+      {
+       "w": "보호가",
+       "l": "보호",
+       "g": "protection",
+       "n": "가"
+      },
+      " ",
+      {
+       "w": "필요한",
+       "l": "필요하다",
+       "g": "needed",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "종으로",
+       "l": "종",
+       "g": "species, kind",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "분류됩니다",
+       "l": "분류되다",
+       "g": "is classified",
+       "n": "-됩니다"
+      },
+      "."
+     ],
+     "en": "But there is also cause for concern. After dams were built in the mid-20th century, young fish rarely grew up, and in 22 of the 23 states where the fish lives it is classed as a species that needs protection."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "블루서커는 최대 몇 년까지 삽니까?",
+     "q_en": "How many years does the blue sucker live at most?",
+     "options": [
+      "40년",
+      "13년",
+      "130년"
+     ],
+     "options_en": [
+      "40 years",
+      "13 years",
+      "130 years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "가장 나이 많은 물고기는 언제쯤 태어난 셈입니까?",
+     "q_en": "Around when was the oldest fish born?",
+     "options": [
+      "타이태닉호가 가라앉기 약 20년 전",
+      "타이태닉호가 가라앉은 뒤",
+      "2000년"
+     ],
+     "options_en": [
+      "About 20 years before the Titanic sank",
+      "After the Titanic sank",
+      "2000"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "새끼 물고기가 드문 이유로 꼽힌 것은 무엇입니까?",
+     "q_en": "What was named as a reason young fish are rare?",
+     "options": [
+      "바닷물",
+      "댐",
+      "낚시 대회"
+     ],
+     "options_en": [
+      "Seawater",
+      "Dams",
+      "A fishing contest"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "백",
+      "l": "백",
+      "g": "hundred"
+     },
+     " ",
+     {
+      "w": "살",
+      "l": "살",
+      "g": "years old"
+     },
+     " ",
+     {
+      "w": "넘는",
+      "l": "넘다",
+      "g": "exceeding",
+      "n": "-는"
+     },
+     " ",
+     {
+      "w": "민물고기",
+      "l": "민물고기",
+      "g": "freshwater fish"
+     },
+     "…",
+     {
+      "w": "미주리강",
+      "l": "미주리강",
+      "g": "Missouri River"
+     },
+     " '",
+     {
+      "w": "블루서커",
+      "l": "블루서커",
+      "g": "blue sucker (fish)"
+     },
+     "'",
+     {
+      "w": "의",
+      "l": "의",
+      "g": "(possessive)"
+     },
+     " ",
+     {
+      "w": "비밀",
+      "l": "비밀",
+      "g": "secret"
+     }
+    ],
+    "en": "A freshwater fish over a hundred years old: the secret of the Missouri River's 'blue sucker'"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "미국",
+       "l": "미국",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "몬태나주",
+       "l": "몬태나주",
+       "g": "Montana state"
+      },
+      " ",
+      {
+       "w": "미주리강",
+       "l": "미주리강",
+       "g": "Missouri River"
+      },
+      " ",
+      {
+       "w": "상류에",
+       "l": "상류",
+       "g": "upper reaches",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "민물고기",
+       "l": "민물고기",
+       "g": "freshwater fish"
+      },
+      " ",
+      {
+       "w": "블루서커의",
+       "l": "블루서커",
+       "g": "blue sucker (fish)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "수명이",
+       "l": "수명",
+       "g": "lifespan",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "up to, at most"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "130년에",
+       "l": "130년",
+       "g": "130 year(s)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "이른다는",
+       "l": "이르다",
+       "g": "that (it) reaches",
+       "n": "-ㄴ다는"
+      },
+      " ",
+      {
+       "w": "연구",
+       "l": "연구",
+       "g": "research"
+      },
+      " ",
+      {
+       "w": "결과가",
+       "l": "결과",
+       "g": "result",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "학술지",
+       "l": "학술지",
+       "g": "academic journal"
+      },
+      " '",
+      {
+       "w": "커뮤니케이션스",
+       "l": "커뮤니케이션스",
+       "g": "Communications (journal name)"
+      },
+      " ",
+      {
+       "w": "바이올로지",
+       "l": "바이올로지",
+       "g": "Biology (journal name)"
+      },
+      "'",
+      {
+       "w": "에",
+       "l": "에",
+       "g": "(at / in / to)"
+      },
+      " ",
+      {
+       "w": "실렸다",
+       "l": "실리다",
+       "g": "was published",
+       "n": "-렸다"
+      },
+      ". ",
+      {
+       "w": "기존",
+       "l": "기존",
+       "g": "existing, earlier"
+      },
+      " ",
+      {
+       "w": "추정치",
+       "l": "추정치",
+       "g": "estimate"
+      },
+      " ",
+      {
+       "w": "40년의",
+       "l": "40년",
+       "g": "40 year(s)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "배가",
+       "l": "배",
+       "g": "boat",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "넘는다",
+       "l": "넘다",
+       "g": "exceeds",
+       "n": "-ㄴ다"
+      },
+      "."
+     ],
+     "en": "A study finding that the lifespan of the blue sucker, a freshwater fish of the upper Missouri River in Montana, reaches up to about 130 years has been published in the journal 'Communications Biology'. That is more than three times the earlier estimate of 40 years."
+    },
+    {
+     "tokens": [
+      {
+       "w": "미네소타대",
+       "l": "미네소타대",
+       "g": "University of Minnesota"
+      },
+      " ",
+      {
+       "w": "덜루스",
+       "l": "덜루스",
+       "g": "Duluth (city)"
+      },
+      " ",
+      {
+       "w": "캠퍼스",
+       "l": "캠퍼스",
+       "g": "campus"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "핵실험",
+       "l": "핵실험",
+       "g": "nuclear test"
+      },
+      " ",
+      {
+       "w": "때",
+       "l": "때",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "대기에",
+       "l": "대기",
+       "g": "atmosphere",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "퍼진",
+       "l": "퍼지다",
+       "g": "spread",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "방사성",
+       "l": "방사성",
+       "g": "radioactive"
+      },
+      " ",
+      {
+       "w": "탄소를",
+       "l": "탄소",
+       "g": "carbon",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "이용한",
+       "l": "이용하다",
+       "g": "using",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "연대",
+       "l": "연대",
+       "g": "dating (of age)"
+      },
+      " ",
+      {
+       "w": "측정법으로",
+       "l": "측정법",
+       "g": "measurement method",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "나이를",
+       "l": "나이",
+       "g": "age",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "검증했다",
+       "l": "검증하다",
+       "g": "verified",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "나이",
+       "l": "나이",
+       "g": "age"
+      },
+      " ",
+      {
+       "w": "많은",
+       "l": "많다",
+       "g": "many",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "개체는",
+       "l": "개체",
+       "g": "individual (animal)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "몬태나가",
+       "l": "몬태나",
+       "g": "Montana",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "주가",
+       "l": "주",
+       "g": "state (country subdivision)",
+       "n": "가"
+      },
+      " ",
+      {
+       "w": "되고",
+       "l": "되다",
+       "g": "becomes, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "2년쯤",
+       "l": "2년",
+       "g": "2 year(s)",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "뒤에",
+       "l": "뒤",
+       "g": "after, back",
+       "n": "에 = at/in/to/on"
+      },
+      ", ",
+      {
+       "w": "타이태닉호가",
+       "l": "타이태닉호",
+       "g": "the Titanic",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "침몰하기",
+       "l": "침몰하다",
+       "g": "sinking",
+       "n": "-기"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "20년",
+       "l": "20년",
+       "g": "20 year(s)"
+      },
+      " ",
+      {
+       "w": "전에",
+       "l": "전",
+       "g": "before",
+       "n": "에"
+      },
+      " ",
+      {
+       "w": "태어났다",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았다"
+      },
+      "."
+     ],
+     "en": "A University of Minnesota Duluth research team verified the ages with a dating method using the radioactive carbon spread in the atmosphere by nuclear tests. The oldest individual was born about two years after Montana became a state, and about 20 years before the Titanic sank."
+    },
+    {
+     "tokens": [
+      {
+       "w": "조사",
+       "l": "조사",
+       "g": "survey"
+      },
+      " ",
+      {
+       "w": "대상의",
+       "l": "대상",
+       "g": "target",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "60퍼센트",
+       "l": "60퍼센트",
+       "g": "60 percent"
+      },
+      " ",
+      {
+       "w": "넘게가",
+       "l": "넘다",
+       "g": "more than",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "90살을",
+       "l": "90살",
+       "g": "90 years old",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넘겼고",
+       "l": "넘기다",
+       "g": "passed (a number), and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기는",
+       "l": "물고기",
+       "g": "fish",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "2019년",
+       "l": "2019년",
+       "g": "2019 year(s)"
+      },
+      " ",
+      {
+       "w": "이후",
+       "l": "이후",
+       "g": "since, after"
+      },
+      " ",
+      {
+       "w": "100살",
+       "l": "100살",
+       "g": "100 years old"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "over, more than",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "확인된",
+       "l": "확인되다",
+       "g": "confirmed",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "네",
+       "l": "네",
+       "g": "four",
+       "n": "(native number before a counter)"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "-th (ordinal counter)"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "과",
+       "l": "과",
+       "g": "family (of fish)",
+       "n": "taxonomic term"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "됐다",
+       "l": "되다",
+       "g": "became",
+       "n": "-됐다"
+      },
+      "."
+     ],
+     "en": "More than 60 percent of those studied were over 90, and this fish became the fourth fish of its family confirmed since 2019 to live beyond 100."
+    },
+    {
+     "tokens": [
+      {
+       "w": "문제는",
+       "l": "문제",
+       "g": "problem",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "번식이다",
+       "l": "번식",
+       "g": "is breeding",
+       "n": "-이다"
+      },
+      ". ",
+      {
+       "w": "20세기",
+       "l": "20세기",
+       "g": "20 century"
+      },
+      " ",
+      {
+       "w": "중반",
+       "l": "중반",
+       "g": "middle (of a period)"
+      },
+      " ",
+      {
+       "w": "댐이",
+       "l": "댐",
+       "g": "dam",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "생긴",
+       "l": "생기다",
+       "g": "built",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after, back"
+      },
+      " ",
+      {
+       "w": "새끼가",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "자라는",
+       "l": "자라다",
+       "g": "growing",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "경우가",
+       "l": "경우",
+       "g": "case"
+      },
+      " ",
+      {
+       "w": "드물어져",
+       "l": "드물어지다",
+       "g": "become rare",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "나이",
+       "l": "나이",
+       "g": "age"
+      },
+      " ",
+      {
+       "w": "든",
+       "l": "들다",
+       "g": "that fell (within)",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "개체가",
+       "l": "개체",
+       "g": "individual (animal)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "사라지면",
+       "l": "사라지다",
+       "g": "if (they) disappear",
+       "n": "-면"
+      },
+      " ",
+      {
+       "w": "개체",
+       "l": "개체",
+       "g": "individual (animal)"
+      },
+      " ",
+      {
+       "w": "수가",
+       "l": "수",
+       "g": "number",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "급격히",
+       "l": "급격히",
+       "g": "sharply"
+      },
+      " ",
+      {
+       "w": "줄",
+       "l": "줄다",
+       "g": "decrease",
+       "n": "-ㄹ 수 있다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "물고기가",
+       "l": "물고기",
+       "g": "fish",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "23개",
+       "l": "23개",
+       "g": "23 items"
+      },
+      " ",
+      {
+       "w": "주",
+       "l": "주",
+       "g": "state (of the USA)"
+      },
+      " ",
+      {
+       "w": "중",
+       "l": "중",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "22개",
+       "l": "22개",
+       "g": "22 items"
+      },
+      " ",
+      {
+       "w": "주에서",
+       "l": "주",
+       "g": "in the state",
+       "n": "에서"
+      },
+      " ",
+      {
+       "w": "위기종으로",
+       "l": "위기종",
+       "g": "endangered species",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "다뤄진다",
+       "l": "다루다",
+       "g": "is treated as",
+       "n": "-어진다"
+      },
+      ". ",
+      {
+       "w": "연구는",
+       "l": "연구",
+       "g": "research",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "몬태나",
+       "l": "몬태나",
+       "g": "Montana"
+      },
+      " ",
+      {
+       "w": "어류",
+       "l": "어류",
+       "g": "fish (class)"
+      },
+      "·",
+      {
+       "w": "야생동물",
+       "l": "야생동물",
+       "g": "wildlife"
+      },
+      "·",
+      {
+       "w": "공원국의",
+       "l": "공원국",
+       "g": "parks department",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "지원을",
+       "l": "지원",
+       "g": "support",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "받았다",
+       "l": "받다",
+       "g": "received",
+       "n": "-았다"
+      },
+      "."
+     ],
+     "en": "The problem is breeding. Since dams were built in the mid-20th century, young fish rarely grow up, so if the old individuals disappear the population could drop sharply. In 22 of the 23 states where the fish lives it is treated as an imperilled species. The study was supported by Montana Fish, Wildlife & Parks."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "연구는 어느 학술지에 실렸는가?",
+     "q_en": "In which journal was the study published?",
+     "options": [
+      "커뮤니케이션스 바이올로지",
+      "뉴욕 타임스",
+      "내셔널 지오그래픽 키즈"
+     ],
+     "options_en": [
+      "Communications Biology",
+      "The New York Times",
+      "National Geographic Kids"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "나이를 확인한 방법은 무엇인가?",
+     "q_en": "What method was used to check the ages?",
+     "options": [
+      "물고기 비늘 세기",
+      "방사성 탄소를 이용한 연대 측정",
+      "주민들의 기억"
+     ],
+     "options_en": [
+      "Counting fish scales",
+      "Dating with radioactive carbon",
+      "Residents' memories"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "기사가 꼽은 문제는 무엇인가?",
+     "q_en": "What problem does the article name?",
+     "options": [
+      "물고기가 너무 커진 것",
+      "낚시꾼이 줄어든 것",
+      "새끼가 자라기 어려워진 것"
+     ],
+     "options_en": [
+      "That the fish have grown too big",
+      "That anglers have decreased",
+      "That it has become hard for young fish to grow up"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ }
+}

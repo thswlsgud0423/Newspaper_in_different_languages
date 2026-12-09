@@ -1,0 +1,1944 @@
+{
+ "id": "ko-spotify-wrapped-bts",
+ "lang": "ko",
+ "date": "2026-12-03",
+ "topic": "culture",
+ "title_en": "BTS tops all three of Spotify's Wrapped top-5 lists",
+ "sources": [
+  {
+   "name": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261203/bts-named-5th-most-streamed-global-artist-on-spotify-in-2026"
+  },
+  {
+   "name": "Herald Business",
+   "url": "https://biz.heraldcorp.com/article/10959204"
+  },
+  {
+   "name": "Sports Kyunghyang",
+   "url": "https://sports.khan.co.kr/en/article/202612031659007"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "BTS가",
+      "l": "BTS",
+      "g": "BTS (K-pop group)",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "스포티파이에서",
+      "l": "스포티파이",
+      "g": "Spotify",
+      "n": "에서 = at/in/from (place)"
+     },
+     " ",
+     {
+      "w": "큰",
+      "l": "크다",
+      "g": "big",
+      "n": "-ㄴ"
+     },
+     " ",
+     {
+      "w": "인기를",
+      "l": "인기",
+      "g": "popularity",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "얻었어요",
+      "l": "얻다",
+      "g": "got",
+      "n": "-었어요"
+     }
+    ],
+    "en": "BTS became very popular on Spotify"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "스포티파이는",
+       "l": "스포티파이",
+       "g": "Spotify",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "음악을",
+       "l": "음악",
+       "g": "music",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "듣는",
+       "l": "듣다",
+       "g": "listening",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "앱이에요",
+       "l": "앱",
+       "g": "is an app",
+       "n": "-이에요"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "앱이",
+       "l": "앱",
+       "g": "app",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "들은",
+       "l": "듣다",
+       "g": "listened to",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "음악을",
+       "l": "음악",
+       "g": "music",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "발표했어요",
+       "l": "발표하다",
+       "g": "announced",
+       "n": "-했어요"
+      },
+      "."
+     ],
+     "en": "Spotify is an app for listening to music. The app announced the music people listened to most this year."
+    },
+    {
+     "tokens": [
+      {
+       "w": "세계에서",
+       "l": "세계",
+       "g": "world",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "다섯",
+       "l": "다섯",
+       "g": "five"
+      },
+      " ",
+      {
+       "w": "번째로",
+       "l": "번째",
+       "g": "-th (ordinal counter)",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "들은",
+       "l": "듣다",
+       "g": "listened to",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "가수가",
+       "l": "가수",
+       "g": "singer, artist",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "BTS예요",
+       "l": "BTS",
+       "g": "it is BTS",
+       "n": "예요"
+      },
+      ". ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      " '",
+      {
+       "w": "Swim",
+       "l": "Swim",
+       "g": "'Swim' (BTS song)"
+      },
+      "'",
+      {
+       "w": "도",
+       "l": "도",
+       "g": "(also)"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      ", ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " '",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "2위예요",
+       "l": "2위",
+       "g": "2 (rank)",
+       "n": "예요 = is"
+      },
+      "."
+     ],
+     "en": "BTS is the fifth most listened-to artist in the world. The song 'Swim' is also fifth, and the album 'Arirang' is second."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      ", ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      ", ",
+      {
+       "w": "앨범이",
+       "l": "앨범",
+       "g": "album",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      " ",
+      {
+       "w": "안에",
+       "l": "안",
+       "g": "within",
+       "n": "에"
+      },
+      " ",
+      {
+       "w": "든",
+       "l": "들다",
+       "g": "that fell (within)",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "가수는",
+       "l": "가수",
+       "g": "singer, artist",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "BTS뿐이에요",
+       "l": "BTS",
+       "g": "only BTS",
+       "n": "뿐이에요"
+      },
+      "."
+     ],
+     "en": "BTS is the only artist whose artist, song and album are all in the top five."
+    },
+    {
+     "tokens": [
+      {
+       "w": "1위",
+       "l": "1위",
+       "g": "1 (rank)"
+      },
+      " ",
+      {
+       "w": "가수는",
+       "l": "가수",
+       "g": "singer, artist",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "배드",
+       "l": "배드",
+       "g": "Bad (part of Bad Bunny)"
+      },
+      " ",
+      {
+       "w": "버니예요",
+       "l": "버니",
+       "g": "is Bunny (Bad Bunny)",
+       "n": "-예요"
+      },
+      ". ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "1위예요",
+       "l": "1위",
+       "g": "1 (rank)",
+       "n": "예요 = is"
+      },
+      "."
+     ],
+     "en": "The number one artist is Bad Bunny. He is number one for the fifth year in a row."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "BTS는 세계 가수 순위에서 몇 위예요?",
+     "q_en": "What rank is BTS in the world artist ranking?",
+     "options": [
+      "1위",
+      "10위",
+      "5위"
+     ],
+     "options_en": [
+      "1st",
+      "10th",
+      "5th"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "앨범 '아리랑'은 몇 위예요?",
+     "q_en": "What rank is the album 'Arirang'?",
+     "options": [
+      "2위",
+      "5위",
+      "20위"
+     ],
+     "options_en": [
+      "2nd",
+      "5th",
+      "20th"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "5년 연속 1위를 한 가수는 누구예요?",
+     "q_en": "Who was number one for five years in a row?",
+     "options": [
+      "BTS",
+      "배드 버니",
+      "제니"
+     ],
+     "options_en": [
+      "BTS",
+      "Bad Bunny",
+      "Jennie"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "BTS",
+      "l": "BTS",
+      "g": "BTS (K-pop group)"
+     },
+     ", ",
+     {
+      "w": "스포티파이",
+      "l": "스포티파이",
+      "g": "Spotify"
+     },
+     " ",
+     {
+      "w": "연말",
+      "l": "연말",
+      "g": "year-end"
+     },
+     " ",
+     {
+      "w": "결산에서",
+      "l": "결산",
+      "g": "year-end review",
+      "n": "에서 = at/in/from (place)"
+     },
+     " ",
+     {
+      "w": "가수",
+      "l": "가수",
+      "g": "singer, artist"
+     },
+     "·",
+     {
+      "w": "노래",
+      "l": "노래",
+      "g": "song"
+     },
+     "·",
+     {
+      "w": "앨범",
+      "l": "앨범",
+      "g": "album"
+     },
+     " ",
+     {
+      "w": "모두",
+      "l": "모두",
+      "g": "all"
+     },
+     " ",
+     {
+      "w": "5위",
+      "l": "5위",
+      "g": "5 (rank)"
+     },
+     " ",
+     {
+      "w": "안에",
+      "l": "안",
+      "g": "within",
+      "n": "에"
+     }
+    ],
+    "en": "BTS lands in the top five for artist, song and album in Spotify's year-end review"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "스포티파이가",
+       "l": "스포티파이",
+       "g": "Spotify",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "현지",
+       "l": "현지",
+       "g": "local"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "time, hour"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "2일에",
+       "l": "2일",
+       "g": "2 day",
+       "n": "에 = at/in/to/on"
+      },
+      " '",
+      {
+       "w": "2026",
+       "l": "2026",
+       "g": "2026"
+      },
+      " ",
+      {
+       "w": "랩드",
+       "l": "랩드",
+       "g": "Wrapped (Spotify's annual review)"
+      },
+      "' ",
+      {
+       "w": "연말",
+       "l": "연말",
+       "g": "year-end"
+      },
+      " ",
+      {
+       "w": "결산을",
+       "l": "결산",
+       "g": "year-end review",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "발표했습니다",
+       "l": "발표하다",
+       "g": "announced",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "전",
+       "l": "전",
+       "g": "whole, all (전 세계",
+       "n": "the whole world)"
+      },
+      " ",
+      {
+       "w": "세계에서",
+       "l": "세계",
+       "g": "world",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "들은",
+       "l": "듣다",
+       "g": "listened to",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "가수는",
+       "l": "가수",
+       "g": "singer, artist",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "배드",
+       "l": "배드",
+       "g": "Bad (part of Bad Bunny)"
+      },
+      " ",
+      {
+       "w": "버니였고",
+       "l": "버니",
+       "g": "was Bunny (Bad Bunny), and",
+       "n": "-였고"
+      },
+      ", ",
+      {
+       "w": "BTS는",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "5위에",
+       "l": "5위",
+       "g": "5 (rank)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "올랐습니다",
+       "l": "오르다",
+       "g": "rose",
+       "n": "-았습니다"
+      },
+      "."
+     ],
+     "en": "On 2 December local time, Spotify announced its '2026 Wrapped' year-end review. The most listened-to artist in the world this year was Bad Bunny for the fifth year in a row, and BTS rose to fifth place."
+    },
+    {
+     "tokens": [
+      {
+       "w": "BTS의",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "의 = possessive marker"
+      },
+      " '",
+      {
+       "w": "Swim",
+       "l": "Swim",
+       "g": "'Swim' (BTS song)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "들은",
+       "l": "듣다",
+       "g": "listened to",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      ", ",
+      {
+       "w": "정규",
+       "l": "정규",
+       "g": "regular (full album)"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " '",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "2위를",
+       "l": "2위",
+       "g": "2 (rank)",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했습니다",
+       "l": "차지하다",
+       "g": "took (a place)",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      ", ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      ", ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "부문에서",
+       "l": "부문",
+       "g": "category",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      " ",
+      {
+       "w": "안에",
+       "l": "안",
+       "g": "within",
+       "n": "에"
+      },
+      " ",
+      {
+       "w": "든",
+       "l": "들다",
+       "g": "that fell (within)",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "가수는",
+       "l": "가수",
+       "g": "singer, artist",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "BTS뿐입니다",
+       "l": "BTS",
+       "g": "only BTS",
+       "n": "뿐입니다"
+      },
+      "."
+     ],
+     "en": "BTS's 'Swim' took fifth place among the most listened-to songs this year, and the full album 'Arirang' took second place among albums. BTS is the only artist in the top five in all three categories: artist, song and album."
+    },
+    {
+     "tokens": [
+      {
+       "w": "K팝",
+       "l": "K팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      " ",
+      {
+       "w": "순위에서는",
+       "l": "순위",
+       "g": "ranking",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "BTS가",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "3년",
+       "l": "3년",
+       "g": "3 year(s)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "1위였고",
+       "l": "1위",
+       "g": "1 (rank)",
+       "n": "였고 = was and"
+      },
+      ", ",
+      {
+       "w": "스트레이",
+       "l": "스트레이",
+       "g": "Stray (part of Stray Kids)"
+      },
+      " ",
+      {
+       "w": "키즈",
+       "l": "키즈",
+       "g": "Kids (part of Stray Kids)"
+      },
+      ", ",
+      {
+       "w": "제니",
+       "l": "제니",
+       "g": "Jennie (K-pop singer)"
+      },
+      ", ",
+      {
+       "w": "엔하이픈",
+       "l": "엔하이픈",
+       "g": "Enhypen (K-pop group)"
+      },
+      ", ",
+      {
+       "w": "아일릿이",
+       "l": "아일릿",
+       "g": "ILLIT (K-pop group)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "뒤를",
+       "l": "뒤",
+       "g": "after, back",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "이었습니다",
+       "l": "이다",
+       "g": "was",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "In the K-pop artist ranking, BTS was first for the third year in a row, followed by Stray Kids, Jennie, Enhypen and ILLIT."
+    },
+    {
+     "tokens": [
+      "'",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "' ",
+      {
+       "w": "수록곡이",
+       "l": "수록곡",
+       "g": "song on the album",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "K팝",
+       "l": "K팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "인기곡",
+       "l": "인기곡",
+       "g": "popular song"
+      },
+      " ",
+      {
+       "w": "상위",
+       "l": "상위",
+       "g": "top (ranks)"
+      },
+      " ",
+      {
+       "w": "20곡",
+       "l": "20곡",
+       "g": "20 songs"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among, middle"
+      },
+      " ",
+      {
+       "w": "13곡을",
+       "l": "13곡",
+       "g": "13 songs",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했습니다",
+       "l": "차지하다",
+       "g": "took (a place)",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "또",
+       "l": "또",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "캣츠아이는",
+       "l": "캣츠아이",
+       "g": "Katseye (K-pop group)",
+       "n": "는 = topic marker"
+      },
+      " '",
+      {
+       "w": "글로벌",
+       "l": "글로벌",
+       "g": "global"
+      },
+      " ",
+      {
+       "w": "브레이크스루",
+       "l": "브레이크스루",
+       "g": "breakthrough"
+      },
+      " ",
+      {
+       "w": "아티스트",
+       "l": "아티스트",
+       "g": "artist"
+      },
+      "'",
+      {
+       "w": "로",
+       "l": "로",
+       "g": "(by / as)"
+      },
+      " ",
+      {
+       "w": "뽑혔습니다",
+       "l": "뽑히다",
+       "g": "was chosen",
+       "n": "-혔습니다"
+      },
+      "."
+     ],
+     "en": "Songs from 'Arirang' took 13 of the top 20 K-pop songs. Also, the group Katseye was chosen as the 'Global Breakthrough Artist'."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "스포티파이는 언제 연말 결산을 발표했습니까?",
+     "q_en": "When did Spotify announce its year-end review?",
+     "options": [
+      "현지 시간 12월 2일",
+      "한국 시간 1월 1일",
+      "11월 30일"
+     ],
+     "options_en": [
+      "2 December local time",
+      "1 January Korean time",
+      "30 November"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "세 부문 모두 5위 안에 든 가수는 누구입니까?",
+     "q_en": "Which artist was in the top five in all three categories?",
+     "options": [
+      "배드 버니",
+      "BTS",
+      "제니"
+     ],
+     "options_en": [
+      "Bad Bunny",
+      "BTS",
+      "Jennie"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "K팝 인기곡 상위 20곡 중 '아리랑' 수록곡은 몇 곡입니까?",
+     "q_en": "How many of the top 20 K-pop songs are from 'Arirang'?",
+     "options": [
+      "3곡",
+      "20곡",
+      "13곡"
+     ],
+     "options_en": [
+      "3",
+      "20",
+      "13"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "BTS",
+      "l": "BTS",
+      "g": "BTS (K-pop group)"
+     },
+     ", ",
+     {
+      "w": "스포티파이",
+      "l": "스포티파이",
+      "g": "Spotify"
+     },
+     " '",
+     {
+      "w": "랩드",
+      "l": "랩드",
+      "g": "Wrapped (Spotify's annual review)"
+     },
+     "'",
+     {
+      "w": "서",
+      "l": "서",
+      "g": "(short for 에서 at)"
+     },
+     " ",
+     {
+      "w": "가수",
+      "l": "가수",
+      "g": "singer, artist"
+     },
+     "·",
+     {
+      "w": "노래",
+      "l": "노래",
+      "g": "song"
+     },
+     "·",
+     {
+      "w": "앨범",
+      "l": "앨범",
+      "g": "album"
+     },
+     " ",
+     {
+      "w": "3개",
+      "l": "3개",
+      "g": "3 items"
+     },
+     " ",
+     {
+      "w": "부문",
+      "l": "부문",
+      "g": "category"
+     },
+     " ",
+     {
+      "w": "5위",
+      "l": "5위",
+      "g": "5 (rank)"
+     },
+     " ",
+     {
+      "w": "안에",
+      "l": "안",
+      "g": "within",
+      "n": "에"
+     },
+     " ",
+     {
+      "w": "나란히",
+      "l": "나란히",
+      "g": "side by side"
+     }
+    ],
+    "en": "BTS places in the top five of all three Spotify 'Wrapped' categories"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "스포티파이가",
+       "l": "스포티파이",
+       "g": "Spotify",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "현지",
+       "l": "현지",
+       "g": "local"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "time, hour"
+      },
+      " ",
+      {
+       "w": "2일",
+       "l": "2일",
+       "g": "2 day"
+      },
+      " ",
+      {
+       "w": "공개한",
+       "l": "공개하다",
+       "g": "showed publicly",
+       "n": "-ㄴ"
+      },
+      " '",
+      {
+       "w": "2026",
+       "l": "2026",
+       "g": "2026"
+      },
+      " ",
+      {
+       "w": "랩드",
+       "l": "랩드",
+       "g": "Wrapped (Spotify's annual review)"
+      },
+      "'",
+      {
+       "w": "에서",
+       "l": "에서",
+       "g": "(at / in)"
+      },
+      " ",
+      {
+       "w": "BTS가",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "전",
+       "l": "전",
+       "g": "whole, all (전 세계",
+       "n": "the whole world)"
+      },
+      " ",
+      {
+       "w": "세계",
+       "l": "세계",
+       "g": "world"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      " ",
+      {
+       "w": "순위",
+       "l": "순위",
+       "g": "ranking"
+      },
+      " ",
+      {
+       "w": "5위에",
+       "l": "5위",
+       "g": "5 (rank)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "올랐다",
+       "l": "오르다",
+       "g": "rose",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "7억",
+       "l": "7억",
+       "g": "7 (hundred million)"
+      },
+      " ",
+      {
+       "w": "8,800만",
+       "l": "8,800만",
+       "g": "8,800 (ten thousand)"
+      },
+      " ",
+      {
+       "w": "명이",
+       "l": "명",
+       "g": "person (counter)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "넘는",
+       "l": "넘다",
+       "g": "exceeding",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "이용자의",
+       "l": "이용자",
+       "g": "user",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "청취",
+       "l": "청취",
+       "g": "listening"
+      },
+      " ",
+      {
+       "w": "기록을",
+       "l": "기록",
+       "g": "record",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "바탕으로",
+       "l": "바탕",
+       "g": "basis",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "결과로",
+       "l": "결과",
+       "g": "result",
+       "n": "로 = by/as/to"
+      },
+      ", ",
+      {
+       "w": "1위는",
+       "l": "1위",
+       "g": "1 (rank)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "배드",
+       "l": "배드",
+       "g": "Bad (part of Bad Bunny)"
+      },
+      " ",
+      {
+       "w": "버니가",
+       "l": "버니",
+       "g": "Bunny (part of Bad Bunny)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "차지했다",
+       "l": "차지하다",
+       "g": "took (a place)",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "In the '2026 Wrapped' that Spotify released on the 2nd, local time, BTS rose to fifth place in the global artist ranking. The result is based on the listening records of more than 788 million users, and Bad Bunny took first place for the fifth year in a row."
+    },
+    {
+     "tokens": [
+      {
+       "w": "BTS의",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "의 = possessive marker"
+      },
+      " '",
+      {
+       "w": "Swim",
+       "l": "Swim",
+       "g": "'Swim' (BTS song)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      ", ",
+      {
+       "w": "정규",
+       "l": "정규",
+       "g": "regular (full album)"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " '",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "2위에",
+       "l": "2위",
+       "g": "2 (rank)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "올랐다",
+       "l": "오르다",
+       "g": "rose",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      ", ",
+      {
+       "w": "노래",
+       "l": "노래",
+       "g": "song"
+      },
+      ", ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "부문",
+       "l": "부문",
+       "g": "category"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "5위",
+       "l": "5위",
+       "g": "5 (rank)"
+      },
+      " ",
+      {
+       "w": "안에",
+       "l": "안",
+       "g": "within",
+       "n": "에"
+      },
+      " ",
+      {
+       "w": "든",
+       "l": "들다",
+       "g": "that fell (within)",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "팀은",
+       "l": "팀",
+       "g": "team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "BTS뿐이다",
+       "l": "BTS",
+       "g": "only BTS",
+       "n": "뿐이다"
+      },
+      ". '",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "10 month"
+      },
+      " ",
+      {
+       "w": "중순",
+       "l": "중순",
+       "g": "mid-month"
+      },
+      " ",
+      {
+       "w": "이미",
+       "l": "이미",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "스트리밍",
+       "l": "스트리밍",
+       "g": "streaming"
+      },
+      " ",
+      {
+       "w": "50억",
+       "l": "50억",
+       "g": "50 (hundred million)"
+      },
+      " ",
+      {
+       "w": "회를",
+       "l": "회",
+       "g": "times (count)",
+       "n": "를"
+      },
+      " ",
+      {
+       "w": "넘겼다",
+       "l": "넘기다",
+       "g": "passed (a number)",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "BTS's 'Swim' rose to fifth place among songs, and the full album 'Arirang' to second place among albums. BTS is the only act to be in the top five in all three categories: artist, song and album. 'Arirang' had already passed five billion streams by mid-October."
+    },
+    {
+     "tokens": [
+      {
+       "w": "K팝",
+       "l": "K팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "가수",
+       "l": "가수",
+       "g": "singer, artist"
+      },
+      " ",
+      {
+       "w": "순위에서는",
+       "l": "순위",
+       "g": "ranking",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "BTS가",
+       "l": "BTS",
+       "g": "BTS (K-pop group)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "3년",
+       "l": "3년",
+       "g": "3 year(s)"
+      },
+      " ",
+      {
+       "w": "연속",
+       "l": "연속",
+       "g": "in a row"
+      },
+      " ",
+      {
+       "w": "1위를",
+       "l": "1위",
+       "g": "1 (rank)",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "지켰고",
+       "l": "지키다",
+       "g": "kept, and",
+       "n": "-었고"
+      },
+      " ",
+      {
+       "w": "스트레이",
+       "l": "스트레이",
+       "g": "Stray (part of Stray Kids)"
+      },
+      " ",
+      {
+       "w": "키즈",
+       "l": "키즈",
+       "g": "Kids (part of Stray Kids)"
+      },
+      ", ",
+      {
+       "w": "제니",
+       "l": "제니",
+       "g": "Jennie (K-pop singer)"
+      },
+      ", ",
+      {
+       "w": "엔하이픈",
+       "l": "엔하이픈",
+       "g": "Enhypen (K-pop group)"
+      },
+      ", ",
+      {
+       "w": "아일릿이",
+       "l": "아일릿",
+       "g": "ILLIT (K-pop group)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "2",
+       "l": "2",
+       "g": "2"
+      },
+      "~",
+      {
+       "w": "5위를",
+       "l": "5위",
+       "g": "5 (rank)",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "차지했다",
+       "l": "차지하다",
+       "g": "took (a place)",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "K팝",
+       "l": "K팝",
+       "g": "K-pop"
+      },
+      " ",
+      {
+       "w": "인기곡",
+       "l": "인기곡",
+       "g": "popular song"
+      },
+      " ",
+      {
+       "w": "상위",
+       "l": "상위",
+       "g": "top (ranks)"
+      },
+      " ",
+      {
+       "w": "20곡",
+       "l": "20곡",
+       "g": "20 songs"
+      },
+      " ",
+      {
+       "w": "가운데",
+       "l": "가운데",
+       "g": "among, middle"
+      },
+      " ",
+      {
+       "w": "13곡이",
+       "l": "13곡",
+       "g": "13 songs",
+       "n": "이 = subject marker"
+      },
+      " '",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "' ",
+      {
+       "w": "수록곡이었다",
+       "l": "수록곡",
+       "g": "was a song on the album",
+       "n": "-이었다"
+      },
+      "."
+     ],
+     "en": "In the K-pop artist ranking, BTS kept first place for the third year in a row, and Stray Kids, Jennie, Enhypen and ILLIT took second to fifth. Thirteen of the top 20 K-pop songs were from 'Arirang'."
+    },
+    {
+     "tokens": [
+      "'",
+      {
+       "w": "아리랑",
+       "l": "아리랑",
+       "g": "'Arirang' (BTS album)"
+      },
+      "'",
+      {
+       "w": "은",
+       "l": "은",
+       "g": "(topic marker)"
+      },
+      " ",
+      {
+       "w": "롤링",
+       "l": "롤링",
+       "g": "Rolling (Stone magazine)"
+      },
+      " ",
+      {
+       "w": "스톤이",
+       "l": "스톤",
+       "g": "Stone (magazine name)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "뽑은",
+       "l": "뽑다",
+       "g": "chosen",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "최고의",
+       "l": "최고",
+       "g": "highest, best",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "앨범",
+       "l": "앨범",
+       "g": "album"
+      },
+      " ",
+      {
+       "w": "100선에서",
+       "l": "100선",
+       "g": "100 (top N list)",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "26위에",
+       "l": "26위",
+       "g": "26 (rank)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "오르기도",
+       "l": "오르다",
+       "g": "also rising",
+       "n": "-기도"
+      },
+      " ",
+      {
+       "w": "했다",
+       "l": "하다",
+       "g": "did",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "한편",
+       "l": "한편",
+       "g": "meanwhile"
+      },
+      " ",
+      {
+       "w": "그룹",
+       "l": "그룹",
+       "g": "group"
+      },
+      " ",
+      {
+       "w": "캣츠아이는",
+       "l": "캣츠아이",
+       "g": "Katseye (K-pop group)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "30억",
+       "l": "30억",
+       "g": "30 (hundred million)"
+      },
+      " ",
+      {
+       "w": "회가",
+       "l": "회",
+       "g": "times (count)",
+       "n": "가"
+      },
+      " ",
+      {
+       "w": "넘는",
+       "l": "넘다",
+       "g": "exceeding",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "스트리밍을",
+       "l": "스트리밍",
+       "g": "streaming",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "기록하며",
+       "l": "기록하다",
+       "g": "recording, and",
+       "n": "-며"
+      },
+      " '",
+      {
+       "w": "글로벌",
+       "l": "글로벌",
+       "g": "global"
+      },
+      " ",
+      {
+       "w": "브레이크스루",
+       "l": "브레이크스루",
+       "g": "breakthrough"
+      },
+      " ",
+      {
+       "w": "아티스트",
+       "l": "아티스트",
+       "g": "artist"
+      },
+      "'",
+      {
+       "w": "로",
+       "l": "로",
+       "g": "(by / as)"
+      },
+      " ",
+      {
+       "w": "선정됐다",
+       "l": "선정되다",
+       "g": "was selected",
+       "n": "-됐다"
+      },
+      "."
+     ],
+     "en": "'Arirang' also placed 26th in Rolling Stone's list of the 100 best albums of the year. Meanwhile, the group Katseye was named 'Global Breakthrough Artist' with more than three billion streams."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "이번 결산은 몇 명의 이용자 기록을 바탕으로 했는가?",
+     "q_en": "The review is based on the records of how many users?",
+     "options": [
+      "788만 명",
+      "7억 8,800만 명 이상",
+      "78만 명"
+     ],
+     "options_en": [
+      "7.88 million",
+      "More than 788 million",
+      "780,000"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "'아리랑'은 10월 중순에 이미 무엇을 넘겼는가?",
+     "q_en": "What had 'Arirang' already passed by mid-October?",
+     "options": [
+      "판매 50만 장",
+      "순위 50위",
+      "스트리밍 50억 회"
+     ],
+     "options_en": [
+      "500,000 sales",
+      "50th place",
+      "Five billion streams"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "롤링 스톤 목록에서 '아리랑'은 몇 위였는가?",
+     "q_en": "What rank was 'Arirang' on Rolling Stone's list?",
+     "options": [
+      "26위",
+      "2위",
+      "100위"
+     ],
+     "options_en": [
+      "26th",
+      "2nd",
+      "100th"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

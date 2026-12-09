@@ -1,0 +1,2000 @@
+{
+ "id": "ko-geminid-meteor-shower",
+ "lang": "ko",
+ "date": "2026-12-08",
+ "topic": "science",
+ "title_en": "The Geminid meteor shower peaks on the night of 14 December",
+ "sources": [
+  {
+   "name": "Newspim",
+   "url": "https://www.newspim.com/news/view/20261202000602"
+  },
+  {
+   "name": "Mediapen",
+   "url": "https://www.mediapen.com/news/view/1143298"
+  },
+  {
+   "name": "Jeju Transport & Welfare News",
+   "url": "https://www.jejutwn.com/news/article.html?no=465035"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "12월",
+      "l": "12월",
+      "g": "12 month"
+     },
+     " ",
+     {
+      "w": "14일",
+      "l": "14일",
+      "g": "14 day"
+     },
+     " ",
+     {
+      "w": "밤",
+      "l": "밤",
+      "g": "night"
+     },
+     ", ",
+     {
+      "w": "별똥별을",
+      "l": "별똥별",
+      "g": "shooting star",
+      "n": "을 = object marker"
+     },
+     " ",
+     {
+      "w": "보세요",
+      "l": "보다",
+      "g": "please look",
+      "n": "-세요"
+     }
+    ],
+    "en": "Look at the shooting stars on the night of 14 December"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "12월에는",
+       "l": "12월",
+       "g": "12 month",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "쌍둥이자리",
+       "l": "쌍둥이자리",
+       "g": "Gemini (constellation)"
+      },
+      " ",
+      {
+       "w": "유성우가",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "와요",
+       "l": "오다",
+       "g": "comes",
+       "n": "-아요"
+      },
+      ". ",
+      {
+       "w": "유성우는",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "별똥별이",
+       "l": "별똥별",
+       "g": "shooting star",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "떨어지는",
+       "l": "떨어지다",
+       "g": "falling",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "현상이에요",
+       "l": "현상",
+       "g": "is a phenomenon",
+       "n": "-이에요"
+      },
+      "."
+     ],
+     "en": "In December the Geminid meteor shower comes. A meteor shower is when many shooting stars fall."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "보이는",
+       "l": "보이다",
+       "g": "visible",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "때는",
+       "l": "때",
+       "g": "time",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "밤",
+       "l": "밤",
+       "g": "night"
+      },
+      " ",
+      {
+       "w": "11시쯤이에요",
+       "l": "11시",
+       "g": "11 o'clock",
+       "n": "쯤이에요 = about + is"
+      },
+      ". ",
+      {
+       "w": "하늘이",
+       "l": "하늘",
+       "g": "sky",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "맑고",
+       "l": "맑다",
+       "g": "clear, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "어두우면",
+       "l": "어둡다",
+       "g": "if (it is) dark",
+       "n": "-으면"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "시간에",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "up to, at most"
+      },
+      " ",
+      {
+       "w": "150개를",
+       "l": "150개",
+       "g": "150 items",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "볼",
+       "l": "보다",
+       "g": "can see",
+       "n": "-ㄹ 수 있다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있어요",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      "."
+     ],
+     "en": "The time when you can see the most is around 11 pm on the night of 14 December. If the sky is clear and dark, you can see up to 150 in an hour."
+    },
+    {
+     "tokens": [
+      {
+       "w": "별똥별은",
+       "l": "별똥별",
+       "g": "shooting star",
+       "n": "은 = topic marker"
+      },
+      " '",
+      {
+       "w": "파에톤",
+       "l": "파에톤",
+       "g": "Phaethon (asteroid)"
+      },
+      "'",
+      {
+       "w": "이라는",
+       "l": "이",
+       "g": "this",
+       "n": "라는 = called/named"
+      },
+      " ",
+      {
+       "w": "소행성이",
+       "l": "소행성",
+       "g": "asteroid",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "남긴",
+       "l": "남기다",
+       "g": "left behind",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "먼지와",
+       "l": "먼지",
+       "g": "dust and",
+       "n": "와"
+      },
+      " ",
+      {
+       "w": "돌에서",
+       "l": "돌",
+       "g": "stone",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "생겨요",
+       "l": "생기다",
+       "g": "arise",
+       "n": "-어요"
+      },
+      "."
+     ],
+     "en": "Shooting stars come from dust and rock left behind by an asteroid called 'Phaethon'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "도시의",
+       "l": "도시",
+       "g": "city",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "불빛이",
+       "l": "불빛",
+       "g": "light",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "없는",
+       "l": "없다",
+       "g": "without",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "곳으로",
+       "l": "곳",
+       "g": "place",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "가세요",
+       "l": "가다",
+       "g": "please go",
+       "n": "-세요"
+      },
+      ". ",
+      {
+       "w": "눈이",
+       "l": "눈",
+       "g": "eye",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "어둠에",
+       "l": "어둠",
+       "g": "darkness",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "익숙해지는",
+       "l": "익숙해지다",
+       "g": "getting used to",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "데",
+       "l": "데",
+       "g": "place, matter (익숙해지는 데",
+       "n": "in getting used to)"
+      },
+      " ",
+      {
+       "w": "20",
+       "l": "20",
+       "g": "20"
+      },
+      "~",
+      {
+       "w": "30분",
+       "l": "30분",
+       "g": "30 minutes"
+      },
+      " ",
+      {
+       "w": "걸려요",
+       "l": "걸리다",
+       "g": "takes (time)",
+       "n": "-아/어요"
+      },
+      "."
+     ],
+     "en": "Go somewhere without city lights. It takes 20 to 30 minutes for your eyes to get used to the dark."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "언제 가장 많이 보여요?",
+     "q_en": "When can you see the most?",
+     "options": [
+      "12월 4일 아침",
+      "12월 14일 밤 11시쯤",
+      "12월 25일 낮"
+     ],
+     "options_en": [
+      "The morning of 4 December",
+      "Around 11 pm on 14 December",
+      "The daytime of 25 December"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "한 시간에 최대 몇 개를 볼 수{수|way, ability (수 있다 = can)} 있어요?",
+     "q_en": "How many can you see in an hour at most?",
+     "options": [
+      "15개",
+      "1,500개",
+      "150개"
+     ],
+     "options_en": [
+      "15",
+      "1,500",
+      "150"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "별똥별은 무엇에서 생겨요?",
+     "q_en": "What do shooting stars come from?",
+     "options": [
+      "소행성이 남긴 먼지와 돌",
+      "달의 얼음",
+      "비행기의 연기"
+     ],
+     "options_en": [
+      "Dust and rock left by an asteroid",
+      "Ice from the moon",
+      "Smoke from planes"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "쌍둥이자리",
+      "l": "쌍둥이자리",
+      "g": "Gemini (constellation)"
+     },
+     " ",
+     {
+      "w": "유성우",
+      "l": "유성우",
+      "g": "meteor shower"
+     },
+     ", ",
+     {
+      "w": "14일",
+      "l": "14일",
+      "g": "14 day"
+     },
+     " ",
+     {
+      "w": "밤",
+      "l": "밤",
+      "g": "night"
+     },
+     " ",
+     {
+      "w": "11시쯤",
+      "l": "11시",
+      "g": "11 o'clock",
+      "n": "쯤 = about"
+     },
+     " ",
+     {
+      "w": "가장",
+      "l": "가장",
+      "g": "most"
+     },
+     " ",
+     {
+      "w": "많이",
+      "l": "많이",
+      "g": "a lot"
+     },
+     " ",
+     {
+      "w": "보입니다",
+      "l": "보이다",
+      "g": "appears",
+      "n": "-ㅂ니다"
+     }
+    ],
+    "en": "Geminid meteor shower: most visible around 11 pm on the 14th"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "쌍둥이자리",
+       "l": "쌍둥이자리",
+       "g": "Gemini (constellation)"
+      },
+      " ",
+      {
+       "w": "유성우는",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "밤",
+       "l": "밤",
+       "g": "night"
+      },
+      " ",
+      {
+       "w": "11시쯤",
+       "l": "11시",
+       "g": "11 o'clock",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "활발할",
+       "l": "활발하다",
+       "g": "active",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "예상됩니다",
+       "l": "예상되다",
+       "g": "is expected",
+       "n": "-됩니다"
+      },
+      ". ",
+      {
+       "w": "한국천문연구원은",
+       "l": "한국천문연구원",
+       "g": "Korea Astronomy and Space Science Institute",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "밤부터",
+       "l": "밤",
+       "g": "night",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "다음",
+       "l": "다음",
+       "g": "next"
+      },
+      " ",
+      {
+       "w": "날",
+       "l": "날",
+       "g": "day"
+      },
+      " ",
+      {
+       "w": "새벽까지가",
+       "l": "새벽",
+       "g": "until dawn",
+       "n": "까지가"
+      },
+      " ",
+      {
+       "w": "관측하기",
+       "l": "관측하다",
+       "g": "for observing",
+       "n": "-기"
+      },
+      " ",
+      {
+       "w": "좋은",
+       "l": "좋다",
+       "g": "good",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "시간이라고",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "이라고 = quotation marker"
+      },
+      " ",
+      {
+       "w": "설명했습니다",
+       "l": "설명하다",
+       "g": "explained",
+       "n": "-했습니다"
+      },
+      "."
+     ],
+     "en": "This year's Geminid meteor shower is expected to be most active around 11 pm on 14 December. The Korea Astronomy and Space Science Institute explained that the time from the night of the 14th until dawn the next day is good for observing."
+    },
+    {
+     "tokens": [
+      {
+       "w": "하늘이",
+       "l": "하늘",
+       "g": "sky",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "맑고",
+       "l": "맑다",
+       "g": "clear, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "어두운",
+       "l": "어둡다",
+       "g": "dark",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "곳에서는",
+       "l": "곳",
+       "g": "place",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "시간에",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "최대",
+       "l": "최대",
+       "g": "up to, at most"
+      },
+      " ",
+      {
+       "w": "150개의",
+       "l": "150개",
+       "g": "150 items",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "별똥별을",
+       "l": "별똥별",
+       "g": "shooting star",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "볼",
+       "l": "보다",
+       "g": "can see",
+       "n": "-ㄹ 수 있다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "다만",
+       "l": "다만",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "숫자는",
+       "l": "숫자",
+       "g": "number",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "좋은",
+       "l": "좋다",
+       "g": "good",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "조건에서의",
+       "l": "조건",
+       "g": "under the conditions",
+       "n": "에서의"
+      },
+      " ",
+      {
+       "w": "이론적인",
+       "l": "이론적",
+       "g": "theoretical",
+       "n": "인 = being (modifier)"
+      },
+      " ",
+      {
+       "w": "값이어서",
+       "l": "값",
+       "g": "because it is a value",
+       "n": "-이어서"
+      },
+      ", ",
+      {
+       "w": "날씨와",
+       "l": "날씨",
+       "g": "weather",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "도시의",
+       "l": "도시",
+       "g": "city",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "불빛에",
+       "l": "불빛",
+       "g": "light",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "실제로는",
+       "l": "실제",
+       "g": "in reality",
+       "n": "로는"
+      },
+      " ",
+      {
+       "w": "훨씬",
+       "l": "훨씬",
+       "g": "far (more)"
+      },
+      " ",
+      {
+       "w": "적게",
+       "l": "적다",
+       "g": "little, few",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "보일",
+       "l": "보이다",
+       "g": "will be seen",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      "."
+     ],
+     "en": "In a place with a clear, dark sky you can see up to 150 shooting stars an hour. However, this number is a theoretical value under the best conditions, so depending on the weather and city lights you may actually see far fewer."
+    },
+    {
+     "tokens": [
+      {
+       "w": "쌍둥이자리",
+       "l": "쌍둥이자리",
+       "g": "Gemini (constellation)"
+      },
+      " ",
+      {
+       "w": "유성우는",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "소행성",
+       "l": "소행성",
+       "g": "asteroid"
+      },
+      " ",
+      {
+       "w": "파에톤이",
+       "l": "파에톤",
+       "g": "Phaethon (asteroid)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "남긴",
+       "l": "남기다",
+       "g": "left behind",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "부스러기가",
+       "l": "부스러기",
+       "g": "debris",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "지구",
+       "l": "지구",
+       "g": "Earth"
+      },
+      " ",
+      {
+       "w": "대기에",
+       "l": "대기",
+       "g": "atmosphere",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "들어와",
+       "l": "들어오다",
+       "g": "enter",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "타면서",
+       "l": "타다",
+       "g": "while burning",
+       "n": "-면서"
+      },
+      " ",
+      {
+       "w": "생깁니다",
+       "l": "생기다",
+       "g": "arises",
+       "n": "-ㅂ니다"
+      },
+      ". ",
+      {
+       "w": "올해는",
+       "l": "올해",
+       "g": "this year",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "달빛이",
+       "l": "달빛",
+       "g": "moonlight",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약해서",
+       "l": "약하다",
+       "g": "because (it is) weak",
+       "n": "-해서"
+      },
+      " ",
+      {
+       "w": "관측",
+       "l": "관측",
+       "g": "observation"
+      },
+      " ",
+      {
+       "w": "조건이",
+       "l": "조건",
+       "g": "condition",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "좋은",
+       "l": "좋다",
+       "g": "good",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "편입니다",
+       "l": "편",
+       "g": "tends to be",
+       "n": "-입니다"
+      },
+      "."
+     ],
+     "en": "The Geminid meteor shower is produced when debris left by the asteroid Phaethon enters Earth's atmosphere and burns. This year the moonlight is weak, so observing conditions are fairly good."
+    },
+    {
+     "tokens": [
+      {
+       "w": "광주국립과학관은",
+       "l": "광주국립과학관",
+       "g": "Gwangju National Science Museum",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "저녁",
+       "l": "저녁",
+       "g": "evening"
+      },
+      " ",
+      {
+       "w": "7시",
+       "l": "7시",
+       "g": "7 o'clock"
+      },
+      " ",
+      {
+       "w": "30분부터",
+       "l": "30분",
+       "g": "30 minutes",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "특별",
+       "l": "특별",
+       "g": "special"
+      },
+      " ",
+      {
+       "w": "관측",
+       "l": "관측",
+       "g": "observation"
+      },
+      " ",
+      {
+       "w": "행사를",
+       "l": "행사",
+       "g": "event",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "엽니다",
+       "l": "열다",
+       "g": "holds",
+       "n": "-ㅂ니다"
+      },
+      ". ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "150명이",
+       "l": "150명",
+       "g": "150 people",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "참가할",
+       "l": "참가하다",
+       "g": "can take part",
+       "n": "-ㄹ 수 있다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있고",
+       "l": "있다",
+       "g": "is, and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "참가비는",
+       "l": "참가비",
+       "g": "participation fee",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "5,000원입니다",
+       "l": "5,000원",
+       "g": "5,000 won",
+       "n": "입니다 = is"
+      },
+      "."
+     ],
+     "en": "The Gwangju National Science Museum is holding a special observation event from 7:30 pm on the 14th. A total of 150 people can take part, and the fee is 5,000 won."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "유성우는 언제 가장 활발할 것으로 예상됩니까?",
+     "q_en": "When is the shower expected to be most active?",
+     "options": [
+      "12월 14일 아침 7시쯤",
+      "12월 4일 낮",
+      "12월 14일 밤 11시쯤"
+     ],
+     "options_en": [
+      "Around 7 am on 14 December",
+      "Daytime on 4 December",
+      "Around 11 pm on 14 December"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "150개라는 숫자는 무슨 뜻입니까?",
+     "q_en": "What does the number 150 mean?",
+     "options": [
+      "가장 좋은 조건에서의 이론적인 값",
+      "항상 볼 수 있는 개수",
+      "하루 동안의 개수"
+     ],
+     "options_en": [
+      "A theoretical value under the best conditions",
+      "A number you can always see",
+      "The number over a whole day"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "광주국립과학관 행사의 참가비는 얼마입니까?",
+     "q_en": "How much is the fee for the Gwangju National Science Museum event?",
+     "options": [
+      "50,000원",
+      "5,000원",
+      "무료"
+     ],
+     "options_en": [
+      "50,000 won",
+      "5,000 won",
+      "Free"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "쌍둥이자리",
+      "l": "쌍둥이자리",
+      "g": "Gemini (constellation)"
+     },
+     " ",
+     {
+      "w": "유성우",
+      "l": "유성우",
+      "g": "meteor shower"
+     },
+     " ",
+     {
+      "w": "14일",
+      "l": "14일",
+      "g": "14 day"
+     },
+     " ",
+     {
+      "w": "극대",
+      "l": "극대",
+      "g": "peak (maximum)"
+     },
+     "…\"",
+     {
+      "w": "어두운",
+      "l": "어둡다",
+      "g": "dark",
+      "n": "-ㄴ"
+     },
+     " ",
+     {
+      "w": "곳에서",
+      "l": "곳",
+      "g": "place",
+      "n": "에서 = at/in/from (place)"
+     },
+     " ",
+     {
+      "w": "20",
+      "l": "20",
+      "g": "20"
+     },
+     "~",
+     {
+      "w": "30분",
+      "l": "30분",
+      "g": "30 minutes"
+     },
+     " ",
+     {
+      "w": "기다리세요",
+      "l": "기다리다",
+      "g": "please wait",
+      "n": "-세요"
+     },
+     "\""
+    ],
+    "en": "Geminids peak on the 14th: 'wait 20–30 minutes in a dark place'"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "연말",
+       "l": "연말",
+       "g": "year-end"
+      },
+      " ",
+      {
+       "w": "밤하늘의",
+       "l": "밤하늘",
+       "g": "night sky",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "대표",
+       "l": "대표",
+       "g": "representative"
+      },
+      " ",
+      {
+       "w": "천문",
+       "l": "천문",
+       "g": "astronomy"
+      },
+      " ",
+      {
+       "w": "현상인",
+       "l": "현상",
+       "g": "phenomenon",
+       "n": "인 = being (modifier)"
+      },
+      " ",
+      {
+       "w": "쌍둥이자리",
+       "l": "쌍둥이자리",
+       "g": "Gemini (constellation)"
+      },
+      " ",
+      {
+       "w": "유성우가",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "밤",
+       "l": "밤",
+       "g": "night"
+      },
+      " ",
+      {
+       "w": "극대를",
+       "l": "극대",
+       "g": "peak (maximum)",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "맞는다",
+       "l": "맞다",
+       "g": "fits / is right",
+       "n": "-는다"
+      },
+      ". ",
+      {
+       "w": "국제유성기구",
+       "l": "국제유성기구",
+       "g": "International Meteor Organization"
+      },
+      "(",
+      {
+       "w": "IMO",
+       "l": "IMO",
+       "g": "IMO (International Meteor Organization)"
+      },
+      ")",
+      {
+       "w": "는",
+       "l": "는",
+       "g": "(topic marker)",
+       "n": "attached to the previous quoted word"
+      },
+      " ",
+      {
+       "w": "극대",
+       "l": "극대",
+       "g": "peak (maximum)"
+      },
+      " ",
+      {
+       "w": "시각을",
+       "l": "시각",
+       "g": "time (of day)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "오후",
+       "l": "오후",
+       "g": "afternoon, evening (p.m.)"
+      },
+      " ",
+      {
+       "w": "11시",
+       "l": "11시",
+       "g": "11 o'clock"
+      },
+      "(",
+      {
+       "w": "한국",
+       "l": "한국",
+       "g": "Korea"
+      },
+      " ",
+      {
+       "w": "시간",
+       "l": "시간",
+       "g": "time, hour"
+      },
+      ")",
+      {
+       "w": "로",
+       "l": "로",
+       "g": "(by / as)"
+      },
+      " ",
+      {
+       "w": "예측했고",
+       "l": "예측하다",
+       "g": "predicted, and",
+       "n": "-했고"
+      },
+      ", ",
+      {
+       "w": "한국천문연구원도",
+       "l": "한국천문연구원",
+       "g": "Korea Astronomy and Space Science Institute",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "시각을",
+       "l": "시각",
+       "g": "time (of day)",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "revealed, stated",
+       "n": "-혔다"
+      },
+      "."
+     ],
+     "en": "The Geminid meteor shower, a signature astronomical event of the year-end night sky, reaches its peak on the night of the 14th. The International Meteor Organization (IMO) predicted the peak at 11 pm on 14 December (Korean time), and the Korea Astronomy and Space Science Institute gave the same time."
+    },
+    {
+     "tokens": [
+      {
+       "w": "맑은",
+       "l": "맑다",
+       "g": "clear",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "하늘에서",
+       "l": "하늘",
+       "g": "sky",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "별똥별이",
+       "l": "별똥별",
+       "g": "shooting star",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "나오는",
+       "l": "나오다",
+       "g": "coming out",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "지점이",
+       "l": "지점",
+       "g": "point",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "머리",
+       "l": "머리",
+       "g": "head"
+      },
+      " ",
+      {
+       "w": "위에",
+       "l": "위",
+       "g": "top, rank",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "있을",
+       "l": "있다",
+       "g": "can be",
+       "n": "-을 수 있다"
+      },
+      " ",
+      {
+       "w": "때",
+       "l": "때",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "시간에",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "보이는",
+       "l": "보이다",
+       "g": "visible",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "별똥별",
+       "l": "별똥별",
+       "g": "shooting star"
+      },
+      " ",
+      {
+       "w": "수를",
+       "l": "수",
+       "g": "number",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "뜻하는",
+       "l": "뜻하다",
+       "g": "meaning",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "ZHR이",
+       "l": "ZHR",
+       "g": "ZHR (hourly meteor rate under ideal conditions)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "150개로",
+       "l": "150개",
+       "g": "150 items",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "제시됐다",
+       "l": "제시되다",
+       "g": "was presented",
+       "n": "-됐다"
+      },
+      ". ",
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "이는",
+       "l": "이",
+       "g": "this",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이론적인",
+       "l": "이론적",
+       "g": "theoretical",
+       "n": "인 = being (modifier)"
+      },
+      " ",
+      {
+       "w": "값이어서",
+       "l": "값",
+       "g": "because it is a value",
+       "n": "-이어서"
+      },
+      " ",
+      {
+       "w": "실제",
+       "l": "실제",
+       "g": "reality, actual"
+      },
+      " ",
+      {
+       "w": "관측",
+       "l": "관측",
+       "g": "observation"
+      },
+      " ",
+      {
+       "w": "수는",
+       "l": "수",
+       "g": "number",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "날씨와",
+       "l": "날씨",
+       "g": "weather",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "광공해에",
+       "l": "광공해",
+       "g": "light pollution",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "달라진다",
+       "l": "달라지다",
+       "g": "changes",
+       "n": "-ㄴ다"
+      },
+      "."
+     ],
+     "en": "The ZHR, which means the number of shooting stars visible per hour when the point from which they appear is overhead in a clear sky, was put at about 150. However, this is a theoretical value, so the number actually observed varies with the weather and light pollution."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "유성우의",
+       "l": "유성우",
+       "g": "meteor shower",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "모체는",
+       "l": "모체",
+       "g": "parent body",
+       "n": "는"
+      },
+      " ",
+      {
+       "w": "소행성",
+       "l": "소행성",
+       "g": "asteroid"
+      },
+      " ",
+      {
+       "w": "3200",
+       "l": "3200",
+       "g": "3200"
+      },
+      " ",
+      {
+       "w": "파에톤이다",
+       "l": "파에톤",
+       "g": "is Phaethon",
+       "n": "-이다"
+      },
+      ". ",
+      {
+       "w": "파에톤이",
+       "l": "파에톤",
+       "g": "Phaethon (asteroid)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "지나가며",
+       "l": "지나가다",
+       "g": "passing by",
+       "n": "-며"
+      },
+      " ",
+      {
+       "w": "남긴",
+       "l": "남기다",
+       "g": "left behind",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "먼지",
+       "l": "먼지",
+       "g": "dust"
+      },
+      " ",
+      {
+       "w": "알갱이가",
+       "l": "알갱이",
+       "g": "grain",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "지구",
+       "l": "지구",
+       "g": "Earth"
+      },
+      " ",
+      {
+       "w": "대기와",
+       "l": "대기",
+       "g": "atmosphere",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "부딪혀",
+       "l": "부딪히다",
+       "g": "collide with",
+       "n": "-혀"
+      },
+      " ",
+      {
+       "w": "빛을",
+       "l": "빛",
+       "g": "light",
+       "n": "을"
+      },
+      " ",
+      {
+       "w": "내는",
+       "l": "내다",
+       "g": "giving off",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "것이",
+       "l": "것",
+       "g": "thing (subject)"
+      },
+      " ",
+      {
+       "w": "별똥별이다",
+       "l": "별똥별",
+       "g": "are shooting stars",
+       "n": "-이다"
+      },
+      ". ",
+      {
+       "w": "올해는",
+       "l": "올해",
+       "g": "this year",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "달빛이",
+       "l": "달빛",
+       "g": "moonlight",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약해",
+       "l": "약하다",
+       "g": "weak",
+       "n": "-해"
+      },
+      " ",
+      {
+       "w": "관측",
+       "l": "관측",
+       "g": "observation"
+      },
+      " ",
+      {
+       "w": "여건이",
+       "l": "여건",
+       "g": "conditions",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "좋을",
+       "l": "좋다",
+       "g": "will be good",
+       "n": "-을"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "전망된다",
+       "l": "전망되다",
+       "g": "is forecast",
+       "n": "-된다"
+      },
+      "."
+     ],
+     "en": "The parent body of this shower is the asteroid 3200 Phaethon. Shooting stars are the dust grains Phaethon left behind as it passed, which collide with Earth's atmosphere and give off light. This year the moonlight is weak, so observing conditions are expected to be good."
+    },
+    {
+     "tokens": [
+      {
+       "w": "전문가들은",
+       "l": "전문가",
+       "g": "experts",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "불빛이",
+       "l": "불빛",
+       "g": "light",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "적은",
+       "l": "적다",
+       "g": "few",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "곳에서",
+       "l": "곳",
+       "g": "place",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "20",
+       "l": "20",
+       "g": "20"
+      },
+      "~",
+      {
+       "w": "30분쯤",
+       "l": "30분",
+       "g": "30 minutes",
+       "n": "쯤 = about"
+      },
+      " ",
+      {
+       "w": "눈이",
+       "l": "눈",
+       "g": "eye",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "어둠에",
+       "l": "어둠",
+       "g": "darkness",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "적응하기를",
+       "l": "적응하다",
+       "g": "to adapt",
+       "n": "-기를"
+      },
+      " ",
+      {
+       "w": "기다린",
+       "l": "기다리다",
+       "g": "waited",
+       "n": "-ㄴ 뒤"
+      },
+      " ",
+      {
+       "w": "뒤",
+       "l": "뒤",
+       "g": "after, back"
+      },
+      " ",
+      {
+       "w": "하늘을",
+       "l": "하늘",
+       "g": "sky",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "넓게",
+       "l": "넓다",
+       "g": "widely",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "보라고",
+       "l": "보다",
+       "g": "to look",
+       "n": "-라고"
+      },
+      " ",
+      {
+       "w": "조언한다",
+       "l": "조언하다",
+       "g": "advises",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "광주국립과학관은",
+       "l": "광주국립과학관",
+       "g": "Gwangju National Science Museum",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "14일",
+       "l": "14일",
+       "g": "14 day"
+      },
+      " ",
+      {
+       "w": "오후",
+       "l": "오후",
+       "g": "afternoon, evening (p.m.)"
+      },
+      " ",
+      {
+       "w": "7시",
+       "l": "7시",
+       "g": "7 o'clock"
+      },
+      " ",
+      {
+       "w": "30분부터",
+       "l": "30분",
+       "g": "30 minutes",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "150명을",
+       "l": "150명",
+       "g": "150 people",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "대상으로",
+       "l": "대상",
+       "g": "target",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "특별",
+       "l": "특별",
+       "g": "special"
+      },
+      " ",
+      {
+       "w": "관측",
+       "l": "관측",
+       "g": "observation"
+      },
+      " ",
+      {
+       "w": "행사를",
+       "l": "행사",
+       "g": "event",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "연다",
+       "l": "열다",
+       "g": "holds",
+       "n": "-ㄴ다"
+      },
+      "."
+     ],
+     "en": "Experts advise waiting 20 to 30 minutes in a place with little light for your eyes to adapt to the dark, then looking widely across the sky. The Gwangju National Science Museum is holding a special observation event for 150 people from 7:30 pm on the 14th."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "ZHR은 무엇을 뜻하는가?",
+     "q_en": "What does ZHR mean?",
+     "options": [
+      "이상적인 조건에서 한 시간에 보이는 별똥별 수",
+      "유성우가 끝나는 시각",
+      "별똥별의 크기"
+     ],
+     "options_en": [
+      "The number of shooting stars visible per hour under ideal conditions",
+      "The time the shower ends",
+      "The size of shooting stars"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "이 유성우의 모체는 무엇인가?",
+     "q_en": "What is the parent body of this shower?",
+     "options": [
+      "달",
+      "소행성 파에톤",
+      "목성"
+     ],
+     "options_en": [
+      "The moon",
+      "The asteroid Phaethon",
+      "Jupiter"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "올해 관측 조건이 좋은 이유는?",
+     "q_en": "Why are observing conditions good this year?",
+     "options": [
+      "하루가 더 길다",
+      "구름이 없을 것이 확실하다",
+      "달빛이 약하다"
+     ],
+     "options_en": [
+      "The day is longer",
+      "It is certain there will be no clouds",
+      "The moonlight is weak"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ }
+}

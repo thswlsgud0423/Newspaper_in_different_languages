@@ -1,0 +1,2114 @@
+{
+ "id": "ko-wallaby-boat-42000",
+ "lang": "ko",
+ "date": "2026-12-03",
+ "topic": "science",
+ "title_en": "Wallabies may have crossed the sea by boat 42,000 years ago",
+ "sources": [
+  {
+   "name": "Science News",
+   "url": "https://sciencenews.org/article/earliest-animal-transport-wallabies-sea"
+  },
+  {
+   "name": "Archaeology Magazine",
+   "url": "https://archaeology.org/news/2026/12/07/migrants-carried-wallabies-to-eastern-indonesia-42000-years-ago/"
+  }
+ ],
+ "image": {
+  "src": "assets/img/wallaby-boat-42000.jpg",
+  "alt": "An adult agile wallaby with a young one",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Agile_wallabies_(Notamacropus_agilis)_male_and_juvenile_Fogg_Dam.jpg"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "42,000년",
+      "l": "42,000년",
+      "g": "42,000 year(s)"
+     },
+     " ",
+     {
+      "w": "전",
+      "l": "전",
+      "g": "whole, all (전 세계",
+      "n": "the whole world)"
+     },
+     ", ",
+     {
+      "w": "왈라비가",
+      "l": "왈라비",
+      "g": "wallaby",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "배를",
+      "l": "배",
+      "g": "boat",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "탔을까요",
+      "l": "타다",
+      "g": "rode?",
+      "n": "-았을까요"
+     },
+     "?"
+    ],
+    "en": "42,000 years ago, did wallabies ride a boat?"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "인도네시아의",
+       "l": "인도네시아",
+       "g": "Indonesia",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "작은",
+       "l": "작다",
+       "g": "small",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "섬에서",
+       "l": "섬",
+       "g": "island",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "왈라비",
+       "l": "왈라비",
+       "g": "wallaby"
+      },
+      " ",
+      {
+       "w": "뼈가",
+       "l": "뼈",
+       "g": "bone",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "나왔어요",
+       "l": "나오다",
+       "g": "came out",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "왈라비는",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "캥거루와",
+       "l": "캥거루",
+       "g": "kangaroo",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "비슷한",
+       "l": "비슷하다",
+       "g": "similar",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "동물이에요",
+       "l": "동물",
+       "g": "is an animal",
+       "n": "-이에요"
+      },
+      "."
+     ],
+     "en": "Many wallaby bones were found on a small island in Indonesia. A wallaby is an animal similar to a kangaroo."
+    },
+    {
+     "tokens": [
+      {
+       "w": "그런데",
+       "l": "그런데",
+       "g": "but, by the way"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "섬에는",
+       "l": "섬",
+       "g": "island",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "원래",
+       "l": "원래",
+       "g": "originally"
+      },
+      " ",
+      {
+       "w": "왈라비가",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않았다"
+      },
+      " ",
+      {
+       "w": "않았어요",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "뼈는",
+       "l": "뼈",
+       "g": "bone",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "42,000년",
+       "l": "42,000년",
+       "g": "42,000 year(s)"
+      },
+      " ",
+      {
+       "w": "전",
+       "l": "전",
+       "g": "whole, all (전 세계",
+       "n": "the whole world)"
+      },
+      " ",
+      {
+       "w": "것이에요",
+       "l": "것",
+       "g": "it is the case that",
+       "n": "-이에요"
+      },
+      "."
+     ],
+     "en": "But wallabies did not originally live on this island. The bones are about 42,000 years old."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "가까운",
+       "l": "가깝다",
+       "g": "nearest",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "큰",
+       "l": "크다",
+       "g": "big",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "땅에서",
+       "l": "땅",
+       "g": "from the land",
+       "n": "에서"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "섬까지는",
+       "l": "섬",
+       "g": "as far as the island",
+       "n": "까지는"
+      },
+      " ",
+      {
+       "w": "바다로",
+       "l": "바다",
+       "g": "sea",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "100킬로미터예요",
+       "l": "100킬로미터",
+       "g": "100 kilometres",
+       "n": "예요 = is"
+      },
+      ". ",
+      {
+       "w": "그래서",
+       "l": "그래서",
+       "g": "so"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "옛날",
+       "l": "옛날",
+       "g": "long ago"
+      },
+      " ",
+      {
+       "w": "사람들이",
+       "l": "사람",
+       "g": "people",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "왈라비를",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "배에",
+       "l": "배",
+       "g": "boat",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "실어",
+       "l": "싣다",
+       "g": "publish / load",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "왔다고",
+       "l": "오다",
+       "g": "that (it) came",
+       "n": "-았다고"
+      },
+      " ",
+      {
+       "w": "생각해요",
+       "l": "생각하다",
+       "g": "think",
+       "n": "-해요"
+      },
+      "."
+     ],
+     "en": "From the nearest large land to this island it is about 100 kilometres across the sea. So the research team thinks that people long ago brought wallabies by boat."
+    },
+    {
+     "tokens": [
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "모든",
+       "l": "모든",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "학자가",
+       "l": "학자",
+       "g": "scholar",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "생각은",
+       "l": "생각",
+       "g": "thought, idea",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "아니에요",
+       "l": "아니다",
+       "g": "is not",
+       "n": "-에요"
+      },
+      ". ",
+      {
+       "w": "바닷물이",
+       "l": "바닷물",
+       "g": "seawater, sea level",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "낮았던",
+       "l": "낮다",
+       "g": "was low",
+       "n": "-았던"
+      },
+      " ",
+      {
+       "w": "때라",
+       "l": "때",
+       "g": "since it is the time",
+       "n": "-라"
+      },
+      " ",
+      {
+       "w": "헤엄쳐서",
+       "l": "헤엄치다",
+       "g": "swim and",
+       "n": "-서"
+      },
+      " ",
+      {
+       "w": "왔을",
+       "l": "오다",
+       "g": "came",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "수도",
+       "l": "수",
+       "g": "number",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있다고",
+       "l": "있다",
+       "g": "that there is",
+       "n": "-다고"
+      },
+      " ",
+      {
+       "w": "말하는",
+       "l": "말하다",
+       "g": "who says",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "학자도",
+       "l": "학자",
+       "g": "scholar",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있어요",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      "."
+     ],
+     "en": "But not every scholar thinks the same. Some scholars say that since the sea was lower then, they might have come by swimming."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "뼈는 어느 나라의 섬에서 나왔어요?",
+     "q_en": "In which country's island were the bones found?",
+     "options": [
+      "일본",
+      "호주",
+      "인도네시아"
+     ],
+     "options_en": [
+      "Japan",
+      "Australia",
+      "Indonesia"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "뼈는 얼마나 오래됐어요?",
+     "q_en": "How old are the bones?",
+     "options": [
+      "약 42,000년",
+      "약 420년",
+      "약 4,200년"
+     ],
+     "options_en": [
+      "About 42,000 years",
+      "About 420 years",
+      "About 4,200 years"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "모든 학자가 같은 생각이에요?",
+     "q_en": "Do all scholars think the same?",
+     "options": [
+      "네, 모두 같아요",
+      "아니요, 헤엄쳤을 수도 있다는 학자도 있어요",
+      "아니요, 배를 찾았어요"
+     ],
+     "options_en": [
+      "Yes, all the same",
+      "No, some say they may have swum",
+      "No, a boat was found"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "옛날",
+      "l": "옛날",
+      "g": "long ago"
+     },
+     " ",
+     {
+      "w": "사람들이",
+      "l": "사람",
+      "g": "people",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "왈라비를",
+      "l": "왈라비",
+      "g": "wallaby",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "배에",
+      "l": "배",
+      "g": "boat",
+      "n": "에 = at/in/to/on"
+     },
+     " ",
+     {
+      "w": "태워",
+      "l": "태우다",
+      "g": "put on (a boat)",
+      "n": "-어"
+     },
+     " ",
+     {
+      "w": "바다를",
+      "l": "바다",
+      "g": "sea",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "건넜을까",
+      "l": "건너다",
+      "g": "did (it) cross?",
+      "n": "-을까"
+     }
+    ],
+    "en": "Did people long ago carry wallabies across the sea by boat?"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "인도네시아",
+       "l": "인도네시아",
+       "g": "Indonesia"
+      },
+      " ",
+      {
+       "w": "타님바르",
+       "l": "타님바르",
+       "g": "Tanimbar (islands)"
+      },
+      " ",
+      {
+       "w": "제도의",
+       "l": "제도",
+       "g": "archipelago",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "포르다타섬에서",
+       "l": "포르다타섬",
+       "g": "Fordata Island",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "42,000년",
+       "l": "42,000년",
+       "g": "42,000 year(s)"
+      },
+      " ",
+      {
+       "w": "전의",
+       "l": "전",
+       "g": "of all",
+       "n": "의"
+      },
+      " ",
+      {
+       "w": "왈라비",
+       "l": "왈라비",
+       "g": "wallaby"
+      },
+      " ",
+      {
+       "w": "뼈가",
+       "l": "뼈",
+       "g": "bone",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "발견됐습니다",
+       "l": "발견되다",
+       "g": "was found",
+       "n": "-됐습니다"
+      },
+      ". ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "왈라비가",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "사람들",
+       "l": "사람",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "손에",
+       "l": "손",
+       "g": "hand",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "이끌려",
+       "l": "이끌리다",
+       "g": "led",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "바다를",
+       "l": "바다",
+       "g": "sea",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "건너왔을",
+       "l": "건너오다",
+       "g": "came across",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "가능성이",
+       "l": "가능성",
+       "g": "possibility",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "크다고",
+       "l": "크다",
+       "g": "that (it) is big",
+       "n": "-다고"
+      },
+      " ",
+      {
+       "w": "밝혔습니다",
+       "l": "밝히다",
+       "g": "revealed, stated",
+       "n": "-혔습니다"
+      },
+      "."
+     ],
+     "en": "Wallaby bones about 42,000 years old were found on Fordata Island in the Tanimbar Islands of Indonesia. The research team said it is highly likely that these wallabies crossed the sea led by people."
+    },
+    {
+     "tokens": [
+      {
+       "w": "뼈는",
+       "l": "뼈",
+       "g": "bone",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "바위",
+       "l": "바위",
+       "g": "rock"
+      },
+      " ",
+      {
+       "w": "그늘",
+       "l": "그늘",
+       "g": "shade, shelter"
+      },
+      " ",
+      {
+       "w": "아래",
+       "l": "아래",
+       "g": "beneath"
+      },
+      " ",
+      {
+       "w": "좁은",
+       "l": "좁다",
+       "g": "narrow",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "구덩이에서",
+       "l": "구덩이",
+       "g": "pit",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "나왔고",
+       "l": "나오다",
+       "g": "came out, and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "종류의",
+       "l": "종류",
+       "g": "kind, type",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "왈라비가",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었습니다",
+       "l": "있다",
+       "g": "was",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "섬에는",
+       "l": "섬",
+       "g": "island",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "원래",
+       "l": "원래",
+       "g": "originally"
+      },
+      " ",
+      {
+       "w": "왈라비가",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "없었습니다",
+       "l": "없다",
+       "g": "could not / was not",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "The bones came from a narrow pit beneath a rock shelter, and there were two kinds of wallaby. There had originally been no wallabies on this island."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "가까운",
+       "l": "가깝다",
+       "g": "nearest",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "땅에서",
+       "l": "땅",
+       "g": "from the land",
+       "n": "에서"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "섬까지는",
+       "l": "섬",
+       "g": "as far as the island",
+       "n": "까지는"
+      },
+      " ",
+      {
+       "w": "바다를",
+       "l": "바다",
+       "g": "sea",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "100킬로미터",
+       "l": "100킬로미터",
+       "g": "100 kilometres"
+      },
+      " ",
+      {
+       "w": "건너야",
+       "l": "건너다",
+       "g": "have to cross",
+       "n": "-아/어야"
+      },
+      " ",
+      {
+       "w": "합니다",
+       "l": "하다",
+       "g": "does",
+       "n": "-ㅂ니다"
+      },
+      ". ",
+      {
+       "w": "맞다면",
+       "l": "맞다",
+       "g": "if correct",
+       "n": "-다면"
+      },
+      " ",
+      {
+       "w": "사람이",
+       "l": "사람",
+       "g": "person",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "동물을",
+       "l": "동물",
+       "g": "animal",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "일부러",
+       "l": "일부러",
+       "g": "deliberately"
+      },
+      " ",
+      {
+       "w": "배로",
+       "l": "배",
+       "g": "boat",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "옮긴",
+       "l": "옮기다",
+       "g": "moved",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "오래된",
+       "l": "오래되다",
+       "g": "old",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "증거가",
+       "l": "증거",
+       "g": "evidence",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "되는데",
+       "l": "되다",
+       "g": "becoming",
+       "n": "-는데"
+      },
+      ", ",
+      {
+       "w": "이전",
+       "l": "이전",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "기록보다",
+       "l": "기록",
+       "g": "record",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "20,000년이나",
+       "l": "20,000년",
+       "g": "20,000 year(s)",
+       "n": "이나 = or"
+      },
+      " ",
+      {
+       "w": "앞섭니다",
+       "l": "앞서다",
+       "g": "precedes",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "From the nearest land to this island you have to cross about 100 kilometres of sea. If correct, it would be the oldest evidence of people deliberately moving animals by boat, about 20,000 years earlier than the previous record."
+    },
+    {
+     "tokens": [
+      {
+       "w": "하지만",
+       "l": "하지만",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "조심스러운",
+       "l": "조심스럽다",
+       "g": "cautious",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "의견도",
+       "l": "의견",
+       "g": "opinion",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "바닷물이",
+       "l": "바닷물",
+       "g": "seawater, sea level",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "낮았던",
+       "l": "낮다",
+       "g": "was low",
+       "n": "-았던"
+      },
+      " ",
+      {
+       "w": "시기에는",
+       "l": "시기",
+       "g": "period",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "짧은",
+       "l": "짧다",
+       "g": "short",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "거리를",
+       "l": "거리",
+       "g": "distance",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "헤엄쳐",
+       "l": "헤엄치다",
+       "g": "swim",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "왔을",
+       "l": "오다",
+       "g": "came",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "수도",
+       "l": "수",
+       "g": "number",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있다는",
+       "l": "있다",
+       "g": "there is, has",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "것입니다",
+       "l": "것",
+       "g": "it is the case that",
+       "n": "-입니다"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "연구는",
+       "l": "연구",
+       "g": "research",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "3일",
+       "l": "3일",
+       "g": "3 day"
+      },
+      " ",
+      {
+       "w": "과학",
+       "l": "과학",
+       "g": "science"
+      },
+      " ",
+      {
+       "w": "학술지",
+       "l": "학술지",
+       "g": "academic journal"
+      },
+      " '",
+      {
+       "w": "사이언스",
+       "l": "사이언스",
+       "g": "Science (journal)"
+      },
+      "'",
+      {
+       "w": "에",
+       "l": "에",
+       "g": "(at / in / to)"
+      },
+      " ",
+      {
+       "w": "실렸습니다",
+       "l": "실리다",
+       "g": "was published",
+       "n": "-렸습니다"
+      },
+      "."
+     ],
+     "en": "But there are also cautious opinions. It is possible they swam a shorter distance when the sea level was lower. The study was published on 3 December in the scientific journal 'Science'."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "뼈는 어느 섬에서 발견됐습니까?",
+     "q_en": "On which island were the bones found?",
+     "options": [
+      "포르다타섬",
+      "제주도",
+      "하와이섬"
+     ],
+     "options_en": [
+      "Fordata Island",
+      "Jeju Island",
+      "The island of Hawaii"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "맞다면 어떤 기록이 됩니까?",
+     "q_en": "If correct, what kind of record would it be?",
+     "options": [
+      "가장 큰 배의 증거",
+      "사람이 동물을 배로 옮긴 가장 오래된 증거",
+      "가장 빠른 왈라비의 기록"
+     ],
+     "options_en": [
+      "Evidence of the biggest boat",
+      "The oldest evidence of people moving animals by boat",
+      "The record of the fastest wallaby"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "조심스러운 의견은 무엇입니까?",
+     "q_en": "What is the cautious opinion?",
+     "options": [
+      "왈라비는 날 수 있다",
+      "뼈가 가짜다",
+      "더 짧은 거리를 헤엄쳐 왔을 수도 있다"
+     ],
+     "options_en": [
+      "Wallabies can fly",
+      "The bones are fake",
+      "They may have swum a shorter distance"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "4만",
+      "l": "4만",
+      "g": "4 (ten thousand)"
+     },
+     " ",
+     {
+      "w": "2천",
+      "l": "2천",
+      "g": "2 (thousand)"
+     },
+     " ",
+     {
+      "w": "년",
+      "l": "년",
+      "g": "year"
+     },
+     " ",
+     {
+      "w": "전",
+      "l": "전",
+      "g": "whole, all (전 세계",
+      "n": "the whole world)"
+     },
+     " '",
+     {
+      "w": "바다",
+      "l": "바다",
+      "g": "sea"
+     },
+     " ",
+     {
+      "w": "위",
+      "l": "위",
+      "g": "top, rank"
+     },
+     " ",
+     {
+      "w": "왈라비",
+      "l": "왈라비",
+      "g": "wallaby"
+     },
+     "'…",
+     {
+      "w": "동물",
+      "l": "동물",
+      "g": "animal"
+     },
+     " ",
+     {
+      "w": "이동",
+      "l": "이동",
+      "g": "movement"
+     },
+     " ",
+     {
+      "w": "증거",
+      "l": "증거",
+      "g": "evidence"
+     },
+     " ",
+     {
+      "w": "2만",
+      "l": "2만",
+      "g": "2 (ten thousand)"
+     },
+     " ",
+     {
+      "w": "년",
+      "l": "년",
+      "g": "year"
+     },
+     " ",
+     {
+      "w": "앞당겼다",
+      "l": "앞당기다",
+      "g": "moved earlier",
+      "n": "-었다"
+     }
+    ],
+    "en": "'Wallabies at sea' 42,000 years ago: evidence of animal transport pushed back 20,000 years"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "4만",
+       "l": "4만",
+       "g": "4 (ten thousand)"
+      },
+      " ",
+      {
+       "w": "2천",
+       "l": "2천",
+       "g": "2 (thousand)"
+      },
+      " ",
+      {
+       "w": "년",
+       "l": "년",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "전",
+       "l": "전",
+       "g": "whole, all (전 세계",
+       "n": "the whole world)"
+      },
+      " ",
+      {
+       "w": "사람들이",
+       "l": "사람",
+       "g": "people",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "살아",
+       "l": "살다",
+       "g": "live",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "있는",
+       "l": "있다",
+       "g": "that is / living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "왈라비를",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "배에",
+       "l": "배",
+       "g": "boat",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "싣고",
+       "l": "싣다",
+       "g": "loading, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "바다를",
+       "l": "바다",
+       "g": "sea",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "건넜을",
+       "l": "건너다",
+       "g": "crossed",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "가능성이",
+       "l": "가능성",
+       "g": "possibility",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "제기됐다",
+       "l": "제기되다",
+       "g": "was raised",
+       "n": "-됐다"
+      },
+      ". ",
+      {
+       "w": "오스트레일리아국립대",
+       "l": "오스트레일리아국립대",
+       "g": "Australian National University"
+      },
+      " ",
+      {
+       "w": "등",
+       "l": "등",
+       "g": "back (of a body)"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "인도네시아",
+       "l": "인도네시아",
+       "g": "Indonesia"
+      },
+      " ",
+      {
+       "w": "타님바르",
+       "l": "타님바르",
+       "g": "Tanimbar (islands)"
+      },
+      " ",
+      {
+       "w": "제도",
+       "l": "제도",
+       "g": "archipelago"
+      },
+      " ",
+      {
+       "w": "포르다타섬의",
+       "l": "포르다타섬",
+       "g": "Fordata Island",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "바위",
+       "l": "바위",
+       "g": "rock"
+      },
+      " ",
+      {
+       "w": "그늘",
+       "l": "그늘",
+       "g": "shade, shelter"
+      },
+      " ",
+      {
+       "w": "유적에서",
+       "l": "유적",
+       "g": "archaeological site",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "나온",
+       "l": "나오다",
+       "g": "that came out",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "뼈를",
+       "l": "뼈",
+       "g": "bone",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "근거로",
+       "l": "근거",
+       "g": "basis, evidence",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "들었고",
+       "l": "듣다",
+       "g": "heard, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "연구",
+       "l": "연구",
+       "g": "research"
+      },
+      " ",
+      {
+       "w": "결과는",
+       "l": "결과",
+       "g": "result",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "3일",
+       "l": "3일",
+       "g": "3 day"
+      },
+      " ",
+      {
+       "w": "학술지",
+       "l": "학술지",
+       "g": "academic journal"
+      },
+      " '",
+      {
+       "w": "사이언스",
+       "l": "사이언스",
+       "g": "Science (journal)"
+      },
+      "'",
+      {
+       "w": "에",
+       "l": "에",
+       "g": "(at / in / to)"
+      },
+      " ",
+      {
+       "w": "실렸다",
+       "l": "실리다",
+       "g": "was published",
+       "n": "-렸다"
+      },
+      "."
+     ],
+     "en": "The possibility has been raised that about 42,000 years ago people carried live wallabies across the sea by boat. A research team including the Australian National University cited bones from a rock-shelter site on Fordata Island in the Tanimbar Islands of Indonesia, and the results were published on 3 December in the journal 'Science'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "뼈는",
+       "l": "뼈",
+       "g": "bone",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "민첩왈라비와",
+       "l": "민첩왈라비",
+       "g": "agile wallaby",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "파데멜론",
+       "l": "파데멜론",
+       "g": "pademelon (small wallaby)"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "종류에서",
+       "l": "종류",
+       "g": "kind, type",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "나왔는데",
+       "l": "나오다",
+       "g": "came out, and",
+       "n": "-는데"
+      },
+      ", ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "섬에는",
+       "l": "섬",
+       "g": "island",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "원래",
+       "l": "원래",
+       "g": "originally"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "동물들이",
+       "l": "동물",
+       "g": "animals",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "살지",
+       "l": "살다",
+       "g": "live",
+       "n": "-지 않았다"
+      },
+      " ",
+      {
+       "w": "않았다",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "가까운",
+       "l": "가깝다",
+       "g": "nearest",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "땅에서",
+       "l": "땅",
+       "g": "from the land",
+       "n": "에서"
+      },
+      " ",
+      {
+       "w": "섬까지는",
+       "l": "섬",
+       "g": "as far as the island",
+       "n": "까지는"
+      },
+      " ",
+      {
+       "w": "바다로",
+       "l": "바다",
+       "g": "sea",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "100킬로미터",
+       "l": "100킬로미터",
+       "g": "100 kilometres"
+      },
+      " ",
+      {
+       "w": "떨어져",
+       "l": "떨어지다",
+       "g": "fall / be apart",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "있다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      "."
+     ],
+     "en": "The bones came from two kinds, the agile wallaby and a pademelon, and these animals had not originally lived on this island. The nearest land is about 100 kilometres away across the sea."
+    },
+    {
+     "tokens": [
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "이것이",
+       "l": "이것",
+       "g": "this (subject)",
+       "n": "이"
+      },
+      " ",
+      {
+       "w": "사람이",
+       "l": "사람",
+       "g": "person",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "동물을",
+       "l": "동물",
+       "g": "animal",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "일부러",
+       "l": "일부러",
+       "g": "deliberately"
+      },
+      " ",
+      {
+       "w": "바다",
+       "l": "바다",
+       "g": "sea"
+      },
+      " ",
+      {
+       "w": "건너",
+       "l": "건너다",
+       "g": "across",
+       "n": "-아/어"
+      },
+      " ",
+      {
+       "w": "옮긴",
+       "l": "옮기다",
+       "g": "moved",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "오래된",
+       "l": "오래되다",
+       "g": "old",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "증거라고",
+       "l": "증거",
+       "g": "evidence",
+       "n": "라고 = quotation marker"
+      },
+      " ",
+      {
+       "w": "본다",
+       "l": "보다",
+       "g": "regards, sees",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "기존",
+       "l": "기존",
+       "g": "existing, earlier"
+      },
+      " ",
+      {
+       "w": "기록보다",
+       "l": "기록",
+       "g": "record",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "2만",
+       "l": "2만",
+       "g": "2 (ten thousand)"
+      },
+      " ",
+      {
+       "w": "년이",
+       "l": "년",
+       "g": "year",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "앞선다",
+       "l": "앞서다",
+       "g": "precedes",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "타님바르",
+       "l": "타님바르",
+       "g": "Tanimbar (islands)"
+      },
+      " ",
+      {
+       "w": "제도의",
+       "l": "제도",
+       "g": "archipelago",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "왈라비는",
+       "l": "왈라비",
+       "g": "wallaby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      "~",
+      {
+       "w": "19세기",
+       "l": "19세기",
+       "g": "19 century"
+      },
+      " ",
+      {
+       "w": "사이에",
+       "l": "사이",
+       "g": "between",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "사라진",
+       "l": "사라지다",
+       "g": "disappeared",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "전해진다",
+       "l": "전해지다",
+       "g": "is said",
+       "n": "-진다"
+      },
+      "."
+     ],
+     "en": "The research team sees this as the oldest evidence of people deliberately moving animals across the sea. It predates the earlier record by about 20,000 years. The wallabies of the Tanimbar Islands are said to have vanished between the 17th and 19th centuries."
+    },
+    {
+     "tokens": [
+      {
+       "w": "다만",
+       "l": "다만",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "사이언스뉴스는",
+       "l": "사이언스뉴스",
+       "g": "Science News",
+       "n": "는 = topic marker"
+      },
+      " '",
+      {
+       "w": "했을",
+       "l": "하다",
+       "g": "did",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      "'",
+      {
+       "w": "는",
+       "l": "는",
+       "g": "(topic marker)",
+       "n": "attached to the previous quoted word"
+      },
+      " ",
+      {
+       "w": "표현을",
+       "l": "표현",
+       "g": "expression",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "쓰며",
+       "l": "쓰다",
+       "g": "using, while",
+       "n": "-며"
+      },
+      " ",
+      {
+       "w": "신중했다",
+       "l": "신중하다",
+       "g": "was cautious",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "해수면이",
+       "l": "해수면",
+       "g": "sea level",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "낮았던",
+       "l": "낮다",
+       "g": "was low",
+       "n": "-았던"
+      },
+      " ",
+      {
+       "w": "시기에는",
+       "l": "시기",
+       "g": "period",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "짧은",
+       "l": "짧다",
+       "g": "short",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "거리를",
+       "l": "거리",
+       "g": "distance",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "헤엄쳐",
+       "l": "헤엄치다",
+       "g": "swim",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "건넜을",
+       "l": "건너다",
+       "g": "crossed",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "가능성도",
+       "l": "가능성",
+       "g": "possibility",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "거론된다",
+       "l": "거론되다",
+       "g": "is raised",
+       "n": "-된다"
+      },
+      ". ",
+      {
+       "w": "반면",
+       "l": "반면",
+       "g": "on the other hand"
+      },
+      " ",
+      {
+       "w": "오스트레일리아국립대는",
+       "l": "오스트레일리아국립대",
+       "g": "Australian National University",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "사람이",
+       "l": "사람",
+       "g": "person",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "옮겼다고",
+       "l": "옮기다",
+       "g": "that (they) moved",
+       "n": "-었다고"
+      },
+      " ",
+      {
+       "w": "단정적으로",
+       "l": "단정적",
+       "g": "flatly, definitively",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "revealed, stated",
+       "n": "-혔다"
+      },
+      "."
+     ],
+     "en": "Science News, however, was cautious, using wording such as 'may have'. The possibility that they swam a shorter distance when sea levels were lower is also raised. By contrast, the Australian National University stated flatly that people moved them."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "뼈가 나온 곳은 어디인가?",
+     "q_en": "Where did the bones come from?",
+     "options": [
+      "호주의 사막",
+      "포르다타섬의 바위 그늘 유적",
+      "제주도의 동굴"
+     ],
+     "options_en": [
+      "An Australian desert",
+      "A rock-shelter site on Fordata Island",
+      "A cave on Jeju Island"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이 발견은 기존 기록보다 얼마나 앞서는가?",
+     "q_en": "By how much does this find predate the earlier record?",
+     "options": [
+      "약 200년",
+      "약 2천만 년",
+      "약 2만 년"
+     ],
+     "options_en": [
+      "About 200 years",
+      "About 20 million years",
+      "About 20,000 years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "사이언스뉴스의 표현은 어땠는가?",
+     "q_en": "How was Science News's wording?",
+     "options": [
+      "'했을 수 있다'로 신중했다",
+      "단정적이었다",
+      "아무 말도 하지 않았다"
+     ],
+     "options_en": [
+      "Cautious, with 'may have'",
+      "Flat and certain",
+      "It said nothing"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

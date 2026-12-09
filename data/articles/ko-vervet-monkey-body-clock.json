@@ -1,0 +1,2188 @@
+{
+ "id": "ko-vervet-monkey-body-clock",
+ "lang": "ko",
+ "date": "2026-12-01",
+ "topic": "science",
+ "title_en": "Wild monkeys' body clocks shift with weather and food",
+ "sources": [
+  {
+   "name": "Phys.org (Nottingham Trent University)",
+   "url": "https://phys.org/news/2026-12-wild-monkeys-adjust-body-clocks.html"
+  },
+  {
+   "name": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1153650"
+  }
+ ],
+ "image": {
+  "src": "assets/img/vervet-monkey-body-clock.jpg",
+  "alt": "A vervet monkey sitting in a tree",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Vervet_monkey_(Chlorocebus_pygerythrus).jpg"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "원숭이의",
+      "l": "원숭이",
+      "g": "monkey",
+      "n": "의 = possessive marker"
+     },
+     " ",
+     {
+      "w": "몸속",
+      "l": "몸속",
+      "g": "inside the body"
+     },
+     " ",
+     {
+      "w": "시계는",
+      "l": "시계",
+      "g": "clock",
+      "n": "는 = topic marker"
+     },
+     " ",
+     {
+      "w": "날씨를",
+      "l": "날씨",
+      "g": "weather",
+      "n": "를 = object marker"
+     },
+     " ",
+     {
+      "w": "따라요",
+      "l": "따르다",
+      "g": "follows",
+      "n": "-아요"
+     }
+    ],
+    "en": "Monkeys' inner clocks follow the weather"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "남아프리카에",
+       "l": "남아프리카",
+       "g": "South Africa",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "사는",
+       "l": "살다",
+       "g": "living",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "야생",
+       "l": "야생",
+       "g": "wild"
+      },
+      " ",
+      {
+       "w": "버빗원숭이를",
+       "l": "버빗원숭이",
+       "g": "vervet monkey",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "연구했어요",
+       "l": "연구하다",
+       "g": "studied",
+       "n": "-했어요"
+      },
+      ". ",
+      {
+       "w": "과학자들은",
+       "l": "과학자",
+       "g": "scientists",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "58마리의",
+       "l": "58마리",
+       "g": "58 animals",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "몸속에",
+       "l": "몸속",
+       "g": "inside the body",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "작은",
+       "l": "작다",
+       "g": "small",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "기록",
+       "l": "기록",
+       "g": "record"
+      },
+      " ",
+      {
+       "w": "장치를",
+       "l": "장치",
+       "g": "device",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "넣었어요",
+       "l": "넣다",
+       "g": "put in",
+       "n": "-었어요"
+      },
+      "."
+     ],
+     "en": "Researchers studied wild vervet monkeys living in South Africa. The scientists put a small recording device inside the bodies of 58 monkeys."
+    },
+    {
+     "tokens": [
+      {
+       "w": "장치는",
+       "l": "장치",
+       "g": "device",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during, for"
+      },
+      " ",
+      {
+       "w": "몸의",
+       "l": "몸",
+       "g": "body",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "온도를",
+       "l": "온도",
+       "g": "temperature",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "쟀어요",
+       "l": "재다",
+       "g": "measured",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "그래서",
+       "l": "그래서",
+       "g": "so"
+      },
+      " ",
+      {
+       "w": "하루",
+       "l": "하루",
+       "g": "one day"
+      },
+      " ",
+      {
+       "w": "중",
+       "l": "중",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "몸이",
+       "l": "몸",
+       "g": "body",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "따뜻한",
+       "l": "따뜻하다",
+       "g": "warm",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "시간을",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "알",
+       "l": "알다",
+       "g": "know",
+       "n": "-ㄹ 수 없다"
+      },
+      " ",
+      {
+       "w": "수",
+       "l": "수",
+       "g": "way, ability (수 있다 = can)"
+      },
+      " ",
+      {
+       "w": "있었어요",
+       "l": "있다",
+       "g": "was",
+       "n": "-었어요"
+      },
+      "."
+     ],
+     "en": "The devices measured body temperature for five years. So they could tell the time of day when the body is warmest."
+    },
+    {
+     "tokens": [
+      {
+       "w": "더운",
+       "l": "덥다",
+       "g": "hot",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "날",
+       "l": "날",
+       "g": "day"
+      },
+      ", ",
+      {
+       "w": "해가",
+       "l": "해",
+       "g": "year",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "짧은",
+       "l": "짧다",
+       "g": "short",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "날",
+       "l": "날",
+       "g": "day"
+      },
+      ", ",
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "적을",
+       "l": "적다",
+       "g": "will be scarce",
+       "n": "-을"
+      },
+      " ",
+      {
+       "w": "것",
+       "l": "것",
+       "g": "thing, fact"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "날에는",
+       "l": "날",
+       "g": "day",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "시간이",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "일찍",
+       "l": "일찍",
+       "g": "early"
+      },
+      " ",
+      {
+       "w": "와요",
+       "l": "오다",
+       "g": "comes",
+       "n": "-아요"
+      },
+      "."
+     ],
+     "en": "On hot days, days when the sun is short, and days when food is likely scarce, that time comes earlier."
+    },
+    {
+     "tokens": [
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "무리에서도",
+       "l": "무리",
+       "g": "group (of animals)",
+       "n": "에서 = at/in + 도 = also"
+      },
+      " ",
+      {
+       "w": "원숭이마다",
+       "l": "원숭이",
+       "g": "each monkey",
+       "n": "마다"
+      },
+      " ",
+      {
+       "w": "달랐어요",
+       "l": "다르다",
+       "g": "was different",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "어떤",
+       "l": "어떤",
+       "g": "some, a certain"
+      },
+      " ",
+      {
+       "w": "원숭이는",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "늘",
+       "l": "늘",
+       "g": "always"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "원숭이보다",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "시간이",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "일렀어요",
+       "l": "이르다",
+       "g": "was early",
+       "n": "-었어요"
+      },
+      "."
+     ],
+     "en": "Even in the same group, each monkey was different. For some monkeys that time was always earlier than for the others."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "과학자들은 몇 마리의 원숭이를 연구했어요?",
+     "q_en": "How many monkeys did the scientists study?",
+     "options": [
+      "58마리",
+      "5마리",
+      "580마리"
+     ],
+     "options_en": [
+      "58",
+      "5",
+      "580"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "몇 년 동안 몸의 온도를 쟀어요?",
+     "q_en": "For how many years was body temperature measured?",
+     "options": [
+      "5개월",
+      "5년",
+      "5일"
+     ],
+     "options_en": [
+      "5 months",
+      "5 years",
+      "5 days"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "더운 날에는 가장 따뜻한 시간이 어떻게 돼요?",
+     "q_en": "On hot days, what happens to the warmest time of the body?",
+     "options": [
+      "더 늦게 와요",
+      "사라져요",
+      "더 일찍 와요"
+     ],
+     "options_en": [
+      "It comes later",
+      "It disappears",
+      "It comes earlier"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "야생",
+      "l": "야생",
+      "g": "wild"
+     },
+     " ",
+     {
+      "w": "원숭이의",
+      "l": "원숭이",
+      "g": "monkey",
+      "n": "의 = possessive marker"
+     },
+     " ",
+     {
+      "w": "체온",
+      "l": "체온",
+      "g": "body temperature"
+     },
+     " ",
+     {
+      "w": "시계",
+      "l": "시계",
+      "g": "clock"
+     },
+     ", ",
+     {
+      "w": "날씨와",
+      "l": "날씨",
+      "g": "weather",
+      "n": "와 = with/and"
+     },
+     " ",
+     {
+      "w": "먹이에",
+      "l": "먹이",
+      "g": "food (at)",
+      "n": "에"
+     },
+     " ",
+     {
+      "w": "맞춰",
+      "l": "맞추다",
+      "g": "matching, to suit",
+      "n": "-어"
+     },
+     " ",
+     {
+      "w": "움직인다",
+      "l": "움직이다",
+      "g": "moves",
+      "n": "-ㄴ다"
+     }
+    ],
+    "en": "Wild monkeys' body-temperature clocks move with weather and food"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "영국",
+       "l": "영국",
+       "g": "UK"
+      },
+      " ",
+      {
+       "w": "노팅엄트렌트대",
+       "l": "노팅엄트렌트대",
+       "g": "Nottingham Trent University"
+      },
+      " ",
+      {
+       "w": "연구팀이",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "남아프리카의",
+       "l": "남아프리카",
+       "g": "South Africa",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "야생",
+       "l": "야생",
+       "g": "wild"
+      },
+      " ",
+      {
+       "w": "버빗원숭이",
+       "l": "버빗원숭이",
+       "g": "vervet monkey"
+      },
+      " ",
+      {
+       "w": "58마리를",
+       "l": "58마리",
+       "g": "58 animals",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during, for"
+      },
+      " ",
+      {
+       "w": "관찰했습니다",
+       "l": "관찰하다",
+       "g": "observed",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "원숭이의",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "몸속에",
+       "l": "몸속",
+       "g": "inside the body",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "작은",
+       "l": "작다",
+       "g": "small",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "기록",
+       "l": "기록",
+       "g": "record"
+      },
+      " ",
+      {
+       "w": "장치를",
+       "l": "장치",
+       "g": "device",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "넣어",
+       "l": "넣다",
+       "g": "put in",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "체온을",
+       "l": "체온",
+       "g": "body temperature",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "계속",
+       "l": "계속",
+       "g": "continuously"
+      },
+      " ",
+      {
+       "w": "쟀고",
+       "l": "재다",
+       "g": "measured, and",
+       "n": "-았고"
+      },
+      ", ",
+      {
+       "w": "이렇게",
+       "l": "이렇게",
+       "g": "in this way"
+      },
+      " ",
+      {
+       "w": "모은",
+       "l": "모으다",
+       "g": "gathered",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "자료는",
+       "l": "자료",
+       "g": "data",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "3만",
+       "l": "3만",
+       "g": "3 (ten thousand)"
+      },
+      " ",
+      {
+       "w": "2천",
+       "l": "2천",
+       "g": "2 (thousand)"
+      },
+      " ",
+      {
+       "w": "일이",
+       "l": "일",
+       "g": "day",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "넘습니다",
+       "l": "넘다",
+       "g": "exceeds",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "A research team at Nottingham Trent University in the UK observed 58 wild vervet monkeys in South Africa for five years. They put a small recording device inside the monkeys' bodies and kept measuring body temperature, and the data collected this way covers more than 32,000 days."
+    },
+    {
+     "tokens": [
+      {
+       "w": "결과를",
+       "l": "결과",
+       "g": "result",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "보면",
+       "l": "보다",
+       "g": "if you look",
+       "n": "-면"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "덥거나",
+       "l": "덥다",
+       "g": "hot, or",
+       "n": "-거나"
+      },
+      " ",
+      {
+       "w": "낮이",
+       "l": "낮",
+       "g": "daytime",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "짧거나",
+       "l": "짧다",
+       "g": "short, or",
+       "n": "-거나"
+      },
+      " ",
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "부족할",
+       "l": "부족하다",
+       "g": "will be scarce",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "것",
+       "l": "것",
+       "g": "thing, fact"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "날에는",
+       "l": "날",
+       "g": "day",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "하루",
+       "l": "하루",
+       "g": "one day"
+      },
+      " ",
+      {
+       "w": "중",
+       "l": "중",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "체온이",
+       "l": "체온",
+       "g": "body temperature",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "높은",
+       "l": "높다",
+       "g": "high",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "시간이",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "일찍",
+       "l": "일찍",
+       "g": "early"
+      },
+      " ",
+      {
+       "w": "왔습니다",
+       "l": "오다",
+       "g": "came",
+       "n": "-았습니다"
+      },
+      ". ",
+      {
+       "w": "반대로",
+       "l": "반대",
+       "g": "opposite",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "서늘하거나",
+       "l": "서늘하다",
+       "g": "cool, or",
+       "n": "-거나"
+      },
+      " ",
+      {
+       "w": "낮이",
+       "l": "낮",
+       "g": "daytime",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "길거나",
+       "l": "길다",
+       "g": "long, or",
+       "n": "-거나"
+      },
+      " ",
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "많을",
+       "l": "많다",
+       "g": "will be many",
+       "n": "-을"
+      },
+      " ",
+      {
+       "w": "때는",
+       "l": "때",
+       "g": "time",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "시간이",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "늦어졌습니다",
+       "l": "늦어지다",
+       "g": "became later",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "The results show that on days when the weather was hot, the days were short or food was likely to be scarce, the time of day when body temperature was highest came earlier. Conversely, when the weather was cool, the days were long or there was plenty of food, that time came later."
+    },
+    {
+     "tokens": [
+      {
+       "w": "흥미로운",
+       "l": "흥미롭다",
+       "g": "interesting",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "점은",
+       "l": "점",
+       "g": "point",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "개체마다",
+       "l": "개체",
+       "g": "each individual",
+       "n": "마다"
+      },
+      " ",
+      {
+       "w": "차이가",
+       "l": "차이",
+       "g": "difference",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있다는",
+       "l": "있다",
+       "g": "there is, has",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "것입니다",
+       "l": "것",
+       "g": "it is the case that",
+       "n": "-입니다"
+      },
+      ". ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "무리",
+       "l": "무리",
+       "g": "group (of animals)"
+      },
+      " ",
+      {
+       "w": "안에서도",
+       "l": "안",
+       "g": "even within",
+       "n": "에서도"
+      },
+      " ",
+      {
+       "w": "늘",
+       "l": "늘",
+       "g": "always"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "원숭이보다",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "체온이",
+       "l": "체온",
+       "g": "body temperature",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "일찍",
+       "l": "일찍",
+       "g": "early"
+      },
+      " ",
+      {
+       "w": "오르는",
+       "l": "오르다",
+       "g": "rising",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "원숭이가",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었고",
+       "l": "있다",
+       "g": "was, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "몸집도",
+       "l": "몸집",
+       "g": "body size",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "영향을",
+       "l": "영향",
+       "g": "influence",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "주었습니다",
+       "l": "주다",
+       "g": "gave",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "An interesting point is that there are differences between individuals. Even within the same group, some monkeys always had their body temperature rise earlier than others, and body size also had an effect."
+    },
+    {
+     "tokens": [
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "원숭이들의",
+       "l": "원숭이",
+       "g": "monkeys",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "몸속",
+       "l": "몸속",
+       "g": "inside the body"
+      },
+      " ",
+      {
+       "w": "시계가",
+       "l": "시계",
+       "g": "clock",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "고정된",
+       "l": "고정되다",
+       "g": "fixed",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "것이",
+       "l": "것",
+       "g": "thing (subject)"
+      },
+      " ",
+      {
+       "w": "아니라",
+       "l": "아니다",
+       "g": "but rather",
+       "n": "-라"
+      },
+      " ",
+      {
+       "w": "환경에",
+       "l": "환경",
+       "g": "environment",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "맞춰",
+       "l": "맞추다",
+       "g": "matching, to suit",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "유연하게",
+       "l": "유연하다",
+       "g": "flexibly",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "움직인다고",
+       "l": "움직이다",
+       "g": "that (it) moves",
+       "n": "-ㄴ다고"
+      },
+      " ",
+      {
+       "w": "설명했습니다",
+       "l": "설명하다",
+       "g": "explained",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "연구는",
+       "l": "연구",
+       "g": "research",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "영국",
+       "l": "영국",
+       "g": "UK"
+      },
+      " ",
+      {
+       "w": "왕립학회",
+       "l": "왕립학회",
+       "g": "Royal Society"
+      },
+      " ",
+      {
+       "w": "학술지에",
+       "l": "학술지",
+       "g": "academic journal",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "실렸습니다",
+       "l": "실리다",
+       "g": "was published",
+       "n": "-렸습니다"
+      },
+      "."
+     ],
+     "en": "The research team explained that the monkeys' inner clocks are not fixed but move flexibly to suit the environment. The study was published in a journal of the UK's Royal Society."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "몇 마리의 원숭이를 관찰했습니까?",
+     "q_en": "How many monkeys were observed?",
+     "options": [
+      "5마리",
+      "58마리",
+      "3만 2천 마리"
+     ],
+     "options_en": [
+      "5",
+      "58",
+      "32,000"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "낮이 길고 먹이가 많으면 체온이 가장 높은 시간은 어떻게 되었습니까?",
+     "q_en": "When the days were long and food plentiful, what happened to the time of highest body temperature?",
+     "options": [
+      "더 일찍 왔습니다",
+      "없어졌습니다",
+      "늦어졌습니다"
+     ],
+     "options_en": [
+      "It came earlier",
+      "It disappeared",
+      "It came later"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "체온 시간에 영향을 준 것으로 언급된 것은 무엇입니까?",
+     "q_en": "What was mentioned as affecting the timing?",
+     "options": [
+      "몸집",
+      "털 색깔",
+      "이름"
+     ],
+     "options_en": [
+      "Body size",
+      "Fur colour",
+      "Name"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     "\"",
+     {
+      "w": "몸속",
+      "l": "몸속",
+      "g": "inside the body"
+     },
+     " ",
+     {
+      "w": "시계도",
+      "l": "시계",
+      "g": "clock",
+      "n": "도 = also"
+     },
+     " ",
+     {
+      "w": "유연하다",
+      "l": "유연하다",
+      "g": "flexible"
+     },
+     "\"…",
+     {
+      "w": "야생",
+      "l": "야생",
+      "g": "wild"
+     },
+     " ",
+     {
+      "w": "원숭이",
+      "l": "원숭이",
+      "g": "monkey"
+     },
+     " ",
+     {
+      "w": "체온",
+      "l": "체온",
+      "g": "body temperature"
+     },
+     " ",
+     {
+      "w": "리듬의",
+      "l": "리듬",
+      "g": "rhythm",
+      "n": "의 = possessive marker"
+     },
+     " ",
+     {
+      "w": "비밀",
+      "l": "비밀",
+      "g": "secret"
+     }
+    ],
+    "en": "'Even the inner clock is flexible': the secret of wild monkeys' body-temperature rhythm"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "야생",
+       "l": "야생",
+       "g": "wild"
+      },
+      " ",
+      {
+       "w": "원숭이의",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "하루",
+       "l": "하루",
+       "g": "one day"
+      },
+      " ",
+      {
+       "w": "체온",
+       "l": "체온",
+       "g": "body temperature"
+      },
+      " ",
+      {
+       "w": "리듬이",
+       "l": "리듬",
+       "g": "rhythm",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "날씨와",
+       "l": "날씨",
+       "g": "weather",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "먹이",
+       "l": "먹이",
+       "g": "food (for animals)"
+      },
+      " ",
+      {
+       "w": "사정에",
+       "l": "사정",
+       "g": "circumstances",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "따라",
+       "l": "따르다",
+       "g": "according to",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "달라진다는",
+       "l": "달라지다",
+       "g": "that (it) changes",
+       "n": "-ㄴ다는"
+      },
+      " ",
+      {
+       "w": "연구",
+       "l": "연구",
+       "g": "research"
+      },
+      " ",
+      {
+       "w": "결과가",
+       "l": "결과",
+       "g": "result",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "나왔다",
+       "l": "나오다",
+       "g": "came out",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "영국",
+       "l": "영국",
+       "g": "UK"
+      },
+      " ",
+      {
+       "w": "노팅엄트렌트대",
+       "l": "노팅엄트렌트대",
+       "g": "Nottingham Trent University"
+      },
+      " ",
+      {
+       "w": "연구팀은",
+       "l": "연구팀",
+       "g": "research team",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "남아프리카의",
+       "l": "남아프리카",
+       "g": "South Africa",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "야생",
+       "l": "야생",
+       "g": "wild"
+      },
+      " ",
+      {
+       "w": "버빗원숭이",
+       "l": "버빗원숭이",
+       "g": "vervet monkey"
+      },
+      " ",
+      {
+       "w": "58마리의",
+       "l": "58마리",
+       "g": "58 animals",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "체온을",
+       "l": "체온",
+       "g": "body temperature",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "5년",
+       "l": "5년",
+       "g": "5 year(s)"
+      },
+      " ",
+      {
+       "w": "동안",
+       "l": "동안",
+       "g": "during, for"
+      },
+      " ",
+      {
+       "w": "기록해",
+       "l": "기록하다",
+       "g": "recorded (and)",
+       "n": "-해"
+      },
+      " ",
+      {
+       "w": "학술지",
+       "l": "학술지",
+       "g": "academic journal"
+      },
+      " '",
+      {
+       "w": "왕립학회",
+       "l": "왕립학회",
+       "g": "Royal Society"
+      },
+      " ",
+      {
+       "w": "회보",
+       "l": "회보",
+       "g": "proceedings (journal)"
+      },
+      " ",
+      {
+       "w": "B",
+       "l": "B",
+       "g": "B (part of journal name)"
+      },
+      "'",
+      {
+       "w": "에",
+       "l": "에",
+       "g": "(at / in / to)"
+      },
+      " ",
+      {
+       "w": "발표했다",
+       "l": "발표하다",
+       "g": "announced",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "A study has found that the daily body-temperature rhythm of wild monkeys changes with weather and food conditions. A Nottingham Trent University research team recorded the body temperature of 58 wild vervet monkeys in South Africa for five years and published it in the journal 'Proceedings of the Royal Society B'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "원숭이의",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "몸속에",
+       "l": "몸속",
+       "g": "inside the body",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "심은",
+       "l": "심다",
+       "g": "implanted",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "기록",
+       "l": "기록",
+       "g": "record"
+      },
+      " ",
+      {
+       "w": "장치로",
+       "l": "장치",
+       "g": "device",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "모은",
+       "l": "모으다",
+       "g": "gathered",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "자료는",
+       "l": "자료",
+       "g": "data",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "3만",
+       "l": "3만",
+       "g": "3 (ten thousand)"
+      },
+      " ",
+      {
+       "w": "2천",
+       "l": "2천",
+       "g": "2 (thousand)"
+      },
+      " ",
+      {
+       "w": "일이",
+       "l": "일",
+       "g": "day",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "넘는다",
+       "l": "넘다",
+       "g": "exceeds",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "분석",
+       "l": "분석",
+       "g": "analysis"
+      },
+      " ",
+      {
+       "w": "결과",
+       "l": "결과",
+       "g": "result"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "덥고",
+       "l": "덥다",
+       "g": "hot, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "낮이",
+       "l": "낮",
+       "g": "daytime",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "짧고",
+       "l": "짧다",
+       "g": "short, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "부족할",
+       "l": "부족하다",
+       "g": "will be scarce",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "예상될",
+       "l": "예상되다",
+       "g": "is expected to",
+       "n": "-될"
+      },
+      " ",
+      {
+       "w": "때는",
+       "l": "때",
+       "g": "time",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "체온의",
+       "l": "체온",
+       "g": "body temperature",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "정점이",
+       "l": "정점",
+       "g": "peak",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "하루",
+       "l": "하루",
+       "g": "one day"
+      },
+      " ",
+      {
+       "w": "중",
+       "l": "중",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "이른",
+       "l": "이르다",
+       "g": "early",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "시간에",
+       "l": "시간",
+       "g": "time, hour",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "나타났고",
+       "l": "나타나다",
+       "g": "appeared, and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "서늘하고",
+       "l": "서늘하다",
+       "g": "cool, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "낮이",
+       "l": "낮",
+       "g": "daytime",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "길고",
+       "l": "길다",
+       "g": "long, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "먹이가",
+       "l": "먹이",
+       "g": "food (subject)"
+      },
+      " ",
+      {
+       "w": "풍부할",
+       "l": "풍부하다",
+       "g": "plentiful",
+       "n": "-ㄹ"
+      },
+      " ",
+      {
+       "w": "때는",
+       "l": "때",
+       "g": "time",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "늦게",
+       "l": "늦다",
+       "g": "late",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "나타났다",
+       "l": "나타나다",
+       "g": "appeared",
+       "n": "-았다"
+      },
+      "."
+     ],
+     "en": "The data gathered with recording devices implanted in the monkeys' bodies cover more than 32,000 days. The analysis showed that when the weather was hot, the days short and food expected to be scarce, the peak of body temperature appeared earlier in the day, and when it was cool, the days long and food plentiful, it appeared later."
+    },
+    {
+     "tokens": [
+      {
+       "w": "개체",
+       "l": "개체",
+       "g": "individual (animal)"
+      },
+      " ",
+      {
+       "w": "사이의",
+       "l": "사이",
+       "g": "between",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "차이도",
+       "l": "차이",
+       "g": "difference",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "뚜렷했다",
+       "l": "뚜렷하다",
+       "g": "was clear",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "무리에",
+       "l": "무리",
+       "g": "group (of animals)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "속해",
+       "l": "속하다",
+       "g": "belong",
+       "n": "-해"
+      },
+      " ",
+      {
+       "w": "있어도",
+       "l": "있다",
+       "g": "even though (it) is",
+       "n": "-어도"
+      },
+      " ",
+      {
+       "w": "늘",
+       "l": "늘",
+       "g": "always"
+      },
+      " ",
+      {
+       "w": "체온",
+       "l": "체온",
+       "g": "body temperature"
+      },
+      " ",
+      {
+       "w": "정점이",
+       "l": "정점",
+       "g": "peak",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "이른",
+       "l": "이르다",
+       "g": "early",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "개체가",
+       "l": "개체",
+       "g": "individual (animal)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "있었고",
+       "l": "있다",
+       "g": "was, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "몸집도",
+       "l": "몸집",
+       "g": "body size",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "영향을",
+       "l": "영향",
+       "g": "influence",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "주었다",
+       "l": "주다",
+       "g": "gave",
+       "n": "-었다"
+      },
+      ". ",
+      {
+       "w": "이는",
+       "l": "이",
+       "g": "this",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "원숭이들이",
+       "l": "원숭이",
+       "g": "monkeys",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "환경에서도",
+       "l": "환경",
+       "g": "environment",
+       "n": "에서 = at/in + 도 = also"
+      },
+      " ",
+      {
+       "w": "저마다",
+       "l": "저마다",
+       "g": "each (of them)"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "일과를",
+       "l": "일과",
+       "g": "daily routine",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "가진다는",
+       "l": "가지다",
+       "g": "that (they) have",
+       "n": "-ㄴ다는"
+      },
+      " ",
+      {
+       "w": "뜻이다",
+       "l": "뜻",
+       "g": "it means",
+       "n": "-이다"
+      },
+      "."
+     ],
+     "en": "Differences between individuals were also clear. Even among members of the same group, some individuals always had an early temperature peak, and body size also had an influence. This means that monkeys have different daily routines even in the same environment."
+    },
+    {
+     "tokens": [
+      {
+       "w": "논문의",
+       "l": "논문",
+       "g": "paper (academic)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "제1저자인",
+       "l": "제1저자",
+       "g": "who is the lead author",
+       "n": "-인"
+      },
+      " ",
+      {
+       "w": "리처드",
+       "l": "리처드",
+       "g": "Richard"
+      },
+      " ",
+      {
+       "w": "맥팔랜드",
+       "l": "맥팔랜드",
+       "g": "McFarland"
+      },
+      " ",
+      {
+       "w": "박사는",
+       "l": "박사",
+       "g": "doctor (PhD)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "야생",
+       "l": "야생",
+       "g": "wild"
+      },
+      " ",
+      {
+       "w": "동물의",
+       "l": "동물",
+       "g": "animal",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "생체",
+       "l": "생체",
+       "g": "living body"
+      },
+      " ",
+      {
+       "w": "리듬이",
+       "l": "리듬",
+       "g": "rhythm",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "고정된",
+       "l": "고정되다",
+       "g": "fixed",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "것이",
+       "l": "것",
+       "g": "thing (subject)"
+      },
+      " ",
+      {
+       "w": "아니라",
+       "l": "아니다",
+       "g": "but rather",
+       "n": "-라"
+      },
+      " ",
+      {
+       "w": "환경에",
+       "l": "환경",
+       "g": "environment",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "맞춰",
+       "l": "맞추다",
+       "g": "matching, to suit",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "조정된다는",
+       "l": "조정되다",
+       "g": "that (it) is adjusted",
+       "n": "-된다는"
+      },
+      " ",
+      {
+       "w": "점을",
+       "l": "점",
+       "g": "point",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "보여",
+       "l": "보이다",
+       "g": "show",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "준다고",
+       "l": "주다",
+       "g": "that (it) shows",
+       "n": "-ㄴ다고"
+      },
+      " ",
+      {
+       "w": "설명했다",
+       "l": "설명하다",
+       "g": "explained",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "연구에는",
+       "l": "연구",
+       "g": "research",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "여러",
+       "l": "여러",
+       "g": "several, various"
+      },
+      " ",
+      {
+       "w": "나라의",
+       "l": "나라",
+       "g": "country",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "대학이",
+       "l": "대학",
+       "g": "university",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "함께",
+       "l": "함께",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "참여했다",
+       "l": "참여하다",
+       "g": "took part",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "Dr Richard McFarland, the paper's lead author, explained that it shows that the biological rhythms of wild animals are not fixed but adjusted to the environment. Universities from several countries took part in the research together."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "체온은 얼마 동안 기록되었는가?",
+     "q_en": "For how long was body temperature recorded?",
+     "options": [
+      "5개월",
+      "50년",
+      "5년"
+     ],
+     "options_en": [
+      "5 months",
+      "50 years",
+      "5 years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "서늘하고 먹이가 풍부할 때 체온 정점은 어떠했는가?",
+     "q_en": "When it was cool and food plentiful, how was the temperature peak?",
+     "options": [
+      "하루 중 늦게 나타났다",
+      "하루 중 일찍 나타났다",
+      "나타나지 않았다"
+     ],
+     "options_en": [
+      "It appeared later in the day",
+      "It appeared earlier in the day",
+      "It did not appear"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "이 연구가 보여 준다고 한 것은 무엇인가?",
+     "q_en": "What does the lead author say the study shows?",
+     "options": [
+      "원숭이는 잠을 자지 않는다",
+      "야생 동물의 생체 리듬이 환경에 맞춰 조정된다",
+      "날씨는 체온과 관계없다"
+     ],
+     "options_en": [
+      "Monkeys do not sleep",
+      "Wild animals' biological rhythms adjust to the environment",
+      "Weather is unrelated to body temperature"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

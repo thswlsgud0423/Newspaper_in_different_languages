@@ -1,0 +1,1715 @@
+{
+ "id": "ko-lion-tailed-macaque-baby",
+ "lang": "ko",
+ "date": "2026-12-03",
+ "topic": "society",
+ "title_en": "Two baby lion-tailed macaques grow up at the Leningrad Zoo",
+ "sources": [
+  {
+   "name": "RIA Novosti",
+   "url": "https://ria.ru/20261203/detenysh-2135943941.html"
+  },
+  {
+   "name": "Saint-Petersburg.ru",
+   "url": "https://saint-petersburg.ru/news/2026/12/3/53649"
+  }
+ ],
+ "image": {
+  "src": "assets/img/lion-tailed-macaque-baby.jpg",
+  "alt": "A lion-tailed macaque seen in profile",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: T. R. Shankar Raman / Wikimedia Commons, CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:LTM_profile.JPG"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "사자꼬리원숭이",
+      "l": "사자꼬리원숭이",
+      "g": "lion-tailed macaque"
+     },
+     " ",
+     {
+      "w": "아기가",
+      "l": "아기",
+      "g": "baby",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "태어났어요",
+      "l": "태어나다",
+      "g": "was born",
+      "n": "-았어요"
+     }
+    ],
+    "en": "A baby lion-tailed macaque was born"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "러시아의",
+       "l": "러시아",
+       "g": "Russia",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "레닌그라드",
+       "l": "레닌그라드",
+       "g": "Leningrad"
+      },
+      " ",
+      {
+       "w": "동물원에서",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "원숭이가",
+       "l": "원숭이",
+       "g": "monkey",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "태어났어요",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "사자꼬리원숭이예요",
+       "l": "사자꼬리원숭이",
+       "g": "is a lion-tailed macaque",
+       "n": "-예요"
+      },
+      "."
+     ],
+     "en": "A baby monkey was born at the Leningrad Zoo in Russia. It is a lion-tailed macaque."
+    },
+    {
+     "tokens": [
+      {
+       "w": "엄마",
+       "l": "엄마",
+       "g": "mom"
+      },
+      " ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "샤를로타예요",
+       "l": "샤를로타",
+       "g": "is Sharlotta",
+       "n": "-예요"
+      },
+      ". ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "10 month"
+      },
+      " ",
+      {
+       "w": "29일에",
+       "l": "29일",
+       "g": "29 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "샤를로타의",
+       "l": "샤를로타",
+       "g": "Sharlotta (monkey's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "-th (ordinal counter)"
+      },
+      " ",
+      {
+       "w": "아기예요",
+       "l": "아기",
+       "g": "is a baby",
+       "n": "-예요"
+      },
+      "."
+     ],
+     "en": "The mother's name is Sharlotta. The baby born on 29 October is Sharlotta's second baby."
+    },
+    {
+     "tokens": [
+      {
+       "w": "가을에",
+       "l": "가을",
+       "g": "autumn",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기도",
+       "l": "아기",
+       "g": "baby",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "태어났어요",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "엄마는",
+       "l": "엄마",
+       "g": "mom",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "물랴예요",
+       "l": "물랴",
+       "g": "is Mulya",
+       "n": "-예요"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "달",
+       "l": "달",
+       "g": "moon"
+      },
+      " ",
+      {
+       "w": "반쯤",
+       "l": "반쯤",
+       "g": "about half"
+      },
+      " ",
+      {
+       "w": "차이가",
+       "l": "차이",
+       "g": "difference",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "나요",
+       "l": "나다",
+       "g": "there is (a difference)",
+       "n": "-아요"
+      },
+      "."
+     ],
+     "en": "Another baby was born in the autumn. That baby's mother is Mulya. The two babies are about a month and a half apart."
+    },
+    {
+     "tokens": [
+      {
+       "w": "아기들은",
+       "l": "아기",
+       "g": "babies",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "쑥쑥",
+       "l": "쑥쑥",
+       "g": "quickly (growing)"
+      },
+      " ",
+      {
+       "w": "크고",
+       "l": "크다",
+       "g": "big, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "있어요",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "이제",
+       "l": "이제",
+       "g": "now"
+      },
+      " ",
+      {
+       "w": "혼자",
+       "l": "혼자",
+       "g": "alone"
+      },
+      " ",
+      {
+       "w": "놀기도",
+       "l": "놀다",
+       "g": "also playing",
+       "n": "-기도"
+      },
+      " ",
+      {
+       "w": "하고",
+       "l": "하다",
+       "g": "doing, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "딱딱한",
+       "l": "딱딱하다",
+       "g": "hard",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "음식도",
+       "l": "음식",
+       "g": "food",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "먹어",
+       "l": "먹다",
+       "g": "eat",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "봐요",
+       "l": "보다",
+       "g": "try (먹어 봐요",
+       "n": "try eating)"
+      },
+      "."
+     ],
+     "en": "The babies are growing quickly. Now they sometimes play on their own and try solid food too."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "동물원은 어느 나라에 있어요?",
+     "q_en": "In which country is the zoo?",
+     "options": [
+      "중국",
+      "프랑스",
+      "러시아"
+     ],
+     "options_en": [
+      "China",
+      "France",
+      "Russia"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "샤를로타의 아기는 언제 태어났어요?",
+     "q_en": "When was Sharlotta's baby born?",
+     "options": [
+      "10월 29일",
+      "9월 17일",
+      "12월 3일"
+     ],
+     "options_en": [
+      "29 October",
+      "17 September",
+      "3 December"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "아기들은 무엇을 먹어 봐요?",
+     "q_en": "What are the babies trying to eat?",
+     "options": [
+      "돌",
+      "딱딱한 음식",
+      "종이"
+     ],
+     "options_en": [
+      "Stones",
+      "Solid food",
+      "Paper"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "레닌그라드",
+      "l": "레닌그라드",
+      "g": "Leningrad"
+     },
+     " ",
+     {
+      "w": "동물원",
+      "l": "동물원",
+      "g": "zoo"
+     },
+     ", ",
+     {
+      "w": "사자꼬리원숭이",
+      "l": "사자꼬리원숭이",
+      "g": "lion-tailed macaque"
+     },
+     " ",
+     {
+      "w": "아기",
+      "l": "아기",
+      "g": "baby"
+     },
+     " ",
+     {
+      "w": "두",
+      "l": "두",
+      "g": "two",
+      "n": "(before a counter)"
+     },
+     " ",
+     {
+      "w": "마리가",
+      "l": "마리",
+      "g": "animal (counter)",
+      "n": "가 = subject marker"
+     },
+     " ",
+     {
+      "w": "쑥쑥",
+      "l": "쑥쑥",
+      "g": "quickly (growing)"
+     }
+    ],
+    "en": "Leningrad Zoo: two baby lion-tailed macaques are growing fast"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "러시아",
+       "l": "러시아",
+       "g": "Russia"
+      },
+      " ",
+      {
+       "w": "상트페테르부르크의",
+       "l": "상트페테르부르크",
+       "g": "St Petersburg",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "레닌그라드",
+       "l": "레닌그라드",
+       "g": "Leningrad"
+      },
+      " ",
+      {
+       "w": "동물원이",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "사자꼬리원숭이",
+       "l": "사자꼬리원숭이",
+       "g": "lion-tailed macaque"
+      },
+      " ",
+      {
+       "w": "아기가",
+       "l": "아기",
+       "g": "baby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "태어났다는",
+       "l": "태어나다",
+       "g": "that (it) was born",
+       "n": "-았다는"
+      },
+      " ",
+      {
+       "w": "소식을",
+       "l": "소식",
+       "g": "news",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초에",
+       "l": "초",
+       "g": "start (of a period)",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "알렸습니다",
+       "l": "알리다",
+       "g": "announced",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "10 month"
+      },
+      " ",
+      {
+       "w": "29일에",
+       "l": "29일",
+       "g": "29 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "태어났고",
+       "l": "태어나다",
+       "g": "was born, and",
+       "n": "-았고"
+      },
+      ", ",
+      {
+       "w": "엄마",
+       "l": "엄마",
+       "g": "mom"
+      },
+      " ",
+      {
+       "w": "샤를로타에게는",
+       "l": "샤를로타",
+       "g": "Sharlotta (monkey's name)",
+       "n": "에게 = to (a person) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "-th (ordinal counter)"
+      },
+      " ",
+      {
+       "w": "아기입니다",
+       "l": "아기",
+       "g": "is a baby",
+       "n": "-입니다"
+      },
+      "."
+     ],
+     "en": "The Leningrad Zoo in St Petersburg, Russia, announced in early December that a baby lion-tailed macaque had been born. The baby was born on 29 October and is the second baby for its mother, Sharlotta."
+    },
+    {
+     "tokens": [
+      {
+       "w": "동물원에는",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "이보다",
+       "l": "이",
+       "g": "this",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "먼저",
+       "l": "먼저",
+       "g": "earlier, first"
+      },
+      " ",
+      {
+       "w": "가을에",
+       "l": "가을",
+       "g": "autumn",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기가",
+       "l": "아기",
+       "g": "baby",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "마리",
+       "l": "마리",
+       "g": "animal (counter)"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "엄마는",
+       "l": "엄마",
+       "g": "mom",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "물랴이고",
+       "l": "물랴",
+       "g": "is Mulya, and",
+       "n": "-이고"
+      },
+      ", ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "달",
+       "l": "달",
+       "g": "moon"
+      },
+      " ",
+      {
+       "w": "반쯤",
+       "l": "반쯤",
+       "g": "about half"
+      },
+      " ",
+      {
+       "w": "차이가",
+       "l": "차이",
+       "g": "difference",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "납니다",
+       "l": "나다",
+       "g": "there is (a gap)",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "The zoo has one more baby, born earlier in the autumn. Its mother is Mulya, and the two babies are about a month and a half apart."
+    },
+    {
+     "tokens": [
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "쑥쑥",
+       "l": "쑥쑥",
+       "g": "quickly (growing)"
+      },
+      " ",
+      {
+       "w": "자라서",
+       "l": "자라다",
+       "g": "growing and",
+       "n": "-아서"
+      },
+      " ",
+      {
+       "w": "점점",
+       "l": "점점",
+       "g": "gradually"
+      },
+      " ",
+      {
+       "w": "혼자",
+       "l": "혼자",
+       "g": "alone"
+      },
+      " ",
+      {
+       "w": "움직이고",
+       "l": "움직이다",
+       "g": "moving, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "딱딱한",
+       "l": "딱딱하다",
+       "g": "hard",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "음식도",
+       "l": "음식",
+       "g": "food",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "먹어",
+       "l": "먹다",
+       "g": "eat",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "보고",
+       "l": "보고",
+       "g": "report (being reported)"
+      },
+      " ",
+      {
+       "w": "있습니다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "할머니",
+       "l": "할머니",
+       "g": "grandmother"
+      },
+      " ",
+      {
+       "w": "원숭이",
+       "l": "원숭이",
+       "g": "monkey"
+      },
+      " ",
+      {
+       "w": "랴랴는",
+       "l": "랴랴",
+       "g": "Lyalya (monkey's name)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "어린",
+       "l": "어리다",
+       "g": "young",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "돌보지",
+       "l": "돌보다",
+       "g": "look after",
+       "n": "-지 않다"
+      },
+      " ",
+      {
+       "w": "않지만",
+       "l": "않다",
+       "g": "does not, but",
+       "n": "-지만"
+      },
+      " ",
+      {
+       "w": "물랴의",
+       "l": "물랴",
+       "g": "Mulya (monkey's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "아기는",
+       "l": "아기",
+       "g": "baby",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "돌봅니다",
+       "l": "돌보다",
+       "g": "looks after",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "Both babies are growing fast and increasingly move on their own and are trying solid food. The grandmother monkey Lyalya does not look after the younger baby, but she does look after Mulya's baby."
+    },
+    {
+     "tokens": [
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "아기의",
+       "l": "아기",
+       "g": "baby",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "이름을",
+       "l": "이름",
+       "g": "name",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "정하는",
+       "l": "정하다",
+       "g": "deciding",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "공모도",
+       "l": "공모",
+       "g": "open contest",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "열었습니다",
+       "l": "열다",
+       "g": "opened",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "14일까지",
+       "l": "14일",
+       "g": "14 day",
+       "n": "까지 = until/even"
+      },
+      " ",
+      {
+       "w": "받습니다",
+       "l": "받다",
+       "g": "receives",
+       "n": "-습니다"
+      },
+      "."
+     ],
+     "en": "The zoo has also opened a contest to choose the baby's name. Names are accepted until 14 December."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "샤를로타의 아기는 언제 태어났습니까?",
+     "q_en": "When was Sharlotta's baby born?",
+     "options": [
+      "10월 29일",
+      "12월 14일",
+      "9월 1일"
+     ],
+     "options_en": [
+      "29 October",
+      "14 December",
+      "1 September"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "할머니 원숭이 랴랴는 누구의 아기를 돌봅니까?",
+     "q_en": "Whose baby does the grandmother monkey Lyalya look after?",
+     "options": [
+      "샤를로타의 아기",
+      "물랴의 아기",
+      "사육사의 아기"
+     ],
+     "options_en": [
+      "Sharlotta's baby",
+      "Mulya's baby",
+      "The keeper's baby"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "이름 공모는 언제까지입니까?",
+     "q_en": "Until when is the naming contest?",
+     "options": [
+      "10월 29일",
+      "내년 1월",
+      "12월 14일"
+     ],
+     "options_en": [
+      "29 October",
+      "Next January",
+      "14 December"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "한",
+      "l": "한",
+      "g": "one, a"
+     },
+     " ",
+     {
+      "w": "달",
+      "l": "달",
+      "g": "moon"
+     },
+     " ",
+     {
+      "w": "반",
+      "l": "반",
+      "g": "half"
+     },
+     " ",
+     {
+      "w": "터울",
+      "l": "터울",
+      "g": "age gap between siblings"
+     },
+     " '",
+     {
+      "w": "사자꼬리",
+      "l": "사자꼬리",
+      "g": "lion-tailed"
+     },
+     "' ",
+     {
+      "w": "아기",
+      "l": "아기",
+      "g": "baby"
+     },
+     " ",
+     {
+      "w": "원숭이",
+      "l": "원숭이",
+      "g": "monkey"
+     },
+     " ",
+     {
+      "w": "둘",
+      "l": "둘",
+      "g": "two (of them)"
+     },
+     "…",
+     {
+      "w": "이름",
+      "l": "이름",
+      "g": "name"
+     },
+     " ",
+     {
+      "w": "공모",
+      "l": "공모",
+      "g": "open contest"
+     },
+     " ",
+     {
+      "w": "시작",
+      "l": "시작",
+      "g": "start"
+     }
+    ],
+    "en": "Two baby 'lion-tailed' monkeys a month and a half apart: naming contest begins"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "러시아",
+       "l": "러시아",
+       "g": "Russia"
+      },
+      " ",
+      {
+       "w": "상트페테르부르크의",
+       "l": "상트페테르부르크",
+       "g": "St Petersburg",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "레닌그라드",
+       "l": "레닌그라드",
+       "g": "Leningrad"
+      },
+      " ",
+      {
+       "w": "동물원에서",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "멸종",
+       "l": "멸종",
+       "g": "extinction"
+      },
+      " ",
+      {
+       "w": "위기에",
+       "l": "위기",
+       "g": "crisis",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "처한",
+       "l": "처하다",
+       "g": "facing",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "사자꼬리원숭이",
+       "l": "사자꼬리원숭이",
+       "g": "lion-tailed macaque"
+      },
+      " ",
+      {
+       "w": "새끼가",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "태어났다",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "10월",
+       "l": "10월",
+       "g": "10 month"
+      },
+      " ",
+      {
+       "w": "29일",
+       "l": "29일",
+       "g": "29 day"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "새끼의",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "소식을",
+       "l": "소식",
+       "g": "news",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "전했으며",
+       "l": "전하다",
+       "g": "reported, and",
+       "n": "-했으며"
+      },
+      ", ",
+      {
+       "w": "어미",
+       "l": "어미",
+       "g": "mother (of an animal)"
+      },
+      " ",
+      {
+       "w": "샤를로타에게는",
+       "l": "샤를로타",
+       "g": "Sharlotta (monkey's name)",
+       "n": "에게 = to (a person) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "번째",
+       "l": "번째",
+       "g": "-th (ordinal counter)"
+      },
+      " ",
+      {
+       "w": "새끼다",
+       "l": "새끼",
+       "g": "is a baby animal",
+       "n": "-다"
+      },
+      "."
+     ],
+     "en": "A baby of the endangered lion-tailed macaque has been born at the Leningrad Zoo in St Petersburg, Russia. The zoo shared news in early December of the baby born on 29 October, which is the second baby for its mother, Sharlotta."
+    },
+    {
+     "tokens": [
+      {
+       "w": "동물원에는",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "가을",
+       "l": "가을",
+       "g": "autumn"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "또",
+       "l": "또",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "새끼도",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "있다",
+       "l": "있다",
+       "g": "there is, has"
+      },
+      ". ",
+      {
+       "w": "어미는",
+       "l": "어미",
+       "g": "mother (of an animal)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "물랴이며",
+       "l": "물랴",
+       "g": "is Mulya, and",
+       "n": "-이며"
+      },
+      " ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "새끼의",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "나이",
+       "l": "나이",
+       "g": "age"
+      },
+      " ",
+      {
+       "w": "차이는",
+       "l": "차이",
+       "g": "difference",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "달",
+       "l": "달",
+       "g": "moon"
+      },
+      " ",
+      {
+       "w": "반쯤이다",
+       "l": "반쯤",
+       "g": "is about half",
+       "n": "-이다"
+      },
+      ". ",
+      {
+       "w": "두",
+       "l": "두",
+       "g": "two",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "새끼",
+       "l": "새끼",
+       "g": "baby animal, young"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "잘",
+       "l": "잘",
+       "g": "well"
+      },
+      " ",
+      {
+       "w": "자라",
+       "l": "자라다",
+       "g": "grow",
+       "n": "-아"
+      },
+      " ",
+      {
+       "w": "점점",
+       "l": "점점",
+       "g": "gradually"
+      },
+      " ",
+      {
+       "w": "독립심을",
+       "l": "독립심",
+       "g": "independence",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "키우고",
+       "l": "키우다",
+       "g": "developing",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "있고",
+       "l": "있다",
+       "g": "is, and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "이유식",
+       "l": "이유식",
+       "g": "baby food"
+      },
+      " ",
+      {
+       "w": "대신",
+       "l": "대신",
+       "g": "instead of"
+      },
+      " ",
+      {
+       "w": "어른",
+       "l": "어른",
+       "g": "adult"
+      },
+      " ",
+      {
+       "w": "먹이를",
+       "l": "먹이",
+       "g": "food (object)"
+      },
+      " ",
+      {
+       "w": "맛보는",
+       "l": "맛보다",
+       "g": "tasting",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "단계에",
+       "l": "단계",
+       "g": "stage",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "들어섰다",
+       "l": "들어서다",
+       "g": "entered",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "The zoo also has another baby born at the start of autumn. Its mother is Mulya, and the two babies' age difference is about a month and a half. Both are growing well and increasingly developing independence, and have entered the stage of tasting adult food."
+    },
+    {
+     "tokens": [
+      {
+       "w": "무리에서의",
+       "l": "무리",
+       "g": "within the group",
+       "n": "에서의"
+      },
+      " ",
+      {
+       "w": "역할도",
+       "l": "역할",
+       "g": "role",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "눈길을",
+       "l": "눈길",
+       "g": "attention, gaze",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "끈다",
+       "l": "끌다",
+       "g": "draws (attention)",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "할머니",
+       "l": "할머니",
+       "g": "grandmother"
+      },
+      " ",
+      {
+       "w": "원숭이",
+       "l": "원숭이",
+       "g": "monkey"
+      },
+      " ",
+      {
+       "w": "랴랴는",
+       "l": "랴랴",
+       "g": "Lyalya (monkey's name)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "샤를로타의",
+       "l": "샤를로타",
+       "g": "Sharlotta (monkey's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "어린",
+       "l": "어리다",
+       "g": "young",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "새끼는",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "돌보지",
+       "l": "돌보다",
+       "g": "look after",
+       "n": "-지 않다"
+      },
+      " ",
+      {
+       "w": "않지만",
+       "l": "않다",
+       "g": "does not, but",
+       "n": "-지만"
+      },
+      " ",
+      {
+       "w": "물랴의",
+       "l": "물랴",
+       "g": "Mulya (monkey's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "새끼는",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "챙기는",
+       "l": "챙기다",
+       "g": "looking after",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "것으로",
+       "l": "것",
+       "g": "as being (expected)",
+       "n": "으로"
+      },
+      " ",
+      {
+       "w": "알려졌다",
+       "l": "알려지다",
+       "g": "became known",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "Roles within the group also draw attention. The grandmother monkey Lyalya does not look after Sharlotta's younger baby but is known to look after Mulya's."
+    },
+    {
+     "tokens": [
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "새끼의",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "이름을",
+       "l": "이름",
+       "g": "name",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "짓는",
+       "l": "짓다",
+       "g": "naming",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "공모를",
+       "l": "공모",
+       "g": "open contest",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "열고",
+       "l": "열다",
+       "g": "opened, and",
+       "n": "-고"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "14일까지",
+       "l": "14일",
+       "g": "14 day",
+       "n": "까지 = until/even"
+      },
+      " ",
+      {
+       "w": "제안을",
+       "l": "제안",
+       "g": "suggestion",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "받는다",
+       "l": "받다",
+       "g": "receives",
+       "n": "-는다"
+      },
+      "."
+     ],
+     "en": "The zoo has opened a contest to name the baby and is taking suggestions until 14 December."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "샤를로타에게 이 새끼는 몇 번째인가?",
+     "q_en": "Which baby is this for Sharlotta?",
+     "options": [
+      "첫 번째",
+      "두 번째",
+      "세 번째"
+     ],
+     "options_en": [
+      "First",
+      "Second",
+      "Third"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "두 새끼의 나이 차이는 어느 정도인가?",
+     "q_en": "How big is the age difference between the two babies?",
+     "options": [
+      "하루",
+      "십 년",
+      "한 달 반쯤"
+     ],
+     "options_en": [
+      "One day",
+      "Ten years",
+      "About a month and a half"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "랴랴는 어떤 새끼를 돌보는 것으로 알려졌는가?",
+     "q_en": "Which baby is Lyalya known to look after?",
+     "options": [
+      "물랴의 새끼",
+      "샤를로타의 새끼",
+      "둘 다 아니다"
+     ],
+     "options_en": [
+      "Mulya's baby",
+      "Sharlotta's baby",
+      "Neither"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

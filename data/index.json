@@ -1,5 +1,51 @@
 [
  {
+  "id": "ko-geminid-meteor-shower",
+  "lang": "ko",
+  "date": "2026-12-08",
+  "topic": "science",
+  "title_en": "The Geminid meteor shower peaks on the night of 14 December",
+  "sources": [
+   "Newspim",
+   "Mediapen",
+   "Jeju Transport & Welfare News"
+  ],
+  "titles": {
+   "A2": "12월 14일 밤, 별똥별을 보세요",
+   "B1": "쌍둥이자리 유성우, 14일 밤 11시쯤 가장 많이 보입니다",
+   "B2": "쌍둥이자리 유성우 14일 극대…\"어두운 곳에서 20~30분 기다리세요\""
+  },
+  "teaser": "12월에는 쌍둥이자리 유성우가 와요. 유성우는 별똥별이 많이 떨어지는 현상이에요.",
+  "size": {
+   "A2": 45,
+   "B1": 85,
+   "B2": 105
+  }
+ },
+ {
+  "id": "ko-warm-winter-ice-sales",
+  "lang": "ko",
+  "date": "2026-12-08",
+  "topic": "society",
+  "title_en": "A warm December sends ice and ice-cream sales to record highs",
+  "sources": [
+   "Herald Business",
+   "ZDNet Korea",
+   "Wikitree"
+  ],
+  "titles": {
+   "A2": "겨울에 아이스크림이 잘 팔려요",
+   "B1": "포근한 12월, 편의점 얼음과 아이스크림 매출 역대 최고",
+   "B2": "12월에 아이스크림 열풍…이상 고온이 뒤집은 겨울 소비 공식"
+  },
+  "teaser": "12월인데 날씨가 포근해요. 그래서 편의점에서 차가운 것이 많이 팔려요.",
+  "size": {
+   "A2": 37,
+   "B1": 76,
+   "B2": 104
+  }
+ },
+ {
   "id": "de-alphabet-wing-doordash-drones",
   "lang": "de",
   "date": "2026-12-07",
@@ -20,6 +66,30 @@
    "B1": 130,
    "B2": 189
   }
+ },
+ {
+  "id": "ko-everland-black-sheep",
+  "lang": "ko",
+  "date": "2026-12-07",
+  "topic": "society",
+  "title_en": "Everland shows its baby black-faced sheep ahead of the Year of the Sheep",
+  "sources": [
+   "News1",
+   "Wikitree"
+  ],
+  "titles": {
+   "A2": "에버랜드에 아기 양이 나왔어요",
+   "B1": "'양의 해' 앞두고 태어난 아기 흑비양, 에버랜드에서 깡충깡충",
+   "B2": "\"인형 아니야?\"…'양의 해' 앞두고 태어난 아기 흑비양 공개"
+  },
+  "teaser": "에버랜드에서 아기 흑비양이 태어났어요. 흑비양은 얼굴과 다리가 까만 양이에요.",
+  "size": {
+   "A2": 42,
+   "B1": 65,
+   "B2": 80
+  },
+  "image": "assets/img/everland-black-sheep.jpg",
+  "image_alt": "A Valais Blacknose lamb standing in a field"
  },
  {
   "id": "de-hannover-keeper-equaliser",
@@ -133,6 +203,31 @@
    "B1": 151,
    "B2": 182
   }
+ },
+ {
+  "id": "ko-pygmy-hippo-suzy",
+  "lang": "ko",
+  "date": "2026-12-04",
+  "topic": "society",
+  "title_en": "Moo Deng's niece Suzy, a baby pygmy hippo, meets the public",
+  "sources": [
+   "The Thaiger",
+   "Pattaya Mail",
+   "Time Out Bangkok"
+  ],
+  "titles": {
+   "A2": "아기 피그미하마 '수지'를 만나요",
+   "B1": "무뎅의 조카 '수지', 처음 손님을 만나다",
+   "B2": "무뎅이 고모 됐다…태국 동물원, 아기 피그미하마 '수지' 공개"
+  },
+  "teaser": "태국의 카오 키여우 동물원에서 아기 하마가 태어났어요. 아주 작은 피그미하마예요.",
+  "size": {
+   "A2": 38,
+   "B1": 68,
+   "B2": 76
+  },
+  "image": "assets/img/pygmy-hippo-suzy.jpg",
+  "image_alt": "Two pygmy hippopotamuses at a zoo"
  },
  {
   "id": "de-650-christmas-trees-record",
@@ -585,6 +680,30 @@
   }
  },
  {
+  "id": "ko-gorilla-living-ladder",
+  "lang": "ko",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Two zoo gorillas build a \"living ladder\" to reach food",
+  "sources": [
+   "Sci.News",
+   "ScienceDaily"
+  ],
+  "titles": {
+   "A2": "고릴라 두 마리가 사다리를 만들었어요",
+   "B1": "고릴라 자매, 몸으로 '살아 있는 사다리'를 만들다",
+   "B2": "\"혼자서는 못 닿는 먹이\"…고릴라 자매의 '살아 있는 사다리'"
+  },
+  "teaser": "이스라엘의 한 동물원에 고릴라 자매가 살아요. 이름은 아멜리아와 리샤예요.",
+  "size": {
+   "A2": 49,
+   "B1": 97,
+   "B2": 101
+  },
+  "image": "assets/img/gorilla-living-ladder.jpg",
+  "image_alt": "A western lowland gorilla sitting in a zoo enclosure"
+ },
+ {
   "id": "ko-kim-china-visit",
   "lang": "ko",
   "date": "2026-12-03",
@@ -606,6 +725,77 @@
    "B1": 90,
    "B2": 125
   }
+ },
+ {
+  "id": "ko-lion-tailed-macaque-baby",
+  "lang": "ko",
+  "date": "2026-12-03",
+  "topic": "society",
+  "title_en": "Two baby lion-tailed macaques grow up at the Leningrad Zoo",
+  "sources": [
+   "RIA Novosti",
+   "Saint-Petersburg.ru"
+  ],
+  "titles": {
+   "A2": "사자꼬리원숭이 아기가 태어났어요",
+   "B1": "레닌그라드 동물원, 사자꼬리원숭이 아기 두 마리가 쑥쑥",
+   "B2": "한 달 반 터울 '사자꼬리' 아기 원숭이 둘…이름 공모 시작"
+  },
+  "teaser": "러시아의 레닌그라드 동물원에서 아기 원숭이가 태어났어요. 사자꼬리원숭이예요.",
+  "size": {
+   "A2": 44,
+   "B1": 72,
+   "B2": 84
+  },
+  "image": "assets/img/lion-tailed-macaque-baby.jpg",
+  "image_alt": "A lion-tailed macaque seen in profile"
+ },
+ {
+  "id": "ko-spotify-wrapped-bts",
+  "lang": "ko",
+  "date": "2026-12-03",
+  "topic": "culture",
+  "title_en": "BTS tops all three of Spotify's Wrapped top-5 lists",
+  "sources": [
+   "The Korea Times",
+   "Herald Business",
+   "Sports Kyunghyang"
+  ],
+  "titles": {
+   "A2": "BTS가 스포티파이에서 큰 인기를 얻었어요",
+   "B1": "BTS, 스포티파이 연말 결산에서 가수·노래·앨범 모두 5위 안에",
+   "B2": "BTS, 스포티파이 '랩드'서 가수·노래·앨범 3개 부문 5위 안에 나란히"
+  },
+  "teaser": "스포티파이는 음악을 듣는 앱이에요. 이 앱이 올해 가장 많이 들은 음악을 발표했어요.",
+  "size": {
+   "A2": 41,
+   "B1": 79,
+   "B2": 105
+  }
+ },
+ {
+  "id": "ko-wallaby-boat-42000",
+  "lang": "ko",
+  "date": "2026-12-03",
+  "topic": "science",
+  "title_en": "Wallabies may have crossed the sea by boat 42,000 years ago",
+  "sources": [
+   "Science News",
+   "Archaeology Magazine"
+  ],
+  "titles": {
+   "A2": "42,000년 전, 왈라비가 배를 탔을까요?",
+   "B1": "옛날 사람들이 왈라비를 배에 태워 바다를 건넜을까",
+   "B2": "4만 2천 년 전 '바다 위 왈라비'…동물 이동 증거 2만 년 앞당겼다"
+  },
+  "teaser": "인도네시아의 한 작은 섬에서 왈라비 뼈가 많이 나왔어요. 왈라비는 캥거루와 비슷한 동물이에요.",
+  "size": {
+   "A2": 58,
+   "B1": 85,
+   "B2": 108
+  },
+  "image": "assets/img/wallaby-boat-42000.jpg",
+  "image_alt": "An adult agile wallaby with a young one"
  },
  {
   "id": "de-ai-act-marking-deadline",
@@ -1262,6 +1452,30 @@
   }
  },
  {
+  "id": "ko-blue-sucker-130-years",
+  "lang": "ko",
+  "date": "2026-12-02",
+  "topic": "science",
+  "title_en": "A Montana river fish turns out to live up to 130 years",
+  "sources": [
+   "EurekAlert (University of Minnesota Duluth)",
+   "The Daily Galaxy"
+  ],
+  "titles": {
+   "A2": "130살 된 물고기를 찾았어요",
+   "B1": "타이태닉보다 나이 많은 물고기, 미주리강에 산다",
+   "B2": "백 살 넘는 민물고기…미주리강 '블루서커'의 비밀"
+  },
+  "teaser": "미국 몬태나의 미주리강에는 '블루서커'라는 물고기가 살아요.",
+  "size": {
+   "A2": 41,
+   "B1": 87,
+   "B2": 111
+  },
+  "image": "assets/img/blue-sucker-130-years.jpg",
+  "image_alt": "A blue sucker, a large freshwater fish, held by researchers"
+ },
+ {
   "id": "ko-budget-2027-deal",
   "lang": "ko",
   "date": "2026-12-02",
@@ -1666,6 +1880,30 @@
    "B1": 108,
    "B2": 138
   }
+ },
+ {
+  "id": "ko-vervet-monkey-body-clock",
+  "lang": "ko",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Wild monkeys' body clocks shift with weather and food",
+  "sources": [
+   "Phys.org (Nottingham Trent University)",
+   "EurekAlert"
+  ],
+  "titles": {
+   "A2": "원숭이의 몸속 시계는 날씨를 따라요",
+   "B1": "야생 원숭이의 체온 시계, 날씨와 먹이에 맞춰 움직인다",
+   "B2": "\"몸속 시계도 유연하다\"…야생 원숭이 체온 리듬의 비밀"
+  },
+  "teaser": "남아프리카에 사는 야생 버빗원숭이를 연구했어요. 과학자들은 58마리의 몸속에 작은 기록 장치를 넣었어요.",
+  "size": {
+   "A2": 55,
+   "B1": 95,
+   "B2": 118
+  },
+  "image": "assets/img/vervet-monkey-body-clock.jpg",
+  "image_alt": "A vervet monkey sitting in a tree"
  },
  {
   "id": "de-anthropic-pauses-next-model",

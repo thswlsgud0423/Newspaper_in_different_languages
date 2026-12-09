@@ -1,0 +1,1656 @@
+{
+ "id": "ko-pygmy-hippo-suzy",
+ "lang": "ko",
+ "date": "2026-12-04",
+ "topic": "society",
+ "title_en": "Moo Deng's niece Suzy, a baby pygmy hippo, meets the public",
+ "sources": [
+  {
+   "name": "The Thaiger",
+   "url": "https://thethaiger.com/hot-news/tourism/khao-kheow-zoo-welcomes-new-baby-hippo-suzy"
+  },
+  {
+   "name": "Pattaya Mail",
+   "url": "https://www.pattayamail.com/latestnews/news/khao-kheow-open-zoo-welcomes-moo-cha-su-new-pygmy-hippo-named-by-thai-royal-573944"
+  },
+  {
+   "name": "Time Out Bangkok",
+   "url": "https://timeout.com/bangkok/news/moo-dengs-new-baby-sibling-110626"
+  }
+ ],
+ "image": {
+  "src": "assets/img/pygmy-hippo-suzy.jpg",
+  "alt": "Two pygmy hippopotamuses at a zoo",
+  "caption": "Archive photo, not the animal in this story.",
+  "credit": "Photo: Chuckupd / Wikimedia Commons, Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pygmy_hippopotamus_pair.jpg"
+ },
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "아기",
+      "l": "아기",
+      "g": "baby"
+     },
+     " ",
+     {
+      "w": "피그미하마",
+      "l": "피그미하마",
+      "g": "pygmy hippo"
+     },
+     " '",
+     {
+      "w": "수지",
+      "l": "수지",
+      "g": "Suzy (hippo's name)"
+     },
+     "'",
+     {
+      "w": "를",
+      "l": "를",
+      "g": "(object marker)"
+     },
+     " ",
+     {
+      "w": "만나요",
+      "l": "만나다",
+      "g": "meet",
+      "n": "-아요"
+     }
+    ],
+    "en": "Meet baby pygmy hippo 'Suzy'"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "태국의",
+       "l": "태국",
+       "g": "Thailand",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "카오",
+       "l": "카오",
+       "g": "Khao (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "키여우",
+       "l": "키여우",
+       "g": "Kheow (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "동물원에서",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "하마가",
+       "l": "하마",
+       "g": "hippo",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "태어났어요",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았어요"
+      },
+      ". ",
+      {
+       "w": "아주",
+       "l": "아주",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "작은",
+       "l": "작다",
+       "g": "small",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "피그미하마예요",
+       "l": "피그미하마",
+       "g": "is a pygmy hippo",
+       "n": "-예요"
+      },
+      "."
+     ],
+     "en": "A baby hippo was born at Khao Kheow Zoo in Thailand. It is a very small pygmy hippo."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " '",
+      {
+       "w": "수지",
+       "l": "수지",
+       "g": "Suzy (hippo's name)"
+      },
+      "'",
+      {
+       "w": "예요",
+       "l": "이다",
+       "g": "is",
+       "n": "copula, polite"
+      },
+      ". ",
+      {
+       "w": "태국의",
+       "l": "태국",
+       "g": "Thailand",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "공주님이",
+       "l": "공주",
+       "g": "princess (honorific)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "지어",
+       "l": "짓다",
+       "g": "name / make",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "주셨어요",
+       "l": "주다",
+       "g": "gave (honorific)",
+       "n": "-셨어요"
+      },
+      ". ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "11 month"
+      },
+      " ",
+      {
+       "w": "4일에",
+       "l": "4일",
+       "g": "4 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "태어났고",
+       "l": "태어나다",
+       "g": "was born, and",
+       "n": "-았고"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "4일에",
+       "l": "4일",
+       "g": "4 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first time"
+      },
+      " ",
+      {
+       "w": "공개됐어요",
+       "l": "공개되다",
+       "g": "was shown publicly",
+       "n": "-됐어요"
+      },
+      "."
+     ],
+     "en": "Her name is 'Suzy'. A Thai princess gave her the name. She was born on 4 November and was shown to the public for the first time on 4 December."
+    },
+    {
+     "tokens": [
+      {
+       "w": "수지의",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "아빠는",
+       "l": "아빠",
+       "g": "dad",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "유명한",
+       "l": "유명하다",
+       "g": "famous",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "하마",
+       "l": "하마",
+       "g": "hippo"
+      },
+      " '",
+      {
+       "w": "무뎅",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)"
+      },
+      "'",
+      {
+       "w": "의",
+       "l": "의",
+       "g": "(possessive)"
+      },
+      " ",
+      {
+       "w": "오빠예요",
+       "l": "오빠",
+       "g": "is the older brother",
+       "n": "-예요"
+      },
+      ". ",
+      {
+       "w": "그러니까",
+       "l": "그러니까",
+       "g": "so"
+      },
+      " ",
+      {
+       "w": "무뎅은",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "수지의",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "고모예요",
+       "l": "고모",
+       "g": "is an aunt",
+       "n": "-예요"
+      },
+      "."
+     ],
+     "en": "Suzy's father is the older brother of the famous baby hippo 'Moo Deng'. So Moo Deng is Suzy's aunt."
+    },
+    {
+     "tokens": [
+      {
+       "w": "엄마와",
+       "l": "엄마",
+       "g": "mom",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "수지는",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "건강해요",
+       "l": "건강하다",
+       "g": "is healthy",
+       "n": "-아/어요"
+      },
+      "."
+     ],
+     "en": "Mother and Suzy are both healthy."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "동물원은 어느 나라에 있어요?",
+     "q_en": "In which country is the zoo?",
+     "options": [
+      "일본",
+      "태국",
+      "인도"
+     ],
+     "options_en": [
+      "Japan",
+      "Thailand",
+      "India"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "수지의 이름은 누가 지어 주었어요?",
+     "q_en": "Who gave Suzy her name?",
+     "options": [
+      "사육사",
+      "관광객",
+      "태국의 공주"
+     ],
+     "options_en": [
+      "The keeper",
+      "A tourist",
+      "A Thai princess"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "무뎅은 수지의 무엇이에요?",
+     "q_en": "What is Moo Deng to Suzy?",
+     "options": [
+      "고모",
+      "엄마",
+      "언니"
+     ],
+     "options_en": [
+      "Aunt",
+      "Mother",
+      "Older sister"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "무뎅의",
+      "l": "무뎅",
+      "g": "Moo Deng (famous baby hippo)",
+      "n": "의 = possessive marker"
+     },
+     " ",
+     {
+      "w": "조카",
+      "l": "조카",
+      "g": "niece, nephew"
+     },
+     " '",
+     {
+      "w": "수지",
+      "l": "수지",
+      "g": "Suzy (hippo's name)"
+     },
+     "', ",
+     {
+      "w": "처음",
+      "l": "처음",
+      "g": "first time"
+     },
+     " ",
+     {
+      "w": "손님을",
+      "l": "손님",
+      "g": "visitor",
+      "n": "을 = object marker"
+     },
+     " ",
+     {
+      "w": "만나다",
+      "l": "만나다",
+      "g": "meet"
+     }
+    ],
+    "en": "Moo Deng's niece 'Suzy' meets visitors for the first time"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "태국",
+       "l": "태국",
+       "g": "Thailand"
+      },
+      " ",
+      {
+       "w": "카오",
+       "l": "카오",
+       "g": "Khao (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "키여우",
+       "l": "키여우",
+       "g": "Kheow (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "동물원이",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "11 month"
+      },
+      " ",
+      {
+       "w": "4일에",
+       "l": "4일",
+       "g": "4 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "피그미하마를",
+       "l": "피그미하마",
+       "g": "pygmy hippo",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "4일에",
+       "l": "4일",
+       "g": "4 day",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "공개했습니다",
+       "l": "공개하다",
+       "g": "showed publicly",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "새끼는",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "암컷이고",
+       "l": "암컷",
+       "g": "is a female, and",
+       "n": "-이고"
+      },
+      " ",
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " '",
+      {
+       "w": "수지",
+       "l": "수지",
+       "g": "Suzy (hippo's name)"
+      },
+      "'",
+      {
+       "w": "입니다",
+       "l": "이다",
+       "g": "is",
+       "n": "copula, formal"
+      },
+      "."
+     ],
+     "en": "Thailand's Khao Kheow Open Zoo showed the public a baby pygmy hippo born on 4 November on 4 December. The calf is a female and her name is 'Suzy'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "태국의",
+       "l": "태국",
+       "g": "Thailand",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "우본랏",
+       "l": "우본랏",
+       "g": "Ubolratana (princess)"
+      },
+      " ",
+      {
+       "w": "공주가",
+       "l": "공주",
+       "g": "princess",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "지어",
+       "l": "짓다",
+       "g": "name / make",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "주었습니다",
+       "l": "주다",
+       "g": "gave",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "공개",
+       "l": "공개",
+       "g": "public showing"
+      },
+      " ",
+      {
+       "w": "행사는",
+       "l": "행사",
+       "g": "event",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "오전",
+       "l": "오전",
+       "g": "morning (a.m.)"
+      },
+      " ",
+      {
+       "w": "10시에",
+       "l": "10시",
+       "g": "10 o'clock",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "열렸고",
+       "l": "열리다",
+       "g": "was held, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "이날부터",
+       "l": "이날",
+       "g": "that day",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "동물원",
+       "l": "동물원",
+       "g": "zoo"
+      },
+      " ",
+      {
+       "w": "사육사가",
+       "l": "사육사",
+       "g": "zookeeper",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "동물",
+       "l": "동물",
+       "g": "animal"
+      },
+      " ",
+      {
+       "w": "이야기를",
+       "l": "이야기",
+       "g": "story",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "들려주는",
+       "l": "들려주다",
+       "g": "telling (a story)",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "프로그램도",
+       "l": "프로그램",
+       "g": "programme",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "시작됐습니다",
+       "l": "시작되다",
+       "g": "began",
+       "n": "-됐습니다"
+      },
+      "."
+     ],
+     "en": "The name was given by Thailand's Princess Ubolratana. The public event was held at 10 am, and from that day a programme in which the zoo's keepers tell stories about the animals also began."
+    },
+    {
+     "tokens": [
+      {
+       "w": "수지의",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "엄마는",
+       "l": "엄마",
+       "g": "mom",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "14살",
+       "l": "14살",
+       "g": "14 years old"
+      },
+      " '",
+      {
+       "w": "무마나오",
+       "l": "무마나오",
+       "g": "Moo Manao (hippo's name)"
+      },
+      "'",
+      {
+       "w": "이고",
+       "l": "이다",
+       "g": "is, and",
+       "n": "-고"
+      },
+      ", ",
+      {
+       "w": "아빠는",
+       "l": "아빠",
+       "g": "dad",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "7살",
+       "l": "7살",
+       "g": "7 years old"
+      },
+      " '",
+      {
+       "w": "무툰",
+       "l": "무툰",
+       "g": "Moo Tun (hippo's name)"
+      },
+      "'",
+      {
+       "w": "입니다",
+       "l": "이다",
+       "g": "is",
+       "n": "copula, formal"
+      },
+      ". ",
+      {
+       "w": "무툰은",
+       "l": "무툰",
+       "g": "Moo Tun (hippo's name)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "인터넷",
+       "l": "인터넷",
+       "g": "internet"
+      },
+      " ",
+      {
+       "w": "스타로",
+       "l": "스타",
+       "g": "star",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "유명해진",
+       "l": "유명해지다",
+       "g": "became famous",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "아기",
+       "l": "아기",
+       "g": "baby"
+      },
+      " ",
+      {
+       "w": "하마",
+       "l": "하마",
+       "g": "hippo"
+      },
+      " '",
+      {
+       "w": "무뎅",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)"
+      },
+      "'",
+      {
+       "w": "의",
+       "l": "의",
+       "g": "(possessive)"
+      },
+      " ",
+      {
+       "w": "오빠여서",
+       "l": "오빠",
+       "g": "because (he) is the older brother",
+       "n": "-여서"
+      },
+      ", ",
+      {
+       "w": "수지에게",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "에게 = to (a person)"
+      },
+      " ",
+      {
+       "w": "무뎅은",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "고모가",
+       "l": "고모",
+       "g": "aunt (father's sister)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "됩니다",
+       "l": "되다",
+       "g": "becomes",
+       "n": "-ㅂ니다"
+      },
+      "."
+     ],
+     "en": "Suzy's mother is 14-year-old 'Moo Manao', and her father is 7-year-old 'Moo Tun'. Moo Tun is the older brother of 'Moo Deng', the baby hippo who became an internet star, so to Suzy Moo Deng is an aunt."
+    },
+    {
+     "tokens": [
+      {
+       "w": "처음",
+       "l": "처음",
+       "g": "first time"
+      },
+      " ",
+      {
+       "w": "태어났을",
+       "l": "태어나다",
+       "g": "was born",
+       "n": "-았을"
+      },
+      " ",
+      {
+       "w": "때는",
+       "l": "때",
+       "g": "time",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "성별도",
+       "l": "성별",
+       "g": "sex (male/female)",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "이름도",
+       "l": "이름",
+       "g": "name",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "알려지지",
+       "l": "알려지다",
+       "g": "become known",
+       "n": "-지 않다"
+      },
+      " ",
+      {
+       "w": "않았지만",
+       "l": "않다",
+       "g": "did not, but",
+       "n": "-았지만"
+      },
+      " ",
+      {
+       "w": "지금은",
+       "l": "지금",
+       "g": "now",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "엄마와",
+       "l": "엄마",
+       "g": "mom",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "새끼",
+       "l": "새끼",
+       "g": "baby animal, young"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "건강하다고",
+       "l": "건강하다",
+       "g": "that (it is) healthy",
+       "n": "-다고"
+      },
+      " ",
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "밝혔습니다",
+       "l": "밝히다",
+       "g": "revealed, stated",
+       "n": "-혔습니다"
+      },
+      "."
+     ],
+     "en": "When she was first born, neither her sex nor her name was known, but the zoo said that now mother and calf are both healthy."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "수지는 언제 태어났습니까?",
+     "q_en": "When was Suzy born?",
+     "options": [
+      "12월 4일",
+      "1월 4일",
+      "11월 4일"
+     ],
+     "options_en": [
+      "4 December",
+      "4 January",
+      "4 November"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "수지의 아빠는 누구의 오빠입니까?",
+     "q_en": "Whose older brother is Suzy's father?",
+     "options": [
+      "무뎅",
+      "무마나오",
+      "공주"
+     ],
+     "options_en": [
+      "Moo Deng",
+      "Moo Manao",
+      "The princess"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "처음 태어났을 때 알려지지 않았던 것은 무엇입니까?",
+     "q_en": "What was not known when she was first born?",
+     "options": [
+      "엄마의 나이",
+      "성별과 이름",
+      "동물원의 위치"
+     ],
+     "options_en": [
+      "The mother's age",
+      "Her sex and name",
+      "The zoo's location"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "무뎅이",
+      "l": "무뎅",
+      "g": "Moo Deng (famous baby hippo)",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "고모",
+      "l": "고모",
+      "g": "aunt (father's sister)"
+     },
+     " ",
+     {
+      "w": "됐다",
+      "l": "되다",
+      "g": "became",
+      "n": "-됐다"
+     },
+     "…",
+     {
+      "w": "태국",
+      "l": "태국",
+      "g": "Thailand"
+     },
+     " ",
+     {
+      "w": "동물원",
+      "l": "동물원",
+      "g": "zoo"
+     },
+     ", ",
+     {
+      "w": "아기",
+      "l": "아기",
+      "g": "baby"
+     },
+     " ",
+     {
+      "w": "피그미하마",
+      "l": "피그미하마",
+      "g": "pygmy hippo"
+     },
+     " '",
+     {
+      "w": "수지",
+      "l": "수지",
+      "g": "Suzy (hippo's name)"
+     },
+     "' ",
+     {
+      "w": "공개",
+      "l": "공개",
+      "g": "public showing"
+     }
+    ],
+    "en": "Moo Deng becomes an aunt: Thai zoo shows baby pygmy hippo 'Suzy'"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "인터넷",
+       "l": "인터넷",
+       "g": "internet"
+      },
+      " ",
+      {
+       "w": "스타",
+       "l": "스타",
+       "g": "star"
+      },
+      " ",
+      {
+       "w": "피그미하마",
+       "l": "피그미하마",
+       "g": "pygmy hippo"
+      },
+      " '",
+      {
+       "w": "무뎅",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)"
+      },
+      "'",
+      {
+       "w": "의",
+       "l": "의",
+       "g": "(possessive)"
+      },
+      " ",
+      {
+       "w": "조카가",
+       "l": "조카",
+       "g": "niece, nephew",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "처음으로",
+       "l": "처음",
+       "g": "first time",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "일반에",
+       "l": "일반",
+       "g": "the public",
+       "n": "에 = at/in/to/on"
+      },
+      " ",
+      {
+       "w": "공개됐다",
+       "l": "공개되다",
+       "g": "was shown publicly",
+       "n": "-됐다"
+      },
+      ". ",
+      {
+       "w": "태국",
+       "l": "태국",
+       "g": "Thailand"
+      },
+      " ",
+      {
+       "w": "촌부리의",
+       "l": "촌부리",
+       "g": "Chonburi (province in Thailand)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "카오",
+       "l": "카오",
+       "g": "Khao (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "키여우",
+       "l": "키여우",
+       "g": "Kheow (part of zoo name)"
+      },
+      " ",
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "11 month"
+      },
+      " ",
+      {
+       "w": "4일",
+       "l": "4일",
+       "g": "4 day"
+      },
+      " ",
+      {
+       "w": "태어난",
+       "l": "태어나다",
+       "g": "born",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "암컷",
+       "l": "암컷",
+       "g": "female (animal)"
+      },
+      " ",
+      {
+       "w": "새끼를",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "4일",
+       "l": "4일",
+       "g": "4 day"
+      },
+      " ",
+      {
+       "w": "소개하고",
+       "l": "소개하다",
+       "g": "introduced, and",
+       "n": "-하고"
+      },
+      " ",
+      {
+       "w": "이름을",
+       "l": "이름",
+       "g": "name",
+       "n": "을 = object marker"
+      },
+      " '",
+      {
+       "w": "수지",
+       "l": "수지",
+       "g": "Suzy (hippo's name)"
+      },
+      "'",
+      {
+       "w": "로",
+       "l": "로",
+       "g": "(by / as)"
+      },
+      " ",
+      {
+       "w": "정했다고",
+       "l": "정하다",
+       "g": "that (they) decided",
+       "n": "-했다고"
+      },
+      " ",
+      {
+       "w": "밝혔다",
+       "l": "밝히다",
+       "g": "revealed, stated",
+       "n": "-혔다"
+      },
+      "."
+     ],
+     "en": "The niece of the internet-star pygmy hippo 'Moo Deng' has been shown to the public for the first time. Thailand's Khao Kheow Open Zoo in Chonburi said it introduced the female calf born on 4 November on 4 December and named her 'Suzy'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "이름은",
+       "l": "이름",
+       "g": "name",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "우본랏",
+       "l": "우본랏",
+       "g": "Ubolratana (princess)"
+      },
+      " ",
+      {
+       "w": "공주가",
+       "l": "공주",
+       "g": "princess",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "지어",
+       "l": "짓다",
+       "g": "name / make",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "주었다",
+       "l": "주다",
+       "g": "gave",
+       "n": "-었다"
+      },
+      ". ",
+      {
+       "w": "소개",
+       "l": "소개",
+       "g": "introduction"
+      },
+      " ",
+      {
+       "w": "행사는",
+       "l": "행사",
+       "g": "event",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "오전",
+       "l": "오전",
+       "g": "morning (a.m.)"
+      },
+      " ",
+      {
+       "w": "10시",
+       "l": "10시",
+       "g": "10 o'clock"
+      },
+      " ",
+      {
+       "w": "동물원의",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "전시관에서",
+       "l": "전시관",
+       "g": "exhibition hall",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "열렸고",
+       "l": "열리다",
+       "g": "was held, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "동물원",
+       "l": "동물원",
+       "g": "zoo"
+      },
+      " ",
+      {
+       "w": "관계자들이",
+       "l": "관계자",
+       "g": "officials",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "참석했다",
+       "l": "참석하다",
+       "g": "attended",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "The name was given by Princess Ubolratana. The introduction event was held at 10 am at the zoo's exhibit, and zoo officials attended."
+    },
+    {
+     "tokens": [
+      {
+       "w": "수지의",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "어미는",
+       "l": "어미",
+       "g": "mother (of an animal)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "14살",
+       "l": "14살",
+       "g": "14 years old"
+      },
+      " '",
+      {
+       "w": "무마나오",
+       "l": "무마나오",
+       "g": "Moo Manao (hippo's name)"
+      },
+      "'",
+      {
+       "w": "로",
+       "l": "로",
+       "g": "(by / as)"
+      },
+      " ",
+      {
+       "w": "다른",
+       "l": "다르다",
+       "g": "other, different",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "동물원에서",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "옮겨",
+       "l": "옮기다",
+       "g": "move",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "왔고",
+       "l": "오다",
+       "g": "came, and",
+       "n": "-았고"
+      },
+      ", ",
+      {
+       "w": "아비는",
+       "l": "아비",
+       "g": "father (of an animal)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "7살",
+       "l": "7살",
+       "g": "7 years old"
+      },
+      " '",
+      {
+       "w": "무툰",
+       "l": "무툰",
+       "g": "Moo Tun (hippo's name)"
+      },
+      "'",
+      {
+       "w": "이다",
+       "l": "이다",
+       "g": "is",
+       "n": "copula, plain"
+      },
+      ". ",
+      {
+       "w": "무툰은",
+       "l": "무툰",
+       "g": "Moo Tun (hippo's name)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "무뎅의",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "오빠이므로",
+       "l": "오빠",
+       "g": "since (he) is the older brother",
+       "n": "-이므로"
+      },
+      " ",
+      {
+       "w": "무뎅은",
+       "l": "무뎅",
+       "g": "Moo Deng (famous baby hippo)",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "수지의",
+       "l": "수지",
+       "g": "Suzy (hippo's name)",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "고모가",
+       "l": "고모",
+       "g": "aunt (father's sister)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "된다",
+       "l": "되다",
+       "g": "becomes",
+       "n": "-ㄴ다"
+      },
+      "."
+     ],
+     "en": "Suzy's mother is the 14-year-old 'Moo Manao', who was brought from another zoo, and her father is the 7-year-old 'Moo Tun'. Because Moo Tun is Moo Deng's older brother, Moo Deng is Suzy's aunt."
+    },
+    {
+     "tokens": [
+      {
+       "w": "출생",
+       "l": "출생",
+       "g": "birth"
+      },
+      " ",
+      {
+       "w": "직후인",
+       "l": "직후",
+       "g": "just after",
+       "n": "인 = being (modifier)"
+      },
+      " ",
+      {
+       "w": "11월",
+       "l": "11월",
+       "g": "11 month"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "보도에서는",
+       "l": "보도",
+       "g": "news report",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "새끼의",
+       "l": "새끼",
+       "g": "baby animal, young",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "성별이",
+       "l": "성별",
+       "g": "sex (male/female)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "확인되지",
+       "l": "확인되다",
+       "g": "be confirmed",
+       "n": "-지 않았다"
+      },
+      " ",
+      {
+       "w": "않았고",
+       "l": "않다",
+       "g": "did not, and",
+       "n": "-았고"
+      },
+      " ",
+      {
+       "w": "이름도",
+       "l": "이름",
+       "g": "name",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "정해지지",
+       "l": "정해지다",
+       "g": "be decided",
+       "n": "-지 않았다"
+      },
+      " ",
+      {
+       "w": "않았다",
+       "l": "않다",
+       "g": "did not",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "동물원은",
+       "l": "동물원",
+       "g": "zoo",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "어미와",
+       "l": "어미",
+       "g": "mother (of an animal)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "새끼",
+       "l": "새끼",
+       "g": "baby animal, young"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "건강하다고",
+       "l": "건강하다",
+       "g": "that (it is) healthy",
+       "n": "-다고"
+      },
+      " ",
+      {
+       "w": "전했다",
+       "l": "전하다",
+       "g": "reported",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "In reports in early November, just after the birth, the calf's sex had not been confirmed and she had no name yet. The zoo said that both mother and calf are healthy."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "수지는 어느 동물원에서 공개되었는가?",
+     "q_en": "At which zoo was Suzy shown?",
+     "options": [
+      "카오 키여우 동물원",
+      "서울대공원",
+      "에버랜드"
+     ],
+     "options_en": [
+      "Khao Kheow Open Zoo",
+      "Seoul Grand Park",
+      "Everland"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "무마나오는 수지의 누구인가?",
+     "q_en": "Who is Moo Manao to Suzy?",
+     "options": [
+      "언니",
+      "어미",
+      "고모"
+     ],
+     "options_en": [
+      "Older sister",
+      "Mother",
+      "Aunt"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "11월 초 보도에서 확인되지 않았던 것은 무엇인가?",
+     "q_en": "What had not been confirmed in the early-November reports?",
+     "options": [
+      "어미의 건강",
+      "동물원의 이름",
+      "새끼의 성별"
+     ],
+     "options_en": [
+      "The mother's health",
+      "The zoo's name",
+      "The calf's sex"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ }
+}

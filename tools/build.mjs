@@ -3,7 +3,7 @@
 //   node tools/build.mjs                 -> validate all + write index + pages
 //   node tools/build.mjs --check a.json  -> validate only the given files
 //   node tools/build.mjs --pages         -> regenerate the pages only
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { LANGS as LANG_INFO } from '../assets/langs.js';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -67,6 +67,13 @@ export function validate(a, file = '') {
   if (!Array.isArray(a.sources) || a.sources.length < 2) errs.push('"sources" needs at least 2 entries from different outlets');
   (a.sources || []).forEach((s, i) => { if (!s?.name || !/^https?:\/\//.test(s?.url || '')) errs.push(`sources[${i}]: needs name and http(s) url`); });
   if (Array.isArray(a.sources) && new Set(a.sources.map(s => s?.url)).size !== a.sources.length) errs.push('sources: duplicate url');
+  if (a.image) {
+    const im = a.image;
+    if (!/^assets\/img\/[a-z0-9-]+\.(jpg|png|webp)$/.test(im.src || '')) errs.push('image.src must be assets/img/<name>.jpg|png|webp');
+    else if (!existsSync(join(ROOT, im.src))) errs.push(`image.src: file ${im.src} does not exist`);
+    for (const k of ['alt', 'credit']) if (!im[k]) errs.push(`image.${k} is required`);
+    if (!/^https?:\/\//.test(im.url || '')) errs.push('image.url must be the http(s) page of the image licence/source');
+  }
   const stats = {};
   for (const lv of LEVELS) {
     const L = a.levels?.[lv];
@@ -116,6 +123,7 @@ for (const f of files) {
       titles: Object.fromEntries(LEVELS.map(l => [l, a.levels[l].title.tokens.map(t => typeof t === 'string' ? t : t.w).join('')])),
       teaser: A2.paragraphs[0].tokens.map(t => typeof t === 'string' ? t : t.w).join(''),
       size: stats,
+      ...(a.image ? { image: a.image.src, image_alt: a.image.alt } : {}),
     });
   }
 }

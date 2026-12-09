@@ -120,6 +120,7 @@ function card(a, i) {
   const lv = myLevel();
   const rd = S.readInfo(a.id);
   return `<article class="card${i === 0 ? ' lead' : ''}${rd ? ' read' : ''}">
+    ${a.image ? `<a class="thumb" href="#/a/${a.id}/${lv}" tabindex="-1" aria-hidden="true"><img src="${ROOT}${esc(a.image)}" alt="" loading="lazy"></a>` : ''}
     <div class="kicker">${TOPICS[a.topic]}${rd ? ` <span class="read-tag">${readText(rd)}</span>` : ''}</div>
     <h2 lang="${a.lang}"><a href="#/a/${a.id}/${lv}">${esc(a.titles[lv])}</a></h2>
     <p class="en-sub">${esc(a.title_en)}</p>
@@ -159,6 +160,7 @@ async function renderArticle(id, lv) {
       ${a.lang === 'ja' ? `<label class="toggle"><input type="checkbox" id="tg-furi"${p.furigana ? ' checked' : ''}><span>Furigana</span></label>` : ''}
       <span class="hint">Word popups: <b>🔊</b> hears it · <b>★</b> saves it · change in ⚙ Settings on the front page</span>
     </div>
+    ${a.image ? `<figure class="photo"><img src="${ROOT}${esc(a.image.src)}" alt="${esc(a.image.alt)}"><figcaption>${esc(a.image.caption || 'Archive photo, not the animal in this story.')} · <a href="${esc(a.image.url)}" target="_blank" rel="noopener">${esc(a.image.credit)}</a></figcaption></figure>` : ''}
     <div class="body">
       ${L.paragraphs.map((para, i) => `<div class="para"><p class="tx" lang="${a.lang}">${tokensHTML(para.tokens, 'p' + i, a.lang)}</p><p class="en">${esc(para.en)}</p></div>`).join('')}
     </div>

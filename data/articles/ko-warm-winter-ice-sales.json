@@ -1,0 +1,1831 @@
+{
+ "id": "ko-warm-winter-ice-sales",
+ "lang": "ko",
+ "date": "2026-12-08",
+ "topic": "society",
+ "title_en": "A warm December sends ice and ice-cream sales to record highs",
+ "sources": [
+  {
+   "name": "Herald Business",
+   "url": "https://biz.heraldcorp.com/article/10961905"
+  },
+  {
+   "name": "ZDNet Korea",
+   "url": "https://zdnet.co.kr/view/?no=20261208094016"
+  },
+  {
+   "name": "Wikitree",
+   "url": "https://www.wikitree.co.kr/articles/1181245"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "겨울에",
+      "l": "겨울",
+      "g": "winter",
+      "n": "에 = at/in/to/on"
+     },
+     " ",
+     {
+      "w": "아이스크림이",
+      "l": "아이스크림",
+      "g": "ice cream",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "잘",
+      "l": "잘",
+      "g": "well"
+     },
+     " ",
+     {
+      "w": "팔려요",
+      "l": "팔리다",
+      "g": "sell",
+      "n": "-려요"
+     }
+    ],
+    "en": "Ice cream sells well in winter"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "12월인데",
+       "l": "12월",
+       "g": "it is December, but",
+       "n": "-인데"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "포근해요",
+       "l": "포근하다",
+       "g": "mild",
+       "n": "-해요"
+      },
+      ". ",
+      {
+       "w": "그래서",
+       "l": "그래서",
+       "g": "so"
+      },
+      " ",
+      {
+       "w": "편의점에서",
+       "l": "편의점",
+       "g": "convenience store",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "차가운",
+       "l": "차갑다",
+       "g": "cold",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "것이",
+       "l": "것",
+       "g": "thing (subject)"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "팔려요",
+       "l": "팔리다",
+       "g": "sell",
+       "n": "-려요"
+      },
+      "."
+     ],
+     "en": "It's December, but the weather is mild. So cold things are selling a lot in convenience stores."
+    },
+    {
+     "tokens": [
+      {
+       "w": "CU에서는",
+       "l": "CU",
+       "g": "CU (convenience store chain)",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "아이스",
+       "l": "아이스",
+       "g": "iced"
+      },
+      " ",
+      {
+       "w": "아메리카노",
+       "l": "아메리카노",
+       "g": "Americano"
+      },
+      ", ",
+      {
+       "w": "얼음",
+       "l": "얼음",
+       "g": "ice"
+      },
+      ", ",
+      {
+       "w": "아이스크림이",
+       "l": "아이스크림",
+       "g": "ice cream",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "작년보다",
+       "l": "작년",
+       "g": "last year",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "훨씬",
+       "l": "훨씬",
+       "g": "far (more)"
+      },
+      " ",
+      {
+       "w": "많이",
+       "l": "많이",
+       "g": "a lot"
+      },
+      " ",
+      {
+       "w": "팔렸어요",
+       "l": "팔리다",
+       "g": "sold",
+       "n": "-렸어요"
+      },
+      ". ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "기록이에요",
+       "l": "기록",
+       "g": "is a record",
+       "n": "-이에요"
+      },
+      "."
+     ],
+     "en": "At CU, iced Americano, ice and ice cream sold far more than last year. All are early-December records."
+    },
+    {
+     "tokens": [
+      {
+       "w": "반대로",
+       "l": "반대",
+       "g": "opposite",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "핫팩은",
+       "l": "핫팩",
+       "g": "hand warmer",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "덜",
+       "l": "덜",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "팔렸어요",
+       "l": "팔리다",
+       "g": "sold",
+       "n": "-렸어요"
+      },
+      ". ",
+      {
+       "w": "겨울",
+       "l": "겨울",
+       "g": "winter"
+      },
+      " ",
+      {
+       "w": "물건이",
+       "l": "물건",
+       "g": "goods",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "인기가",
+       "l": "인기",
+       "g": "popularity",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "없어요",
+       "l": "없다",
+       "g": "there is no"
+      },
+      "."
+     ],
+     "en": "On the other hand, hand warmers sold less. Winter goods are not popular."
+    },
+    {
+     "tokens": [
+      {
+       "w": "강원도",
+       "l": "강원도",
+       "g": "Gangwon Province"
+      },
+      " ",
+      {
+       "w": "홍천에서는",
+       "l": "홍천",
+       "g": "Hongcheon (place in Gangwon)",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "아이스크림이",
+       "l": "아이스크림",
+       "g": "ice cream",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "18배나",
+       "l": "18배",
+       "g": "18 times (fold)",
+       "n": "나 = or"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "팔렸어요",
+       "l": "팔리다",
+       "g": "sold",
+       "n": "-렸어요"
+      },
+      "!"
+     ],
+     "en": "In Hongcheon in Gangwon Province, about 18 times more ice cream was sold!"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "어느 편의점의 자료예요?",
+     "q_en": "Which convenience store's data is it?",
+     "options": [
+      "CU",
+      "GS25",
+      "세븐일레븐"
+     ],
+     "options_en": [
+      "CU",
+      "GS25",
+      "7-Eleven"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "핫팩 판매는 어떻게 됐어요?",
+     "q_en": "What happened to hand-warmer sales?",
+     "options": [
+      "늘었어요",
+      "줄었어요",
+      "똑같아요"
+     ],
+     "options_en": [
+      "They rose",
+      "They fell",
+      "They stayed the same"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "홍천에서 아이스크림은 얼마나 더 팔렸어요?",
+     "q_en": "How much more ice cream was sold in Hongcheon?",
+     "options": [
+      "약 2배",
+      "약 100배",
+      "약 18배"
+     ],
+     "options_en": [
+      "About 2 times",
+      "About 100 times",
+      "About 18 times"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "포근한",
+      "l": "포근하다",
+      "g": "mild",
+      "n": "-ㄴ"
+     },
+     " ",
+     {
+      "w": "12월",
+      "l": "12월",
+      "g": "12 month"
+     },
+     ", ",
+     {
+      "w": "편의점",
+      "l": "편의점",
+      "g": "convenience store"
+     },
+     " ",
+     {
+      "w": "얼음과",
+      "l": "얼음",
+      "g": "ice",
+      "n": "과 = with/and"
+     },
+     " ",
+     {
+      "w": "아이스크림",
+      "l": "아이스크림",
+      "g": "ice cream"
+     },
+     " ",
+     {
+      "w": "매출",
+      "l": "매출",
+      "g": "sales"
+     },
+     " ",
+     {
+      "w": "역대",
+      "l": "역대",
+      "g": "of all time"
+     },
+     " ",
+     {
+      "w": "최고",
+      "l": "최고",
+      "g": "highest, best"
+     }
+    ],
+    "en": "Mild December: convenience-store ice and ice-cream sales hit record highs"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "올해",
+       "l": "올해",
+       "g": "this year"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초는",
+       "l": "초",
+       "g": "start (of a period)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "예년보다",
+       "l": "예년",
+       "g": "usual year",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "포근했습니다",
+       "l": "포근하다",
+       "g": "was mild",
+       "n": "-했습니다"
+      },
+      ". ",
+      {
+       "w": "그러자",
+       "l": "그러자",
+       "g": "then"
+      },
+      " ",
+      {
+       "w": "편의점의",
+       "l": "편의점",
+       "g": "convenience store",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "겨울",
+       "l": "겨울",
+       "g": "winter"
+      },
+      " ",
+      {
+       "w": "공식이",
+       "l": "공식",
+       "g": "formula",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "뒤집혔습니다",
+       "l": "뒤집히다",
+       "g": "was turned upside down",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "CU가",
+       "l": "CU",
+       "g": "CU (convenience store chain)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "1일부터",
+       "l": "1일",
+       "g": "1 day",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "7일까지의",
+       "l": "7일",
+       "g": "up to the 7th",
+       "n": "까지"
+      },
+      " ",
+      {
+       "w": "판매를",
+       "l": "판매",
+       "g": "sales",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "분석했더니",
+       "l": "분석하다",
+       "g": "when (they) analysed",
+       "n": "-더니"
+      },
+      " ",
+      {
+       "w": "아이스",
+       "l": "아이스",
+       "g": "iced"
+      },
+      " ",
+      {
+       "w": "아메리카노는",
+       "l": "아메리카노",
+       "g": "Americano",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "작년보다",
+       "l": "작년",
+       "g": "last year",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "66.2퍼센트",
+       "l": "66.2퍼센트",
+       "g": "66.2 percent"
+      },
+      ", ",
+      {
+       "w": "얼음은",
+       "l": "얼음",
+       "g": "ice",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "61.4퍼센트",
+       "l": "61.4퍼센트",
+       "g": "61.4 percent"
+      },
+      ", ",
+      {
+       "w": "아이스크림은",
+       "l": "아이스크림",
+       "g": "ice cream",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "34.1퍼센트",
+       "l": "34.1퍼센트",
+       "g": "34.1 percent"
+      },
+      " ",
+      {
+       "w": "더",
+       "l": "더",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "팔렸습니다",
+       "l": "팔리다",
+       "g": "sold",
+       "n": "-렸습니다"
+      },
+      "."
+     ],
+     "en": "The start of December this year was milder than usual. As a result, the convenience-store winter formula was turned upside down. When CU analysed sales from 1 to 7 December, iced Americano had sold 66.2 percent more than last year, ice 61.4 percent more and ice cream 34.1 percent more."
+    },
+    {
+     "tokens": [
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "상품",
+       "l": "상품",
+       "g": "product"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "기준으로",
+       "l": "기준",
+       "g": "standard, basis",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "역대",
+       "l": "역대",
+       "g": "of all time"
+      },
+      " ",
+      {
+       "w": "최고",
+       "l": "최고",
+       "g": "highest, best"
+      },
+      " ",
+      {
+       "w": "매출입니다",
+       "l": "매출",
+       "g": "is sales",
+       "n": "-입니다"
+      },
+      ". ",
+      {
+       "w": "반대로",
+       "l": "반대",
+       "g": "opposite",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "대표적인",
+       "l": "대표적",
+       "g": "typical",
+       "n": "-인"
+      },
+      " ",
+      {
+       "w": "겨울",
+       "l": "겨울",
+       "g": "winter"
+      },
+      " ",
+      {
+       "w": "상품인",
+       "l": "상품",
+       "g": "being a product",
+       "n": "-인"
+      },
+      " ",
+      {
+       "w": "핫팩은",
+       "l": "핫팩",
+       "g": "hand warmer",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "27.7퍼센트",
+       "l": "27.7퍼센트",
+       "g": "27.7 percent"
+      },
+      " ",
+      {
+       "w": "줄었습니다",
+       "l": "줄다",
+       "g": "fell",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "All three products set record sales for the start of December. By contrast, hand warmers, a typical winter product, fell by 27.7 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "지역별",
+       "l": "지역별",
+       "g": "by region"
+      },
+      " ",
+      {
+       "w": "차이도",
+       "l": "차이",
+       "g": "difference",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "컸습니다",
+       "l": "크다",
+       "g": "was big",
+       "n": "-었습니다"
+      },
+      ". ",
+      {
+       "w": "강원도",
+       "l": "강원도",
+       "g": "Gangwon Province"
+      },
+      " ",
+      {
+       "w": "홍천에서는",
+       "l": "홍천",
+       "g": "Hongcheon (place in Gangwon)",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "아이스크림",
+       "l": "아이스크림",
+       "g": "ice cream"
+      },
+      " ",
+      {
+       "w": "매출이",
+       "l": "매출",
+       "g": "sales",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "작년의",
+       "l": "작년",
+       "g": "last year",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "18배로",
+       "l": "18배",
+       "g": "18 times (fold)",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "늘었고",
+       "l": "늘다",
+       "g": "rose, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "인제와",
+       "l": "인제",
+       "g": "Inje (place in Gangwon)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "철원에서도",
+       "l": "철원",
+       "g": "Cheorwon (place in Gangwon)",
+       "n": "에서 = at/in + 도 = also"
+      },
+      " ",
+      {
+       "w": "16배",
+       "l": "16배",
+       "g": "16 times (fold)"
+      },
+      " ",
+      {
+       "w": "넘게",
+       "l": "넘다",
+       "g": "over, more than",
+       "n": "-게"
+      },
+      " ",
+      {
+       "w": "늘었습니다",
+       "l": "늘다",
+       "g": "rose",
+       "n": "-었습니다"
+      },
+      "."
+     ],
+     "en": "Differences between regions were also large. In Hongcheon in Gangwon Province, ice-cream sales grew to about 18 times last year's, and in Inje and Cheorwon they grew more than 16-fold."
+    },
+    {
+     "tokens": [
+      {
+       "w": "CU는",
+       "l": "CU",
+       "g": "CU (convenience store chain)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이번",
+       "l": "이번",
+       "g": "this time"
+      },
+      " ",
+      {
+       "w": "달",
+       "l": "달",
+       "g": "moon"
+      },
+      " ",
+      {
+       "w": "내내",
+       "l": "내내",
+       "g": "throughout"
+      },
+      " ",
+      {
+       "w": "아이스크림",
+       "l": "아이스크림",
+       "g": "ice cream"
+      },
+      " ",
+      {
+       "w": "200여",
+       "l": "200여",
+       "g": "about 200",
+       "n": "여"
+      },
+      " ",
+      {
+       "w": "종을",
+       "l": "종",
+       "g": "species, kind",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "할인하는",
+       "l": "할인하다",
+       "g": "discounting",
+       "n": "-는"
+      },
+      " ",
+      {
+       "w": "행사를",
+       "l": "행사",
+       "g": "event",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "엽니다",
+       "l": "열다",
+       "g": "holds",
+       "n": "-ㅂ니다"
+      },
+      ". ",
+      {
+       "w": "헤럴드경제는",
+       "l": "헤럴드경제",
+       "g": "Herald Business (newspaper)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이런",
+       "l": "이런",
+       "g": "this kind of"
+      },
+      " ",
+      {
+       "w": "포근한",
+       "l": "포근하다",
+       "g": "mild",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " '",
+      {
+       "w": "슈퍼",
+       "l": "슈퍼",
+       "g": "super"
+      },
+      " ",
+      {
+       "w": "엘니뇨",
+       "l": "엘니뇨",
+       "g": "El Niño"
+      },
+      "'",
+      {
+       "w": "의",
+       "l": "의",
+       "g": "(possessive)"
+      },
+      " ",
+      {
+       "w": "영향이라고",
+       "l": "영향",
+       "g": "influence",
+       "n": "이라고 = quotation marker"
+      },
+      " ",
+      {
+       "w": "전했습니다",
+       "l": "전하다",
+       "g": "reported",
+       "n": "-했습니다"
+      },
+      "."
+     ],
+     "en": "CU is holding a sale on around 200 kinds of ice cream throughout this month. Herald Business reported that this mild weather is an effect of a 'super El Niño'."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "CU는 언제 판매를 분석했습니까?",
+     "q_en": "When did CU analyse sales?",
+     "options": [
+      "11월 한 달 동안",
+      "12월 1일부터 7일까지",
+      "작년 겨울 내내"
+     ],
+     "options_en": [
+      "During the whole of November",
+      "From 1 to 7 December",
+      "Throughout last winter"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "핫팩 매출은 어떻게 변했습니까?",
+     "q_en": "How did hand-warmer sales change?",
+     "options": [
+      "27.7퍼센트 늘었습니다",
+      "변하지 않았습니다",
+      "27.7퍼센트 줄었습니다"
+     ],
+     "options_en": [
+      "Rose 27.7 percent",
+      "Did not change",
+      "Fell 27.7 percent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "포근한 날씨의 원인으로 무엇을 꼽았습니까?",
+     "q_en": "What did the report name as the cause of the mild weather?",
+     "options": [
+      "슈퍼 엘니뇨",
+      "새로운 법",
+      "아이스크림 행사"
+     ],
+     "options_en": [
+      "A super El Niño",
+      "A new law",
+      "The ice-cream sale"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "12월에",
+      "l": "12월",
+      "g": "12 month",
+      "n": "에 = at/in/to/on"
+     },
+     " ",
+     {
+      "w": "아이스크림",
+      "l": "아이스크림",
+      "g": "ice cream"
+     },
+     " ",
+     {
+      "w": "열풍",
+      "l": "열풍",
+      "g": "craze, boom"
+     },
+     "…",
+     {
+      "w": "이상",
+      "l": "이상",
+      "g": "more than"
+     },
+     " ",
+     {
+      "w": "고온이",
+      "l": "고온",
+      "g": "high temperature",
+      "n": "이 = subject marker"
+     },
+     " ",
+     {
+      "w": "뒤집은",
+      "l": "뒤집다",
+      "g": "overturned",
+      "n": "-ㄴ"
+     },
+     " ",
+     {
+      "w": "겨울",
+      "l": "겨울",
+      "g": "winter"
+     },
+     " ",
+     {
+      "w": "소비",
+      "l": "소비",
+      "g": "consumption, spending"
+     },
+     " ",
+     {
+      "w": "공식",
+      "l": "공식",
+      "g": "formula"
+     }
+    ],
+    "en": "Ice-cream boom in December: unusual warmth overturns the winter spending formula"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초순의",
+       "l": "초순",
+       "g": "first ten days",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "포근한",
+       "l": "포근하다",
+       "g": "mild",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "편의점",
+       "l": "편의점",
+       "g": "convenience store"
+      },
+      " ",
+      {
+       "w": "매대의",
+       "l": "매대",
+       "g": "shelf, display stand",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "풍경을",
+       "l": "풍경",
+       "g": "scenery",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "바꿔",
+       "l": "바꾸다",
+       "g": "changed",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "놓았다",
+       "l": "놓다",
+       "g": "set, laid",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "CU가",
+       "l": "CU",
+       "g": "CU (convenience store chain)",
+       "n": "가 = subject marker"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "1",
+       "l": "1",
+       "g": "1"
+      },
+      "~",
+      {
+       "w": "7일",
+       "l": "7일",
+       "g": "7 day"
+      },
+      " ",
+      {
+       "w": "판매",
+       "l": "판매",
+       "g": "sales"
+      },
+      " ",
+      {
+       "w": "자료를",
+       "l": "자료",
+       "g": "data",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "집계한",
+       "l": "집계하다",
+       "g": "tallied",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "결과",
+       "l": "결과",
+       "g": "result"
+      },
+      " ",
+      {
+       "w": "아이스",
+       "l": "아이스",
+       "g": "iced"
+      },
+      " ",
+      {
+       "w": "아메리카노는",
+       "l": "아메리카노",
+       "g": "Americano",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "작년",
+       "l": "작년",
+       "g": "last year"
+      },
+      " ",
+      {
+       "w": "같은",
+       "l": "같다",
+       "g": "same, similar",
+       "n": "-은"
+      },
+      " ",
+      {
+       "w": "기간보다",
+       "l": "기간",
+       "g": "period",
+       "n": "보다 = than"
+      },
+      " ",
+      {
+       "w": "66.2퍼센트",
+       "l": "66.2퍼센트",
+       "g": "66.2 percent"
+      },
+      ", ",
+      {
+       "w": "얼음은",
+       "l": "얼음",
+       "g": "ice",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "61.4퍼센트",
+       "l": "61.4퍼센트",
+       "g": "61.4 percent"
+      },
+      ", ",
+      {
+       "w": "아이스크림은",
+       "l": "아이스크림",
+       "g": "ice cream",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "34.1퍼센트",
+       "l": "34.1퍼센트",
+       "g": "34.1 percent"
+      },
+      " ",
+      {
+       "w": "늘어",
+       "l": "늘다",
+       "g": "increase",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "세",
+       "l": "세",
+       "g": "three",
+       "n": "(before a counter)"
+      },
+      " ",
+      {
+       "w": "품목",
+       "l": "품목",
+       "g": "item, product"
+      },
+      " ",
+      {
+       "w": "모두",
+       "l": "모두",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "12월",
+       "l": "12월",
+       "g": "12 month"
+      },
+      " ",
+      {
+       "w": "초",
+       "l": "초",
+       "g": "start (of a period)"
+      },
+      " ",
+      {
+       "w": "기준",
+       "l": "기준",
+       "g": "standard, basis"
+      },
+      " ",
+      {
+       "w": "역대",
+       "l": "역대",
+       "g": "of all time"
+      },
+      " ",
+      {
+       "w": "최고",
+       "l": "최고",
+       "g": "highest, best"
+      },
+      " ",
+      {
+       "w": "매출을",
+       "l": "매출",
+       "g": "sales",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "기록했다",
+       "l": "기록하다",
+       "g": "recorded",
+       "n": "-했다"
+      },
+      "."
+     ],
+     "en": "The mild weather of early December has changed the look of convenience-store shelves. According to CU's tally of sales data for 1–7 December, iced Americano rose 66.2 percent from the same period last year, ice 61.4 percent and ice cream 34.1 percent, so all three items recorded their highest-ever sales for early December."
+    },
+    {
+     "tokens": [
+      {
+       "w": "따뜻한",
+       "l": "따뜻하다",
+       "g": "warm",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "커피도",
+       "l": "커피",
+       "g": "coffee",
+       "n": "도 = also"
+      },
+      " ",
+      {
+       "w": "5.9퍼센트",
+       "l": "5.9퍼센트",
+       "g": "5.9 percent"
+      },
+      " ",
+      {
+       "w": "늘었지만",
+       "l": "늘다",
+       "g": "rose, but",
+       "n": "-었지만"
+      },
+      " ",
+      {
+       "w": "차가운",
+       "l": "차갑다",
+       "g": "cold",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "커피의",
+       "l": "커피",
+       "g": "coffee",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "증가",
+       "l": "증가",
+       "g": "increase"
+      },
+      " ",
+      {
+       "w": "폭에는",
+       "l": "폭",
+       "g": "extent, width",
+       "n": "에 = at/in + 는 = topic"
+      },
+      " ",
+      {
+       "w": "크게",
+       "l": "크게",
+       "g": "greatly"
+      },
+      " ",
+      {
+       "w": "못",
+       "l": "못",
+       "g": "not (unable to)"
+      },
+      " ",
+      {
+       "w": "미쳤고",
+       "l": "미치다",
+       "g": "reached / affected, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "핫팩",
+       "l": "핫팩",
+       "g": "hand warmer"
+      },
+      " ",
+      {
+       "w": "매출은",
+       "l": "매출",
+       "g": "sales",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "27.7퍼센트",
+       "l": "27.7퍼센트",
+       "g": "27.7 percent"
+      },
+      " ",
+      {
+       "w": "줄었다",
+       "l": "줄다",
+       "g": "fell",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "Hot coffee also rose by 5.9 percent, but fell far short of the increase in cold coffee, while hand-warmer sales fell by 27.7 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "지역별로는",
+       "l": "지역별",
+       "g": "by region",
+       "n": "로는"
+      },
+      " ",
+      {
+       "w": "남부권에서",
+       "l": "남부권",
+       "g": "southern area",
+       "n": "에서 = at/in/from (place)"
+      },
+      " ",
+      {
+       "w": "아이스",
+       "l": "아이스",
+       "g": "iced"
+      },
+      " ",
+      {
+       "w": "아메리카노",
+       "l": "아메리카노",
+       "g": "Americano"
+      },
+      " ",
+      {
+       "w": "매출이",
+       "l": "매출",
+       "g": "sales",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "75.1퍼센트",
+       "l": "75.1퍼센트",
+       "g": "75.1 percent"
+      },
+      " ",
+      {
+       "w": "늘었고",
+       "l": "늘다",
+       "g": "rose, and",
+       "n": "-었고"
+      },
+      ", ",
+      {
+       "w": "부산에서는",
+       "l": "부산",
+       "g": "Busan",
+       "n": "에서 = at/in (place of action) + 는 = topic"
+      },
+      " ",
+      {
+       "w": "93.9퍼센트까지",
+       "l": "93.9퍼센트",
+       "g": "93.9 percent",
+       "n": "까지 = until/even"
+      },
+      " ",
+      {
+       "w": "치솟았다",
+       "l": "치솟다",
+       "g": "shot up",
+       "n": "-았다"
+      },
+      ". ",
+      {
+       "w": "아이스크림은",
+       "l": "아이스크림",
+       "g": "ice cream",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "강원도",
+       "l": "강원도",
+       "g": "Gangwon Province"
+      },
+      " ",
+      {
+       "w": "홍천이",
+       "l": "홍천",
+       "g": "Hongcheon (place in Gangwon)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "약",
+       "l": "약",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "18배로",
+       "l": "18배",
+       "g": "18 times (fold)",
+       "n": "로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "늘어",
+       "l": "늘다",
+       "g": "increase",
+       "n": "-어"
+      },
+      " ",
+      {
+       "w": "가장",
+       "l": "가장",
+       "g": "most"
+      },
+      " ",
+      {
+       "w": "높았고",
+       "l": "높다",
+       "g": "was high, and",
+       "n": "-았고"
+      },
+      ", ",
+      {
+       "w": "인제와",
+       "l": "인제",
+       "g": "Inje (place in Gangwon)",
+       "n": "와 = with/and"
+      },
+      " ",
+      {
+       "w": "철원이",
+       "l": "철원",
+       "g": "Cheorwon (place in Gangwon)",
+       "n": "이 = subject marker"
+      },
+      " ",
+      {
+       "w": "그",
+       "l": "그",
+       "g": "that, the"
+      },
+      " ",
+      {
+       "w": "뒤를",
+       "l": "뒤",
+       "g": "after, back",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "이었다",
+       "l": "이다",
+       "g": "was",
+       "n": "-었다"
+      },
+      "."
+     ],
+     "en": "By region, iced Americano sales rose 75.1 percent in the southern area, and shot up as much as 93.9 percent in Busan. Ice cream grew about 18-fold in Hongcheon in Gangwon Province, the highest, followed by Inje and Cheorwon."
+    },
+    {
+     "tokens": [
+      {
+       "w": "CU는",
+       "l": "CU",
+       "g": "CU (convenience store chain)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "이달",
+       "l": "이달",
+       "g": "this month"
+      },
+      " ",
+      {
+       "w": "아이스크림",
+       "l": "아이스크림",
+       "g": "ice cream"
+      },
+      " ",
+      {
+       "w": "200여",
+       "l": "200여",
+       "g": "about 200",
+       "n": "여"
+      },
+      " ",
+      {
+       "w": "종을",
+       "l": "종",
+       "g": "species, kind",
+       "n": "을 = object marker"
+      },
+      " ",
+      {
+       "w": "대상으로",
+       "l": "대상",
+       "g": "target",
+       "n": "으로 = by/as/to"
+      },
+      " ",
+      {
+       "w": "할인",
+       "l": "할인",
+       "g": "discount"
+      },
+      " ",
+      {
+       "w": "행사를",
+       "l": "행사",
+       "g": "event",
+       "n": "를 = object marker"
+      },
+      " ",
+      {
+       "w": "진행한다",
+       "l": "진행하다",
+       "g": "carries out",
+       "n": "-ㄴ다"
+      },
+      ". ",
+      {
+       "w": "헤럴드경제는",
+       "l": "헤럴드경제",
+       "g": "Herald Business (newspaper)",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "겨울",
+       "l": "겨울",
+       "g": "winter"
+      },
+      " ",
+      {
+       "w": "초입부터",
+       "l": "초입",
+       "g": "beginning",
+       "n": "부터 = from/since"
+      },
+      " ",
+      {
+       "w": "이어진",
+       "l": "이어지다",
+       "g": "continued",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "포근한",
+       "l": "포근하다",
+       "g": "mild",
+       "n": "-ㄴ"
+      },
+      " ",
+      {
+       "w": "날씨가",
+       "l": "날씨",
+       "g": "weather",
+       "n": "가 = subject marker"
+      },
+      " '",
+      {
+       "w": "슈퍼",
+       "l": "슈퍼",
+       "g": "super"
+      },
+      " ",
+      {
+       "w": "엘니뇨",
+       "l": "엘니뇨",
+       "g": "El Niño"
+      },
+      "'",
+      {
+       "w": "의",
+       "l": "의",
+       "g": "(possessive)"
+      },
+      " ",
+      {
+       "w": "영향이라고",
+       "l": "영향",
+       "g": "influence",
+       "n": "이라고 = quotation marker"
+      },
+      " ",
+      {
+       "w": "전했다",
+       "l": "전하다",
+       "g": "reported",
+       "n": "-했다"
+      },
+      ". ",
+      {
+       "w": "다만",
+       "l": "다만",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "이",
+       "l": "이",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "수치는",
+       "l": "수치",
+       "g": "figure, value",
+       "n": "는 = topic marker"
+      },
+      " ",
+      {
+       "w": "CU",
+       "l": "CU",
+       "g": "CU (convenience store chain)"
+      },
+      " ",
+      {
+       "w": "한",
+       "l": "한",
+       "g": "one, a"
+      },
+      " ",
+      {
+       "w": "곳의",
+       "l": "곳",
+       "g": "place",
+       "n": "의 = possessive marker"
+      },
+      " ",
+      {
+       "w": "자료라는",
+       "l": "자료",
+       "g": "data",
+       "n": "라는 = called/named"
+      },
+      " ",
+      {
+       "w": "점은",
+       "l": "점",
+       "g": "point",
+       "n": "은 = topic marker"
+      },
+      " ",
+      {
+       "w": "감안해야",
+       "l": "감안하다",
+       "g": "must take into account",
+       "n": "-아/어야"
+      },
+      " ",
+      {
+       "w": "한다",
+       "l": "하다",
+       "g": "does",
+       "n": "-ㄴ다"
+      },
+      "."
+     ],
+     "en": "CU is running a sale on around 200 kinds of ice cream this month. Herald Business reported that the mild weather that has continued since the start of winter is an effect of a 'super El Niño'. It should be borne in mind, however, that these figures are from CU alone."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "부산에서 아이스 아메리카노 매출은 얼마나 늘었는가?",
+     "q_en": "By how much did iced Americano sales rise in Busan?",
+     "options": [
+      "9.39퍼센트",
+      "39퍼센트",
+      "93.9퍼센트"
+     ],
+     "options_en": [
+      "9.39 percent",
+      "39 percent",
+      "93.9 percent"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "따뜻한 커피의 매출은 어땠는가?",
+     "q_en": "What about hot coffee sales?",
+     "options": [
+      "5.9퍼센트 늘었다",
+      "27.7퍼센트 줄었다",
+      "가장 많이 늘었다"
+     ],
+     "options_en": [
+      "Rose 5.9 percent",
+      "Fell 27.7 percent",
+      "Rose the most"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "기사가 짚은 한계는 무엇인가?",
+     "q_en": "What limitation does the article point out?",
+     "options": [
+      "조사 기간이 너무 길다는 점",
+      "CU 한 곳의 자료라는 점",
+      "아이스크림만 조사했다는 점"
+     ],
+     "options_en": [
+      "The survey period is too long",
+      "The figures are from CU alone",
+      "Only ice cream was surveyed"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

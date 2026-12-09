@@ -344,3 +344,12 @@ mark { background: var(--hl); color: inherit; padding: 0 1px; }
 .settings { margin: 0 0 18px; border-bottom: 1px solid var(--rule); font: 13px var(--sans); color: var(--ink-2); }
 .settings summary { cursor: pointer; padding: 6px 0; font-weight: 600; color: var(--ink); }
 .settings .frow { margin: 8px 0; }
+
+/* photos */
+.thumb { display: block; margin: 0 0 12px; }
+.thumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--rule); }
+.card.lead .thumb { display: none; }
+.photo { margin: 18px 0 26px; }
+.photo img { display: block; width: 100%; max-height: 420px; object-fit: cover; border: 1px solid var(--rule); }
+.photo figcaption { margin-top: 6px; font-size: 13px; color: var(--ink-3); line-height: 1.4; }
+.photo figcaption a { color: inherit; }
