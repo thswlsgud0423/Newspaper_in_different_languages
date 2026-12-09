@@ -1,0 +1,2804 @@
+{
+ "id": "de-siemens-nvidia-ai-factory-design",
+ "lang": "de",
+ "date": "2026-12-01",
+ "topic": "science",
+ "title_en": "Siemens, Nvidia and Stulz present a blueprint for AI data centres",
+ "sources": [
+  {
+   "name": "Wirtschaftszeit",
+   "url": "https://www.wirtschaftszeit.at/news/siemens-nvidia-und-stulz-entwickeln-100-mw-blaupause-fuer-ki-rechenzentren/"
+  },
+  {
+   "name": "Elektro Automatisierung",
+   "url": "https://www.elektro-automatisierung-digital.de/branchennews/siemens-nvidia-stulz-entwickeln-referenzarchitektur-ki-rechenzentren-100-megawatt"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Ein",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "Bauplan",
+      "l": "der Bauplan",
+      "g": "building plan"
+     },
+     " ",
+     {
+      "w": "für",
+      "l": "für",
+      "g": "for"
+     },
+     " ",
+     {
+      "w": "Rechenzentren",
+      "l": "das Rechenzentrum",
+      "g": "data centres"
+     }
+    ],
+    "en": "A building plan for data centres"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Künstliche",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      " ",
+      {
+       "w": "braucht",
+       "l": "brauchen",
+       "g": "needs"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      ". ",
+      {
+       "w": "Diese",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      " ",
+      {
+       "w": "stehen",
+       "l": "stehen",
+       "g": "stand, are located"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "großen",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Gebäuden",
+       "l": "das Gebäude",
+       "g": "buildings"
+      },
+      ". ",
+      {
+       "w": "Man",
+       "l": "man",
+       "g": "one, people"
+      },
+      " ",
+      {
+       "w": "nennt",
+       "l": "nennen",
+       "g": "calls"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "them"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      "."
+     ],
+     "en": "Artificial intelligence needs a great many computers. These computers are in large buildings. They are called data centres."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "anderen",
+       "l": "ander",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Bauplan",
+       "l": "der Bauplan",
+       "g": "building plan"
+      },
+      " ",
+      {
+       "w": "gemacht",
+       "l": "machen",
+       "g": "made"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Partner",
+       "l": "der Partner",
+       "g": "partners"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Stulz",
+       "l": "Stulz",
+       "g": "Stulz (cooling company)"
+      },
+      "."
+     ],
+     "en": "Siemens has made a building plan with two other companies. The partners are Nvidia and Stulz."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "liefert",
+       "l": "liefern",
+       "g": "supplies"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Technik",
+       "l": "die Technik",
+       "g": "technology"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Strom",
+       "l": "der Strom",
+       "g": "electricity"
+      },
+      ". ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "liefert",
+       "l": "liefern",
+       "g": "supplies"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Computertechnik",
+       "l": "die Computertechnik",
+       "g": "computer technology"
+      },
+      ". ",
+      {
+       "w": "Stulz",
+       "l": "Stulz",
+       "g": "Stulz (cooling company)"
+      },
+      " ",
+      {
+       "w": "kühlt",
+       "l": "kühlen",
+       "g": "cools"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "get"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "heiß",
+       "l": "heiß",
+       "g": "hot"
+      },
+      "."
+     ],
+     "en": "Siemens supplies the technology for electricity. Nvidia supplies the computer technology. Stulz cools the computers, because they get very hot."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Teile",
+       "l": "das Teil",
+       "g": "parts"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Fabrik",
+       "l": "die Fabrik",
+       "g": "factory"
+      },
+      " ",
+      {
+       "w": "fertig",
+       "l": "fertig",
+       "g": "finished"
+      },
+      " ",
+      {
+       "w": "gebaut",
+       "l": "bauen",
+       "g": "built"
+      },
+      ". ",
+      {
+       "w": "So",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "kann",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "man",
+       "l": "man",
+       "g": "one, people"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rechenzentrum",
+       "l": "das Rechenzentrum",
+       "g": "data centre"
+      },
+      " ",
+      {
+       "w": "schneller",
+       "l": "schnell",
+       "g": "faster"
+      },
+      " ",
+      {
+       "w": "bauen",
+       "l": "bauen",
+       "g": "build"
+      },
+      "."
+     ],
+     "en": "Many parts are finished in the factory. That way a data centre can be built faster."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Plan",
+       "l": "der Plan",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "große",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Anlagen",
+       "l": "die Anlage",
+       "g": "facilities"
+      },
+      " ",
+      {
+       "w": "gedacht",
+       "l": "denken",
+       "g": "intended"
+      },
+      ". ",
+      {
+       "w": "Wer",
+       "l": "wer",
+       "g": "whoever"
+      },
+      " ",
+      {
+       "w": "so",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rechenzentrum",
+       "l": "das Rechenzentrum",
+       "g": "data centre"
+      },
+      " ",
+      {
+       "w": "bauen",
+       "l": "bauen",
+       "g": "build"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      ", ",
+      {
+       "w": "muss",
+       "l": "müssen",
+       "g": "must"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "alles",
+       "l": "alles",
+       "g": "everything"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "neu",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "planen",
+       "l": "planen",
+       "g": "plan"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "spart",
+       "l": "sparen",
+       "g": "saves"
+      },
+      " ",
+      {
+       "w": "Zeit",
+       "l": "die Zeit",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Arbeit",
+       "l": "die Arbeit",
+       "g": "work"
+      },
+      "."
+     ],
+     "en": "The plan is intended for very large facilities. Anyone who wants to build such a data centre does not have to plan everything from scratch. That saves time and work."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wo stehen die vielen Computer?",
+     "q_en": "Where are the many computers?",
+     "options": [
+      "In Schulen",
+      "In Zügen",
+      "In Rechenzentren"
+     ],
+     "options_en": [
+      "In schools",
+      "In trains",
+      "In data centres"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was macht die Firma Stulz?",
+     "q_en": "What does the company Stulz do?",
+     "options": [
+      "Sie kühlt die Computer",
+      "Sie baut Autos",
+      "Sie verkauft Aktien"
+     ],
+     "options_en": [
+      "It cools the computers",
+      "It builds cars",
+      "It sells shares"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Warum baut man Teile in der Fabrik fertig?",
+     "q_en": "Why are parts finished in the factory?",
+     "options": [
+      "Damit es teurer wird",
+      "Damit es schneller geht",
+      "Damit es heißer wird"
+     ],
+     "options_en": [
+      "So that it gets more expensive",
+      "So that it goes faster",
+      "So that it gets hotter"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Siemens",
+      "l": "Siemens",
+      "g": "Siemens (German technology group)"
+     },
+     ", ",
+     {
+      "w": "Nvidia",
+      "l": "Nvidia",
+      "g": "Nvidia (US chip maker)"
+     },
+     " ",
+     {
+      "w": "und",
+      "l": "und",
+      "g": "and"
+     },
+     " ",
+     {
+      "w": "Stulz",
+      "l": "Stulz",
+      "g": "Stulz (cooling company)"
+     },
+     " ",
+     {
+      "w": "planen",
+      "l": "planen",
+      "g": "plan"
+     },
+     " ",
+     {
+      "w": "die",
+      "l": "die",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "KI-Fabrik",
+      "l": "die KI-Fabrik",
+      "g": "AI factory"
+     }
+    ],
+    "en": "Siemens, Nvidia and Stulz plan the AI factory"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Immer",
+       "l": "immer",
+       "g": "ever"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want to"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "künstliche",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      " ",
+      {
+       "w": "bauen",
+       "l": "bauen",
+       "g": "build"
+      },
+      ". ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      ", ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Chiphersteller",
+       "l": "der Chiphersteller",
+       "g": "chip maker"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kühlspezialist",
+       "l": "der Kühlspezialist",
+       "g": "cooling specialist"
+      },
+      " ",
+      {
+       "w": "Stulz",
+       "l": "Stulz",
+       "g": "Stulz (cooling company)"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      " ",
+      {
+       "w": "dafür",
+       "l": "dafür",
+       "g": "for this"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "gemeinsame",
+       "l": "gemeinsam",
+       "g": "joint"
+      },
+      " ",
+      {
+       "w": "Vorlage",
+       "l": "die Vorlage",
+       "g": "template"
+      },
+      " ",
+      {
+       "w": "entwickelt",
+       "l": "entwickeln",
+       "g": "developed"
+      },
+      "."
+     ],
+     "en": "More and more companies want to build data centres for artificial intelligence. Siemens, the chip maker Nvidia and the cooling specialist Stulz have developed a joint template for this."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Vorlage",
+       "l": "die Vorlage",
+       "g": "template"
+      },
+      " ",
+      {
+       "w": "beschreibt",
+       "l": "beschreiben",
+       "g": "describes"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Anlage",
+       "l": "die Anlage",
+       "g": "facility, system"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Leistung",
+       "l": "die Leistung",
+       "g": "power capacity"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "100",
+       "l": "100",
+       "g": "100"
+      },
+      " ",
+      {
+       "w": "Megawatt",
+       "l": "das Megawatt",
+       "g": "megawatts"
+      },
+      ". ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "erklärt",
+       "l": "erklären",
+       "g": "explains"
+      },
+      ", ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "Stromversorgung",
+       "l": "die Stromversorgung",
+       "g": "power supply"
+      },
+      ", ",
+      {
+       "w": "Kühlung",
+       "l": "die Kühlung",
+       "g": "cooling"
+      },
+      ", ",
+      {
+       "w": "Steuerung",
+       "l": "die Steuerung",
+       "g": "control"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      " ",
+      {
+       "w": "zusammenarbeiten",
+       "l": "zusammenarbeiten",
+       "g": "work together"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      "."
+     ],
+     "en": "The template describes a facility with a capacity of 100 megawatts. It explains how power supply, cooling, control and computers are to work together."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "wichtiger",
+       "l": "wichtig",
+       "g": "important"
+      },
+      " ",
+      {
+       "w": "Punkt",
+       "l": "der Punkt",
+       "g": "point"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Tempo",
+       "l": "das Tempo",
+       "g": "speed"
+      },
+      ": ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Module",
+       "l": "das Modul",
+       "g": "modules"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Strom",
+       "l": "der Strom",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      " ",
+      {
+       "w": "vorher",
+       "l": "vorher",
+       "g": "beforehand"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Fabrik",
+       "l": "die Fabrik",
+       "g": "factory"
+      },
+      " ",
+      {
+       "w": "gebaut",
+       "l": "bauen",
+       "g": "built"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "getestet",
+       "l": "testen",
+       "g": "tested"
+      },
+      ". ",
+      {
+       "w": "Laut",
+       "l": "laut",
+       "g": "according to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Partnern",
+       "l": "der Partner",
+       "g": "partners"
+      },
+      " ",
+      {
+       "w": "kann",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stromtechnik",
+       "l": "die Stromtechnik",
+       "g": "electrical equipment"
+      },
+      " ",
+      {
+       "w": "so",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "50",
+       "l": "50",
+       "g": "50"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "schneller",
+       "l": "schnell",
+       "g": "faster"
+      },
+      " ",
+      {
+       "w": "bereitstehen",
+       "l": "bereitstehen",
+       "g": "be ready"
+      },
+      "."
+     ],
+     "en": "An important point is speed: the power modules are built and tested in the factory beforehand. According to the partners, the electrical equipment can be ready up to 50 percent faster this way."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Angebot",
+       "l": "das Angebot",
+       "g": "offer"
+      },
+      " ",
+      {
+       "w": "richtet",
+       "l": "sich richten",
+       "g": "is aimed"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "große",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Cloud-Anbieter",
+       "l": "der Cloud-Anbieter",
+       "g": "cloud providers"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Betreiber",
+       "l": "der Betreiber",
+       "g": "operators"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "who"
+      },
+      " ",
+      {
+       "w": "Flächen",
+       "l": "die Fläche",
+       "g": "space, floor areas"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      " ",
+      {
+       "w": "vermieten",
+       "l": "vermieten",
+       "g": "rent out"
+      },
+      ". ",
+      {
+       "w": "Wo",
+       "l": "wo",
+       "g": "where"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "erste",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "Anlage",
+       "l": "die Anlage",
+       "g": "facility, system"
+      },
+      " ",
+      {
+       "w": "entsteht",
+       "l": "entstehen",
+       "g": "is being built"
+      },
+      ", ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "gesagt",
+       "l": "sagen",
+       "g": "said"
+      },
+      "."
+     ],
+     "en": "The offer is aimed at large cloud providers and at operators who rent out space in data centres. The companies have not said where the first facility will be built."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Software",
+       "l": "die Software",
+       "g": "software"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anlage",
+       "l": "die Anlage",
+       "g": "facility, system"
+      },
+      " ",
+      {
+       "w": "überwachen",
+       "l": "überwachen",
+       "g": "monitor"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "steuern",
+       "l": "steuern",
+       "g": "control"
+      },
+      ", ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Beispiel",
+       "l": "das Beispiel",
+       "g": "example"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stromverbrauch",
+       "l": "der Stromverbrauch",
+       "g": "power consumption"
+      },
+      ". ",
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Brandschutz",
+       "l": "der Brandschutz",
+       "g": "fire protection"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "undichten",
+       "l": "undicht",
+       "g": "leaking"
+      },
+      " ",
+      {
+       "w": "Stellen",
+       "l": "die Stelle",
+       "g": "positions"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "eingeplant",
+       "l": "einplanen",
+       "g": "planned in"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "wichtig",
+       "l": "wichtig",
+       "g": "important"
+      },
+      ", ",
+      {
+       "w": "weil",
+       "l": "weil",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "manche",
+       "l": "manch",
+       "g": "some"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Flüssigkeit",
+       "l": "die Flüssigkeit",
+       "g": "liquid"
+      },
+      " ",
+      {
+       "w": "gekühlt",
+       "l": "kühlen",
+       "g": "cooled"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      ". ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "gesamten",
+       "l": "gesamt",
+       "g": "entire"
+      },
+      " ",
+      {
+       "w": "Entwurf",
+       "l": "der Entwurf",
+       "g": "design, draft"
+      },
+      " ",
+      {
+       "w": "geprüft",
+       "l": "prüfen",
+       "g": "tested"
+      },
+      "."
+     ],
+     "en": "Siemens software is to monitor and control the facility, for example its power consumption. Fire protection and the detection of leaks are also included. This is important because some computers are cooled with liquid. Nvidia has checked the entire design."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welche Leistung hat die geplante Anlage?",
+     "q_en": "What capacity does the planned facility have?",
+     "options": [
+      "100 Megawatt",
+      "10 Megawatt",
+      "500 Megawatt"
+     ],
+     "options_en": [
+      "100 megawatts",
+      "10 megawatts",
+      "500 megawatts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie soll Zeit gespart werden?",
+     "q_en": "How is time to be saved?",
+     "options": [
+      "Durch kleinere Computer",
+      "Durch vorgefertigte Strommodule",
+      "Durch weniger Kühlung"
+     ],
+     "options_en": [
+      "Through smaller computers",
+      "Through prefabricated power modules",
+      "Through less cooling"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was haben die Firmen nicht gesagt?",
+     "q_en": "What have the companies not said?",
+     "options": [
+      "Wer die Partner sind",
+      "Wer die Kühlung liefert",
+      "Wo die erste Anlage entsteht"
+     ],
+     "options_en": [
+      "Who the partners are",
+      "Who supplies the cooling",
+      "Where the first facility will be built"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Blaupause",
+      "l": "die Blaupause",
+      "g": "blueprint"
+     },
+     " ",
+     {
+      "w": "für",
+      "l": "für",
+      "g": "for"
+     },
+     " ",
+     {
+      "w": "Hyperscale",
+      "l": "das Hyperscale",
+      "g": "very large data-centre scale"
+     },
+     ": ",
+     {
+      "w": "Siemens",
+      "l": "Siemens",
+      "g": "Siemens (German technology group)"
+     },
+     " ",
+     {
+      "w": "rüstet",
+      "l": "sich rüsten",
+      "g": "gears up"
+     },
+     " ",
+     {
+      "w": "sich",
+      "l": "sich",
+      "g": "itself"
+     },
+     " ",
+     {
+      "w": "für",
+      "l": "für",
+      "g": "for"
+     },
+     " ",
+     {
+      "w": "den",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "KI-Boom",
+      "l": "der KI-Boom",
+      "g": "AI boom"
+     }
+    ],
+    "en": "Blueprint for hyperscale: Siemens gears up for the AI boom"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Gemeinsam",
+       "l": "gemeinsam",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Stulz",
+       "l": "Stulz",
+       "g": "Stulz (cooling company)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Referenzarchitektur",
+       "l": "die Referenzarchitektur",
+       "g": "reference design"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "KI-Rechenzentren",
+       "l": "das KI-Rechenzentrum",
+       "g": "AI data centres"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Leistung",
+       "l": "die Leistung",
+       "g": "power capacity"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "100",
+       "l": "100",
+       "g": "100"
+      },
+      " ",
+      {
+       "w": "Megawatt",
+       "l": "das Megawatt",
+       "g": "megawatts"
+      },
+      " ",
+      {
+       "w": "vorgestellt",
+       "l": "vorstellen",
+       "g": "presented"
+      },
+      ". ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Entwurf",
+       "l": "der Entwurf",
+       "g": "design, draft"
+      },
+      " ",
+      {
+       "w": "verbindet",
+       "l": "verbinden",
+       "g": "combines"
+      },
+      " ",
+      {
+       "w": "Stromversorgung",
+       "l": "die Stromversorgung",
+       "g": "power supply"
+      },
+      ", ",
+      {
+       "w": "Kühlung",
+       "l": "die Kühlung",
+       "g": "cooling"
+      },
+      ", ",
+      {
+       "w": "Automatisierung",
+       "l": "die Automatisierung",
+       "g": "automation"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Rechentechnik",
+       "l": "die Rechentechnik",
+       "g": "computing technology"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "abgestimmten",
+       "l": "abgestimmt",
+       "g": "coordinated"
+      },
+      " ",
+      {
+       "w": "Gesamtsystem",
+       "l": "das Gesamtsystem",
+       "g": "overall system"
+      },
+      "."
+     ],
+     "en": "Together with Nvidia and Stulz, Siemens has presented a reference architecture for AI data centres with a capacity of 100 megawatts. The design combines power supply, cooling, automation and computing technology into one coordinated overall system."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Kernstück",
+       "l": "das Kernstück",
+       "g": "centrepiece"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "vier",
+       "l": "vier",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "unabhängige",
+       "l": "unabhängig",
+       "g": "independent"
+      },
+      " ",
+      {
+       "w": "Stromversorgungseinheiten",
+       "l": "die Stromversorgungseinheit",
+       "g": "power supply units"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "werkseitig",
+       "l": "werkseitig",
+       "g": "at the factory"
+      },
+      " ",
+      {
+       "w": "geprüft",
+       "l": "prüfen",
+       "g": "tested"
+      },
+      " ",
+      {
+       "w": "angeliefert",
+       "l": "anliefern",
+       "g": "delivered"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      ". ",
+      {
+       "w": "Dadurch",
+       "l": "dadurch",
+       "g": "as a result"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bereitstellung",
+       "l": "die Bereitstellung",
+       "g": "provision"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Strominfrastruktur",
+       "l": "die Strominfrastruktur",
+       "g": "power infrastructure"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "by"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "50",
+       "l": "50",
+       "g": "50"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "beschleunigen",
+       "l": "beschleunigen",
+       "g": "speed up"
+      },
+      "."
+     ],
+     "en": "At its core are four independent power supply units, which are delivered already tested at the factory. This is supposed to speed up the provision of the power infrastructure by up to 50 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stromverteilung",
+       "l": "die Stromverteilung",
+       "g": "power distribution"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "so",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "ausgelegt",
+       "l": "auslegen",
+       "g": "designed"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "Wartungsarbeiten",
+       "l": "die Wartungsarbeiten",
+       "g": "maintenance work"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "während",
+       "l": "während",
+       "g": "while"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "laufenden",
+       "l": "laufend",
+       "g": "ongoing"
+      },
+      " ",
+      {
+       "w": "Betriebs",
+       "l": "der Betrieb",
+       "g": "operation"
+      },
+      " ",
+      {
+       "w": "möglich",
+       "l": "möglich",
+       "g": "possible"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      ". ",
+      {
+       "w": "Ausgerichtet",
+       "l": "ausrichten",
+       "g": "geared"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzept",
+       "l": "das Konzept",
+       "g": "concept"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Systeme",
+       "l": "das System",
+       "g": "systems"
+      },
+      " ",
+      {
+       "w": "GB300",
+       "l": "GB300",
+       "g": "GB300 (Nvidia system)"
+      },
+      " ",
+      {
+       "w": "NVL72",
+       "l": "NVL72",
+       "g": "NVL72 (system variant)"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      ", ",
+      {
+       "w": "während",
+       "l": "während",
+       "g": "while"
+      },
+      " ",
+      {
+       "w": "Stulz",
+       "l": "Stulz",
+       "g": "Stulz (cooling company)"
+      },
+      " ",
+      {
+       "w": "sowohl",
+       "l": "sowohl",
+       "g": "both"
+      },
+      " ",
+      {
+       "w": "Luft",
+       "l": "die Luft",
+       "g": "air"
+      },
+      "- ",
+      {
+       "w": "als",
+       "l": "sowohl ... als auch",
+       "g": "as"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Flüssigkeitskühlung",
+       "l": "die Flüssigkeitskühlung",
+       "g": "liquid cooling"
+      },
+      " ",
+      {
+       "w": "beisteuert",
+       "l": "beisteuern",
+       "g": "contributes"
+      },
+      "."
+     ],
+     "en": "The power distribution is designed so that maintenance work is possible even during ongoing operation. The concept is geared to Nvidia's GB300 NVL72 systems, while Stulz contributes both air and liquid cooling."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ziel",
+       "l": "das Ziel",
+       "g": "goal"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Angaben",
+       "l": "die Angabe",
+       "g": "statements"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Partner",
+       "l": "der Partner",
+       "g": "partners"
+      },
+      ", ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "jedem",
+       "l": "jeder",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "Watt",
+       "l": "das Watt",
+       "g": "watt"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Rechenergebnisse",
+       "l": "das Rechenergebnis",
+       "g": "computing results"
+      },
+      " ",
+      {
+       "w": "herauszuholen",
+       "l": "herausholen",
+       "g": "to get out"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "schneller",
+       "l": "schnell",
+       "g": "faster"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Betrieb",
+       "l": "der Betrieb",
+       "g": "operation"
+      },
+      " ",
+      {
+       "w": "aufzunehmen",
+       "l": "aufnehmen",
+       "g": "to start"
+      },
+      ". ",
+      {
+       "w": "Konkrete",
+       "l": "konkret",
+       "g": "specific"
+      },
+      " ",
+      {
+       "w": "Standorte",
+       "l": "der Standort",
+       "g": "sites"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "Kunden",
+       "l": "der Kunde",
+       "g": "customers"
+      },
+      " ",
+      {
+       "w": "wurden",
+       "l": "werden",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "bislang",
+       "l": "bislang",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "genannt",
+       "l": "nennen",
+       "g": "named"
+      },
+      "."
+     ],
+     "en": "According to the partners, the aim is to get more computing output out of every watt and to start operation sooner. No specific sites or customers have been named so far."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Softwareseite",
+       "l": "die Softwareseite",
+       "g": "software side"
+      },
+      " ",
+      {
+       "w": "liefert",
+       "l": "liefern",
+       "g": "supplies"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Systeme",
+       "l": "das System",
+       "g": "systems"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Gebäudeleittechnik",
+       "l": "die Gebäudeleittechnik",
+       "g": "building management technology"
+      },
+      ", ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Energiemanagement",
+       "l": "das Energiemanagement",
+       "g": "energy management"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Automatisierung",
+       "l": "die Automatisierung",
+       "g": "automation"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Plattform",
+       "l": "die Plattform",
+       "g": "platform"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "verbunden",
+       "l": "verbinden",
+       "g": "connected"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      ". ",
+      {
+       "w": "Brandschutz",
+       "l": "der Brandschutz",
+       "g": "fire protection"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Erkennung",
+       "l": "die Erkennung",
+       "g": "detection"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Lecks",
+       "l": "das Leck",
+       "g": "leaks"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Anfang",
+       "l": "der Anfang",
+       "g": "beginning"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "von Anfang an",
+       "g": "on (from the outset)"
+      },
+      " ",
+      {
+       "w": "eingeplant",
+       "l": "einplanen",
+       "g": "planned in"
+      },
+      ". ",
+      {
+       "w": "Gedacht",
+       "l": "denken",
+       "g": "intended"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Vorlage",
+       "l": "die Vorlage",
+       "g": "template"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Märkte",
+       "l": "der Markt",
+       "g": "markets"
+      },
+      ", ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "denen",
+       "l": "der",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "internationale",
+       "l": "international",
+       "g": "international"
+      },
+      " ",
+      {
+       "w": "IEC-Normen",
+       "l": "die IEC-Norm",
+       "g": "IEC standards"
+      },
+      " ",
+      {
+       "w": "gelten",
+       "l": "gelten",
+       "g": "are considered"
+      },
+      ", ",
+      {
+       "w": "also",
+       "l": "also",
+       "g": "so, that is"
+      },
+      " ",
+      {
+       "w": "unter",
+       "l": "unter",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "anderem",
+       "l": "ander",
+       "g": "other (unter anderem",
+       "n": "among other things)"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Europa",
+       "l": "Europa",
+       "g": "Europe"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Geschäft",
+       "l": "das Geschäft",
+       "g": "business"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      " ",
+      {
+       "w": "inzwischen",
+       "l": "inzwischen",
+       "g": "now, meanwhile"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "wichtiger",
+       "l": "wichtig",
+       "g": "important"
+      },
+      " ",
+      {
+       "w": "Wachstumstreiber",
+       "l": "der Wachstumstreiber",
+       "g": "growth driver"
+      },
+      "."
+     ],
+     "en": "On the software side, Siemens supplies the systems for building management, energy management and automation, which are connected to Nvidia's platform. Fire protection and leak detection are planned from the outset. The template is intended for markets where international IEC standards apply, including Europe among others. For Siemens, business with data centres has meanwhile become an important growth driver."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was ist das Kernstück des Entwurfs?",
+     "q_en": "What is the core of the design?",
+     "options": [
+      "Ein einzelner Supercomputer",
+      "Vier unabhängige Stromversorgungseinheiten",
+      "Ein neues Bürogebäude"
+     ],
+     "options_en": [
+      "A single supercomputer",
+      "Four independent power supply units",
+      "A new office building"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was ist während des Betriebs möglich?",
+     "q_en": "What is possible during operation?",
+     "options": [
+      "Ein Umzug der Anlage",
+      "Der Verkauf der Computer",
+      "Wartungsarbeiten"
+     ],
+     "options_en": [
+      "Moving the facility",
+      "Selling the computers",
+      "Maintenance work"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Welche Kühlung liefert Stulz?",
+     "q_en": "What cooling does Stulz supply?",
+     "options": [
+      "Luft- und Flüssigkeitskühlung",
+      "Nur Eiswürfel",
+      "Gar keine"
+     ],
+     "options_en": [
+      "Air and liquid cooling",
+      "Only ice cubes",
+      "None at all"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

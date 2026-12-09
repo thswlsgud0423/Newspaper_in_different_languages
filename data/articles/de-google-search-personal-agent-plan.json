@@ -1,0 +1,2733 @@
+{
+ "id": "de-google-search-personal-agent-plan",
+ "lang": "de",
+ "date": "2026-11-30",
+ "topic": "society",
+ "title_en": "Report: Google wants to turn Search into a personal assistant",
+ "sources": [
+  {
+   "name": "Search Engine Roundtable",
+   "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+  },
+  {
+   "name": "Android Headlines",
+   "url": "https://www.androidheadlines.com/2026/12/google-search-personal-ai-agent-2027.html"
+  },
+  {
+   "name": "Digital Today",
+   "url": "https://www.digitaltoday.co.kr/en/view/132761/google-aims-to-turn-search-into-personal-knowledge-agent"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Die",
+      "l": "die",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Google-Suche",
+      "l": "die Google-Suche",
+      "g": "Google Search"
+     },
+     " ",
+     {
+      "w": "soll",
+      "l": "sollen",
+      "g": "is supposed to"
+     },
+     " ",
+     {
+      "w": "ein",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "Helfer",
+      "l": "der Helfer",
+      "g": "helper"
+     },
+     " ",
+     {
+      "w": "werden",
+      "l": "werden",
+      "g": "become"
+     }
+    ],
+    "en": "Google Search is to become a helper"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "suchen",
+       "l": "suchen",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "jeden",
+       "l": "jeder",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "Tag",
+       "l": "der Tag",
+       "g": "day"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      ". ",
+      {
+       "w": "Bald",
+       "l": "bald",
+       "g": "soon"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "können",
+       "l": "können",
+       "g": "can"
+      },
+      "."
+     ],
+     "en": "Many people search with Google every day. Soon Search is supposed to be able to do more."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "amerikanische",
+       "l": "amerikanisch",
+       "g": "American"
+      },
+      " ",
+      {
+       "w": "Zeitung",
+       "l": "die Zeitung",
+       "g": "newspaper"
+      },
+      " ",
+      {
+       "w": "berichtet",
+       "l": "berichten",
+       "g": "reports"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "internen",
+       "l": "intern",
+       "g": "internal"
+      },
+      " ",
+      {
+       "w": "Plan",
+       "l": "der Plan",
+       "g": "plan"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "persönlicher",
+       "l": "persönlich",
+       "g": "personal"
+      },
+      " ",
+      {
+       "w": "Helfer",
+       "l": "der Helfer",
+       "g": "helper"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      "."
+     ],
+     "en": "An American newspaper reports on an internal plan. Search is to become a personal helper."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Helfer",
+       "l": "der Helfer",
+       "g": "helper"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "wissen",
+       "l": "wissen",
+       "g": "know"
+      },
+      ", ",
+      {
+       "w": "was",
+       "l": "was",
+       "g": "what"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "gefällt",
+       "l": "gefallen",
+       "g": "pleases (dem Nutzer gefällt",
+       "n": "the user likes)"
+      },
+      ". ",
+      {
+       "w": "Später",
+       "l": "später",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "kann",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Aufgaben",
+       "l": "die Aufgabe",
+       "g": "tasks"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "ihn",
+       "l": "er",
+       "g": "him or her (the user)"
+      },
+      " ",
+      {
+       "w": "erledigen",
+       "l": "erledigen",
+       "g": "carry out"
+      },
+      "."
+     ],
+     "en": "The helper is supposed to know what the user likes. Later it could also carry out tasks for the user."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Dafür",
+       "l": "dafür",
+       "g": "for this"
+      },
+      " ",
+      {
+       "w": "braucht",
+       "l": "brauchen",
+       "g": "needs"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "persönliche",
+       "l": "persönlich",
+       "g": "personal"
+      },
+      " ",
+      {
+       "w": "Daten",
+       "l": "die Daten",
+       "g": "data"
+      },
+      ". ",
+      {
+       "w": "Manche",
+       "l": "manch",
+       "g": "some"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "machen",
+       "l": "machen",
+       "g": "make"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "deshalb",
+       "l": "deshalb",
+       "g": "therefore"
+      },
+      " ",
+      {
+       "w": "Sorgen",
+       "l": "die Sorge",
+       "g": "worries"
+      },
+      ". ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "sagt",
+       "l": "sagen",
+       "g": "says"
+      },
+      " ",
+      {
+       "w": "nichts",
+       "l": "nichts",
+       "g": "nothing"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Bericht",
+       "l": "der Bericht",
+       "g": "report"
+      },
+      "."
+     ],
+     "en": "For this Google needs a lot of personal data. Some people are therefore worried. Google itself says nothing about the report."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Plan",
+       "l": "der Plan",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "beschreibt",
+       "l": "beschreiben",
+       "g": "describes"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Zeit",
+       "l": "die Zeit",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "ab",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      ". ",
+      {
+       "w": "Noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "also",
+       "l": "also",
+       "g": "so, that is"
+      },
+      " ",
+      {
+       "w": "nichts",
+       "l": "nichts",
+       "g": "nothing"
+      },
+      " ",
+      {
+       "w": "fertig",
+       "l": "fertig",
+       "g": "finished"
+      },
+      ". ",
+      {
+       "w": "Niemand",
+       "l": "niemand",
+       "g": "nobody"
+      },
+      " ",
+      {
+       "w": "weiß",
+       "l": "wissen",
+       "g": "knows"
+      },
+      " ",
+      {
+       "w": "genau",
+       "l": "genau",
+       "g": "exactly"
+      },
+      ", ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "später",
+       "l": "später",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "aussieht",
+       "l": "aussehen",
+       "g": "looks"
+      },
+      "."
+     ],
+     "en": "The plan describes the period from 2027. So nothing is finished yet. Nobody knows exactly what the new search will look like later."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was soll die Suche werden?",
+     "q_en": "What is Search to become?",
+     "options": [
+      "Eine Zeitung",
+      "Ein Spiel",
+      "Ein persönlicher Helfer"
+     ],
+     "options_en": [
+      "A newspaper",
+      "A game",
+      "A personal helper"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was braucht Google dafür?",
+     "q_en": "What does Google need for this?",
+     "options": [
+      "Viele persönliche Daten",
+      "Viel Papier",
+      "Neue Autos"
+     ],
+     "options_en": [
+      "Lots of personal data",
+      "Lots of paper",
+      "New cars"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was sagt Google zu dem Bericht?",
+     "q_en": "What does Google say about the report?",
+     "options": [
+      "Er ist ganz falsch",
+      "Nichts",
+      "Alles startet morgen"
+     ],
+     "options_en": [
+      "It is completely wrong",
+      "Nothing",
+      "Everything starts tomorrow"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Google",
+      "l": "Google",
+      "g": "Google"
+     },
+     " ",
+     {
+      "w": "plant",
+      "l": "planen",
+      "g": "plans"
+     },
+     " ",
+     {
+      "w": "offenbar",
+      "l": "offenbar",
+      "g": "apparently"
+     },
+     " ",
+     {
+      "w": "eine",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "Suche",
+      "l": "die Suche",
+      "g": "search"
+     },
+     ", ",
+     {
+      "w": "die",
+      "l": "die",
+      "g": "which"
+     },
+     " ",
+     {
+      "w": "selbst",
+      "l": "selbst",
+      "g": "itself"
+     },
+     " ",
+     {
+      "w": "handelt",
+      "l": "handeln",
+      "g": "acts"
+     }
+    ],
+    "en": "Google apparently plans a search that acts on its own"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "seine",
+       "l": "sein",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      " ",
+      {
+       "w": "anscheinend",
+       "l": "anscheinend",
+       "g": "apparently"
+      },
+      " ",
+      {
+       "w": "stark",
+       "l": "stark",
+       "g": "strongly"
+      },
+      " ",
+      {
+       "w": "verändern",
+       "l": "verändern",
+       "g": "change"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "berichtet",
+       "l": "berichten",
+       "g": "reports"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Magazin",
+       "l": "das Magazin",
+       "g": "magazine"
+      },
+      " ",
+      {
+       "w": "Business",
+       "l": "Business",
+       "g": "Business (magazine name)"
+      },
+      " ",
+      {
+       "w": "Insider",
+       "l": "Insider",
+       "g": "Insider (magazine name)"
+      },
+      ", ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "internes",
+       "l": "intern",
+       "g": "internal"
+      },
+      " ",
+      {
+       "w": "Dokument",
+       "l": "das Dokument",
+       "g": "document"
+      },
+      " ",
+      {
+       "w": "gesehen",
+       "l": "sehen",
+       "g": "seen"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      "."
+     ],
+     "en": "Google apparently wants to change its search significantly. This is reported by the magazine Business Insider, which has seen an internal document."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Demnach",
+       "l": "demnach",
+       "g": "according to this"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Suchmaschine",
+       "l": "die Suchmaschine",
+       "g": "search engine"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "persönlicher",
+       "l": "persönlich",
+       "g": "personal"
+      },
+      " ",
+      {
+       "w": "Assistent",
+       "l": "der Assistent",
+       "g": "assistant"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      ". ",
+      {
+       "w": "Er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Interessen",
+       "l": "das Interesse",
+       "g": "interests"
+      },
+      ", ",
+      {
+       "w": "Abos",
+       "l": "das Abo",
+       "g": "subscriptions"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Gewohnheiten",
+       "l": "die Gewohnheit",
+       "g": "habits"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "kennen",
+       "l": "kennen",
+       "g": "know"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "irgendwann",
+       "l": "irgendwann",
+       "g": "at some point"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Aufgaben",
+       "l": "die Aufgabe",
+       "g": "tasks"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "übernehmen",
+       "l": "übernehmen",
+       "g": "take on"
+      },
+      "."
+     ],
+     "en": "According to this, the search engine is to become a personal assistant. It is supposed to know users' interests, subscriptions and habits, and at some point also take on tasks for them."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Plan",
+       "l": "der Plan",
+       "g": "plan"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Chefin",
+       "l": "die Chefin",
+       "g": "head (female)"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Google-Suche",
+       "l": "die Google-Suche",
+       "g": "Google Search"
+      },
+      ", ",
+      {
+       "w": "Liz",
+       "l": "Liz",
+       "g": "Liz (first name)"
+      },
+      " ",
+      {
+       "w": "Reid",
+       "l": "Reid",
+       "g": "Reid (surname)"
+      },
+      ", ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Oktober",
+       "l": "der Oktober",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Mitarbeiter",
+       "l": "der Mitarbeiter",
+       "g": "employees"
+      },
+      " ",
+      {
+       "w": "weitergegeben",
+       "l": "weitergeben",
+       "g": "passed on"
+      },
+      ". ",
+      {
+       "w": "Er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "beschreibt",
+       "l": "beschreiben",
+       "g": "describes"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Richtung",
+       "l": "die Richtung",
+       "g": "direction"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Zeit",
+       "l": "die Zeit",
+       "g": "time"
+      },
+      " ",
+      {
+       "w": "danach",
+       "l": "danach",
+       "g": "after that"
+      },
+      "."
+     ],
+     "en": "The head of Google Search, Liz Reid, passed the plan on to employees in October. It describes the direction for 2027 and the period after that."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Kritisch",
+       "l": "kritisch",
+       "g": "critically"
+      },
+      " ",
+      {
+       "w": "sehen",
+       "l": "sehen",
+       "g": "see"
+      },
+      " ",
+      {
+       "w": "manche",
+       "l": "manch",
+       "g": "some"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Datenschutz",
+       "l": "der Datenschutz",
+       "g": "data protection"
+      },
+      ". ",
+      {
+       "w": "Außerdem",
+       "l": "außerdem",
+       "g": "also, in addition"
+      },
+      " ",
+      {
+       "w": "könnten",
+       "l": "können",
+       "g": "might"
+      },
+      " ",
+      {
+       "w": "weniger",
+       "l": "weniger",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "andere",
+       "l": "ander",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Webseiten",
+       "l": "die Webseite",
+       "g": "websites"
+      },
+      " ",
+      {
+       "w": "klicken",
+       "l": "klicken",
+       "g": "click"
+      },
+      ". ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "wollte",
+       "l": "wollen",
+       "g": "wanted to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bericht",
+       "l": "der Bericht",
+       "g": "report"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "kommentieren",
+       "l": "kommentieren",
+       "g": "comment on"
+      },
+      "."
+     ],
+     "en": "Some are critical regarding data protection. In addition, fewer people might click through to other websites. Google did not want to comment on the report."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "App",
+       "l": "die App",
+       "g": "app"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "dabei",
+       "l": "dabei",
+       "g": "in this"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "wichtig",
+       "l": "wichtig",
+       "g": "important"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      ". ",
+      {
+       "w": "Dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "könnten",
+       "l": "können",
+       "g": "might"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "Neuigkeiten",
+       "l": "die Neuigkeit",
+       "g": "news"
+      },
+      " ",
+      {
+       "w": "sehen",
+       "l": "sehen",
+       "g": "see"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "genau",
+       "l": "genau",
+       "g": "exactly"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "ihren",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Hobbys",
+       "l": "das Hobby",
+       "g": "hobbies"
+      },
+      " ",
+      {
+       "w": "passen",
+       "l": "passen",
+       "g": "match"
+      },
+      ". ",
+      {
+       "w": "Ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "wann",
+       "l": "wann",
+       "g": "when"
+      },
+      " ",
+      {
+       "w": "diese",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Ideen",
+       "l": "die Idee",
+       "g": "ideas"
+      },
+      " ",
+      {
+       "w": "wirklich",
+       "l": "wirklich",
+       "g": "really"
+      },
+      " ",
+      {
+       "w": "kommen",
+       "l": "kommen",
+       "g": "come"
+      },
+      ", ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "offen",
+       "l": "offen",
+       "g": "open"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "bisher",
+       "l": "bisher",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "es gibt",
+       "g": "is there"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "nur",
+       "l": "nur",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bericht",
+       "l": "der Bericht",
+       "g": "report"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "interne",
+       "l": "intern",
+       "g": "internal"
+      },
+      " ",
+      {
+       "w": "Papier",
+       "l": "das Papier",
+       "g": "paper, document"
+      },
+      "."
+     ],
+     "en": "Google's app is also to become very important here. There users could see news that matches their hobbies exactly. Whether and when these ideas will really arrive is open, because so far there is only the report about the internal paper."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wer hat zuerst berichtet?",
+     "q_en": "Who reported it first?",
+     "options": [
+      "Business Insider",
+      "Die Europäische Union",
+      "Siemens"
+     ],
+     "options_en": [
+      "Business Insider",
+      "The European Union",
+      "Siemens"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was soll der Assistent später tun?",
+     "q_en": "What is the assistant meant to do later?",
+     "options": [
+      "Computer reparieren",
+      "Aufgaben für die Nutzer übernehmen",
+      "Nur Werbung zeigen"
+     ],
+     "options_en": [
+      "Repair computers",
+      "Take on tasks for users",
+      "Only show adverts"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welche Sorge gibt{es gibt|is there} es?",
+     "q_en": "What concern is there?",
+     "options": [
+      "Um den Strompreis",
+      "Um die Farbe der Seite",
+      "Um den Datenschutz"
+     ],
+     "options_en": [
+      "About the electricity price",
+      "About the colour of the page",
+      "About data protection"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Vom",
+      "l": "von",
+      "g": "from the"
+     },
+     " ",
+     {
+      "w": "Finden",
+      "l": "das Finden",
+      "g": "finding"
+     },
+     " ",
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the"
+     },
+     " ",
+     {
+      "w": "Handeln",
+      "l": "das Handeln",
+      "g": "acting, doing"
+     },
+     ": ",
+     {
+      "w": "Wohin",
+      "l": "wohin",
+      "g": "where to"
+     },
+     " ",
+     {
+      "w": "Google",
+      "l": "Google",
+      "g": "Google"
+     },
+     " ",
+     {
+      "w": "seine",
+      "l": "sein",
+      "g": "its"
+     },
+     " ",
+     {
+      "w": "Suche",
+      "l": "die Suche",
+      "g": "search"
+     },
+     " ",
+     {
+      "w": "führen",
+      "l": "führen",
+      "g": "lead, take"
+     },
+     " ",
+     {
+      "w": "will",
+      "l": "wollen",
+      "g": "wants to"
+     }
+    ],
+    "en": "From finding to doing: where Google wants to take its search"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Google-Suche",
+       "l": "die Google-Suche",
+       "g": "Google Search"
+      },
+      " ",
+      {
+       "w": "steht",
+       "l": "stehen",
+       "g": "stands"
+      },
+      " ",
+      {
+       "w": "womöglich",
+       "l": "womöglich",
+       "g": "possibly"
+      },
+      " ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "ihrem",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "größten",
+       "l": "groß",
+       "g": "biggest"
+      },
+      " ",
+      {
+       "w": "Wandel",
+       "l": "der Wandel",
+       "g": "change"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "Jahrzehnten",
+       "l": "das Jahrzehnt",
+       "g": "decades"
+      },
+      ". ",
+      {
+       "w": "Einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "internen",
+       "l": "intern",
+       "g": "internal"
+      },
+      " ",
+      {
+       "w": "Fahrplan",
+       "l": "der Fahrplan",
+       "g": "roadmap"
+      },
+      " ",
+      {
+       "w": "zufolge",
+       "l": "zufolge",
+       "g": "according to"
+      },
+      ", ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "Business",
+       "l": "Business",
+       "g": "Business (magazine name)"
+      },
+      " ",
+      {
+       "w": "Insider",
+       "l": "Insider",
+       "g": "Insider (magazine name)"
+      },
+      " ",
+      {
+       "w": "berichtet",
+       "l": "berichten",
+       "g": "reports"
+      },
+      ", ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "vorausschauenden",
+       "l": "vorausschauend",
+       "g": "proactive"
+      },
+      " „",
+      {
+       "w": "persönlichen",
+       "l": "persönlich",
+       "g": "personal"
+      },
+      " ",
+      {
+       "w": "Wissensagenten",
+       "l": "der Wissensagent",
+       "g": "knowledge agent"
+      },
+      "“ ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      "."
+     ],
+     "en": "Google Search may be facing its biggest change in decades. According to an internal roadmap reported on by Business Insider, it is to become a proactive 'personal knowledge agent'."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Dienst",
+       "l": "der Dienst",
+       "g": "service"
+      },
+      " ",
+      {
+       "w": "würde",
+       "l": "werden",
+       "g": "would"
+      },
+      " ",
+      {
+       "w": "demnach",
+       "l": "demnach",
+       "g": "accordingly"
+      },
+      " ",
+      {
+       "w": "Interessen",
+       "l": "das Interesse",
+       "g": "interests"
+      },
+      ", ",
+      {
+       "w": "Lieblingsautoren",
+       "l": "der Lieblingsautor",
+       "g": "favourite creators"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Abonnements",
+       "l": "das Abonnement",
+       "g": "subscriptions"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "berücksichtigen",
+       "l": "berücksichtigen",
+       "g": "take into account"
+      },
+      ", ",
+      {
+       "w": "laufende",
+       "l": "laufend",
+       "g": "ongoing"
+      },
+      " ",
+      {
+       "w": "Vorhaben",
+       "l": "das Vorhaben",
+       "g": "project(s)"
+      },
+      " ",
+      {
+       "w": "verfolgen",
+       "l": "verfolgen",
+       "g": "keep track of"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "schließlich",
+       "l": "schließlich",
+       "g": "eventually"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "Aufgaben",
+       "l": "die Aufgabe",
+       "g": "tasks"
+      },
+      " ",
+      {
+       "w": "ausführen",
+       "l": "ausführen",
+       "g": "carry out"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Papier",
+       "l": "das Papier",
+       "g": "paper, document"
+      },
+      " ",
+      {
+       "w": "heißt",
+       "l": "heißen",
+       "g": "says (es heißt",
+       "n": "it says)"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      ", ",
+      {
+       "w": "ohne",
+       "l": "ohne",
+       "g": "without"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "extrem",
+       "l": "extrem",
+       "g": "extremely"
+      },
+      " ",
+      {
+       "w": "gut",
+       "l": "gut",
+       "g": "good"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "kennen",
+       "l": "kennen",
+       "g": "know"
+      },
+      ", ",
+      {
+       "w": "lasse",
+       "l": "lassen",
+       "g": "(lasse sich ... bauen",
+       "n": "can be built)"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "solcher",
+       "l": "solch",
+       "g": "such"
+      },
+      " ",
+      {
+       "w": "Agent",
+       "l": "der Agent",
+       "g": "agent"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "bauen",
+       "l": "bauen",
+       "g": "build"
+      },
+      "."
+     ],
+     "en": "The service would accordingly take into account users' interests, favourite creators and subscriptions, keep track of ongoing projects and eventually carry out tasks itself. The paper says that such an agent cannot be built without knowing the user extremely well."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Vorgestellt",
+       "l": "vorstellen",
+       "g": "presented"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Pläne",
+       "l": "der Plan",
+       "g": "plans"
+      },
+      " ",
+      {
+       "w": "Suchchefin",
+       "l": "die Suchchefin",
+       "g": "head of search"
+      },
+      " ",
+      {
+       "w": "Liz",
+       "l": "Liz",
+       "g": "Liz (first name)"
+      },
+      " ",
+      {
+       "w": "Reid",
+       "l": "Reid",
+       "g": "Reid (surname)"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Oktober",
+       "l": "der Oktober",
+       "g": "October"
+      },
+      " ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Belegschaft",
+       "l": "die Belegschaft",
+       "g": "staff"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "mobilen",
+       "l": "mobil",
+       "g": "mobile"
+      },
+      " ",
+      {
+       "w": "Apps",
+       "l": "die App",
+       "g": "apps"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "dabei",
+       "l": "dabei",
+       "g": "in this"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "zentrale",
+       "l": "zentral",
+       "g": "central"
+      },
+      " ",
+      {
+       "w": "Rolle",
+       "l": "die Rolle",
+       "g": "role"
+      },
+      " ",
+      {
+       "w": "spielen",
+       "l": "spielen",
+       "g": "play"
+      },
+      "."
+     ],
+     "en": "Search chief Liz Reid had presented the plans to staff in October. The mobile apps are to play a central role."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Vorstellung",
+       "l": "die Vorstellung",
+       "g": "idea"
+      },
+      " ",
+      {
+       "w": "wirft",
+       "l": "aufwerfen",
+       "g": "raises"
+      },
+      " ",
+      {
+       "w": "Fragen",
+       "l": "die Frage",
+       "g": "questions"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "aufwerfen",
+       "g": "(part of aufwerfen)"
+      },
+      ", ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Datenschutz",
+       "l": "der Datenschutz",
+       "g": "data protection"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "dazu",
+       "l": "dazu",
+       "g": "in addition"
+      },
+      ", ",
+      {
+       "w": "ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "unabhängige",
+       "l": "unabhängig",
+       "g": "independent"
+      },
+      " ",
+      {
+       "w": "Webseiten",
+       "l": "die Webseite",
+       "g": "websites"
+      },
+      " ",
+      {
+       "w": "künftig",
+       "l": "künftig",
+       "g": "in future"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "Besucher",
+       "l": "der Besucher",
+       "g": "visitors"
+      },
+      " ",
+      {
+       "w": "bekommen",
+       "l": "bekommen",
+       "g": "receive"
+      },
+      ". ",
+      {
+       "w": "Offiziell",
+       "l": "offiziell",
+       "g": "officially"
+      },
+      " ",
+      {
+       "w": "angekündigt",
+       "l": "ankündigen",
+       "g": "announced"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "bislang",
+       "l": "bislang",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "nichts",
+       "l": "nichts",
+       "g": "nothing"
+      },
+      ": ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "lehnte",
+       "l": "ablehnen",
+       "g": "declined",
+       "n": "(lehnte ... ab)"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Stellungnahme",
+       "l": "die Stellungnahme",
+       "g": "comment, statement"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "ablehnen",
+       "g": "(part of ablehnen)"
+      },
+      "."
+     ],
+     "en": "The idea raises questions, for instance about data protection and about whether independent websites will still get visitors in future. Nothing has been officially announced so far: Google declined to comment."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nachrichtenstrom",
+       "l": "der Nachrichtenstrom",
+       "g": "news feed"
+      },
+      " ",
+      {
+       "w": "Discover",
+       "l": "Discover",
+       "g": "Discover (Google's news feed)"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Bericht",
+       "l": "der Bericht",
+       "g": "report"
+      },
+      " ",
+      {
+       "w": "zufolge",
+       "l": "zufolge",
+       "g": "according to"
+      },
+      " ",
+      {
+       "w": "verändern",
+       "l": "verändern",
+       "g": "change"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "mithilfe",
+       "l": "mithilfe",
+       "g": "with the help of"
+      },
+      " ",
+      {
+       "w": "künstlicher",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      " ",
+      {
+       "w": "eigene",
+       "l": "eigen",
+       "g": "own"
+      },
+      " ",
+      {
+       "w": "Texte",
+       "l": "der Text",
+       "g": "texts"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Interessen",
+       "l": "das Interesse",
+       "g": "interests"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nutzer",
+       "l": "der Nutzer",
+       "g": "user(s)"
+      },
+      " ",
+      {
+       "w": "erzeugen",
+       "l": "erzeugen",
+       "g": "generate"
+      },
+      ", ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "wenn",
+       "l": "wenn",
+       "g": "if"
+      },
+      " ",
+      {
+       "w": "kein",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Mensch",
+       "l": "der Mensch",
+       "g": "human"
+      },
+      " ",
+      {
+       "w": "darüber",
+       "l": "darüber",
+       "g": "on it"
+      },
+      " ",
+      {
+       "w": "geschrieben",
+       "l": "schreiben",
+       "g": "written"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Verlage",
+       "l": "der Verlag",
+       "g": "publishers"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "kleinere",
+       "l": "klein",
+       "g": "smaller"
+      },
+      " ",
+      {
+       "w": "Seiten",
+       "l": "die Seite",
+       "g": "sites, pages"
+      },
+      " ",
+      {
+       "w": "wäre",
+       "l": "sein",
+       "g": "would be"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "heikel",
+       "l": "heikel",
+       "g": "delicate"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "leben",
+       "l": "leben",
+       "g": "live"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Klicks",
+       "l": "der Klick",
+       "g": "clicks"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Suche",
+       "l": "die Suche",
+       "g": "search"
+      },
+      ". ",
+      {
+       "w": "Reid",
+       "l": "Reid",
+       "g": "Reid (surname)"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "intern",
+       "l": "intern",
+       "g": "internally"
+      },
+      " ",
+      {
+       "w": "zudem",
+       "l": "zudem",
+       "g": "moreover"
+      },
+      " ",
+      {
+       "w": "eingeräumt",
+       "l": "einräumen",
+       "g": "admitted"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "minderwertige",
+       "l": "minderwertig",
+       "g": "low-quality"
+      },
+      " ",
+      {
+       "w": "KI-Inhalte",
+       "l": "der KI-Inhalt",
+       "g": "AI content"
+      },
+      " ",
+      {
+       "w": "verärgert",
+       "l": "verärgert",
+       "g": "annoyed"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      "."
+     ],
+     "en": "According to the report, the Discover news feed is also to change and, with the help of artificial intelligence, generate its own texts on users' interests, even if no human has written about them. For publishers and smaller sites that would be delicate, because they live on clicks from search. Reid is also said to have admitted internally that many people are annoyed by low-quality AI content."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie heißt das Ziel im internen Papier?",
+     "q_en": "What is the goal called in the internal paper?",
+     "options": [
+      "Digitaler Marktplatz",
+      "Persönlicher Wissensagent",
+      "Kostenloses Telefon"
+     ],
+     "options_en": [
+      "Digital marketplace",
+      "Personal knowledge agent",
+      "Free telephone"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wann wurden die Pläne der Belegschaft vorgestellt?",
+     "q_en": "When were the plans presented to staff?",
+     "options": [
+      "Im Januar",
+      "Nie",
+      "Im Oktober"
+     ],
+     "options_en": [
+      "In January",
+      "Never",
+      "In October"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Wie ist der offizielle Stand?",
+     "q_en": "What is the official status?",
+     "options": [
+      "Nichts ist bislang angekündigt",
+      "Das Produkt ist schon im Handel",
+      "Der Plan wurde gestoppt"
+     ],
+     "options_en": [
+      "Nothing has been announced so far",
+      "The product is already on sale",
+      "The plan has been stopped"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2506 @@
+{
+ "id": "de-kontron-volkswagen-order-dispute",
+ "lang": "de",
+ "date": "2026-11-05",
+ "topic": "economy",
+ "title_en": "Volkswagen is not taking the volumes it ordered from Kontron",
+ "sources": [
+  {
+   "name": "Nebenwerte Magazin",
+   "url": "https://www.nebenwerte-magazin.com/kontron-aktie-275-milliarden-euro-auftragsbestand-kommt-nach-dem-gewinnrueckgang-jetzt-die-wende/"
+  },
+  {
+   "name": "stock-world",
+   "url": "https://www.stock-world.de/kontron-aktie-vw-laesst-bindenden-auftrag-liegen/"
+  },
+  {
+   "name": "Börse Express",
+   "url": "https://www.boerse-express.com/news/articles/kontron-aktie-jefferies-nennt-quartal-enttaeuschend-964131"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Volkswagen",
+      "l": "Volkswagen",
+      "g": "Volkswagen"
+     },
+     " ",
+     {
+      "w": "nimmt",
+      "l": "abnehmen",
+      "g": "takes"
+     },
+     " ",
+     {
+      "w": "weniger",
+      "l": "weniger",
+      "g": "less"
+     },
+     " ",
+     {
+      "w": "ab",
+      "l": "abnehmen",
+      "g": "(part of abnehmen)"
+     }
+    ],
+    "en": "Volkswagen takes less"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Autobauer",
+       "l": "der Autobauer",
+       "g": "carmaker"
+      },
+      " ",
+      {
+       "w": "Volkswagen",
+       "l": "Volkswagen",
+       "g": "Volkswagen"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "Produkte",
+       "l": "das Produkt",
+       "g": "products"
+      },
+      " ",
+      {
+       "w": "bestellt",
+       "l": "bestellen",
+       "g": "ordered"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bestellung",
+       "l": "die Bestellung",
+       "g": "order"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "fest",
+       "l": "fest",
+       "g": "firm, binding"
+      },
+      "."
+     ],
+     "en": "The carmaker Volkswagen ordered products from Kontron. The order is binding."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "Volkswagen",
+       "l": "Volkswagen",
+       "g": "Volkswagen"
+      },
+      " ",
+      {
+       "w": "nimmt",
+       "l": "abnehmen",
+       "g": "takes"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "so",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "viel",
+       "l": "viel",
+       "g": "much"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "abnehmen",
+       "g": "(part of abnehmen)"
+      },
+      " ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "geplant",
+       "l": "planen",
+       "g": "planned"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Problem",
+       "l": "das Problem",
+       "g": "problem"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      "."
+     ],
+     "en": "But Volkswagen is not taking as much as planned. That is a problem for Kontron."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Beide",
+       "l": "beide",
+       "g": "both"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "sprechen",
+       "l": "sprechen",
+       "g": "speak"
+      },
+      " ",
+      {
+       "w": "jetzt",
+       "l": "jetzt",
+       "g": "now"
+      },
+      " ",
+      {
+       "w": "miteinander",
+       "l": "miteinander",
+       "g": "with each other"
+      },
+      ". ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "suchen",
+       "l": "suchen",
+       "g": "are looking for"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Lösung",
+       "l": "die Lösung",
+       "g": "solution"
+      },
+      "."
+     ],
+     "en": "The two companies are now talking to each other. They are looking for a solution."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "verliert",
+       "l": "verlieren",
+       "g": "loses"
+      },
+      " ",
+      {
+       "w": "dadurch",
+       "l": "dadurch",
+       "g": "thereby"
+      },
+      " ",
+      {
+       "w": "vielleicht",
+       "l": "vielleicht",
+       "g": "perhaps"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      ". ",
+      {
+       "w": "Es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "geht",
+       "l": "gehen um",
+       "g": "concerns"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "gehen um",
+       "g": "(about)"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "25",
+       "l": "25",
+       "g": "25"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Büchern",
+       "l": "das Buch",
+       "g": "books, accounts"
+      },
+      "."
+     ],
+     "en": "Kontron may lose money because of this. It concerns up to 25 million euros in its accounts."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "sofort",
+       "l": "sofort",
+       "g": "immediately"
+      },
+      " ",
+      {
+       "w": "weg",
+       "l": "weg",
+       "g": "gone"
+      },
+      ". ",
+      {
+       "w": "Aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Wert",
+       "l": "wert",
+       "g": "worth"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Büchern",
+       "l": "das Buch",
+       "g": "books, accounts"
+      },
+      " ",
+      {
+       "w": "wird",
+       "l": "werden",
+       "g": "becomes"
+      },
+      " ",
+      {
+       "w": "vielleicht",
+       "l": "vielleicht",
+       "g": "perhaps"
+      },
+      " ",
+      {
+       "w": "kleiner",
+       "l": "klein",
+       "g": "smaller"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anleger",
+       "l": "der Anleger",
+       "g": "investors"
+      },
+      " ",
+      {
+       "w": "finden",
+       "l": "finden",
+       "g": "find"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "gut",
+       "l": "gut",
+       "g": "good"
+      },
+      "."
+     ],
+     "en": "The money is not gone immediately. But the value in the accounts may become smaller. Investors do not like that."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wer hat bei Kontron bestellt?",
+     "q_en": "Who ordered from Kontron?",
+     "options": [
+      "Google",
+      "Varta",
+      "Volkswagen"
+     ],
+     "options_en": [
+      "Google",
+      "Varta",
+      "Volkswagen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was ist das Problem?",
+     "q_en": "What is the problem?",
+     "options": [
+      "VW nimmt nicht so viel ab wie geplant",
+      "VW will viel mehr haben",
+      "Kontron liefert Autos"
+     ],
+     "options_en": [
+      "VW is not taking as much as planned",
+      "VW wants much more",
+      "Kontron delivers cars"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was machen die Firmen jetzt?",
+     "q_en": "What are the companies doing now?",
+     "options": [
+      "Sie schließen beide",
+      "Sie sprechen miteinander",
+      "Sie feiern"
+     ],
+     "options_en": [
+      "They are both closing",
+      "They are talking",
+      "They are celebrating"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Streit",
+      "l": "der Streit",
+      "g": "dispute"
+     },
+     " ",
+     {
+      "w": "um",
+      "l": "um",
+      "g": "over"
+     },
+     " ",
+     {
+      "w": "Auftrag",
+      "l": "der Auftrag",
+      "g": "order"
+     },
+     ": ",
+     {
+      "w": "Kontron",
+      "l": "Kontron",
+      "g": "Kontron (Austrian technology company)"
+     },
+     " ",
+     {
+      "w": "verhandelt",
+      "l": "verhandeln",
+      "g": "negotiates"
+     },
+     " ",
+     {
+      "w": "mit",
+      "l": "mit",
+      "g": "with"
+     },
+     " ",
+     {
+      "w": "Volkswagen",
+      "l": "Volkswagen",
+      "g": "Volkswagen"
+     }
+    ],
+    "en": "Dispute over an order: Kontron negotiates with Volkswagen"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Problem",
+       "l": "das Problem",
+       "g": "problem"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "großen",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Kunden",
+       "l": "der Kunde",
+       "g": "customers"
+      },
+      ". ",
+      {
+       "w": "Volkswagen",
+       "l": "Volkswagen",
+       "g": "Volkswagen"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "verbindlich",
+       "l": "verbindlich",
+       "g": "bindingly"
+      },
+      " ",
+      {
+       "w": "bestellt",
+       "l": "bestellen",
+       "g": "ordered"
+      },
+      ", ",
+      {
+       "w": "nimmt",
+       "l": "abnehmen",
+       "g": "takes"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "vereinbarten",
+       "l": "vereinbart",
+       "g": "agreed"
+      },
+      " ",
+      {
+       "w": "Mengen",
+       "l": "die Menge",
+       "g": "quantities"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "abnehmen",
+       "g": "(part of abnehmen)"
+      },
+      "."
+     ],
+     "en": "Kontron has a problem with a major customer. Volkswagen had placed a binding order but is not taking the agreed quantities."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "beiden",
+       "l": "beide",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "Unternehmen",
+       "l": "das Unternehmen",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "führen",
+       "l": "führen",
+       "g": "hold"
+      },
+      " ",
+      {
+       "w": "deshalb",
+       "l": "deshalb",
+       "g": "therefore"
+      },
+      " ",
+      {
+       "w": "Gespräche",
+       "l": "das Gespräch",
+       "g": "talks"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Einigung",
+       "l": "die Einigung",
+       "g": "settlement"
+      },
+      ". ",
+      {
+       "w": "Wie",
+       "l": "wie",
+       "g": "how"
+      },
+      " ",
+      {
+       "w": "diese",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "ausgehen",
+       "l": "ausgehen",
+       "g": "end, turn out"
+      },
+      ", ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "offen",
+       "l": "offen",
+       "g": "open"
+      },
+      "."
+     ],
+     "en": "The two companies are therefore holding talks about a settlement. How these will end is still open."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "warnt",
+       "l": "warnen",
+       "g": "warns"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "deswegen",
+       "l": "deswegen",
+       "g": "because of this"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Abschreibung",
+       "l": "die Abschreibung",
+       "g": "write-down"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "25",
+       "l": "25",
+       "g": "25"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "nötig",
+       "l": "nötig",
+       "g": "necessary"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      " ",
+      {
+       "w": "könnte",
+       "l": "können",
+       "g": "could"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "bedeutet",
+       "l": "bedeuten",
+       "g": "means"
+      },
+      ": ",
+      {
+       "w": "Ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Wert",
+       "l": "wert",
+       "g": "worth"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bilanz",
+       "l": "die Bilanz",
+       "g": "balance sheet"
+      },
+      " ",
+      {
+       "w": "müsste",
+       "l": "müssen",
+       "g": "would have to"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "unten",
+       "l": "unten",
+       "g": "downwards"
+      },
+      " ",
+      {
+       "w": "korrigiert",
+       "l": "korrigieren",
+       "g": "corrected"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      "."
+     ],
+     "en": "Kontron warns that a write-down of up to 25 million euros could become necessary as a result. That means a value on the balance sheet would have to be corrected downwards."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "würde",
+       "l": "werden",
+       "g": "would"
+      },
+      " ",
+      {
+       "w": "dabei",
+       "l": "dabei",
+       "g": "in this"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "direkt",
+       "l": "direkt",
+       "g": "directly"
+      },
+      " ",
+      {
+       "w": "abfließen",
+       "l": "abfließen",
+       "g": "flow out"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "operative",
+       "l": "operativ",
+       "g": "operating"
+      },
+      " ",
+      {
+       "w": "Ergebnis",
+       "l": "das Ergebnis",
+       "g": "result, profit"
+      },
+      " ",
+      {
+       "w": "EBITDA",
+       "l": "das EBITDA",
+       "g": "EBITDA (operating earnings measure)"
+      },
+      " ",
+      {
+       "w": "bliebe",
+       "l": "bleiben",
+       "g": "would remain"
+      },
+      " ",
+      {
+       "w": "davon",
+       "l": "davon",
+       "g": "by it"
+      },
+      " ",
+      {
+       "w": "unberührt",
+       "l": "unberührt",
+       "g": "unaffected"
+      },
+      ". ",
+      {
+       "w": "Trotzdem",
+       "l": "trotzdem",
+       "g": "nevertheless"
+      },
+      " ",
+      {
+       "w": "sorgte",
+       "l": "sorgen",
+       "g": "caused"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nachricht",
+       "l": "die Nachricht",
+       "g": "news"
+      },
+      " ",
+      {
+       "w": "Anfang",
+       "l": "der Anfang",
+       "g": "beginning"
+      },
+      " ",
+      {
+       "w": "November",
+       "l": "der November",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Anlegern",
+       "l": "der Anleger",
+       "g": "investors"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Unruhe",
+       "l": "die Unruhe",
+       "g": "unease"
+      },
+      "."
+     ],
+     "en": "No money would flow out directly, and the operating result EBITDA would be unaffected. Nevertheless, the news caused unease among investors at the beginning of November."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Auftrag",
+       "l": "der Auftrag",
+       "g": "order"
+      },
+      " ",
+      {
+       "w": "geht",
+       "l": "gehen um",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "gehen um",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "Wallboxen",
+       "l": "die Wallbox",
+       "g": "wallboxes (home chargers)"
+      },
+      ", ",
+      {
+       "w": "also",
+       "l": "also",
+       "g": "so, that is"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "Ladestationen",
+       "l": "die Ladestation",
+       "g": "charging stations"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Elektroautos",
+       "l": "das Elektroauto",
+       "g": "electric cars"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "kommt",
+       "l": "kommen",
+       "g": "comes"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Streit",
+       "l": "der Streit",
+       "g": "dispute"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "schwierigen",
+       "l": "schwierig",
+       "g": "difficult"
+      },
+      " ",
+      {
+       "w": "Zeit",
+       "l": "die Zeit",
+       "g": "time"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Speicherchips",
+       "l": "der Speicherchip",
+       "g": "memory chips"
+      },
+      " ",
+      {
+       "w": "fehlen",
+       "l": "fehlen",
+       "g": "are lacking"
+      },
+      ". ",
+      {
+       "w": "Trotzdem",
+       "l": "trotzdem",
+       "g": "nevertheless"
+      },
+      " ",
+      {
+       "w": "hält",
+       "l": "festhalten",
+       "g": "sticks"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "ihrem",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Ziel",
+       "l": "das Ziel",
+       "g": "goal"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "fest",
+       "l": "festhalten",
+       "g": "(part of festhalten)"
+      },
+      "."
+     ],
+     "en": "The order concerns wallboxes, that is, charging stations for electric cars. For Kontron the dispute comes at a difficult time, as memory chips are also lacking. Nevertheless, the company is sticking to its target for the year."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie war die Bestellung von VW?",
+     "q_en": "What was VW's order like?",
+     "options": [
+      "Verbindlich",
+      "Nur eine Idee",
+      "Geheim"
+     ],
+     "options_en": [
+      "Binding",
+      "Just an idea",
+      "Secret"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie hoch könnte die Abschreibung sein?",
+     "q_en": "How high could the write-down be?",
+     "options": [
+      "Bis zu 25 Milliarden Euro",
+      "Bis zu 25 Millionen Euro",
+      "Genau 2 Euro"
+     ],
+     "options_en": [
+      "Up to 25 billion euros",
+      "Up to 25 million euros",
+      "Exactly 2 euros"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Welches Ergebnis wäre nicht betroffen?",
+     "q_en": "Which result would not be affected?",
+     "options": [
+      "Der Nettogewinn",
+      "Gar keines",
+      "Das EBITDA"
+     ],
+     "options_en": [
+      "Net profit",
+      "None at all",
+      "EBITDA"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Wallbox-Auftrag",
+      "l": "der Wallbox-Auftrag",
+      "g": "wallbox (home charger) order"
+     },
+     " ",
+     {
+      "w": "wackelt",
+      "l": "wackeln",
+      "g": "is shaky"
+     },
+     ": ",
+     {
+      "w": "Kontron",
+      "l": "Kontron",
+      "g": "Kontron (Austrian technology company)"
+     },
+     " ",
+     {
+      "w": "droht",
+      "l": "drohen",
+      "g": "threatens"
+     },
+     " ",
+     {
+      "w": "Abschreibung",
+      "l": "die Abschreibung",
+      "g": "write-down"
+     }
+    ],
+    "en": "Wallbox order in doubt: Kontron faces a write-down"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Neben",
+       "l": "neben",
+       "g": "besides"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Mangel",
+       "l": "der Mangel",
+       "g": "shortage"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Speicherchips",
+       "l": "der Speicherchip",
+       "g": "memory chips"
+      },
+      " ",
+      {
+       "w": "beschäftigt",
+       "l": "beschäftigen",
+       "g": "occupies"
+      },
+      " ",
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Konflikt",
+       "l": "der Konflikt",
+       "g": "conflict"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Volkswagen",
+       "l": "Volkswagen",
+       "g": "Volkswagen"
+      },
+      ". ",
+      {
+       "w": "Obwohl",
+       "l": "obwohl",
+       "g": "although"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "verbindliche",
+       "l": "verbindlich",
+       "g": "binding"
+      },
+      " ",
+      {
+       "w": "Bestellung",
+       "l": "die Bestellung",
+       "g": "order"
+      },
+      " ",
+      {
+       "w": "vorliegt",
+       "l": "vorliegen",
+       "g": "exists"
+      },
+      ", ",
+      {
+       "w": "ruft",
+       "l": "abrufen",
+       "g": "calls off"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Autobauer",
+       "l": "der Autobauer",
+       "g": "carmaker"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "zugesagten",
+       "l": "zugesagt",
+       "g": "promised"
+      },
+      " ",
+      {
+       "w": "Stückzahlen",
+       "l": "die Stückzahl",
+       "g": "unit numbers"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "ab",
+       "l": "abrufen",
+       "g": "(part of abrufen)"
+      },
+      "."
+     ],
+     "en": "Besides the shortage of memory chips, Kontron is occupied by a conflict with Volkswagen. Although a binding order exists, the carmaker is not calling off the promised unit numbers."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Derzeit",
+       "l": "derzeit",
+       "g": "currently"
+      },
+      " ",
+      {
+       "w": "laufen",
+       "l": "laufen",
+       "g": "are under way"
+      },
+      " ",
+      {
+       "w": "Verhandlungen",
+       "l": "die Verhandlung",
+       "g": "negotiations"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Ausgleich",
+       "l": "der Ausgleich",
+       "g": "compensation, settlement"
+      },
+      ". ",
+      {
+       "w": "Je",
+       "l": "je",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Ausgang",
+       "l": "der Ausgang",
+       "g": "outcome"
+      },
+      " ",
+      {
+       "w": "könnte",
+       "l": "können",
+       "g": "could"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Abschreibung",
+       "l": "die Abschreibung",
+       "g": "write-down"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "immaterielle",
+       "l": "immateriell",
+       "g": "intangible"
+      },
+      " ",
+      {
+       "w": "Vermögenswerte",
+       "l": "der Vermögenswert",
+       "g": "assets"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "25",
+       "l": "25",
+       "g": "25"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      " ",
+      {
+       "w": "fällig",
+       "l": "fällig",
+       "g": "due"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "become"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "zwar",
+       "l": "zwar",
+       "g": "admittedly"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Nettoergebnis",
+       "l": "das Nettoergebnis",
+       "g": "net profit"
+      },
+      ", ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "EBITDA",
+       "l": "das EBITDA",
+       "g": "EBITDA (operating earnings measure)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Liquidität",
+       "l": "die Liquidität",
+       "g": "liquidity"
+      },
+      " ",
+      {
+       "w": "belasten",
+       "l": "belasten",
+       "g": "burden, weigh on"
+      },
+      " ",
+      {
+       "w": "würde",
+       "l": "werden",
+       "g": "would"
+      },
+      "."
+     ],
+     "en": "Negotiations on compensation are currently under way. Depending on the outcome, a write-down on intangible assets of up to 25 million euros could become due, which would weigh on net profit but not on EBITDA or liquidity."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Unmut",
+       "l": "der Unmut",
+       "g": "displeasure"
+      },
+      " ",
+      {
+       "w": "sorgt",
+       "l": "sorgen",
+       "g": "causes"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Börse",
+       "l": "die Börse",
+       "g": "stock market"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      ", ",
+      {
+       "w": "was",
+       "l": "was",
+       "g": "what"
+      },
+      " ",
+      {
+       "w": "bisher",
+       "l": "bisher",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "fehlt",
+       "l": "fehlen",
+       "g": "is missing"
+      },
+      ": ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jefferies-Analyst",
+       "l": "der Jefferies-Analyst",
+       "g": "Jefferies analyst"
+      },
+      " ",
+      {
+       "w": "Martin",
+       "l": "Martin",
+       "g": "Martin (first name)"
+      },
+      " ",
+      {
+       "w": "Comtesse",
+       "l": "Comtesse",
+       "g": "Comtesse (surname)"
+      },
+      " ",
+      {
+       "w": "bemängelte",
+       "l": "bemängeln",
+       "g": "criticised"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ausgebliebenen",
+       "l": "ausbleiben",
+       "g": "failed to materialise"
+      },
+      " ",
+      {
+       "w": "Wallbox-Mengen",
+       "l": "die Wallbox-Menge",
+       "g": "wallbox volumes"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "keine",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "nennenswerte",
+       "l": "nennenswert",
+       "g": "significant"
+      },
+      " ",
+      {
+       "w": "Entschädigung",
+       "l": "die Entschädigung",
+       "g": "compensation"
+      },
+      " ",
+      {
+       "w": "gebe",
+       "l": "geben",
+       "g": "there is (es gebe)",
+       "n": "reported speech"
+      },
+      "."
+     ],
+     "en": "What is missing so far is also causing displeasure on the stock market: Jefferies analyst Martin Comtesse criticised that there is still no significant compensation for the wallbox volumes that failed to materialise."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Kontron",
+       "l": "Kontron",
+       "g": "Kontron (Austrian technology company)"
+      },
+      " ",
+      {
+       "w": "kommt",
+       "l": "kommen",
+       "g": "comes"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Streit",
+       "l": "der Streit",
+       "g": "dispute"
+      },
+      " ",
+      {
+       "w": "ungelegen",
+       "l": "ungelegen",
+       "g": "at a bad time"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um ... zu",
+       "g": "in order"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Jahresziele",
+       "l": "das Jahresziel",
+       "g": "annual targets"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "erreichen",
+       "l": "erreichen",
+       "g": "reach"
+      },
+      ", ",
+      {
+       "w": "muss",
+       "l": "müssen",
+       "g": "must"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Schlussquartal",
+       "l": "das Schlussquartal",
+       "g": "final quarter"
+      },
+      " ",
+      {
+       "w": "besonders",
+       "l": "besonders",
+       "g": "especially"
+      },
+      " ",
+      {
+       "w": "stark",
+       "l": "stark",
+       "g": "strongly"
+      },
+      " ",
+      {
+       "w": "ausfallen",
+       "l": "ausfallen",
+       "g": "turn out"
+      },
+      "."
+     ],
+     "en": "The dispute comes at a bad time for Kontron, because the final quarter has to be especially strong if the annual targets are to be met."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Insgesamt",
+       "l": "insgesamt",
+       "g": "in total"
+      },
+      " ",
+      {
+       "w": "steht",
+       "l": "stehen",
+       "g": "stands"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Unternehmen",
+       "l": "das Unternehmen",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "schlecht",
+       "l": "schlecht",
+       "g": "badly"
+      },
+      " ",
+      {
+       "w": "da",
+       "l": "da",
+       "g": "there (steht ... da",
+       "n": "is placed)"
+      },
+      ": ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Auftragsbestand",
+       "l": "der Auftragsbestand",
+       "g": "order backlog"
+      },
+      " ",
+      {
+       "w": "lag",
+       "l": "liegen",
+       "g": "stood"
+      },
+      " ",
+      {
+       "w": "Ende",
+       "l": "das Ende",
+       "g": "end"
+      },
+      " ",
+      {
+       "w": "September",
+       "l": "der September",
+       "g": "September"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "2,75",
+       "l": "2,75",
+       "g": "2.75"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Euro",
+       "l": "der Euro",
+       "g": "euros"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "kamen",
+       "l": "ankommen",
+       "g": "came (kamen ... an",
+       "n": "were received)"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Bestellungen",
+       "l": "die Bestellung",
+       "g": "orders"
+      },
+      " ",
+      {
+       "w": "herein",
+       "l": "hereinkommen",
+       "g": "in (part of hereinkommen)"
+      },
+      ", ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "Umsatz",
+       "l": "der Umsatz",
+       "g": "revenue"
+      },
+      " ",
+      {
+       "w": "erzielt",
+       "l": "erzielen",
+       "g": "generated"
+      },
+      " ",
+      {
+       "w": "wurde",
+       "l": "werden",
+       "g": "was"
+      },
+      ". ",
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "bereinigte",
+       "l": "bereinigt",
+       "g": "adjusted"
+      },
+      " ",
+      {
+       "w": "EBITDA",
+       "l": "das EBITDA",
+       "g": "EBITDA (operating earnings measure)"
+      },
+      " ",
+      {
+       "w": "legte",
+       "l": "zulegen",
+       "g": "increased"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ersten",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "neun",
+       "l": "neun",
+       "g": "nine"
+      },
+      " ",
+      {
+       "w": "Monaten",
+       "l": "der Monat",
+       "g": "months"
+      },
+      " ",
+      {
+       "w": "sogar",
+       "l": "sogar",
+       "g": "even"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zulegen",
+       "g": "(part of zulegen)"
+      },
+      ". ",
+      {
+       "w": "Wie",
+       "l": "wie",
+       "g": "how"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Streit",
+       "l": "der Streit",
+       "g": "dispute"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Volkswagen",
+       "l": "Volkswagen",
+       "g": "Volkswagen"
+      },
+      " ",
+      {
+       "w": "endet",
+       "l": "enden",
+       "g": "ends"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Zahlung",
+       "l": "die Zahlung",
+       "g": "payment"
+      },
+      " ",
+      {
+       "w": "folgt",
+       "l": "folgen",
+       "g": "follows"
+      },
+      ", ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "jedoch",
+       "l": "jedoch",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "offen",
+       "l": "offen",
+       "g": "open"
+      },
+      ". ",
+      {
+       "w": "Bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "dahin",
+       "l": "dahin",
+       "g": "then (bis dahin",
+       "n": "until then)"
+      },
+      " ",
+      {
+       "w": "bleibt",
+       "l": "bleiben",
+       "g": "stays"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Anleger",
+       "l": "der Anleger",
+       "g": "investors"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Unsicherheit",
+       "l": "die Unsicherheit",
+       "g": "uncertainty"
+      },
+      " ",
+      {
+       "w": "bestehen",
+       "l": "bestehen bleiben",
+       "g": "exist (bleiben bestehen",
+       "n": "remain)"
+      },
+      "."
+     ],
+     "en": "Overall the company is not in bad shape: the order backlog stood at 2.75 billion euros at the end of September, and more orders came in than revenue was generated. Adjusted EBITDA even increased in the first nine months. How the dispute with Volkswagen will end and whether a payment will follow is, however, open. Until then, an uncertainty remains for investors."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Worum geht es beim Konflikt?",
+     "q_en": "What is the conflict about?",
+     "options": [
+      "Kontron liefert falsche Autos",
+      "VW ruft zugesagte Mengen nicht ab",
+      "VW will Kontron kaufen"
+     ],
+     "options_en": [
+      "Kontron delivers the wrong cars",
+      "VW is not calling off promised volumes",
+      "VW wants to buy Kontron"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was würde die Abschreibung nicht belasten?",
+     "q_en": "What would the write-down not affect?",
+     "options": [
+      "Das Nettoergebnis",
+      "Die Bilanz",
+      "Das EBITDA und die Liquidität"
+     ],
+     "options_en": [
+      "Net profit",
+      "The balance sheet",
+      "EBITDA and liquidity"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was bemängelte der Analyst?",
+     "q_en": "What did the analyst criticise?",
+     "options": [
+      "Dass es noch keine nennenswerte Entschädigung gibt",
+      "Dass die Aktie zu teuer ist",
+      "Dass Kontron zu viel liefert"
+     ],
+     "options_en": [
+      "That there is no significant compensation yet",
+      "That the share is too expensive",
+      "That Kontron delivers too much"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ }
+}

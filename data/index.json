@@ -1,5 +1,27 @@
 [
  {
+  "id": "de-alphabet-wing-doordash-drones",
+  "lang": "de",
+  "date": "2026-12-07",
+  "topic": "society",
+  "title_en": "Alphabet's drone firm Wing expands deliveries with DoorDash",
+  "sources": [
+   "Wing",
+   "TechCrunch"
+  ],
+  "titles": {
+   "A2": "Essen kommt aus der Luft",
+   "B1": "Wing und DoorDash bringen Drohnenlieferungen in mehr Städte",
+   "B2": "Drohnenlieferung wird in den USA zum Massengeschäft"
+  },
+  "teaser": "Wing ist eine Firma von Alphabet. Sie liefert Waren mit Drohnen. Eine Drohne ist ein kleines Fluggerät ohne Pilot.",
+  "size": {
+   "A2": 79,
+   "B1": 130,
+   "B2": 189
+  }
+ },
+ {
   "id": "de-hannover-keeper-equaliser",
   "lang": "de",
   "date": "2026-12-05",
@@ -354,6 +376,29 @@
    "A2": 94,
    "B1": 138,
    "B2": 186
+  }
+ },
+ {
+  "id": "de-siemens-healthineers-spin-off",
+  "lang": "de",
+  "date": "2026-12-03",
+  "topic": "economy",
+  "title_en": "Siemens to hand Healthineers shares to its own shareholders",
+  "sources": [
+   "Börsen-Zeitung",
+   "AktienCheck",
+   "Deutsche Wirtschafts Nachrichten"
+  ],
+  "titles": {
+   "A2": "Siemens gibt Aktien an seine Aktionäre",
+   "B1": "Siemens will sich von einem großen Teil von Healthineers trennen",
+   "B2": "Healthineers-Abspaltung soll Siemens Milliardengewinn bringen"
+  },
+  "teaser": "Siemens Healthineers baut Geräte für die Medizin. Heute gehört der größte Teil der Firma zu Siemens.",
+  "size": {
+   "A2": 85,
+   "B1": 129,
+   "B2": 176
   }
  },
  {
@@ -807,6 +852,28 @@
    "A2": 81,
    "B1": 137,
    "B2": 197
+  }
+ },
+ {
+  "id": "de-google-georgia-data-center",
+  "lang": "de",
+  "date": "2026-12-02",
+  "topic": "economy",
+  "title_en": "Google to invest 17 billion dollars in a data centre in Georgia",
+  "sources": [
+   "CNBC",
+   "Google Blog"
+  ],
+  "titles": {
+   "A2": "Google baut ein großes Rechenzentrum",
+   "B1": "Google investiert 17 Milliarden Dollar in Georgia",
+   "B2": "Milliarden für die KI-Infrastruktur: Google baut in Georgia aus"
+  },
+  "teaser": "Google will viel Geld in den USA ausgeben. Im Bundesstaat Georgia baut die Firma ein neues Rechenzentrum.",
+  "size": {
+   "A2": 82,
+   "B1": 134,
+   "B2": 184
   }
  },
  {
@@ -1467,6 +1534,28 @@
   }
  },
  {
+  "id": "de-kontron-varta-energy-storage",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "economy",
+  "title_en": "Kontron takes over Varta's energy storage business",
+  "sources": [
+   "Solarserver",
+   "onvista (Reuters)"
+  ],
+  "titles": {
+   "A2": "Kontron kauft einen Teil von Varta",
+   "B1": "Kontron übernimmt Vartas Geschäft mit Energiespeichern",
+   "B2": "Varta-Zerschlagung: Speichersparte geht an Kontron"
+  },
+  "teaser": "Varta ist eine bekannte Firma für Batterien. Aber Varta hat große Geldprobleme. Die Firma ist insolvent.",
+  "size": {
+   "A2": 81,
+   "B1": 125,
+   "B2": 169
+  }
+ },
+ {
   "id": "de-mongodb-q3-results",
   "lang": "de",
   "date": "2026-12-01",
@@ -1508,6 +1597,28 @@
    "A2": 103,
    "B1": 145,
    "B2": 239
+  }
+ },
+ {
+  "id": "de-siemens-nvidia-ai-factory-design",
+  "lang": "de",
+  "date": "2026-12-01",
+  "topic": "science",
+  "title_en": "Siemens, Nvidia and Stulz present a blueprint for AI data centres",
+  "sources": [
+   "Wirtschaftszeit",
+   "Elektro Automatisierung"
+  ],
+  "titles": {
+   "A2": "Ein Bauplan für Rechenzentren",
+   "B1": "Siemens, Nvidia und Stulz planen die KI-Fabrik",
+   "B2": "Blaupause für Hyperscale: Siemens rüstet sich für den KI-Boom"
+  },
+  "teaser": "Künstliche Intelligenz braucht sehr viele Computer. Diese Computer stehen in großen Gebäuden. Man nennt sie Rechenzentren.",
+  "size": {
+   "A2": 91,
+   "B1": 141,
+   "B2": 172
   }
  },
  {
@@ -1665,6 +1776,29 @@
    "A2": 89,
    "B1": 162,
    "B2": 260
+  }
+ },
+ {
+  "id": "de-google-search-personal-agent-plan",
+  "lang": "de",
+  "date": "2026-11-30",
+  "topic": "society",
+  "title_en": "Report: Google wants to turn Search into a personal assistant",
+  "sources": [
+   "Search Engine Roundtable",
+   "Android Headlines",
+   "Digital Today"
+  ],
+  "titles": {
+   "A2": "Die Google-Suche soll ein Helfer werden",
+   "B1": "Google plant offenbar eine Suche, die selbst handelt",
+   "B2": "Vom Finden zum Handeln: Wohin Google seine Suche führen will"
+  },
+  "teaser": "Viele Menschen suchen jeden Tag mit Google. Bald soll die Suche mehr können.",
+  "size": {
+   "A2": 84,
+   "B1": 131,
+   "B2": 172
   }
  },
  {
@@ -2093,6 +2227,28 @@
    "A2": 92,
    "B1": 147,
    "B2": 220
+  }
+ },
+ {
+  "id": "de-siemens-amberg-humanoid-robot",
+  "lang": "de",
+  "date": "2026-11-26",
+  "topic": "science",
+  "title_en": "A humanoid robot is being tested at the Siemens plant in Amberg",
+  "sources": [
+   "PIA Group",
+   "AktienCheck"
+  ],
+  "titles": {
+   "A2": "Ein Roboter hilft in der Fabrik",
+   "B1": "Siemens testet einen menschenähnlichen Roboter in Amberg",
+   "B2": "Vom Labor in die Halle: Humanoide Roboter bei Siemens"
+  },
+  "teaser": "In der Stadt Amberg hat Siemens eine Fabrik. Dort testet man jetzt einen besonderen Roboter.",
+  "size": {
+   "A2": 90,
+   "B1": 136,
+   "B2": 171
   }
  },
  {
@@ -2659,6 +2815,74 @@
    "A2": 77,
    "B1": 183,
    "B2": 238
+  }
+ },
+ {
+  "id": "de-siemens-record-year-2026",
+  "lang": "de",
+  "date": "2026-11-12",
+  "topic": "economy",
+  "title_en": "Siemens reports record orders and raises its dividend",
+  "sources": [
+   "Deutsche Wirtschafts Nachrichten",
+   "DER AKTIONÄR"
+  ],
+  "titles": {
+   "A2": "Siemens hat ein sehr gutes Jahr",
+   "B1": "Siemens meldet Rekordaufträge und will mehr Dividende zahlen",
+   "B2": "Boom bei Rechenzentren beschert Siemens ein Rekordjahr"
+  },
+  "teaser": "Siemens ist ein großer Konzern aus Deutschland. Die Firma baut zum Beispiel Züge und Technik für Fabriken.",
+  "size": {
+   "A2": 86,
+   "B1": 145,
+   "B2": 189
+  }
+ },
+ {
+  "id": "de-kontron-nine-month-results",
+  "lang": "de",
+  "date": "2026-11-05",
+  "topic": "economy",
+  "title_en": "Kontron's revenue dips but it sticks to its 2026 forecast",
+  "sources": [
+   "ad-hoc-news",
+   "finanztrends",
+   "Börse Express"
+  ],
+  "titles": {
+   "A2": "Kontron verkauft etwas weniger",
+   "B1": "Kontron hält trotz Gegenwind an der Prognose fest",
+   "B2": "Chipmangel bremst Kontron, Jahresziel bleibt ambitioniert"
+  },
+  "teaser": "Kontron ist eine Technikfirma aus Österreich. Sie hat neue Zahlen gezeigt.",
+  "size": {
+   "A2": 86,
+   "B1": 139,
+   "B2": 188
+  }
+ },
+ {
+  "id": "de-kontron-volkswagen-order-dispute",
+  "lang": "de",
+  "date": "2026-11-05",
+  "topic": "economy",
+  "title_en": "Volkswagen is not taking the volumes it ordered from Kontron",
+  "sources": [
+   "Nebenwerte Magazin",
+   "stock-world",
+   "Börse Express"
+  ],
+  "titles": {
+   "A2": "Volkswagen nimmt weniger ab",
+   "B1": "Streit um Auftrag: Kontron verhandelt mit Volkswagen",
+   "B2": "Wallbox-Auftrag wackelt: Kontron droht Abschreibung"
+  },
+  "teaser": "Der Autobauer Volkswagen hat bei Kontron Produkte bestellt. Die Bestellung ist fest.",
+  "size": {
+   "A2": 73,
+   "B1": 121,
+   "B2": 163
   }
  }
 ]

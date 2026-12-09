@@ -1,0 +1,2770 @@
+{
+ "id": "de-alphabet-wing-doordash-drones",
+ "lang": "de",
+ "date": "2026-12-07",
+ "topic": "society",
+ "title_en": "Alphabet's drone firm Wing expands deliveries with DoorDash",
+ "sources": [
+  {
+   "name": "Wing",
+   "url": "https://wing.com/news/wing-doordash-expand-across-country-2027"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Essen",
+      "l": "das Essen",
+      "g": "food"
+     },
+     " ",
+     {
+      "w": "kommt",
+      "l": "kommen",
+      "g": "comes"
+     },
+     " ",
+     {
+      "w": "aus",
+      "l": "aus",
+      "g": "from"
+     },
+     " ",
+     {
+      "w": "der",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Luft",
+      "l": "die Luft",
+      "g": "air"
+     }
+    ],
+    "en": "Food comes from the air"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Alphabet",
+       "l": "Alphabet",
+       "g": "Alphabet (Google's parent company)"
+      },
+      ". ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "liefert",
+       "l": "liefern",
+       "g": "supplies"
+      },
+      " ",
+      {
+       "w": "Waren",
+       "l": "sein",
+       "g": "were"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Drohnen",
+       "l": "die Drohne",
+       "g": "drones"
+      },
+      ". ",
+      {
+       "w": "Eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Drohne",
+       "l": "die Drohne",
+       "g": "drone"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "kleines",
+       "l": "klein",
+       "g": "small"
+      },
+      " ",
+      {
+       "w": "Fluggerät",
+       "l": "das Fluggerät",
+       "g": "aircraft"
+      },
+      " ",
+      {
+       "w": "ohne",
+       "l": "ohne",
+       "g": "without"
+      },
+      " ",
+      {
+       "w": "Pilot",
+       "l": "der Pilot",
+       "g": "pilot"
+      },
+      "."
+     ],
+     "en": "Wing is a company owned by Alphabet. It delivers goods with drones. A drone is a small aircraft without a pilot."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "arbeitet",
+       "l": "arbeiten",
+       "g": "works"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Lieferdienst",
+       "l": "der Lieferdienst",
+       "g": "delivery service"
+      },
+      " ",
+      {
+       "w": "DoorDash",
+       "l": "DoorDash",
+       "g": "DoorDash (US delivery service)"
+      },
+      " ",
+      {
+       "w": "zusammen",
+       "l": "zusammen",
+       "g": "together"
+      },
+      ". ",
+      {
+       "w": "Kunden",
+       "l": "der Kunde",
+       "g": "customers"
+      },
+      " ",
+      {
+       "w": "bestellen",
+       "l": "bestellen",
+       "g": "order"
+      },
+      " ",
+      {
+       "w": "Essen",
+       "l": "das Essen",
+       "g": "food"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Drohne",
+       "l": "die Drohne",
+       "g": "drone"
+      },
+      " ",
+      {
+       "w": "bringt",
+       "l": "bringen",
+       "g": "brings"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      "."
+     ],
+     "en": "Wing works together with the delivery service DoorDash. Customers order food, and a drone brings it."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Flug",
+       "l": "der Flug",
+       "g": "flight"
+      },
+      " ",
+      {
+       "w": "vom",
+       "l": "von",
+       "g": "from the"
+      },
+      " ",
+      {
+       "w": "Restaurant",
+       "l": "das Restaurant",
+       "g": "restaurant"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Haustür",
+       "l": "die Haustür",
+       "g": "front door"
+      },
+      " ",
+      {
+       "w": "dauert",
+       "l": "dauern",
+       "g": "takes"
+      },
+      " ",
+      {
+       "w": "oft",
+       "l": "oft",
+       "g": "often"
+      },
+      " ",
+      {
+       "w": "weniger",
+       "l": "weniger",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "vier",
+       "l": "vier",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "Minuten",
+       "l": "die Minute",
+       "g": "minutes"
+      },
+      "."
+     ],
+     "en": "A flight from the restaurant to the front door often takes less than four minutes."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Service",
+       "l": "der Service",
+       "g": "service"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "viel",
+       "l": "viel",
+       "g": "much"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Orten",
+       "l": "der Ort",
+       "g": "places, locations"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "USA",
+       "l": "die USA",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "geben",
+       "l": "geben",
+       "g": "give, exist"
+      },
+      "."
+     ],
+     "en": "In 2027 the service is supposed to exist in many more places in the USA."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Städte",
+       "l": "die Stadt",
+       "g": "cities"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Beispiel",
+       "l": "das Beispiel",
+       "g": "example"
+      },
+      " ",
+      {
+       "w": "Houston",
+       "l": "Houston",
+       "g": "Houston"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Detroit",
+       "l": "Detroit",
+       "g": "Detroit"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "sagen",
+       "l": "sagen",
+       "g": "say"
+      },
+      ": ",
+      {
+       "w": "Immer",
+       "l": "immer",
+       "g": "ever"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Kunden",
+       "l": "der Kunde",
+       "g": "customers"
+      },
+      " ",
+      {
+       "w": "nutzen",
+       "l": "nutzen",
+       "g": "use"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Service",
+       "l": "der Service",
+       "g": "service"
+      },
+      "."
+     ],
+     "en": "New cities include, for example, Houston and Detroit. The companies say that more and more customers are using the service."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Womit liefert Wing Waren?",
+     "q_en": "What does Wing deliver goods with?",
+     "options": [
+      "Mit Schiffen",
+      "Mit Drohnen",
+      "Mit Zügen"
+     ],
+     "options_en": [
+      "With ships",
+      "With drones",
+      "With trains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wie lange dauert ein Flug oft?",
+     "q_en": "How long does a flight often take?",
+     "options": [
+      "Eine Stunde",
+      "Einen Tag",
+      "Weniger als vier Minuten"
+     ],
+     "options_en": [
+      "One hour",
+      "One day",
+      "Less than four minutes"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In welchem Land wird der Service größer?",
+     "q_en": "In which country is the service growing?",
+     "options": [
+      "In den USA",
+      "In Deutschland",
+      "In Japan"
+     ],
+     "options_en": [
+      "In the USA",
+      "In Germany",
+      "In Japan"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Wing",
+      "l": "Wing",
+      "g": "Wing (Alphabet's drone company)"
+     },
+     " ",
+     {
+      "w": "und",
+      "l": "und",
+      "g": "and"
+     },
+     " ",
+     {
+      "w": "DoorDash",
+      "l": "DoorDash",
+      "g": "DoorDash (US delivery service)"
+     },
+     " ",
+     {
+      "w": "bringen",
+      "l": "bringen",
+      "g": "bring"
+     },
+     " ",
+     {
+      "w": "Drohnenlieferungen",
+      "l": "die Drohnenlieferung",
+      "g": "drone deliveries"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "mehr",
+      "l": "mehr",
+      "g": "more"
+     },
+     " ",
+     {
+      "w": "Städte",
+      "l": "die Stadt",
+      "g": "cities"
+     }
+    ],
+    "en": "Wing and DoorDash bring drone deliveries to more cities"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Alphabet-Tochter",
+       "l": "die Alphabet-Tochter",
+       "g": "Alphabet subsidiary"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Lieferdienst",
+       "l": "der Lieferdienst",
+       "g": "delivery service"
+      },
+      " ",
+      {
+       "w": "DoorDash",
+       "l": "DoorDash",
+       "g": "DoorDash (US delivery service)"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want to"
+      },
+      " ",
+      {
+       "w": "ihr",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "gemeinsames",
+       "l": "gemeinsam",
+       "g": "joint"
+      },
+      " ",
+      {
+       "w": "Angebot",
+       "l": "das Angebot",
+       "g": "offer"
+      },
+      " ",
+      {
+       "w": "stark",
+       "l": "stark",
+       "g": "strongly"
+      },
+      " ",
+      {
+       "w": "vergrößern",
+       "l": "vergrößern",
+       "g": "expand"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Jahr",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "Drohnen",
+       "l": "die Drohne",
+       "g": "drones"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "50",
+       "l": "50",
+       "g": "50"
+      },
+      " ",
+      {
+       "w": "Orten",
+       "l": "der Ort",
+       "g": "places, locations"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "zehn",
+       "l": "zehn",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "großen",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "US-Regionen",
+       "l": "die US-Region",
+       "g": "US regions"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "von ... aus",
+       "g": "(from ... out)"
+      },
+      " ",
+      {
+       "w": "starten",
+       "l": "starten",
+       "g": "start"
+      },
+      "."
+     ],
+     "en": "Alphabet's subsidiary Wing and the delivery service DoorDash want to greatly expand their joint offering. In 2027 drones are to take off from 50 locations in ten large US regions."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Sieben",
+       "l": "sieben",
+       "g": "seven"
+      },
+      " ",
+      {
+       "w": "Regionen",
+       "l": "die Region",
+       "g": "regions"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "neu",
+       "l": "neu",
+       "g": "new"
+      },
+      ", ",
+      {
+       "w": "darunter",
+       "l": "darunter",
+       "g": "among them"
+      },
+      " ",
+      {
+       "w": "Houston",
+       "l": "Houston",
+       "g": "Houston"
+      },
+      ", ",
+      {
+       "w": "Detroit",
+       "l": "Detroit",
+       "g": "Detroit"
+      },
+      ", ",
+      {
+       "w": "Orlando",
+       "l": "Orlando",
+       "g": "Orlando"
+      },
+      ", ",
+      {
+       "w": "Phoenix",
+       "l": "Phoenix",
+       "g": "Phoenix"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Philadelphia",
+       "l": "Philadelphia",
+       "g": "Philadelphia"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Dallas",
+       "l": "Dallas",
+       "g": "Dallas"
+      },
+      ", ",
+      {
+       "w": "Atlanta",
+       "l": "Atlanta",
+       "g": "Atlanta"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Charlotte",
+       "l": "Charlotte",
+       "g": "Charlotte (US city)"
+      },
+      " ",
+      {
+       "w": "fliegen",
+       "l": "fliegen",
+       "g": "fly"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Drohnen",
+       "l": "die Drohne",
+       "g": "drones"
+      },
+      " ",
+      {
+       "w": "schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "jetzt",
+       "l": "jetzt",
+       "g": "now"
+      },
+      "."
+     ],
+     "en": "Seven regions are new, including Houston, Detroit, Orlando, Phoenix and Philadelphia. In Dallas, Atlanta and Charlotte the drones are already flying."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "können",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "Kunden",
+       "l": "der Kunde",
+       "g": "customers"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "600",
+       "l": "600",
+       "g": "600"
+      },
+      " ",
+      {
+       "w": "Restaurants",
+       "l": "das Restaurant",
+       "g": "restaurants"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Geschäften",
+       "l": "das Geschäft",
+       "g": "shops"
+      },
+      " ",
+      {
+       "w": "bestellen",
+       "l": "bestellen",
+       "g": "order"
+      },
+      ". ",
+      {
+       "w": "Nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Angaben",
+       "l": "die Angabe",
+       "g": "statements"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Zahl",
+       "l": "die Zahl",
+       "g": "number"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Lieferungen",
+       "l": "die Lieferung",
+       "g": "deliveries"
+      },
+      " ",
+      {
+       "w": "pro",
+       "l": "pro",
+       "g": "per"
+      },
+      " ",
+      {
+       "w": "Woche",
+       "l": "die Woche",
+       "g": "week"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "wenigen",
+       "l": "wenig",
+       "g": "few"
+      },
+      " ",
+      {
+       "w": "Monaten",
+       "l": "der Monat",
+       "g": "months"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "verdoppelt",
+       "l": "verdoppeln",
+       "g": "doubled"
+      },
+      "."
+     ],
+     "en": "There, customers can order from more than 600 restaurants and shops. According to the companies, the number of deliveries per week has more than doubled within a few months."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Idee",
+       "l": "die Idee",
+       "g": "idea"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "einfach",
+       "l": "einfach",
+       "g": "simply"
+      },
+      ": ",
+      {
+       "w": "Kleine",
+       "l": "klein",
+       "g": "small"
+      },
+      " ",
+      {
+       "w": "Bestellungen",
+       "l": "die Bestellung",
+       "g": "orders"
+      },
+      " ",
+      {
+       "w": "kommen",
+       "l": "kommen",
+       "g": "come"
+      },
+      " ",
+      {
+       "w": "schnell",
+       "l": "schnell",
+       "g": "quickly"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "ankommen",
+       "g": "(part of ankommen)"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Straßen",
+       "l": "die Straße",
+       "g": "streets"
+      },
+      " ",
+      {
+       "w": "fahren",
+       "l": "fahren",
+       "g": "drive"
+      },
+      " ",
+      {
+       "w": "weniger",
+       "l": "weniger",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "Autos",
+       "l": "das Auto",
+       "g": "cars"
+      },
+      "."
+     ],
+     "en": "The idea is simple: small orders arrive quickly, and fewer cars drive on the streets."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "beiden",
+       "l": "beide",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "Partner",
+       "l": "der Partner",
+       "g": "partners"
+      },
+      " ",
+      {
+       "w": "arbeiten",
+       "l": "arbeiten",
+       "g": "work"
+      },
+      " ",
+      {
+       "w": "schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "länger",
+       "l": "lange",
+       "g": "for longer"
+      },
+      " ",
+      {
+       "w": "zusammen",
+       "l": "zusammen",
+       "g": "together"
+      },
+      ". ",
+      {
+       "w": "Sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "haben",
+       "l": "haben",
+       "g": "have"
+      },
+      " ",
+      {
+       "w": "2022",
+       "l": "2022",
+       "g": "2022"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Australien",
+       "l": "Australien",
+       "g": "Australia"
+      },
+      " ",
+      {
+       "w": "begonnen",
+       "l": "beginnen",
+       "g": "begun"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "2024",
+       "l": "2024",
+       "g": "2024"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "USA",
+       "l": "die USA",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "gekommen",
+       "l": "kommen",
+       "g": "come"
+      },
+      ". ",
+      {
+       "w": "Neben",
+       "l": "neben",
+       "g": "besides"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want to"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "andere",
+       "l": "ander",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Firmen",
+       "l": "die Firma",
+       "g": "companies"
+      },
+      " ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "Amazon",
+       "l": "Amazon",
+       "g": "Amazon"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Drohnen",
+       "l": "die Drohne",
+       "g": "drones"
+      },
+      " ",
+      {
+       "w": "liefern",
+       "l": "liefern",
+       "g": "deliver"
+      },
+      ". ",
+      {
+       "w": "Nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "alle",
+       "l": "alle",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "finden",
+       "l": "finden",
+       "g": "find"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "gut",
+       "l": "gut",
+       "g": "good"
+      },
+      "."
+     ],
+     "en": "The two partners have been working together for some time. They started in Australia in 2022 and came to the USA in 2024. Besides Wing, other companies such as Amazon also want to deliver by drone. Not everyone likes that."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viele neue Regionen kommen dazu?",
+     "q_en": "How many new regions are being added?",
+     "options": [
+      "Zwei",
+      "Fünfzig",
+      "Sieben"
+     ],
+     "options_en": [
+      "Two",
+      "Fifty",
+      "Seven"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was hat sich mehr als verdoppelt?",
+     "q_en": "What has more than doubled?",
+     "options": [
+      "Die wöchentlichen Lieferungen",
+      "Der Preis für Essen",
+      "Die Zahl der Piloten"
+     ],
+     "options_en": [
+      "Weekly deliveries",
+      "The price of food",
+      "The number of pilots"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wo fliegen die Drohnen schon?",
+     "q_en": "Where are the drones already flying?",
+     "options": [
+      "In Berlin und München",
+      "In Dallas, Atlanta und Charlotte",
+      "Nur in Houston"
+     ],
+     "options_en": [
+      "In Berlin and Munich",
+      "In Dallas, Atlanta and Charlotte",
+      "Only in Houston"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Drohnenlieferung",
+      "l": "die Drohnenlieferung",
+      "g": "drone delivery"
+     },
+     " ",
+     {
+      "w": "wird",
+      "l": "werden",
+      "g": "is becoming"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "den",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "USA",
+      "l": "die USA",
+      "g": "USA"
+     },
+     " ",
+     {
+      "w": "zum",
+      "l": "zu",
+      "g": "to the"
+     },
+     " ",
+     {
+      "w": "Massengeschäft",
+      "l": "das Massengeschäft",
+      "g": "mass-market business"
+     }
+    ],
+    "en": "Drone delivery is becoming a mass business in the USA"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Was",
+       "l": "was",
+       "g": "what"
+      },
+      " ",
+      {
+       "w": "lange",
+       "l": "lange",
+       "g": "for a long time"
+      },
+      " ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Experiment",
+       "l": "das Experiment",
+       "g": "experiment"
+      },
+      " ",
+      {
+       "w": "wirkte",
+       "l": "wirken",
+       "g": "seemed"
+      },
+      ", ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "nun",
+       "l": "nun",
+       "g": "now"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Breite",
+       "l": "die Breite",
+       "g": "breadth (in die Breite gehen",
+       "n": "go mainstream)"
+      },
+      " ",
+      {
+       "w": "gehen",
+       "l": "gehen",
+       "g": "go"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Alphabet-Tochter",
+       "l": "die Alphabet-Tochter",
+       "g": "Alphabet subsidiary"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Essenslieferant",
+       "l": "der Essenslieferant",
+       "g": "food delivery company"
+      },
+      " ",
+      {
+       "w": "DoorDash",
+       "l": "DoorDash",
+       "g": "DoorDash (US delivery service)"
+      },
+      " ",
+      {
+       "w": "planen",
+       "l": "planen",
+       "g": "plan"
+      },
+      ", ",
+      {
+       "w": "ihren",
+       "l": "ihr",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Drohnendienst",
+       "l": "der Drohnendienst",
+       "g": "drone service"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "50",
+       "l": "50",
+       "g": "50"
+      },
+      " ",
+      {
+       "w": "Standorte",
+       "l": "der Standort",
+       "g": "sites"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "zehn",
+       "l": "zehn",
+       "g": "ten"
+      },
+      " ",
+      {
+       "w": "großen",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Ballungsräumen",
+       "l": "der Ballungsraum",
+       "g": "metropolitan areas"
+      },
+      " ",
+      {
+       "w": "auszudehnen",
+       "l": "ausdehnen",
+       "g": "to extend"
+      },
+      "."
+     ],
+     "en": "What long seemed like an experiment is now to go mainstream. Alphabet's subsidiary Wing and the food delivery company DoorDash plan to extend their drone service to 50 sites in ten major metropolitan areas in 2027."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Neu",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "hinzu",
+       "l": "hinzukommen",
+       "g": "in addition"
+      },
+      " ",
+      {
+       "w": "kommen",
+       "l": "kommen",
+       "g": "come"
+      },
+      " ",
+      {
+       "w": "Houston",
+       "l": "Houston",
+       "g": "Houston"
+      },
+      ", ",
+      {
+       "w": "Cincinnati",
+       "l": "Cincinnati",
+       "g": "Cincinnati"
+      },
+      ", ",
+      {
+       "w": "Detroit",
+       "l": "Detroit",
+       "g": "Detroit"
+      },
+      ", ",
+      {
+       "w": "Kansas",
+       "l": "Kansas",
+       "g": "Kansas (part of Kansas City)"
+      },
+      " ",
+      {
+       "w": "City",
+       "l": "City",
+       "g": "City (part of Kansas City)"
+      },
+      ", ",
+      {
+       "w": "Orlando",
+       "l": "Orlando",
+       "g": "Orlando"
+      },
+      ", ",
+      {
+       "w": "Phoenix",
+       "l": "Phoenix",
+       "g": "Phoenix"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Philadelphia",
+       "l": "Philadelphia",
+       "g": "Philadelphia"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "bestehenden",
+       "l": "bestehend",
+       "g": "existing"
+      },
+      " ",
+      {
+       "w": "Märkten",
+       "l": "der Markt",
+       "g": "markets"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "laut",
+       "l": "laut",
+       "g": "according to"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "bereits",
+       "l": "bereits",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "600",
+       "l": "600",
+       "g": "600"
+      },
+      " ",
+      {
+       "w": "Händler",
+       "l": "der Händler",
+       "g": "retailers"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Gaststätten",
+       "l": "die Gaststätte",
+       "g": "restaurants"
+      },
+      " ",
+      {
+       "w": "angeschlossen",
+       "l": "anschließen",
+       "g": "connected"
+      },
+      ", ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "durchschnittliche",
+       "l": "durchschnittlich",
+       "g": "average"
+      },
+      " ",
+      {
+       "w": "Flugzeit",
+       "l": "die Flugzeit",
+       "g": "flight time"
+      },
+      " ",
+      {
+       "w": "liegt",
+       "l": "liegen",
+       "g": "stands"
+      },
+      " ",
+      {
+       "w": "unter",
+       "l": "unter",
+       "g": "among"
+      },
+      " ",
+      {
+       "w": "vier",
+       "l": "vier",
+       "g": "four"
+      },
+      " ",
+      {
+       "w": "Minuten",
+       "l": "die Minute",
+       "g": "minutes"
+      },
+      "."
+     ],
+     "en": "Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix and Philadelphia are being added. According to Wing, more than 600 retailers and restaurants are already connected in the existing markets, and the average flight time is under four minutes."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Partnerschaft",
+       "l": "die Partnerschaft",
+       "g": "partnership"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "2022",
+       "l": "2022",
+       "g": "2022"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Australien",
+       "l": "Australien",
+       "g": "Australia"
+      },
+      " ",
+      {
+       "w": "begonnen",
+       "l": "beginnen",
+       "g": "begun"
+      },
+      ", ",
+      {
+       "w": "2024",
+       "l": "2024",
+       "g": "2024"
+      },
+      " ",
+      {
+       "w": "folgte",
+       "l": "folgen",
+       "g": "followed"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Start",
+       "l": "der Start",
+       "g": "launch"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "USA",
+       "l": "die USA",
+       "g": "USA"
+      },
+      ". ",
+      {
+       "w": "DoorDash",
+       "l": "DoorDash",
+       "g": "DoorDash (US delivery service)"
+      },
+      " ",
+      {
+       "w": "arbeitet",
+       "l": "arbeiten",
+       "g": "works"
+      },
+      " ",
+      {
+       "w": "außerdem",
+       "l": "außerdem",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "eigenen",
+       "l": "eigen",
+       "g": "own"
+      },
+      " ",
+      {
+       "w": "Drohnen",
+       "l": "die Drohne",
+       "g": "drones"
+      },
+      ", ",
+      {
+       "w": "benötigt",
+       "l": "benötigen",
+       "g": "needs"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Flüge",
+       "l": "der Flug",
+       "g": "flights"
+      },
+      " ",
+      {
+       "w": "außerhalb",
+       "l": "außerhalb",
+       "g": "beyond, outside"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Sichtweite",
+       "l": "die Sichtweite",
+       "g": "visual range"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Genehmigung",
+       "l": "die Genehmigung",
+       "g": "approval"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Luftfahrtbehörde",
+       "l": "die Luftfahrtbehörde",
+       "g": "aviation authority"
+      },
+      ", ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "bereits",
+       "l": "bereits",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "verfügt",
+       "l": "verfügen",
+       "g": "has (verfügt über",
+       "n": "possesses)"
+      },
+      "."
+     ],
+     "en": "The partnership began in Australia in 2022, followed by the US launch in 2024. DoorDash is also working on drones of its own, but for flights beyond visual range it still needs an approval from the aviation authority, which Wing already has."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konkurrenz",
+       "l": "die Konkurrenz",
+       "g": "competition"
+      },
+      " ",
+      {
+       "w": "rüstet",
+       "l": "aufrüsten",
+       "g": "gears"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "aufrüsten",
+       "g": "up"
+      },
+      ": ",
+      {
+       "w": "Uber",
+       "l": "Uber",
+       "g": "Uber"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Zipline",
+       "l": "Zipline",
+       "g": "Zipline (drone delivery firm)"
+      },
+      " ",
+      {
+       "w": "wollen",
+       "l": "wollen",
+       "g": "want to"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "Ende",
+       "l": "das Ende",
+       "g": "end"
+      },
+      " ",
+      {
+       "w": "2029",
+       "l": "2029",
+       "g": "2029"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Million",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Lieferungen",
+       "l": "die Lieferung",
+       "g": "deliveries"
+      },
+      " ",
+      {
+       "w": "täglich",
+       "l": "täglich",
+       "g": "daily"
+      },
+      " ",
+      {
+       "w": "erreichen",
+       "l": "erreichen",
+       "g": "reach"
+      },
+      ". ",
+      {
+       "w": "Nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "überall",
+       "l": "überall",
+       "g": "everywhere"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Technik",
+       "l": "die Technik",
+       "g": "technology"
+      },
+      " ",
+      {
+       "w": "jedoch",
+       "l": "jedoch",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "willkommen",
+       "l": "willkommen",
+       "g": "welcome"
+      },
+      ", ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "Widerstand",
+       "l": "der Widerstand",
+       "g": "resistance"
+      },
+      " ",
+      {
+       "w": "gegen",
+       "l": "gegen",
+       "g": "against"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Amazon",
+       "l": "Amazon",
+       "g": "Amazon"
+      },
+      " ",
+      {
+       "w": "geplante",
+       "l": "geplant",
+       "g": "planned"
+      },
+      " ",
+      {
+       "w": "Drohnenstation",
+       "l": "die Drohnenstation",
+       "g": "drone hub"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Massachusetts",
+       "l": "Massachusetts",
+       "g": "Massachusetts"
+      },
+      " ",
+      {
+       "w": "zeigt",
+       "l": "zeigen",
+       "g": "shows"
+      },
+      "."
+     ],
+     "en": "The competition is also gearing up: Uber and Zipline want to reach one million deliveries a day by the end of 2029. The technology is not welcome everywhere, however, as resistance to a drone hub planned by Amazon in Massachusetts shows."
+    },
+    {
+     "tokens": [
+      {
+       "w": "DoorDash",
+       "l": "DoorDash",
+       "g": "DoorDash (US delivery service)"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "Bestellungen",
+       "l": "die Bestellung",
+       "g": "orders"
+      },
+      " ",
+      {
+       "w": "künftig",
+       "l": "künftig",
+       "g": "in future"
+      },
+      " ",
+      {
+       "w": "je",
+       "l": "je",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Lage",
+       "l": "die Lage",
+       "g": "situation"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Drohne",
+       "l": "die Drohne",
+       "g": "drone"
+      },
+      ", ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Lieferroboter",
+       "l": "der Lieferroboter",
+       "g": "delivery robot"
+      },
+      " ",
+      {
+       "w": "oder",
+       "l": "oder",
+       "g": "or"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "menschlichen",
+       "l": "menschlich",
+       "g": "human"
+      },
+      " ",
+      {
+       "w": "Kurier",
+       "l": "der Kurier",
+       "g": "courier"
+      },
+      " ",
+      {
+       "w": "zustellen",
+       "l": "zustellen",
+       "g": "deliver"
+      },
+      ". ",
+      {
+       "w": "Nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Darstellung",
+       "l": "die Darstellung",
+       "g": "account"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Wing",
+       "l": "Wing",
+       "g": "Wing (Alphabet's drone company)"
+      },
+      " ",
+      {
+       "w": "sparen",
+       "l": "sparen",
+       "g": "save"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Flüge",
+       "l": "der Flug",
+       "g": "flights"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Verkehr",
+       "l": "der Verkehr",
+       "g": "traffic"
+      },
+      ": ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Raum",
+       "l": "der Raum",
+       "g": "area"
+      },
+      " ",
+      {
+       "w": "Dallas",
+       "l": "Dallas",
+       "g": "Dallas"
+      },
+      " ",
+      {
+       "w": "seien",
+       "l": "sein",
+       "g": "have (been)",
+       "n": "reported speech"
+      },
+      " ",
+      {
+       "w": "innerhalb",
+       "l": "innerhalb",
+       "g": "within"
+      },
+      " ",
+      {
+       "w": "eines",
+       "l": "ein",
+       "g": "of a"
+      },
+      " ",
+      {
+       "w": "Jahres",
+       "l": "das Jahr",
+       "g": "year"
+      },
+      " ",
+      {
+       "w": "rund",
+       "l": "rund",
+       "g": "around"
+      },
+      " ",
+      {
+       "w": "2,6",
+       "l": "2,6",
+       "g": "2.6"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Meilen",
+       "l": "die Meile",
+       "g": "miles"
+      },
+      " ",
+      {
+       "w": "weniger",
+       "l": "weniger",
+       "g": "less"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Straßen",
+       "l": "die Straße",
+       "g": "streets"
+      },
+      " ",
+      {
+       "w": "gefahren",
+       "l": "fahren",
+       "g": "driven"
+      },
+      " ",
+      {
+       "w": "worden",
+       "l": "werden",
+       "g": "been (passive)"
+      },
+      ". ",
+      {
+       "w": "Solche",
+       "l": "solch",
+       "g": "such"
+      },
+      " ",
+      {
+       "w": "Angaben",
+       "l": "die Angabe",
+       "g": "statements"
+      },
+      " ",
+      {
+       "w": "stammen",
+       "l": "stammen",
+       "g": "come"
+      },
+      " ",
+      {
+       "w": "allerdings",
+       "l": "allerdings",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Unternehmen",
+       "l": "das Unternehmen",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      "."
+     ],
+     "en": "In future DoorDash wants to deliver orders by drone, delivery robot or human courier depending on the situation. According to Wing, the flights also save traffic: in the Dallas area, around 2.6 million fewer miles were driven on the roads within one year. Such figures, however, come from the companies themselves."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was braucht DoorDash noch für eigene Drohnen?",
+     "q_en": "What does DoorDash still need for its own drones?",
+     "options": [
+      "Eine Genehmigung für Flüge außerhalb der Sichtweite",
+      "Ein erstes Restaurant",
+      "Einen Namen"
+     ],
+     "options_en": [
+      "An approval for flights beyond visual range",
+      "A first restaurant",
+      "A name"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wo begann die Partnerschaft?",
+     "q_en": "Where did the partnership begin?",
+     "options": [
+      "In den USA",
+      "In Australien",
+      "In Deutschland"
+     ],
+     "options_en": [
+      "In the USA",
+      "In Australia",
+      "In Germany"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was wollen Uber und Zipline bis 2029?",
+     "q_en": "What do Uber and Zipline want by 2029?",
+     "options": [
+      "50 Standorte in Europa",
+      "Den Dienst beenden",
+      "Eine Million Lieferungen täglich"
+     ],
+     "options_en": [
+      "50 sites in Europe",
+      "To end the service",
+      "One million deliveries a day"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,2788 @@
+{
+ "id": "de-google-georgia-data-center",
+ "lang": "de",
+ "date": "2026-12-02",
+ "topic": "economy",
+ "title_en": "Google to invest 17 billion dollars in a data centre in Georgia",
+ "sources": [
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html"
+  },
+  {
+   "name": "Google Blog",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Google",
+      "l": "Google",
+      "g": "Google"
+     },
+     " ",
+     {
+      "w": "baut",
+      "l": "bauen",
+      "g": "builds"
+     },
+     " ",
+     {
+      "w": "ein",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "großes",
+      "l": "groß",
+      "g": "large"
+     },
+     " ",
+     {
+      "w": "Rechenzentrum",
+      "l": "das Rechenzentrum",
+      "g": "data centre"
+     }
+    ],
+    "en": "Google is building a large data centre"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "viel",
+       "l": "viel",
+       "g": "much"
+      },
+      " ",
+      {
+       "w": "Geld",
+       "l": "das Geld",
+       "g": "money"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "USA",
+       "l": "die USA",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "ausgeben",
+       "l": "ausgeben",
+       "g": "spend"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Bundesstaat",
+       "l": "der Bundesstaat",
+       "g": "state"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "baut",
+       "l": "bauen",
+       "g": "builds"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "neues",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Rechenzentrum",
+       "l": "das Rechenzentrum",
+       "g": "data centre"
+      },
+      "."
+     ],
+     "en": "Google wants to spend a lot of money in the USA. In the state of Georgia the company is building a new data centre."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Projekt",
+       "l": "das Projekt",
+       "g": "project"
+      },
+      " ",
+      {
+       "w": "kostet",
+       "l": "kosten",
+       "g": "costs"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rechenzentrum",
+       "l": "das Rechenzentrum",
+       "g": "data centre"
+      },
+      " ",
+      {
+       "w": "stehen",
+       "l": "stehen",
+       "g": "stand, are located"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      ". ",
+      {
+       "w": "Man",
+       "l": "man",
+       "g": "one, people"
+      },
+      " ",
+      {
+       "w": "braucht",
+       "l": "brauchen",
+       "g": "needs"
+      },
+      " ",
+      {
+       "w": "sie",
+       "l": "sie",
+       "g": "they"
+      },
+      " ",
+      {
+       "w": "zum",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Beispiel",
+       "l": "das Beispiel",
+       "g": "example"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "künstliche",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      "."
+     ],
+     "en": "The project costs 17 billion dollars. A data centre holds a great many computers. They are needed, for example, for artificial intelligence."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Beim",
+       "l": "bei",
+       "g": "at the"
+      },
+      " ",
+      {
+       "w": "Bau",
+       "l": "der Bau",
+       "g": "building, construction"
+      },
+      " ",
+      {
+       "w": "arbeiten",
+       "l": "arbeiten",
+       "g": "work"
+      },
+      " ",
+      {
+       "w": "Tausende",
+       "l": "das Tausend",
+       "g": "thousands of"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      ". ",
+      {
+       "w": "Später",
+       "l": "später",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "es gibt",
+       "g": "is there"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "450",
+       "l": "450",
+       "g": "450"
+      },
+      " ",
+      {
+       "w": "feste",
+       "l": "fest",
+       "g": "permanent"
+      },
+      " ",
+      {
+       "w": "Arbeitsplätze",
+       "l": "der Arbeitsplatz",
+       "g": "jobs"
+      },
+      "."
+     ],
+     "en": "Thousands of people will work on the construction. Later there will be about 450 permanent jobs there."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Computer",
+       "l": "der Computer",
+       "g": "computers"
+      },
+      " ",
+      {
+       "w": "brauchen",
+       "l": "brauchen",
+       "g": "need"
+      },
+      " ",
+      {
+       "w": "viel",
+       "l": "viel",
+       "g": "much"
+      },
+      " ",
+      {
+       "w": "Strom",
+       "l": "der Strom",
+       "g": "electricity"
+      },
+      ". ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "deshalb",
+       "l": "deshalb",
+       "g": "therefore"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Familien",
+       "l": "die Familie",
+       "g": "families"
+      },
+      " ",
+      {
+       "w": "helfen",
+       "l": "helfen",
+       "g": "help"
+      },
+      ", ",
+      {
+       "w": "Energie",
+       "l": "die Energie",
+       "g": "energy"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "sparen",
+       "l": "sparen",
+       "g": "save"
+      },
+      "."
+     ],
+     "en": "The computers need a lot of electricity. Google therefore also wants to help families save energy."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Außerdem",
+       "l": "außerdem",
+       "g": "also, in addition"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Ausbildung",
+       "l": "die Ausbildung",
+       "g": "training"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Elektrikern",
+       "l": "der Elektriker",
+       "g": "electricians"
+      },
+      " ",
+      {
+       "w": "helfen",
+       "l": "helfen",
+       "g": "help"
+      },
+      ". ",
+      {
+       "w": "So",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "viele",
+       "l": "viel",
+       "g": "many"
+      },
+      " ",
+      {
+       "w": "junge",
+       "l": "jung",
+       "g": "young"
+      },
+      " ",
+      {
+       "w": "Menschen",
+       "l": "der Mensch",
+       "g": "people"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Beruf",
+       "l": "der Beruf",
+       "g": "trade, profession"
+      },
+      " ",
+      {
+       "w": "lernen",
+       "l": "lernen",
+       "g": "learn"
+      },
+      "."
+     ],
+     "en": "Google also wants to help with the training of electricians. This way many young people are to learn a trade."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wo baut Google das Rechenzentrum?",
+     "q_en": "Where is Google building the data centre?",
+     "options": [
+      "In Georgia",
+      "In Bayern",
+      "In Kanada"
+     ],
+     "options_en": [
+      "In Georgia",
+      "In Bavaria",
+      "In Canada"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie viele feste Arbeitsplätze gibt{es gibt|is there} es später?",
+     "q_en": "How many permanent jobs will there be later?",
+     "options": [
+      "Etwa 45.000",
+      "Etwa 450",
+      "Nur zehn"
+     ],
+     "options_en": [
+      "About 45,000",
+      "About 450",
+      "Only ten"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was brauchen die Computer viel?",
+     "q_en": "What do the computers need a lot of?",
+     "options": [
+      "Papier",
+      "Benzin",
+      "Strom"
+     ],
+     "options_en": [
+      "Paper",
+      "Petrol",
+      "Electricity"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Google",
+      "l": "Google",
+      "g": "Google"
+     },
+     " ",
+     {
+      "w": "investiert",
+      "l": "investieren",
+      "g": "invests"
+     },
+     " ",
+     {
+      "w": "17",
+      "l": "17",
+      "g": "17"
+     },
+     " ",
+     {
+      "w": "Milliarden",
+      "l": "die Milliarde",
+      "g": "billion"
+     },
+     " ",
+     {
+      "w": "Dollar",
+      "l": "der Dollar",
+      "g": "dollars"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Georgia",
+      "l": "Georgia",
+      "g": "Georgia (US state)"
+     }
+    ],
+    "en": "Google invests 17 billion dollars in Georgia"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "angekündigt",
+       "l": "ankündigen",
+       "g": "announced"
+      },
+      ", ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "neuen",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Rechenzentrums-Campus",
+       "l": "der Rechenzentrums-Campus",
+       "g": "data-centre campus"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "stecken",
+       "l": "stecken",
+       "g": "put"
+      },
+      ". ",
+      {
+       "w": "Er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "entsteht",
+       "l": "entstehen",
+       "g": "is being built"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Columbia",
+       "l": "Columbia",
+       "g": "Columbia (county name)"
+      },
+      " ",
+      {
+       "w": "County",
+       "l": "County",
+       "g": "County"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "US-Bundesstaat",
+       "l": "der US-Bundesstaat",
+       "g": "US state"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      "."
+     ],
+     "en": "Google has announced that it will put 17 billion dollars into a new data-centre campus. It is being built in Columbia County in the US state of Georgia."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Nach",
+       "l": "nach",
+       "g": "after"
+      },
+      " ",
+      {
+       "w": "Angaben",
+       "l": "die Angabe",
+       "g": "statements"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "entstehen",
+       "l": "entstehen",
+       "g": "be created"
+      },
+      " ",
+      {
+       "w": "dadurch",
+       "l": "dadurch",
+       "g": "thereby"
+      },
+      " ",
+      {
+       "w": "Tausende",
+       "l": "das Tausend",
+       "g": "thousands of"
+      },
+      " ",
+      {
+       "w": "Jobs",
+       "l": "der Job",
+       "g": "jobs"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Baustelle",
+       "l": "die Baustelle",
+       "g": "building site"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "rund",
+       "l": "rund",
+       "g": "around"
+      },
+      " ",
+      {
+       "w": "450",
+       "l": "450",
+       "g": "450"
+      },
+      " ",
+      {
+       "w": "dauerhafte",
+       "l": "dauerhaft",
+       "g": "permanent"
+      },
+      " ",
+      {
+       "w": "Stellen",
+       "l": "die Stelle",
+       "g": "positions"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Betrieb",
+       "l": "der Betrieb",
+       "g": "operation"
+      },
+      ". ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "fast",
+       "l": "fast",
+       "g": "almost"
+      },
+      " ",
+      {
+       "w": "20",
+       "l": "20",
+       "g": "20"
+      },
+      " ",
+      {
+       "w": "Jahren",
+       "l": "das Jahr",
+       "g": "years"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Büros",
+       "l": "das Büro",
+       "g": "offices"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "aktiv",
+       "l": "aktiv",
+       "g": "active"
+      },
+      "."
+     ],
+     "en": "According to the company, this will create thousands of jobs on the building site and around 450 permanent positions for operations. Google has been active in Georgia with offices and data centres for almost 20 years."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Weil",
+       "l": "weil",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      " ",
+      {
+       "w": "sehr",
+       "l": "sehr",
+       "g": "very"
+      },
+      " ",
+      {
+       "w": "viel",
+       "l": "viel",
+       "g": "much"
+      },
+      " ",
+      {
+       "w": "Strom",
+       "l": "der Strom",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "verbrauchen",
+       "l": "verbrauchen",
+       "g": "consume"
+      },
+      ", ",
+      {
+       "w": "verspricht",
+       "l": "versprechen",
+       "g": "promises"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "Hilfen",
+       "l": "die Hilfe",
+       "g": "support, aid"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Programme",
+       "l": "das Programm",
+       "g": "programmes"
+      },
+      ", ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "Haushalten",
+       "l": "der Haushalt",
+       "g": "households"
+      },
+      " ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "at the"
+      },
+      " ",
+      {
+       "w": "Energiesparen",
+       "l": "das Energiesparen",
+       "g": "saving energy"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Rechnungen",
+       "l": "die Rechnung",
+       "g": "bills"
+      },
+      " ",
+      {
+       "w": "helfen",
+       "l": "helfen",
+       "g": "help"
+      },
+      ", ",
+      {
+       "w": "stehen",
+       "l": "stehen",
+       "g": "stand, are located"
+      },
+      " ",
+      {
+       "w": "nun",
+       "l": "nun",
+       "g": "now"
+      },
+      " ",
+      {
+       "w": "15",
+       "l": "15",
+       "g": "15"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "bereit",
+       "l": "bereit",
+       "g": "ready"
+      },
+      "."
+     ],
+     "en": "Because data centres consume a great deal of electricity, the group also promises support. 15 million dollars are now available for programmes that help households save energy and pay bills."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Außerdem",
+       "l": "außerdem",
+       "g": "also, in addition"
+      },
+      " ",
+      {
+       "w": "unterstützt",
+       "l": "unterstützen",
+       "g": "supports"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Ausbildung",
+       "l": "die Ausbildung",
+       "g": "training"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Elektrikern",
+       "l": "der Elektriker",
+       "g": "electricians"
+      },
+      ". ",
+      {
+       "w": "Bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "2030",
+       "l": "2030",
+       "g": "2030"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "2.700",
+       "l": "2.700",
+       "g": "2,700"
+      },
+      " ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Lehrlinge",
+       "l": "der Lehrling",
+       "g": "apprentices"
+      },
+      " ",
+      {
+       "w": "ausgebildet",
+       "l": "ausbilden",
+       "g": "trained"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      "."
+     ],
+     "en": "Google is also supporting the training of electricians. By 2030 more than 2,700 new apprentices are to be trained."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "einzige",
+       "l": "einzig",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "große",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Projekt",
+       "l": "das Projekt",
+       "g": "project"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      ". ",
+      {
+       "w": "Erst",
+       "l": "erst",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "November",
+       "l": "der November",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rechenzentrum",
+       "l": "das Rechenzentrum",
+       "g": "data centre"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "ebenfalls",
+       "l": "ebenfalls",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Bundesstaat",
+       "l": "der Bundesstaat",
+       "g": "state"
+      },
+      " ",
+      {
+       "w": "Wyoming",
+       "l": "Wyoming",
+       "g": "Wyoming (US state)"
+      },
+      " ",
+      {
+       "w": "angekündigt",
+       "l": "ankündigen",
+       "g": "announced"
+      },
+      ". ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "braucht",
+       "l": "brauchen",
+       "g": "needs"
+      },
+      " ",
+      {
+       "w": "immer",
+       "l": "immer",
+       "g": "ever"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "Computerleistung",
+       "l": "die Computerleistung",
+       "g": "computing power"
+      },
+      ", ",
+      {
+       "w": "vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "allem",
+       "l": "alle",
+       "g": "all"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Dienste",
+       "l": "der Dienst",
+       "g": "services"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "künstlicher",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      "."
+     ],
+     "en": "This is not the company's only large project. Only in November Google had announced a data centre, also costing 17 billion dollars, in the state of Wyoming. The group needs more and more computing power, above all for services using artificial intelligence."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viel Geld investiert Google?",
+     "q_en": "How much money is Google investing?",
+     "options": [
+      "450 Millionen Dollar",
+      "17 Milliarden Dollar",
+      "2.700 Dollar"
+     ],
+     "options_en": [
+      "450 million dollars",
+      "17 billion dollars",
+      "2,700 dollars"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wofür sind die 15 Millionen Dollar?",
+     "q_en": "What are the 15 million dollars for?",
+     "options": [
+      "Für neue Autos",
+      "Für ein Fußballstadion",
+      "Für Hilfen beim Energiesparen und bei Rechnungen"
+     ],
+     "options_en": [
+      "For new cars",
+      "For a football stadium",
+      "For help with saving energy and with bills"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Wen will Google ausbilden helfen?",
+     "q_en": "Whose training does Google want to support?",
+     "options": [
+      "Elektriker",
+      "Piloten",
+      "Ärzte"
+     ],
+     "options_en": [
+      "Electricians",
+      "Pilots",
+      "Doctors"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Milliarden",
+      "l": "die Milliarde",
+      "g": "billion"
+     },
+     " ",
+     {
+      "w": "für",
+      "l": "für",
+      "g": "for"
+     },
+     " ",
+     {
+      "w": "die",
+      "l": "die",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "KI-Infrastruktur",
+      "l": "die KI-Infrastruktur",
+      "g": "AI infrastructure"
+     },
+     ": ",
+     {
+      "w": "Google",
+      "l": "Google",
+      "g": "Google"
+     },
+     " ",
+     {
+      "w": "baut",
+      "l": "ausbauen",
+      "g": "expands"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Georgia",
+      "l": "Georgia",
+      "g": "Georgia (US state)"
+     },
+     " ",
+     {
+      "w": "aus",
+      "l": "ausbauen",
+      "g": "(part of ausbauen)"
+     }
+    ],
+    "en": "Billions for AI infrastructure: Google expands in Georgia"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Wettlauf",
+       "l": "der Wettlauf",
+       "g": "race"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "by"
+      },
+      " ",
+      {
+       "w": "Rechenkapazität",
+       "l": "die Rechenkapazität",
+       "g": "computing capacity"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "künstliche",
+       "l": "künstlich",
+       "g": "artificial"
+      },
+      " ",
+      {
+       "w": "Intelligenz",
+       "l": "die Intelligenz",
+       "g": "intelligence"
+      },
+      " ",
+      {
+       "w": "geht",
+       "l": "weitergehen",
+       "g": "goes"
+      },
+      " ",
+      {
+       "w": "weiter",
+       "l": "weitergehen",
+       "g": "on"
+      },
+      ": ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Columbia",
+       "l": "Columbia",
+       "g": "Columbia (county name)"
+      },
+      " ",
+      {
+       "w": "County",
+       "l": "County",
+       "g": "County"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Bundesstaat",
+       "l": "der Bundesstaat",
+       "g": "state"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Rechenzentrums-Campus",
+       "l": "der Rechenzentrums-Campus",
+       "g": "data-centre campus"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "17",
+       "l": "17",
+       "g": "17"
+      },
+      " ",
+      {
+       "w": "Milliarden",
+       "l": "die Milliarde",
+       "g": "billion"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "errichten",
+       "l": "errichten",
+       "g": "build"
+      },
+      "."
+     ],
+     "en": "The race for computing capacity for artificial intelligence continues: Google wants to build a data-centre campus costing 17 billion dollars in Columbia County in the state of Georgia."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Erst",
+       "l": "erst",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "November",
+       "l": "der November",
+       "g": "November"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "ebenso",
+       "l": "ebenso",
+       "g": "equally"
+      },
+      " ",
+      {
+       "w": "teures",
+       "l": "teuer",
+       "g": "expensive"
+      },
+      " ",
+      {
+       "w": "Vorhaben",
+       "l": "das Vorhaben",
+       "g": "project(s)"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Bundesstaat",
+       "l": "der Bundesstaat",
+       "g": "state"
+      },
+      " ",
+      {
+       "w": "Wyoming",
+       "l": "Wyoming",
+       "g": "Wyoming (US state)"
+      },
+      " ",
+      {
+       "w": "bekannt",
+       "l": "bekannt geben",
+       "g": "known (bekannt gegeben",
+       "n": "announced)"
+      },
+      " ",
+      {
+       "w": "gegeben",
+       "l": "bekannt geben",
+       "g": "given (bekannt gegeben",
+       "n": "announced)"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "während",
+       "l": "während",
+       "g": "while"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Bauphase",
+       "l": "die Bauphase",
+       "g": "construction phase"
+      },
+      " ",
+      {
+       "w": "Tausende",
+       "l": "das Tausend",
+       "g": "thousands of"
+      },
+      " ",
+      {
+       "w": "Arbeitsplätze",
+       "l": "der Arbeitsplatz",
+       "g": "jobs"
+      },
+      " ",
+      {
+       "w": "entstehen",
+       "l": "entstehen",
+       "g": "be created"
+      },
+      ", ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "laufenden",
+       "l": "laufend",
+       "g": "ongoing"
+      },
+      " ",
+      {
+       "w": "Betrieb",
+       "l": "der Betrieb",
+       "g": "operation"
+      },
+      " ",
+      {
+       "w": "dann",
+       "l": "dann",
+       "g": "then"
+      },
+      " ",
+      {
+       "w": "etwa",
+       "l": "etwa",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "450",
+       "l": "450",
+       "g": "450"
+      },
+      "."
+     ],
+     "en": "Only in November the group had announced an equally expensive project in the state of Wyoming. In Georgia, thousands of jobs are to be created during the construction phase, and then about 450 during ongoing operation."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stromhunger",
+       "l": "der Stromhunger",
+       "g": "hunger for electricity"
+      },
+      " ",
+      {
+       "w": "solcher",
+       "l": "solch",
+       "g": "such"
+      },
+      " ",
+      {
+       "w": "Anlagen",
+       "l": "die Anlage",
+       "g": "facilities"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "USA",
+       "l": "die USA",
+       "g": "USA"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "politischen",
+       "l": "politisch",
+       "g": "political"
+      },
+      " ",
+      {
+       "w": "Thema",
+       "l": "das Thema",
+       "g": "issue, topic"
+      },
+      " ",
+      {
+       "w": "geworden",
+       "l": "werden",
+       "g": "become"
+      },
+      ". ",
+      {
+       "w": "Vor",
+       "l": "vor",
+       "g": "before"
+      },
+      " ",
+      {
+       "w": "diesem",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Hintergrund",
+       "l": "der Hintergrund",
+       "g": "background"
+      },
+      " ",
+      {
+       "w": "stockt",
+       "l": "aufstocken",
+       "g": "increases"
+      },
+      " ",
+      {
+       "w": "Google",
+       "l": "Google",
+       "g": "Google"
+      },
+      " ",
+      {
+       "w": "seine",
+       "l": "sein",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "Mittel",
+       "l": "die Mittel",
+       "g": "funds"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Energieprojekte",
+       "l": "das Energieprojekt",
+       "g": "energy projects"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "15",
+       "l": "15",
+       "g": "15"
+      },
+      " ",
+      {
+       "w": "Millionen",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "aufstocken",
+       "g": "(part of aufstocken)"
+      },
+      ", ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "by"
+      },
+      " ",
+      {
+       "w": "Haushalte",
+       "l": "der Haushalt",
+       "g": "households"
+      },
+      " ",
+      {
+       "w": "bei",
+       "l": "bei",
+       "g": "at"
+      },
+      " ",
+      {
+       "w": "Sanierungen",
+       "l": "die Sanierung",
+       "g": "renovations"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Rechnungen",
+       "l": "die Rechnung",
+       "g": "bills"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "entlasten",
+       "l": "entlasten",
+       "g": "relieve"
+      },
+      "."
+     ],
+     "en": "The hunger for electricity of such facilities has become a political issue in the USA. Against this background, Google is increasing its funds for energy projects in Georgia to 15 million dollars in order to relieve households with renovations and bills."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Zusätzlich",
+       "l": "zusätzlich",
+       "g": "in addition"
+      },
+      " ",
+      {
+       "w": "erhält",
+       "l": "erhalten",
+       "g": "receives"
+      },
+      " ",
+      {
+       "w": "jedes",
+       "l": "jeder",
+       "g": "every"
+      },
+      " ",
+      {
+       "w": "Ausbildungszentrum",
+       "l": "das Ausbildungszentrum",
+       "g": "training centre"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Elektrobranche",
+       "l": "die Elektrobranche",
+       "g": "electrical industry"
+      },
+      ", ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Gewerkschaft",
+       "l": "die Gewerkschaft",
+       "g": "trade union"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Arbeitgebern",
+       "l": "der Arbeitgeber",
+       "g": "employers"
+      },
+      " ",
+      {
+       "w": "getragen",
+       "l": "tragen",
+       "g": "run, supported"
+      },
+      " ",
+      {
+       "w": "wird",
+       "l": "werden",
+       "g": "is (passive)"
+      },
+      ", ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Million",
+       "l": "die Million",
+       "g": "million"
+      },
+      " ",
+      {
+       "w": "Dollar",
+       "l": "der Dollar",
+       "g": "dollars"
+      },
+      ". ",
+      {
+       "w": "Damit",
+       "l": "damit",
+       "g": "so that"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "2030",
+       "l": "2030",
+       "g": "2030"
+      },
+      " ",
+      {
+       "w": "mehr",
+       "l": "mehr",
+       "g": "more"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "2.700",
+       "l": "2.700",
+       "g": "2,700"
+      },
+      " ",
+      {
+       "w": "Lehrlinge",
+       "l": "der Lehrling",
+       "g": "apprentices"
+      },
+      " ",
+      {
+       "w": "gewonnen",
+       "l": "gewinnen",
+       "g": "recruited"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "absehbare",
+       "l": "absehbar",
+       "g": "expected, foreseeable"
+      },
+      " ",
+      {
+       "w": "Nachwuchs",
+       "l": "der Nachwuchs",
+       "g": "new recruits"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Elektrikern",
+       "l": "der Elektriker",
+       "g": "electricians"
+      },
+      " ",
+      {
+       "w": "um",
+       "l": "um",
+       "g": "by"
+      },
+      " ",
+      {
+       "w": "über",
+       "l": "über",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "120",
+       "l": "120",
+       "g": "120"
+      },
+      " ",
+      {
+       "w": "Prozent",
+       "l": "das Prozent",
+       "g": "percent"
+      },
+      " ",
+      {
+       "w": "gesteigert",
+       "l": "steigern",
+       "g": "increased"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      "."
+     ],
+     "en": "In addition, every electrical-industry training centre run by the union and employers will receive one million dollars. This is meant to attract more than 2,700 apprentices by 2030 and to increase the expected supply of new electricians by more than 120 percent."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "Georgia",
+       "l": "Georgia",
+       "g": "Georgia (US state)"
+      },
+      " ",
+      {
+       "w": "kein",
+       "l": "kein",
+       "g": "no"
+      },
+      " ",
+      {
+       "w": "Neuland",
+       "l": "das Neuland",
+       "g": "new territory"
+      },
+      ", ",
+      {
+       "w": "denn",
+       "l": "denn",
+       "g": "because"
+      },
+      " ",
+      {
+       "w": "er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "unterhält",
+       "l": "unterhalten",
+       "g": "maintains"
+      },
+      " ",
+      {
+       "w": "dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "seit",
+       "l": "seit",
+       "g": "since"
+      },
+      " ",
+      {
+       "w": "fast",
+       "l": "fast",
+       "g": "almost"
+      },
+      " ",
+      {
+       "w": "zwei",
+       "l": "zwei",
+       "g": "two"
+      },
+      " ",
+      {
+       "w": "Jahrzehnten",
+       "l": "das Jahrzehnt",
+       "g": "decades"
+      },
+      " ",
+      {
+       "w": "Büros",
+       "l": "das Büro",
+       "g": "offices"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Rechenzentren",
+       "l": "das Rechenzentrum",
+       "g": "data centres"
+      },
+      ". ",
+      {
+       "w": "Wann",
+       "l": "wann",
+       "g": "when"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "neue",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Campus",
+       "l": "der Campus",
+       "g": "campus"
+      },
+      " ",
+      {
+       "w": "fertig",
+       "l": "fertig",
+       "g": "finished"
+      },
+      " ",
+      {
+       "w": "sein",
+       "l": "sein",
+       "g": "its"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      ", ",
+      {
+       "w": "geht",
+       "l": "hervorgehen",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "vorliegenden",
+       "l": "vorliegend",
+       "g": "available"
+      },
+      " ",
+      {
+       "w": "Berichten",
+       "l": "der Bericht",
+       "g": "reports"
+      },
+      " ",
+      {
+       "w": "allerdings",
+       "l": "allerdings",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "hervor",
+       "l": "hervorgehen",
+       "g": "(geht ... hervor",
+       "n": "is clear from)"
+      },
+      ". ",
+      {
+       "w": "Klar",
+       "l": "klar",
+       "g": "clear"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "dagegen",
+       "l": "dagegen",
+       "g": "by contrast"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "Technologiekonzerne",
+       "l": "der Technologiekonzern",
+       "g": "technology groups"
+      },
+      " ",
+      {
+       "w": "beim",
+       "l": "bei",
+       "g": "at the"
+      },
+      " ",
+      {
+       "w": "Ausbau",
+       "l": "der Ausbau",
+       "g": "expansion"
+      },
+      " ",
+      {
+       "w": "zunehmend",
+       "l": "zunehmend",
+       "g": "increasingly"
+      },
+      " ",
+      {
+       "w": "erklären",
+       "l": "erklären",
+       "g": "explain"
+      },
+      " ",
+      {
+       "w": "müssen",
+       "l": "müssen",
+       "g": "must"
+      },
+      ", ",
+      {
+       "w": "woher",
+       "l": "woher",
+       "g": "where from"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Strom",
+       "l": "der Strom",
+       "g": "electricity"
+      },
+      " ",
+      {
+       "w": "kommt",
+       "l": "kommen",
+       "g": "comes"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "wer",
+       "l": "wer",
+       "g": "who"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Kosten",
+       "l": "die Kosten",
+       "g": "costs"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "Netze",
+       "l": "das Netz",
+       "g": "grids"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Kraftwerke",
+       "l": "das Kraftwerk",
+       "g": "power stations"
+      },
+      " ",
+      {
+       "w": "trägt",
+       "l": "tragen",
+       "g": "carries"
+      },
+      "."
+     ],
+     "en": "Georgia is not new territory for the group, as it has maintained offices and data centres there for almost two decades. When the new campus is to be finished is, however, not clear from the available reports. What is clear, on the other hand, is that technology companies increasingly have to explain, as they expand, where the electricity comes from and who bears the costs of grids and power stations."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wo hatte Google im November ein ähnlich teures Projekt angekündigt?",
+     "q_en": "Where had Google announced a similarly expensive project in November?",
+     "options": [
+      "In Texas",
+      "In Belgien",
+      "In Wyoming"
+     ],
+     "options_en": [
+      "In Texas",
+      "In Belgium",
+      "In Wyoming"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Warum steht der Stromverbrauch im Fokus?",
+     "q_en": "Why is electricity use in the spotlight?",
+     "options": [
+      "Er ist zu einem politischen Thema geworden",
+      "Strom ist jetzt kostenlos",
+      "Google verkauft Kraftwerke"
+     ],
+     "options_en": [
+      "It has become a political issue",
+      "Electricity is now free",
+      "Google is selling power stations"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was bekommt jedes Ausbildungszentrum?",
+     "q_en": "What does each training centre get?",
+     "options": [
+      "15 Millionen Dollar",
+      "Eine Million Dollar",
+      "450 Computer"
+     ],
+     "options_en": [
+      "15 million dollars",
+      "One million dollars",
+      "450 computers"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

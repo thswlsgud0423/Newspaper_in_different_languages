@@ -1,0 +1,2773 @@
+{
+ "id": "de-siemens-amberg-humanoid-robot",
+ "lang": "de",
+ "date": "2026-11-26",
+ "topic": "science",
+ "title_en": "A humanoid robot is being tested at the Siemens plant in Amberg",
+ "sources": [
+  {
+   "name": "PIA Group",
+   "url": "https://www.piagroup.com/news/2026-11-26-humanoide-roboter-auf-dem-weg-in-die-industrielle-praxis/"
+  },
+  {
+   "name": "AktienCheck",
+   "url": "https://aktiencheck.de/artikel/siemens-aktie-humanoide-roboter-tragen-in-erlangen-und-amberg-kisten-der"
+  }
+ ],
+ "levels": {
+  "A2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Ein",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "Roboter",
+      "l": "der Roboter",
+      "g": "robot(s)"
+     },
+     " ",
+     {
+      "w": "hilft",
+      "l": "helfen",
+      "g": "helps"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "der",
+      "l": "der",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Fabrik",
+      "l": "die Fabrik",
+      "g": "factory"
+     }
+    ],
+    "en": "A robot helps in the factory"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stadt",
+       "l": "die Stadt",
+       "g": "town"
+      },
+      " ",
+      {
+       "w": "Amberg",
+       "l": "Amberg",
+       "g": "Amberg (town in Bavaria)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Fabrik",
+       "l": "die Fabrik",
+       "g": "factory"
+      },
+      ". ",
+      {
+       "w": "Dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "testet",
+       "l": "testen",
+       "g": "tests"
+      },
+      " ",
+      {
+       "w": "man",
+       "l": "man",
+       "g": "one, people"
+      },
+      " ",
+      {
+       "w": "jetzt",
+       "l": "jetzt",
+       "g": "now"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "besonderen",
+       "l": "besonder",
+       "g": "special"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      "."
+     ],
+     "en": "Siemens has a factory in the town of Amberg. A special robot is now being tested there."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "sieht",
+       "l": "aussehen",
+       "g": "looks"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "bisschen",
+       "l": "bisschen",
+       "g": "bit"
+      },
+      " ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Mensch",
+       "l": "der Mensch",
+       "g": "human"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aussehen",
+       "g": "(part of aussehen)"
+      },
+      ". ",
+      {
+       "w": "Er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "trägt",
+       "l": "tragen",
+       "g": "carries"
+      },
+      " ",
+      {
+       "w": "Kisten",
+       "l": "die Kiste",
+       "g": "boxes, crates"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "bringt",
+       "l": "bringen",
+       "g": "brings"
+      },
+      " ",
+      {
+       "w": "kleine",
+       "l": "klein",
+       "g": "small"
+      },
+      " ",
+      {
+       "w": "Teile",
+       "l": "das Teil",
+       "g": "parts"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zu",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Maschinen",
+       "l": "die Maschine",
+       "g": "machines"
+      },
+      "."
+     ],
+     "en": "The robot looks a little like a human. It carries boxes and brings small parts to the machines."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "Kameras",
+       "l": "die Kamera",
+       "g": "cameras"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Sensoren",
+       "l": "der Sensor",
+       "g": "sensors"
+      },
+      ". ",
+      {
+       "w": "So",
+       "l": "so",
+       "g": "this way"
+      },
+      " ",
+      {
+       "w": "kann",
+       "l": "können",
+       "g": "can"
+      },
+      " ",
+      {
+       "w": "er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Teile",
+       "l": "das Teil",
+       "g": "parts"
+      },
+      " ",
+      {
+       "w": "erkennen",
+       "l": "erkennen",
+       "g": "recognise"
+      },
+      "."
+     ],
+     "en": "It has cameras and sensors. That way it can recognise the parts."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Test",
+       "l": "der Test",
+       "g": "test"
+      },
+      " ",
+      {
+       "w": "läuft",
+       "l": "laufen",
+       "g": "runs"
+      },
+      " ",
+      {
+       "w": "zusammen",
+       "l": "zusammen",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "PIA",
+       "l": "PIA",
+       "g": "PIA (company name)"
+      },
+      " ",
+      {
+       "w": "Automation",
+       "l": "Automation",
+       "g": "Automation (company name)"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "ersten",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "Halbjahr",
+       "l": "das Halbjahr",
+       "g": "half of the year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Arbeit",
+       "l": "die Arbeit",
+       "g": "work"
+      },
+      " ",
+      {
+       "w": "bereit",
+       "l": "bereit",
+       "g": "ready"
+      },
+      " ",
+      {
+       "w": "sein",
+       "l": "sein",
+       "g": "be"
+      },
+      "."
+     ],
+     "en": "The test is being run together with the company PIA Automation. In the first half of 2027 the robot is supposed to be ready for work."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "hat",
+       "l": "haben",
+       "g": "has"
+      },
+      " ",
+      {
+       "w": "auch",
+       "l": "auch",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Stadt",
+       "l": "die Stadt",
+       "g": "town"
+      },
+      " ",
+      {
+       "w": "Erlangen",
+       "l": "Erlangen",
+       "g": "Erlangen (city in Bavaria)"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "ähnlichen",
+       "l": "ähnlich",
+       "g": "similar"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "getestet",
+       "l": "testen",
+       "g": "tested"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Firma",
+       "l": "die Firma",
+       "g": "company"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "wissen",
+       "l": "wissen",
+       "g": "know"
+      },
+      ", ",
+      {
+       "w": "wie",
+       "l": "wie",
+       "g": "as, how"
+      },
+      " ",
+      {
+       "w": "solche",
+       "l": "solch",
+       "g": "such"
+      },
+      " ",
+      {
+       "w": "Helfer",
+       "l": "der Helfer",
+       "g": "helper"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Industrie",
+       "l": "die Industrie",
+       "g": "industry"
+      },
+      " ",
+      {
+       "w": "arbeiten",
+       "l": "arbeiten",
+       "g": "work"
+      },
+      " ",
+      {
+       "w": "können",
+       "l": "können",
+       "g": "can"
+      },
+      "."
+     ],
+     "en": "Siemens has already tested a similar robot in the city of Erlangen too. The company wants to know how such helpers can work in industry."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wo wird der Roboter getestet?",
+     "q_en": "Where is the robot being tested?",
+     "options": [
+      "In Amberg",
+      "In Wien",
+      "In Hamburg"
+     ],
+     "options_en": [
+      "In Amberg",
+      "In Vienna",
+      "In Hamburg"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was macht der Roboter?",
+     "q_en": "What does the robot do?",
+     "options": [
+      "Er kocht Essen",
+      "Er trägt Kisten",
+      "Er fährt Züge"
+     ],
+     "options_en": [
+      "It cooks food",
+      "It carries boxes",
+      "It drives trains"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wann soll er bereit sein?",
+     "q_en": "When is it supposed to be ready?",
+     "options": [
+      "Im Jahr 2040",
+      "Gestern",
+      "Im ersten Halbjahr 2027"
+     ],
+     "options_en": [
+      "In 2040",
+      "Yesterday",
+      "In the first half of 2027"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  "B1": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Siemens",
+      "l": "Siemens",
+      "g": "Siemens (German technology group)"
+     },
+     " ",
+     {
+      "w": "testet",
+      "l": "testen",
+      "g": "tests"
+     },
+     " ",
+     {
+      "w": "einen",
+      "l": "ein",
+      "g": "a"
+     },
+     " ",
+     {
+      "w": "menschenähnlichen",
+      "l": "menschenähnlich",
+      "g": "human-like"
+     },
+     " ",
+     {
+      "w": "Roboter",
+      "l": "der Roboter",
+      "g": "robot(s)"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "Amberg",
+      "l": "Amberg",
+      "g": "Amberg (town in Bavaria)"
+     }
+    ],
+    "en": "Siemens tests a human-like robot in Amberg"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Gerätewerk",
+       "l": "das Gerätewerk",
+       "g": "equipment plant"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Amberg",
+       "l": "Amberg",
+       "g": "Amberg (town in Bavaria)"
+      },
+      " ",
+      {
+       "w": "arbeitet",
+       "l": "arbeiten",
+       "g": "works"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Probe",
+       "l": "die Probe",
+       "g": "trial"
+      },
+      " ",
+      {
+       "w": "ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "humanoider",
+       "l": "humanoid",
+       "g": "humanoid"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      ". ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anlagenbauer",
+       "l": "der Anlagenbauer",
+       "g": "plant engineering firm"
+      },
+      " ",
+      {
+       "w": "PIA",
+       "l": "PIA",
+       "g": "PIA (company name)"
+      },
+      " ",
+      {
+       "w": "Automation",
+       "l": "Automation",
+       "g": "Automation (company name)"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "dort",
+       "l": "dort",
+       "g": "there"
+      },
+      " ",
+      {
+       "w": "zeigen",
+       "l": "zeigen",
+       "g": "show"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Technik",
+       "l": "die Technik",
+       "g": "technology"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "echten",
+       "l": "echt",
+       "g": "real"
+      },
+      " ",
+      {
+       "w": "Fabrik",
+       "l": "die Fabrik",
+       "g": "factory"
+      },
+      " ",
+      {
+       "w": "funktioniert",
+       "l": "funktionieren",
+       "g": "works"
+      },
+      "."
+     ],
+     "en": "A humanoid robot is working on a trial basis at the Siemens equipment plant in Amberg. The plant engineering firm PIA Automation wants to show there that the technology works in a real factory."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "bewegt",
+       "l": "bewegen",
+       "g": "moves"
+      },
+      " ",
+      {
+       "w": "Kisten",
+       "l": "die Kiste",
+       "g": "boxes, crates"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "versorgt",
+       "l": "versorgen",
+       "g": "supplies"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Produktion",
+       "l": "die Produktion",
+       "g": "production"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "Relais",
+       "l": "das Relais",
+       "g": "relays"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Bauteilen",
+       "l": "das Bauteil",
+       "g": "components"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "Metall",
+       "l": "das Metall",
+       "g": "metal"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Kunststoff",
+       "l": "der Kunststoff",
+       "g": "plastic"
+      },
+      ". ",
+      {
+       "w": "Ein",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "kompletter",
+       "l": "komplett",
+       "g": "complete"
+      },
+      " ",
+      {
+       "w": "Durchgang",
+       "l": "der Durchgang",
+       "g": "cycle, run"
+      },
+      " ",
+      {
+       "w": "dauert",
+       "l": "dauern",
+       "g": "takes"
+      },
+      " ",
+      {
+       "w": "ungefähr",
+       "l": "ungefähr",
+       "g": "about"
+      },
+      " ",
+      {
+       "w": "sechs",
+       "l": "sechs",
+       "g": "six"
+      },
+      " ",
+      {
+       "w": "Minuten",
+       "l": "die Minute",
+       "g": "minutes"
+      },
+      "."
+     ],
+     "en": "The robot moves boxes and supplies the production of relays with components made of metal and plastic. A complete cycle takes about six minutes."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Wichtiger",
+       "l": "wichtig",
+       "g": "more important"
+      },
+      " ",
+      {
+       "w": "als",
+       "l": "als",
+       "g": "than"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Tempo",
+       "l": "das Tempo",
+       "g": "speed"
+      },
+      " ",
+      {
+       "w": "ist",
+       "l": "sein",
+       "g": "is"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Moment",
+       "l": "der Moment",
+       "g": "moment"
+      },
+      ", ",
+      {
+       "w": "dass",
+       "l": "dass",
+       "g": "that"
+      },
+      " ",
+      {
+       "w": "alles",
+       "l": "alles",
+       "g": "everything"
+      },
+      " ",
+      {
+       "w": "zuverlässig",
+       "l": "zuverlässig",
+       "g": "reliably"
+      },
+      " ",
+      {
+       "w": "läuft",
+       "l": "laufen",
+       "g": "runs"
+      },
+      ". ",
+      {
+       "w": "Später",
+       "l": "später",
+       "g": "later"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "starten",
+       "l": "starten",
+       "g": "start"
+      },
+      ", ",
+      {
+       "w": "sobald",
+       "l": "sobald",
+       "g": "as soon as"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anlage",
+       "l": "die Anlage",
+       "g": "facility, system"
+      },
+      " ",
+      {
+       "w": "neues",
+       "l": "neu",
+       "g": "new"
+      },
+      " ",
+      {
+       "w": "Material",
+       "l": "das Material",
+       "g": "material"
+      },
+      " ",
+      {
+       "w": "braucht",
+       "l": "brauchen",
+       "g": "needs"
+      },
+      "."
+     ],
+     "en": "At the moment it is more important than speed that everything runs reliably. Later the robot is to start by itself as soon as the system needs new material."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "baut",
+       "l": "bauen",
+       "g": "builds"
+      },
+      " ",
+      {
+       "w": "solche",
+       "l": "solch",
+       "g": "such"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "selbst",
+       "l": "selbst",
+       "g": "itself"
+      },
+      ". ",
+      {
+       "w": "Der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "will",
+       "l": "wollen",
+       "g": "wants to"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "Steuerungen",
+       "l": "die Steuerung",
+       "g": "control systems"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Software",
+       "l": "die Software",
+       "g": "software"
+      },
+      " ",
+      {
+       "w": "dafür",
+       "l": "dafür",
+       "g": "for this"
+      },
+      " ",
+      {
+       "w": "verkaufen",
+       "l": "verkaufen",
+       "g": "sell"
+      },
+      ". ",
+      {
+       "w": "Bis",
+       "l": "bis",
+       "g": "to, up to"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Reife",
+       "l": "die Reife",
+       "g": "maturity"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Industrie",
+       "l": "die Industrie",
+       "g": "industry"
+      },
+      " ",
+      {
+       "w": "dauert",
+       "l": "dauern",
+       "g": "takes"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      ": ",
+      {
+       "w": "Als",
+       "l": "als",
+       "g": "as"
+      },
+      " ",
+      {
+       "w": "Ziel",
+       "l": "das Ziel",
+       "g": "goal"
+      },
+      " ",
+      {
+       "w": "gilt",
+       "l": "gelten",
+       "g": "is considered"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "erste",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "Halbjahr",
+       "l": "das Halbjahr",
+       "g": "half of the year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      "."
+     ],
+     "en": "Siemens does not build such robots itself. But the group wants to sell controls and software for them. It will still take a while until it is ready for industrial use: the target is the first half of 2027."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Schon",
+       "l": "schon",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Frühjahr",
+       "l": "das Frühjahr",
+       "g": "spring"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Erlangen",
+       "l": "Erlangen",
+       "g": "Erlangen (city in Bavaria)"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "anderen",
+       "l": "ander",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "ausprobiert",
+       "l": "ausprobieren",
+       "g": "tried out"
+      },
+      ", ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "which"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Rädern",
+       "l": "das Rad",
+       "g": "wheels"
+      },
+      " ",
+      {
+       "w": "fährt",
+       "l": "fahren",
+       "g": "moves"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Behälter",
+       "l": "der Behälter",
+       "g": "containers"
+      },
+      " ",
+      {
+       "w": "trägt",
+       "l": "tragen",
+       "g": "carries"
+      },
+      ". ",
+      {
+       "w": "Bisher",
+       "l": "bisher",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "diese",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Versuche",
+       "l": "der Versuch",
+       "g": "trials"
+      },
+      " ",
+      {
+       "w": "aber",
+       "l": "aber",
+       "g": "but"
+      },
+      " ",
+      {
+       "w": "nur",
+       "l": "nur",
+       "g": "only"
+      },
+      " ",
+      {
+       "w": "Tests",
+       "l": "der Test",
+       "g": "tests"
+      },
+      ". ",
+      {
+       "w": "Große",
+       "l": "groß",
+       "g": "large"
+      },
+      " ",
+      {
+       "w": "Bestellungen",
+       "l": "die Bestellung",
+       "g": "orders"
+      },
+      " ",
+      {
+       "w": "gibt",
+       "l": "es gibt",
+       "g": "are there"
+      },
+      " ",
+      {
+       "w": "es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "daraus",
+       "l": "daraus",
+       "g": "from them"
+      },
+      " ",
+      {
+       "w": "noch",
+       "l": "noch",
+       "g": "still"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      "."
+     ],
+     "en": "Back in the spring Siemens had tried out another robot in Erlangen, which moves on wheels and carries containers. So far, however, these trials are only tests. There are no large orders from them yet."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie lange dauert ein Durchgang?",
+     "q_en": "How long does one cycle take?",
+     "options": [
+      "Sechs Stunden",
+      "Ungefähr sechs Minuten",
+      "Sechs Sekunden"
+     ],
+     "options_en": [
+      "Six hours",
+      "About six minutes",
+      "Six seconds"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was ist im Moment am wichtigsten?",
+     "q_en": "What matters most at the moment?",
+     "options": [
+      "Dass der Roboter sehr schnell ist",
+      "Dass er sprechen kann",
+      "Dass alles zuverlässig läuft"
+     ],
+     "options_en": [
+      "That the robot is very fast",
+      "That it can talk",
+      "That everything runs reliably"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Was will Siemens für Roboter verkaufen?",
+     "q_en": "What does Siemens want to sell for robots?",
+     "options": [
+      "Steuerungen und Software",
+      "Kleidung",
+      "Batterien für Autos"
+     ],
+     "options_en": [
+      "Controls and software",
+      "Clothing",
+      "Car batteries"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "B2": {
+   "title": {
+    "tokens": [
+     {
+      "w": "Vom",
+      "l": "von",
+      "g": "from the"
+     },
+     " ",
+     {
+      "w": "Labor",
+      "l": "das Labor",
+      "g": "laboratory"
+     },
+     " ",
+     {
+      "w": "in",
+      "l": "in",
+      "g": "in"
+     },
+     " ",
+     {
+      "w": "die",
+      "l": "die",
+      "g": "the"
+     },
+     " ",
+     {
+      "w": "Halle",
+      "l": "die Halle",
+      "g": "factory hall"
+     },
+     ": ",
+     {
+      "w": "Humanoide",
+      "l": "humanoid",
+      "g": "humanoid"
+     },
+     " ",
+     {
+      "w": "Roboter",
+      "l": "der Roboter",
+      "g": "robot(s)"
+     },
+     " ",
+     {
+      "w": "bei",
+      "l": "bei",
+      "g": "at"
+     },
+     " ",
+     {
+      "w": "Siemens",
+      "l": "Siemens",
+      "g": "Siemens (German technology group)"
+     }
+    ],
+    "en": "From the lab to the shop floor: humanoid robots at Siemens"
+   },
+   "paragraphs": [
+    {
+     "tokens": [
+      {
+       "w": "Humanoide",
+       "l": "humanoid",
+       "g": "humanoid"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "sollen",
+       "l": "sollen",
+       "g": "are supposed to"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Sprung",
+       "l": "der Sprung",
+       "g": "leap"
+      },
+      " ",
+      {
+       "w": "von",
+       "l": "von",
+       "g": "of"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Messebühne",
+       "l": "die Messebühne",
+       "g": "trade-fair stage"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Fabrikalltag",
+       "l": "der Fabrikalltag",
+       "g": "everyday factory life"
+      },
+      " ",
+      {
+       "w": "schaffen",
+       "l": "schaffen",
+       "g": "manage"
+      },
+      ". ",
+      {
+       "w": "Im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Siemens-Gerätewerk",
+       "l": "das Siemens-Gerätewerk",
+       "g": "Siemens equipment plant"
+      },
+      " ",
+      {
+       "w": "Amberg",
+       "l": "Amberg",
+       "g": "Amberg (town in Bavaria)"
+      },
+      " ",
+      {
+       "w": "läuft",
+       "l": "laufen",
+       "g": "runs"
+      },
+      " ",
+      {
+       "w": "dazu",
+       "l": "dazu",
+       "g": "in addition"
+      },
+      " ",
+      {
+       "w": "eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Machbarkeitsstudie",
+       "l": "die Machbarkeitsstudie",
+       "g": "feasibility study"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "dem",
+       "l": "der",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Anlagenbauer",
+       "l": "der Anlagenbauer",
+       "g": "plant engineering firm"
+      },
+      " ",
+      {
+       "w": "PIA",
+       "l": "PIA",
+       "g": "PIA (company name)"
+      },
+      " ",
+      {
+       "w": "Automation",
+       "l": "Automation",
+       "g": "Automation (company name)"
+      },
+      "."
+     ],
+     "en": "Humanoid robots are supposed to make the leap from the trade fair stage to everyday factory life. A feasibility study on this is running at the Siemens equipment plant in Amberg with the plant engineering firm PIA Automation."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Eingesetzt",
+       "l": "einsetzen",
+       "g": "used"
+      },
+      " ",
+      {
+       "w": "wird",
+       "l": "werden",
+       "g": "is (passive)"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Modell",
+       "l": "das Modell",
+       "g": "model"
+      },
+      " ",
+      {
+       "w": "I-Bot",
+       "l": "I-Bot",
+       "g": "I-Bot (robot model)"
+      },
+      " ",
+      {
+       "w": "2.0",
+       "l": "2.0",
+       "g": "2.0"
+      },
+      " ",
+      {
+       "w": "des",
+       "l": "der",
+       "g": "of the"
+      },
+      " ",
+      {
+       "w": "Herstellers",
+       "l": "der Hersteller",
+       "g": "manufacturer"
+      },
+      " ",
+      {
+       "w": "AGIBOT",
+       "l": "AGIBOT",
+       "g": "AGIBOT (robot maker)"
+      },
+      ". ",
+      {
+       "w": "Es",
+       "l": "es",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "handhabt",
+       "l": "handhaben",
+       "g": "handles"
+      },
+      " ",
+      {
+       "w": "Materialbehälter",
+       "l": "der Materialbehälter",
+       "g": "material containers"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "führt",
+       "l": "zuführen",
+       "g": "feeds"
+      },
+      " ",
+      {
+       "w": "Steckkontakte",
+       "l": "der Steckkontakt",
+       "g": "plug contacts"
+      },
+      " ",
+      {
+       "w": "sowie",
+       "l": "sowie",
+       "g": "and also"
+      },
+      " ",
+      {
+       "w": "Kunststoffgehäuse",
+       "l": "das Kunststoffgehäuse",
+       "g": "plastic housings"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Relaisfertigung",
+       "l": "die Relaisfertigung",
+       "g": "relay production"
+      },
+      " ",
+      {
+       "w": "zu",
+       "l": "zuführen",
+       "g": "(part of zuführen)"
+      },
+      ", ",
+      {
+       "w": "wobei",
+       "l": "wobei",
+       "g": "whereby"
+      },
+      " ",
+      {
+       "w": "3D-Kameras",
+       "l": "die 3D-Kamera",
+       "g": "3D cameras"
+      },
+      ", ",
+      {
+       "w": "Lidar",
+       "l": "das Lidar",
+       "g": "lidar (laser sensor)"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Kraftsensoren",
+       "l": "der Kraftsensor",
+       "g": "force sensors"
+      },
+      " ",
+      {
+       "w": "zur",
+       "l": "zu",
+       "g": "to the"
+      },
+      " ",
+      {
+       "w": "Orientierung",
+       "l": "die Orientierung",
+       "g": "orientation"
+      },
+      " ",
+      {
+       "w": "dienen",
+       "l": "dienen",
+       "g": "serve"
+      },
+      "."
+     ],
+     "en": "The model used is the I-Bot 2.0 from the manufacturer AGIBOT. It handles material containers and feeds plug contacts and plastic housings into relay production, using 3D cameras, lidar and force sensors to find its way."
+    },
+    {
+     "tokens": [
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einem",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "nächsten",
+       "l": "nächst",
+       "g": "next"
+      },
+      " ",
+      {
+       "w": "Schritt",
+       "l": "der Schritt",
+       "g": "step"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      " ",
+      {
+       "w": "an",
+       "l": "an",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Anlagensteuerung",
+       "l": "die Anlagensteuerung",
+       "g": "plant control system"
+      },
+      " ",
+      {
+       "w": "angebunden",
+       "l": "anbinden",
+       "g": "connected"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      ", ",
+      {
+       "w": "damit",
+       "l": "damit",
+       "g": "so that"
+      },
+      " ",
+      {
+       "w": "er",
+       "l": "er",
+       "g": "it"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "Materialbedarf",
+       "l": "der Materialbedarf",
+       "g": "need for material"
+      },
+      " ",
+      {
+       "w": "selbstständig",
+       "l": "selbstständig",
+       "g": "on its own"
+      },
+      " ",
+      {
+       "w": "reagiert",
+       "l": "reagieren",
+       "g": "reacts"
+      },
+      ". ",
+      {
+       "w": "Die",
+       "l": "die",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Industriereife",
+       "l": "die Industriereife",
+       "g": "readiness for industrial use"
+      },
+      " ",
+      {
+       "w": "wird",
+       "l": "werden",
+       "g": "is (passive)"
+      },
+      " ",
+      {
+       "w": "für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "erste",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "Halbjahr",
+       "l": "das Halbjahr",
+       "g": "half of the year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "angestrebt",
+       "l": "anstreben",
+       "g": "targeted"
+      },
+      "."
+     ],
+     "en": "In a next step the robot is to be connected to the plant control system so that it reacts to material demand on its own. Industrial readiness is targeted for the first half of 2027."
+    },
+    {
+     "tokens": [
+      {
+       "w": "Bereits",
+       "l": "bereits",
+       "g": "already"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Frühjahr",
+       "l": "das Frühjahr",
+       "g": "spring"
+      },
+      " ",
+      {
+       "w": "hatte",
+       "l": "haben",
+       "g": "had"
+      },
+      " ",
+      {
+       "w": "Siemens",
+       "l": "Siemens",
+       "g": "Siemens (German technology group)"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Elektronikwerk",
+       "l": "das Elektronikwerk",
+       "g": "electronics plant"
+      },
+      " ",
+      {
+       "w": "Erlangen",
+       "l": "Erlangen",
+       "g": "Erlangen (city in Bavaria)"
+      },
+      " ",
+      {
+       "w": "gemeinsam",
+       "l": "gemeinsam",
+       "g": "together"
+      },
+      " ",
+      {
+       "w": "mit",
+       "l": "mit",
+       "g": "with"
+      },
+      " ",
+      {
+       "w": "Nvidia",
+       "l": "Nvidia",
+       "g": "Nvidia (US chip maker)"
+      },
+      " ",
+      {
+       "w": "einen",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "anderen",
+       "l": "ander",
+       "g": "other"
+      },
+      " ",
+      {
+       "w": "Humanoiden",
+       "l": "der Humanoide",
+       "g": "humanoid robot(s)"
+      },
+      " ",
+      {
+       "w": "erprobt",
+       "l": "erproben",
+       "g": "trialled"
+      },
+      ". ",
+      {
+       "w": "Für",
+       "l": "für",
+       "g": "for"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzern",
+       "l": "der Konzern",
+       "g": "corporation, group"
+      },
+      " ",
+      {
+       "w": "liegt",
+       "l": "liegen",
+       "g": "stands"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Geschäft",
+       "l": "das Geschäft",
+       "g": "business"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Bau",
+       "l": "der Bau",
+       "g": "building, construction"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Maschinen",
+       "l": "die Maschine",
+       "g": "machines"
+      },
+      ", ",
+      {
+       "w": "sondern",
+       "l": "sondern",
+       "g": "but rather"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Steuerungstechnik",
+       "l": "die Steuerungstechnik",
+       "g": "control technology"
+      },
+      " ",
+      {
+       "w": "und",
+       "l": "und",
+       "g": "and"
+      },
+      " ",
+      {
+       "w": "Software",
+       "l": "die Software",
+       "g": "software"
+      },
+      ". ",
+      {
+       "w": "Serienaufträge",
+       "l": "der Serienauftrag",
+       "g": "series orders"
+      },
+      " ",
+      {
+       "w": "sind",
+       "l": "sein",
+       "g": "are"
+      },
+      " ",
+      {
+       "w": "aus",
+       "l": "aus",
+       "g": "from"
+      },
+      " ",
+      {
+       "w": "den",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Versuchen",
+       "l": "der Versuch",
+       "g": "trials"
+      },
+      " ",
+      {
+       "w": "bislang",
+       "l": "bislang",
+       "g": "so far"
+      },
+      " ",
+      {
+       "w": "nicht",
+       "l": "nicht",
+       "g": "not"
+      },
+      " ",
+      {
+       "w": "entstanden",
+       "l": "entstehen",
+       "g": "come about"
+      },
+      "."
+     ],
+     "en": "Back in the spring, Siemens had already trialled another humanoid with Nvidia at its electronics plant in Erlangen. For the group, the business lies not in building the machines but in control technology and software. No series orders have come out of the trials so far."
+    },
+    {
+     "tokens": [
+      {
+       "w": "PIA",
+       "l": "PIA",
+       "g": "PIA (company name)"
+      },
+      " ",
+      {
+       "w": "Automation",
+       "l": "Automation",
+       "g": "Automation (company name)"
+      },
+      " ",
+      {
+       "w": "verfolgt",
+       "l": "verfolgen",
+       "g": "pursues"
+      },
+      " ",
+      {
+       "w": "unterdessen",
+       "l": "unterdessen",
+       "g": "meanwhile"
+      },
+      " ",
+      {
+       "w": "größere",
+       "l": "groß",
+       "g": "bigger"
+      },
+      " ",
+      {
+       "w": "Pläne",
+       "l": "der Plan",
+       "g": "plans"
+      },
+      ". ",
+      {
+       "w": "In",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "eigenen",
+       "l": "eigen",
+       "g": "own"
+      },
+      " ",
+      {
+       "w": "Montagelinie",
+       "l": "die Montagelinie",
+       "g": "assembly line"
+      },
+      " ",
+      {
+       "w": "arbeiten",
+       "l": "arbeiten",
+       "g": "work"
+      },
+      " ",
+      {
+       "w": "gleich",
+       "l": "gleich",
+       "g": "at once"
+      },
+      " ",
+      {
+       "w": "mehrere",
+       "l": "mehrere",
+       "g": "several"
+      },
+      " ",
+      {
+       "w": "dieser",
+       "l": "dieser",
+       "g": "this"
+      },
+      " ",
+      {
+       "w": "Roboter",
+       "l": "der Roboter",
+       "g": "robot(s)"
+      },
+      ", ",
+      {
+       "w": "vorgestellt",
+       "l": "vorstellen",
+       "g": "presented"
+      },
+      " ",
+      {
+       "w": "wurde",
+       "l": "werden",
+       "g": "was"
+      },
+      " ",
+      {
+       "w": "das",
+       "l": "das",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Konzept",
+       "l": "das Konzept",
+       "g": "concept"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Juli",
+       "l": "der Juli",
+       "g": "July"
+      },
+      " ",
+      {
+       "w": "auf",
+       "l": "auf",
+       "g": "to"
+      },
+      " ",
+      {
+       "w": "einer",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "Konferenz",
+       "l": "die Konferenz",
+       "g": "conference"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Shanghai",
+       "l": "Shanghai",
+       "g": "Shanghai"
+      },
+      ". ",
+      {
+       "w": "Eine",
+       "l": "ein",
+       "g": "a"
+      },
+      " ",
+      {
+       "w": "marktreife",
+       "l": "marktreif",
+       "g": "ready for market"
+      },
+      " ",
+      {
+       "w": "Komplettanlage",
+       "l": "die Komplettanlage",
+       "g": "complete system"
+      },
+      " ",
+      {
+       "w": "soll",
+       "l": "sollen",
+       "g": "is supposed to"
+      },
+      " ",
+      {
+       "w": "ebenfalls",
+       "l": "ebenfalls",
+       "g": "also"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "ersten",
+       "l": "erst",
+       "g": "first"
+      },
+      " ",
+      {
+       "w": "Halbjahr",
+       "l": "das Halbjahr",
+       "g": "half of the year"
+      },
+      " ",
+      {
+       "w": "2027",
+       "l": "2027",
+       "g": "2027"
+      },
+      " ",
+      {
+       "w": "angeboten",
+       "l": "anbieten",
+       "g": "offered"
+      },
+      " ",
+      {
+       "w": "werden",
+       "l": "werden",
+       "g": "are (passive)"
+      },
+      ". ",
+      {
+       "w": "Ob",
+       "l": "ob",
+       "g": "whether"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "der",
+       "l": "der",
+       "g": "the"
+      },
+      " ",
+      {
+       "w": "Einsatz",
+       "l": "der Einsatz",
+       "g": "use, deployment"
+      },
+      " ",
+      {
+       "w": "in",
+       "l": "in",
+       "g": "in"
+      },
+      " ",
+      {
+       "w": "Fabriken",
+       "l": "die Fabrik",
+       "g": "factories"
+      },
+      " ",
+      {
+       "w": "wirtschaftlich",
+       "l": "wirtschaftlich",
+       "g": "economically"
+      },
+      " ",
+      {
+       "w": "lohnt",
+       "l": "sich lohnen",
+       "g": "pays off"
+      },
+      ", ",
+      {
+       "w": "muss",
+       "l": "müssen",
+       "g": "must"
+      },
+      " ",
+      {
+       "w": "sich",
+       "l": "sich",
+       "g": "itself"
+      },
+      " ",
+      {
+       "w": "allerdings",
+       "l": "allerdings",
+       "g": "however"
+      },
+      " ",
+      {
+       "w": "erst",
+       "l": "erst",
+       "g": "not until"
+      },
+      " ",
+      {
+       "w": "im",
+       "l": "in",
+       "g": "in the"
+      },
+      " ",
+      {
+       "w": "Dauerbetrieb",
+       "l": "der Dauerbetrieb",
+       "g": "continuous operation"
+      },
+      " ",
+      {
+       "w": "zeigen",
+       "l": "zeigen",
+       "g": "show"
+      },
+      "."
+     ],
+     "en": "PIA Automation, meanwhile, is pursuing bigger plans. In its own assembly line several of these robots work at once; the concept was presented in July at a conference in Shanghai. A complete system ready for the market is also to be offered in the first half of 2027. Whether their use in factories pays off economically, however, still has to be shown in continuous operation."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welche Aufgabe soll der nächste Schritt lösen?",
+     "q_en": "What is the next step meant to achieve?",
+     "options": [
+      "Der Roboter soll neue Roboter bauen",
+      "Der Roboter soll Kunden beraten",
+      "Der Roboter soll selbst auf Materialbedarf reagieren"
+     ],
+     "options_en": [
+      "The robot should build new robots",
+      "The robot should advise customers",
+      "The robot should react to material demand itself"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Wo gab es schon im Frühjahr einen Test?",
+     "q_en": "Where had there already been a test in spring?",
+     "options": [
+      "In Erlangen",
+      "In München",
+      "In Linz"
+     ],
+     "options_en": [
+      "In Erlangen",
+      "In Munich",
+      "In Linz"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Womit will Siemens Geld verdienen?",
+     "q_en": "What does Siemens want to earn money with?",
+     "options": [
+      "Mit dem Bau der Humanoiden",
+      "Mit Steuerungstechnik und Software",
+      "Mit Messebühnen"
+     ],
+     "options_en": [
+      "By building the humanoids",
+      "With control technology and software",
+      "With trade fair stages"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}
